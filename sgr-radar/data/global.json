@@ -2,33 +2,21 @@
   "ok": true,
   "category": "global",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 11. 28. 오후 10:59:36",
+  "updatedAt": "2026. 11. 29. 오전 06:39:17",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 215,
-    "passed": 17,
-    "deduped": 17,
-    "eventDeduped": 17,
-    "displayed": 10,
+    "raw": 185,
+    "passed": 9,
+    "deduped": 9,
+    "eventDeduped": 9,
+    "displayed": 8,
     "displayTarget": 10,
     "floorAdded": 0,
-    "targetMet": true
+    "targetMet": false
   },
   "items": [
-    {
-      "id": "https://economictimes.indiatimes.com/tech/technology/dutch-pm-to-discuss-us-match-act-chipmaking-export-controls-with-trump-at-g20/articleshow/136225240.cms",
-      "title": "Dutch PM to discuss US MATCH Act chipmaking export controls with Trump at G20 - The Economic Times",
-      "source": "economictimes.indiatimes.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://economictimes.indiatimes.com/tech/technology/dutch-pm-to-discuss-us-match-act-chipmaking-export-controls-with-trump-at-g20/articleshow/136225240.cms"
-    },
     {
       "id": "https://www.socialistsanddemocrats.eu/publications/sd-letter-immediate-action-respond-geopolitical-and-affordability-crisis",
       "title": "S&D letter on immediate action to respond to geopolitical and affordability crisis | Socialists and Democrats",
@@ -40,6 +28,18 @@
       "publishedAt": "2026-11-28T13:47:00Z",
       "summary": "",
       "url": "https://www.socialistsanddemocrats.eu/publications/sd-letter-immediate-action-respond-geopolitical-and-affordability-crisis"
+    },
+    {
+      "id": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205882",
+      "title": "US Criticizes FTC's Sanction on Coupang, Warns of Response",
+      "source": "world.kbs.co.kr",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-11-28",
+      "dateRaw": "2026-11-28T04:46:00Z",
+      "publishedAt": "2026-11-28T04:46:00Z",
+      "summary": "",
+      "url": "https://world.kbs.co.kr/service/news_view.htm?lang=e&Seq_Code=205882"
     },
     {
       "id": "https://en.shafaqna.com/494219/oil-prices-dip-amid-focus-on-middle-east/",
@@ -90,42 +90,6 @@
       "url": "https://www.lockportjournal.com/news/local_news/hochul-announces-23m-in-tariff-relief-for-farmers-2-2m-coming-to-wny/article_2b7bcca9-daf9-5b48-a930-6d9b06157181.html"
     },
     {
-      "id": "https://timesca.com/tag/critical-minerals/",
-      "title": "Critical Minerals - The Times Of Central Asia",
-      "source": "timesca.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://timesca.com/tag/critical-minerals/"
-    },
-    {
-      "id": "https://www.bankofcanada.ca/2026/11/setting-the-scenario-monetary-policy-communications-in-uncertain-times/",
-      "title": "Setting the scenario: Monetary policy communications in uncertain times",
-      "source": "bankofcanada.ca",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://www.bankofcanada.ca/2026/11/setting-the-scenario-monetary-policy-communications-in-uncertain-times/"
-    },
-    {
-      "id": "http://www.coloradostar.com/news/279465872/saeed-al-hajeri-meets-with-lebanon-finance-and-energy-ministers-central-bank-governor",
-      "title": "Saeed Al Hajeri meets with Lebanon's Finance and Energy Ministers, Central Bank Governor",
-      "source": "coloradostar.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:16:00Z",
-      "publishedAt": "2026-11-27T15:16:00Z",
-      "summary": "",
-      "url": "http://www.coloradostar.com/news/279465872/saeed-al-hajeri-meets-with-lebanon-finance-and-energy-ministers-central-bank-governor"
-    },
-    {
       "id": "http://www.utahindependent.com/news/279462194/eurozone-countries-agree-to-nominate-spain-hernandez-de-cos-as-next-ecb-president",
       "title": "Eurozone countries agree to nominate Spain's Hernandez de Cos as next ECB president",
       "source": "utahindependent.com",
@@ -136,21 +100,21 @@
       "publishedAt": "2026-11-28T04:46:00Z",
       "summary": "",
       "url": "http://www.utahindependent.com/news/279462194/eurozone-countries-agree-to-nominate-spain-hernandez-de-cos-as-next-ecb-president"
+    },
+    {
+      "id": "https://www.businessworld.in/article/fssai-sanctions-fresh-prosecution-against-bisleri-after-bacteria-found-in-bengal-water-sample-635592",
+      "title": "FSSAI Sanctions Fresh Prosecution Against Bisleri After Bacteria Found In Bengal Water Sample - BW Businessworld",
+      "source": "businessworld.in",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-11-28",
+      "dateRaw": "2026-11-28T04:46:00Z",
+      "publishedAt": "2026-11-28T04:46:00Z",
+      "summary": "",
+      "url": "https://www.businessworld.in/article/fssai-sanctions-fresh-prosecution-against-bisleri-after-bacteria-found-in-bengal-water-sample-635592"
     }
   ],
   "trendItems": [
-    {
-      "id": "https://economictimes.indiatimes.com/tech/technology/dutch-pm-to-discuss-us-match-act-chipmaking-export-controls-with-trump-at-g20/articleshow/136225240.cms",
-      "title": "Dutch PM to discuss US MATCH Act chipmaking export controls with Trump at G20 - The Economic Times",
-      "source": "economictimes.indiatimes.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://economictimes.indiatimes.com/tech/technology/dutch-pm-to-discuss-us-match-act-chipmaking-export-controls-with-trump-at-g20/articleshow/136225240.cms"
-    },
     {
       "id": "https://www.socialistsanddemocrats.eu/publications/sd-letter-immediate-action-respond-geopolitical-and-affordability-crisis",
       "title": "S&D letter on immediate action to respond to geopolitical and affordability crisis | Socialists and Democrats",
@@ -236,66 +200,6 @@
       "url": "https://www.lockportjournal.com/news/local_news/hochul-announces-23m-in-tariff-relief-for-farmers-2-2m-coming-to-wny/article_2b7bcca9-daf9-5b48-a930-6d9b06157181.html"
     },
     {
-      "id": "http://www.russiaherald.com/news/279467018/rbi-deputy-governor-urges-banks-to-expedite-msme-credit-sanctions-at-kolkata-meeting",
-      "title": "RBI Deputy Governor urges banks to expedite MSME credit sanctions at Kolkata meeting",
-      "source": "russiaherald.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "http://www.russiaherald.com/news/279467018/rbi-deputy-governor-urges-banks-to-expedite-msme-credit-sanctions-at-kolkata-meeting"
-    },
-    {
-      "id": "https://wlec.com/uncategorized/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans/",
-      "title": "China and other US trading partners hit back at Trump's new tariff plans - WLEC",
-      "source": "wlec.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://wlec.com/uncategorized/china-and-other-us-trading-partners-hit-back-at-trumps-new-tariff-plans/"
-    },
-    {
-      "id": "https://timesca.com/tag/critical-minerals/",
-      "title": "Critical Minerals - The Times Of Central Asia",
-      "source": "timesca.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://timesca.com/tag/critical-minerals/"
-    },
-    {
-      "id": "https://www.bankofcanada.ca/2026/11/setting-the-scenario-monetary-policy-communications-in-uncertain-times/",
-      "title": "Setting the scenario: Monetary policy communications in uncertain times",
-      "source": "bankofcanada.ca",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://www.bankofcanada.ca/2026/11/setting-the-scenario-monetary-policy-communications-in-uncertain-times/"
-    },
-    {
-      "id": "http://www.coloradostar.com/news/279465872/saeed-al-hajeri-meets-with-lebanon-finance-and-energy-ministers-central-bank-governor",
-      "title": "Saeed Al Hajeri meets with Lebanon's Finance and Energy Ministers, Central Bank Governor",
-      "source": "coloradostar.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:16:00Z",
-      "publishedAt": "2026-11-27T15:16:00Z",
-      "summary": "",
-      "url": "http://www.coloradostar.com/news/279465872/saeed-al-hajeri-meets-with-lebanon-finance-and-energy-ministers-central-bank-governor"
-    },
-    {
       "id": "http://www.utahindependent.com/news/279462194/eurozone-countries-agree-to-nominate-spain-hernandez-de-cos-as-next-ecb-president",
       "title": "Eurozone countries agree to nominate Spain's Hernandez de Cos as next ECB president",
       "source": "utahindependent.com",
@@ -306,39 +210,15 @@
       "publishedAt": "2026-11-28T04:46:00Z",
       "summary": "",
       "url": "http://www.utahindependent.com/news/279462194/eurozone-countries-agree-to-nominate-spain-hernandez-de-cos-as-next-ecb-president"
-    },
-    {
-      "id": "https://timesca.com/sibur-sanctions-test-kazakhstans-petrochemical-ambitions/",
-      "title": "SIBUR Sanctions Test Kazakhstan’s Petrochemical Ambitions - The Times Of Central Asia",
-      "source": "timesca.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://timesca.com/sibur-sanctions-test-kazakhstans-petrochemical-ambitions/"
-    },
-    {
-      "id": "https://grenadachronicle.com/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks/",
-      "title": "Australia sanctions suspects in Iran-linked anti-Semitic attacks - Grenada Chronicle – Daily Grenada And Caribbean News",
-      "source": "grenadachronicle.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-11-27",
-      "dateRaw": "2026-11-27T15:17:00Z",
-      "publishedAt": "2026-11-27T15:17:00Z",
-      "summary": "",
-      "url": "https://grenadachronicle.com/australia-sanctions-suspects-in-iran-linked-anti-semitic-attacks/"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 215,
-    "fetchedItems": 4364,
-    "relevantItems": 68,
-    "feedBytes": 1239275,
+    "poolSize": 185,
+    "fetchedItems": 2748,
+    "relevantItems": 49,
+    "feedBytes": 769386,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
