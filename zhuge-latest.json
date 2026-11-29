@@ -3,7 +3,7 @@
   "planDay": "2026-11-29",
   "planSetId": "zps-20261129-669043a3",
   "generatedAt": "2026-11-29T00:09:06.051Z",
-  "publishedAt": "2026-11-29T00:20:47.283Z",
+  "publishedAt": "2026-11-29T00:26:19.352Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-11-29T00:18:41.732Z",
+        "generatedAt": "2026-11-29T00:26:04.748Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -259,21 +259,21 @@
           ]
         },
         "bookTitle": "남의 글을 가져오기 전에 지키는 인용의 기준",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "cloudflare",
+        "aiCards": 5,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "안심하던 에디터의 마감 테이블을 지키는 최소한의 저작권 가이드.",
+            "headline": "남의 글을 가져오기 전에\n지키는 인용의 기준",
             "body": "",
             "accent": "yellow",
             "sceneId": "003",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
@@ -284,51 +284,51 @@
             "accent": "yellow",
             "sceneId": "011",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "rule-repair"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "가공할 때 저작권 침해 고소 시비를 차단하는 5단계 인용 판별 가이드.",
-            "body": "",
+            "headline": "그 장면에서 드는\n마음의 목소리",
+            "body": "저작권 침해로 고소당할\n공포가 찾아온다.",
             "accent": "yellow",
             "sceneId": "026",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "도용하던 콘텐츠 에디터들의 법적 피소 위험이 현실화되었기 때문이다.",
-            "body": "",
+            "headline": "하지만 어떤 기준을\n지키면 안전할까?",
+            "body": "인용의 기준을 알면\n안전하게 글을 가져올 수 있다.",
             "accent": "yellow",
             "sceneId": "013",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "수령 시 시간대별 4단계 대응 프로세스를 실무 템플릿으로 제공한다.",
-            "body": "",
+            "headline": "그 기준을 받아들이는\n태도",
+            "body": "인용의 기준을 지키며\n글을 가져와야 한다.",
             "accent": "yellow",
             "sceneId": "039",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "실제 원고 작성 시 즉각 응용하지 못하고 책장을 덮을 위험이 있다.",
+            "headline": "인용의 기준을\n지키자",
             "body": "",
             "accent": "yellow",
             "sceneId": "041",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-e525042d"
@@ -545,7 +545,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-e525042d",
         "status": "ready",
-        "generatedAt": "2026-11-29T00:18:54.227Z",
+        "generatedAt": "2026-11-29T00:26:00.295Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,98 +553,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 22,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "newsouth rooted",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 35,
-              "genre": 45,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 261418,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "penn state the human remains",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 115298,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 75,
-              "score": 57,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1139,7 +1048,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-e525042d",
         "status": "ready",
-        "generatedAt": "2026-11-29T00:19:04.800Z",
+        "generatedAt": "2026-11-29T00:26:04.246Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1147,98 +1056,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 19,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wilfrid laurier this is not a hoax",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 35,
-              "genre": 45,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 53860,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 45,
-              "genre": 55,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "california bridge to an unseen shore",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 35,
-              "genre": 40,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 228822,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1733,7 +1551,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-e525042d",
         "status": "ready",
-        "generatedAt": "2026-11-29T00:19:13.775Z",
+        "generatedAt": "2026-11-29T00:26:09.133Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1741,98 +1559,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 16,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "duke ninety nine",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 67452,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "kentucky carrying the bones",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 109240,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "kentucky this is a game i play",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 175400,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     }
   ],
