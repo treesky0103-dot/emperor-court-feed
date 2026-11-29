@@ -9,13 +9,13 @@
     "승리를 장담할 수 없는 날에 판을 바꾸는 법",
     "내 돈을 지키는 투자 전략"
   ],
-  "provider": "partial-mixed",
-  "generatedAt": "2026-11-29T00:20:40.409Z",
+  "provider": "mixed:cloudflare+held",
+  "generatedAt": "2026-11-29T00:26:04.748Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-11-29T00:18:41.732Z",
+      "generatedAt": "2026-11-29T00:26:04.748Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,21 +40,21 @@
         ]
       },
       "bookTitle": "남의 글을 가져오기 전에 지키는 인용의 기준",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "cloudflare",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "안심하던 에디터의 마감 테이블을 지키는 최소한의 저작권 가이드.",
+          "headline": "남의 글을 가져오기 전에\n지키는 인용의 기준",
           "body": "",
           "accent": "yellow",
           "sceneId": "003",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
@@ -65,51 +65,51 @@
           "accent": "yellow",
           "sceneId": "011",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "가공할 때 저작권 침해 고소 시비를 차단하는 5단계 인용 판별 가이드.",
-          "body": "",
+          "headline": "그 장면에서 드는\n마음의 목소리",
+          "body": "저작권 침해로 고소당할\n공포가 찾아온다.",
           "accent": "yellow",
           "sceneId": "026",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "도용하던 콘텐츠 에디터들의 법적 피소 위험이 현실화되었기 때문이다.",
-          "body": "",
+          "headline": "하지만 어떤 기준을\n지키면 안전할까?",
+          "body": "인용의 기준을 알면\n안전하게 글을 가져올 수 있다.",
           "accent": "yellow",
           "sceneId": "013",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "수령 시 시간대별 4단계 대응 프로세스를 실무 템플릿으로 제공한다.",
-          "body": "",
+          "headline": "그 기준을 받아들이는\n태도",
+          "body": "인용의 기준을 지키며\n글을 가져와야 한다.",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "실제 원고 작성 시 즉각 응용하지 못하고 책장을 덮을 위험이 있다.",
+          "headline": "인용의 기준을\n지키자",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-e525042d"
