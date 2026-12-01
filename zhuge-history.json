@@ -6,7 +6,7 @@
       "planDay": "2026-12-01",
       "planSetId": "zps-20261201-2b4495c4",
       "generatedAt": "2026-12-01T00:02:15.360Z",
-      "publishedAt": "2026-12-01T00:19:27.979Z",
+      "publishedAt": "2026-12-01T00:20:54.401Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -237,7 +237,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-01T00:18:00.002Z",
+            "generatedAt": "2026-12-01T00:20:37.324Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -262,81 +262,78 @@
               ]
             },
             "bookTitle": "제자 성폭행 사건으로 교사 신뢰 회복하기",
-            "provider": "deterministic-local",
-            "aiCards": 0,
-            "fallback": true,
-            "fallbackReason": "deadline-guarantee-no-ai",
+            "provider": "groq",
+            "aiCards": 6,
+            "fallback": false,
+            "fallbackReason": "",
             "cards": [
               {
                 "index": 1,
                 "role": "cover",
                 "beat": "감성 문장",
-                "headline": "신뢰 회복, 지금 시작한다",
+                "headline": "교실 안, 무거운 침묵이 흐른다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "005",
                 "sceneCategory": "cover",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 2,
                 "role": "analysis",
                 "beat": "장면",
-                "headline": "신뢰 회복과 예방 조치를 즉시 실행할 수 있는 실천 가이드가 필요하다.",
+                "headline": "학생이 눈물로 손을 흔들며 교실을 나간다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "011",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 3,
                 "role": "warning",
                 "beat": "감정",
-                "headline": "절차와 예방 교육 프로그램을 도입해 교사와 학부모의 신뢰를 회복한다.",
+                "headline": "그 순간, 책임감이 무게로 다가온다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "022",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 4,
                 "role": "analysis",
                 "beat": "관점 전환",
-                "headline": "뉴스는 제자 성폭행 혐의가 교사 신뢰를 크게 훼손했음을 보여준다.",
+                "headline": "하지만 투명한 조사가 신뢰의 첫걸음이다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "019",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 5,
                 "role": "fix",
                 "beat": "수용",
-                "headline": "기반 워크숍 도구를 제공해 현장에서 바로 실행 가능하도록 설계한다.",
+                "headline": "함께 대화를 시작하고, 예방 교육을 실천하라",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "037",
                 "sceneCategory": "fix",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 6,
                 "role": "final",
                 "beat": "여운",
-                "headline": "충분히 다양하지 않아 실효성에 대한 의구심이 제기될 위험이 있다.",
+                "headline": "진실을 마주한 교실이 다시 웃는다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "043",
                 "sceneCategory": "final",
-                "source": "rule-fallback"
+                "source": "ai"
               }
             ],
-            "deadlineGuaranteed": true,
-            "qualityTier": "continuity",
-            "upgradePending": true,
             "sourceRevision": "zcr-fdb3b662"
           },
           "coverRefs": [
@@ -834,7 +831,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-01T00:18:00.002Z",
+            "generatedAt": "2026-12-01T00:18:42.722Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -859,10 +856,10 @@
               ]
             },
             "bookTitle": "데이터센터 타격 위기, 중소기업 AI 보안 전략",
-            "provider": "deterministic-local",
+            "provider": "rule-fallback",
             "aiCards": 0,
             "fallback": true,
-            "fallbackReason": "deadline-guarantee-no-ai",
+            "fallbackReason": "no-ai-copy",
             "cards": [
               {
                 "index": 1,
@@ -931,9 +928,6 @@
                 "source": "rule-fallback"
               }
             ],
-            "deadlineGuaranteed": true,
-            "qualityTier": "continuity",
-            "upgradePending": true,
             "sourceRevision": "zcr-fdb3b662"
           },
           "coverRefs": [
@@ -1422,7 +1416,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-01T00:18:00.002Z",
+            "generatedAt": "2026-12-01T00:20:37.324Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -1447,81 +1441,78 @@
               ]
             },
             "bookTitle": "UX 스튜디오 최신 트렌드, 실무 적용 가이드",
-            "provider": "deterministic-local",
-            "aiCards": 0,
-            "fallback": true,
-            "fallbackReason": "deadline-guarantee-no-ai",
+            "provider": "groq",
+            "aiCards": 6,
+            "fallback": false,
+            "fallbackReason": "",
             "cards": [
               {
                 "index": 1,
                 "role": "cover",
                 "beat": "강한 선언",
-                "headline": "2026 UX, 바로 적용한다",
+                "headline": "UX 트렌드에 뒤처지면 프로젝트는 죽는다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "002",
                 "sceneCategory": "cover",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 2,
                 "role": "warning",
                 "beat": "공감",
-                "headline": "UX 트렌드를 파악하고 프로젝트에 바로 적용할 구체적 방법이 필요하다.",
+                "headline": "디자인 회의가 오래 끌고, 시안이 계속 수정된다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "030",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 3,
                 "role": "warning",
                 "beat": "구체적 증상",
-                "headline": "사례를 분석해 디자인 프로세스와 툴 활용법을 단계별로 제시한다.",
+                "headline": "툴 사용법을 몰라 일정이 지연되고 팀이 피로해진다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "023",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 4,
                 "role": "analysis",
                 "beat": "판단 기준",
-                "headline": "UX 스튜디오가 최신 디자인 흐름을 소개하고 있음을 보여준다.",
+                "headline": "이는 최신 툴과 프로세스를 몰라서 생긴 문제다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "018",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 5,
                 "role": "fix",
                 "beat": "해결",
-                "headline": "프로젝트 템플릿과 툴 설정 파일을 제공해 바로 사용 가능하도록 만든다.",
+                "headline": "바로 템플릿을 다운받아 적용하라",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "038",
                 "sceneCategory": "fix",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 6,
                 "role": "final",
                 "beat": "강한 결론",
-                "headline": "특정 기업에 편중될 위험이 있어 독자에게 일반성이 떨어질 수 있다.",
+                "headline": "업데이트된 UX가 곧 성공을 만든다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "048",
                 "sceneCategory": "final",
-                "source": "rule-fallback"
+                "source": "ai"
               }
             ],
-            "deadlineGuaranteed": true,
-            "qualityTier": "continuity",
-            "upgradePending": true,
             "sourceRevision": "zcr-fdb3b662"
           },
           "coverRefs": [
