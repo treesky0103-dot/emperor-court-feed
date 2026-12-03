@@ -3,7 +3,7 @@
   "planDay": "2026-12-03",
   "planSetId": "zps-20261203-58935e18",
   "generatedAt": "2026-12-02T23:43:51.866Z",
-  "publishedAt": "2026-12-03T00:19:54.476Z",
+  "publishedAt": "2026-12-03T00:26:26.689Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-03T00:18:42.430Z",
+        "generatedAt": "2026-12-03T00:26:20.528Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -259,54 +259,54 @@
           ]
         },
         "bookTitle": "교육부의 CCTV 감시인력 부족 문제 해결하기",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "cloudflare",
+        "aiCards": 5,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "학생과 교사의 안전을 지키기 위한 금속탐지 검사 도입이 절실한다.",
+            "headline": "어른이 된다는 건, 조금씩 혼자가 되는 일이다",
             "body": "",
             "accent": "yellow",
             "sceneId": "005",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "즉시 확보하고, 학부모 신뢰를 회복해야 하는 긴급 상황에 직면한다.",
-            "body": "",
+            "headline": "아침에 눈을 뜨면",
+            "body": "외로움을 느끼는 사람이 점점 많아지고 있다",
             "accent": "yellow",
             "sceneId": "020",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "금속탐지 검사를 도입해 학교 현장의 안전을 체계적으로 강화하는 방안.",
-            "body": "",
+            "headline": "그 이유는",
+            "body": "사회적 연결이 약해지고 있기 때문이다",
             "accent": "yellow",
             "sceneId": "029",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "현장 인력 부족이 학생 안전에 직접적인 위협이 되고 있음을 강조한다.",
-            "body": "",
+            "headline": "하지만 어떤 사람들은",
+            "body": "외로움을 극복하고 있다",
             "accent": "yellow",
             "sceneId": "018",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
@@ -317,18 +317,18 @@
             "accent": "yellow",
             "sceneId": "036",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "rule-repair"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "도입 비용과 운영 인력 부담이 예상보다 크게 부각될 위험이 있다.",
+            "headline": "외로움을 느끼는 것은",
             "body": "",
             "accent": "yellow",
             "sceneId": "048",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-16ebba75"
@@ -545,7 +545,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-16ebba75",
         "status": "ready",
-        "generatedAt": "2026-12-03T00:18:53.037Z",
+        "generatedAt": "2026-12-03T00:25:58.854Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,98 +553,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 6,
-          "preShortlistCount": 6,
-          "eligibleCount": 6,
-          "scannedCount": 6,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "nyu black woman runner",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 75,
-              "score": 57,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 54004,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "November Book Covers We Love!",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 513582,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "University Press Coverage, November 2026",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 360244,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "University Press Coverage, October 2026",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 35,
-              "genre": 45,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 235270,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1139,7 +1048,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-16ebba75",
         "status": "ready",
-        "generatedAt": "2026-12-03T00:19:01.569Z",
+        "generatedAt": "2026-12-03T00:26:02.408Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1147,82 +1056,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 3,
-          "preShortlistCount": 3,
-          "eligibleCount": 3,
-          "scannedCount": 3,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 3,
-          "shortlistCount": 3,
-          "assessedCount": 3,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "nyu black woman runner",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 10,
-              "genre": 20,
-              "design": 75,
-              "score": 55,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 54004,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "University Press Coverage, September 2026",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 247180,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "University Press Coverage, August 2026",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 262656,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1674,7 +1508,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-16ebba75",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-03T00:19:20.064Z",
+        "generatedAt": "2026-12-03T00:26:07.513Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -1683,105 +1517,12 @@
         "deadlineAtKst": "09:25",
         "qualityTier": "continuity",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 0,
-          "preShortlistCount": 0,
-          "eligibleCount": 0,
-          "scannedCount": 0,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 8,
-          "shortlistCount": 0,
-          "assessedCount": 0,
-          "selectedCount": 2,
-          "metadataHqRecovery": 2,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 8,
-            "selected": 2,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:inflation proof personal finance / protecting assets from inflation / effective wealth management strategies",
-              "googlebooks": [
-                "specific:personal finance economics=0(cooldown)",
-                "specific:personal finance=0(cooldown)",
-                "ai:inflation proof personal finance=0(cooldown)",
-                "ai:protecting assets from inflation=0(cooldown)",
-                "specific:economics investing=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:personal finance=29",
-                "specific:personal finance economics=23",
-                "ai:inflation proof personal finance=2",
-                "ai:protecting assets from inflation=6",
-                "specific:economics investing=26"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "low-quality": 18,
-                "style-block": 4,
-                "offTopic": 307
-              },
-              "rawCounts": {
-                "specific": 78,
-                "nyt": 208,
-                "ai": 8,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 0,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [],
-          "finalSlotRepair105": true,
-          "queries": [
-            "personal finance economics",
-            "personal finance",
-            "business economics personal finance investing books",
-            "재무 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books"
-          ],
-          "google": [
-            "personal finance economics:0(cooldown)",
-            "personal finance:0(cooldown)",
-            "business economics personal finance investing books:0(cooldown)",
-            "재무 nonfiction books:0(cooldown)"
-          ],
-          "openlibrary": [
-            "personal finance economics:18",
-            "personal finance:24",
-            "business economics personal finance investing books:22",
-            "재무 nonfiction books:0"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 20,
-            "other": 0
-          }
+          "candidateBank": true,
+          "reusableCandidates": 8,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     }
