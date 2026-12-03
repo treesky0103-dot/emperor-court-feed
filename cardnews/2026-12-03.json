@@ -9,13 +9,13 @@
     "AI 생성 콘텐츠의 저작권 문제 해결하기",
     "소비자물가 상승에 대응하는 재무 관리 방법"
   ],
-  "provider": "partial-mixed",
-  "generatedAt": "2026-12-03T00:19:10.549Z",
+  "provider": "mixed:cloudflare+held",
+  "generatedAt": "2026-12-03T00:26:20.528Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-03T00:18:42.430Z",
+      "generatedAt": "2026-12-03T00:26:20.528Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,54 +40,54 @@
         ]
       },
       "bookTitle": "교육부의 CCTV 감시인력 부족 문제 해결하기",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "cloudflare",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "학생과 교사의 안전을 지키기 위한 금속탐지 검사 도입이 절실한다.",
+          "headline": "어른이 된다는 건, 조금씩 혼자가 되는 일이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "005",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "즉시 확보하고, 학부모 신뢰를 회복해야 하는 긴급 상황에 직면한다.",
-          "body": "",
+          "headline": "아침에 눈을 뜨면",
+          "body": "외로움을 느끼는 사람이 점점 많아지고 있다",
           "accent": "yellow",
           "sceneId": "020",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "금속탐지 검사를 도입해 학교 현장의 안전을 체계적으로 강화하는 방안.",
-          "body": "",
+          "headline": "그 이유는",
+          "body": "사회적 연결이 약해지고 있기 때문이다",
           "accent": "yellow",
           "sceneId": "029",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "현장 인력 부족이 학생 안전에 직접적인 위협이 되고 있음을 강조한다.",
-          "body": "",
+          "headline": "하지만 어떤 사람들은",
+          "body": "외로움을 극복하고 있다",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
@@ -98,18 +98,18 @@
           "accent": "yellow",
           "sceneId": "036",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "도입 비용과 운영 인력 부담이 예상보다 크게 부각될 위험이 있다.",
+          "headline": "외로움을 느끼는 것은",
           "body": "",
           "accent": "yellow",
           "sceneId": "048",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-16ebba75"
