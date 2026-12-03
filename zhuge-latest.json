@@ -1,138 +1,137 @@
 {
-  "date": "2026-12-01",
-  "planDay": "2026-12-01",
-  "planSetId": "zps-20261201-2b4495c4",
-  "generatedAt": "2026-12-01T00:02:15.360Z",
-  "publishedAt": "2026-12-01T02:01:16.630Z",
+  "date": "2026-12-03",
+  "planDay": "2026-12-03",
+  "planSetId": "zps-20261203-58935e18",
+  "generatedAt": "2026-12-02T23:43:51.866Z",
+  "publishedAt": "2026-12-03T00:00:09.498Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-01",
-    "planSetId": "zps-20261201-2b4495c4",
+    "day": "2026-12-03",
+    "planSetId": "zps-20261203-58935e18",
     "titles": [
-      "제자 성폭행 사건으로 교사 신뢰 회복하기",
-      "데이터센터 타격 위기, 중소기업 AI 보안 전략",
-      "UX 스튜디오 최신 트렌드, 실무 적용 가이드"
+      "교육부의 CCTV 감시인력 부족 문제 해결하기",
+      "AI 생성 콘텐츠의 저작권 문제 해결하기",
+      "소비자물가 상승에 대응하는 재무 관리 방법"
     ],
     "generationMode": "historical-high-quality-atomic",
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-fdb3b662",
+    "contentRevision": "zcr-16ebba75",
     "hqVerifiedBy": "v2.15.99",
-    "sealedAt": "2026-12-01T00:05:03.264Z",
-    "build": "v2.15.119",
-    "hqVerificationError": ""
+    "sealedAt": "2026-12-03T00:00:00.088Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 교육 · IT보안 · 디자인을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 교육 · 콘텐츠 · 재무을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
   "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-01T00:02:14.682Z",
+  "sourceSnapshotAt": "2026-12-02T23:43:51.213Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-11-30T23:39:45.938Z",
+    "newsUpdatedAt": "2026-12-02T23:22:15.959Z",
     "staleAdvisors": [
-      "sima",
       "zhou",
       "pang",
       "cheng",
       "xunyu",
-      "xunyou"
+      "xunyou",
+      "sima"
     ],
-    "bestsellerUpdatedAt": "2026-11-30T23:30:28.676Z",
-    "bestsellerDataDate": "2026-11-30",
+    "bestsellerUpdatedAt": "2026-12-02T23:25:04.937Z",
+    "bestsellerDataDate": "2026-12-02",
     "stale": true,
-    "checkedAt": "2026-12-01T00:02:15.360Z",
+    "checkedAt": "2026-12-02T23:43:51.866Z",
     "policy": "confirm-and-mark",
-    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
+    "label": "일부 이전 자료 사용: 뉴스(주유·방통·정욱·순욱·순유·사마의) 이전 목록"
   },
   "plans": [
     {
       "type": "교육",
       "field": "교육",
-      "title": "제자 성폭행 사건으로 교사 신뢰 회복하기",
-      "concept": "사건 발생 후 투명한 조사 절차와 예방 교육 프로그램을 도입해 교사와 학부모의 신뢰를 회복한다",
-      "why": "N11 뉴스는 제자 성폭행 혐의가 교사 신뢰를 크게 훼손했음을 보여준다. 교사는 이런 상황에서 신뢰 회복과 재발 방지를 위한 구체적 방안을 필요로 한다",
-      "competition": "기존 교사 매뉴얼은 사후 대응 위주로 예방 교육이 부족하여 현장 적용이 어려웠다",
-      "reader": "중학교 교사 30대 남성, 학생 보호 책임자",
-      "readerNeed": "학생 성폭행 의혹 발생 시 신뢰 회복과 예방 조치를 즉시 실행할 수 있는 실천 가이드가 필요하다",
-      "marketGap": "교사와 학부모가 사건 후 바로 적용할 수 있는 단계별 체크리스트와 워크숍 도구가 부족하다",
-      "differentiation": "사건 단계별 체크리스트와 실제 사례 기반 워크숍 도구를 제공해 현장에서 바로 실행 가능하도록 설계한다",
-      "diff": "사건 단계별 체크리스트와 실제 사례 기반 워크숍 도구를 제공해 현장에서 바로 실행 가능하도록 설계한다",
+      "title": "교육부의 CCTV 감시인력 부족 문제 해결하기",
+      "concept": "외부인 금속탐지 검사를 도입해 학교 현장의 안전을 체계적으로 강화하는 방안",
+      "why": "교육부가 CCTV 감시인력 부족을 공개한 기사와 연계해, 현장 인력 부족이 학생 안전에 직접적인 위협이 되고 있음을 강조한다.",
+      "competition": "기존 학교 안전 매뉴얼은 금속탐지 검사를 포함하지 않아 외부 위협 차단에 한계가 있다.",
+      "reader": "중등학교 교사와 학교 행정 담당자",
+      "readerNeed": "학생과 교직원의 안전을 즉시 확보하고, 학부모 신뢰를 회복해야 하는 긴급 상황에 직면한다.",
+      "marketGap": "학교 현장에서 외부인 금속탐지 검사의 구체적 실행 방법과 비용 구조에 대한 실질적 정보가 부족하다.",
+      "differentiation": "금속탐지 검사를 단계별 도입 로드맵과 예산 산정표로 제공해 현장 적용을 바로 가능하게 만든다.",
+      "diff": "금속탐지 검사를 단계별 도입 로드맵과 예산 산정표로 제공해 현장 적용을 바로 가능하게 만든다.",
       "toc": [
-        "사건 발생 초기 대응 매뉴얼",
-        "투명 조사 절차 설계와 실행",
-        "예방 교육 프로그램 구축 방법",
-        "학부모와의 신뢰 회복 소통 전략",
-        "사후 평가와 지속 개선 방안"
+        "학교 안전 위협 현황 분석",
+        "외부인 금속탐지 검사의 필요성 및 효과",
+        "도입 전 준비 단계와 절차",
+        "예산 편성 및 운영 비용 관리",
+        "운영 중 문제 해결과 지속 가능한 관리"
       ],
       "searchQueries": [
-        "교사 신뢰 회복",
-        "학교 성폭행 예방"
+        "학교 안전",
+        "외부인 금속탐지 검사"
       ],
       "bookworthiness": {
-        "durability": "성폭행 사건은 장기적인 신뢰 위기로 이어져 6개월 뒤에도 해결책이 지속적으로 필요하다",
-        "repeatNeed": "교사와 학교는 매년 새로운 사건에 대비해 지속적인 교육과 가이드가 요구된다",
-        "expansionPotential": "사례와 체크리스트를 추가해 200쪽 분량으로 확장 가능하며, 온라인 업데이트도 제공한다",
+        "durability": "학교 안전을 위한 금속탐지 검사 정보는 향후 2년간 지속적으로 필요하게 된다.",
+        "repeatNeed": "새 학기마다 새로운 인원과 상황에 맞춰 재검토가 요구된다.",
+        "expansionPotential": "예산·운영 가이드와 사례를 추가해 300쪽 규모로 확장 가능하다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "유형근 등저",
-          "career": "《초등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자 · 학지사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《초등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/122297159",
+          "name": "국방대학교 국가안전보장문제연구소 편",
+          "career": "《한반도 안보 리포트 2026》 저자 · 사회평론아카데미",
+          "why": "YES24에서 이 기획과 인접한 주제의 《한반도 안보 리포트 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202440827",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "유형근",
-          "career": "《중등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자 · 학지사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《중등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/122853446",
+          "name": "박영준",
+          "career": "《한반도 안보 리포트 2026》 저자 · 사회평론아카데미",
+          "why": "YES24에서 이 기획과 인접한 주제의 《한반도 안보 리포트 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202440827",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "고윤희",
-          "career": "《중등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자 · 학지사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《중등교사의 심리적 소진 회복을 위한 집단상담 프로그램》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/122853446",
+          "name": "강동수 등저",
+          "career": "《한반도 안보 리포트 2026》 저자 · 사회평론아카데미",
+          "why": "YES24에서 이 기획과 인접한 주제의 《한반도 안보 리포트 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202440827",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "유형근 등저",
-      "bestAuthor": "유형근 등저",
+      "author": "국방대학교 국가안전보장문제연구소 편",
+      "bestAuthor": "국방대학교 국가안전보장문제연구소 편",
       "authorBrief": "",
-      "headlineCopy": "신뢰 회복, 지금 시작한다",
+      "headlineCopy": "학생과 교사의 안전을 지키기 위한 금속탐지 검사 도입이 절실합니다.",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "투명성 확보와 신뢰 회복",
-          "현장 적용 가능한 실전 매뉴얼"
+          "안전 사고를 사전에 차단하고 싶다",
+          "예산과 인력을 효율적으로 배분하고 싶다"
         ],
         "quadrant": {
-          "audience": "니치형",
+          "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "교육청 연수와 교사 워크숍 현장 홍보를 통해 목표 독자에게 직접 접근한다",
-        "trust": "전문가 검증 서문과 실제 사건 기록을 제공해 독자의 신뢰를 확보한다",
-        "conversion": "무료 사건 대응 체크리스트 샘플을 제공해 구매 전 체험 기회를 만든다",
+        "acquisition": "학교 현장에서 실제 발생한 안전 사고 사례와 연결해 독자의 문제 의식을 자극한다.",
+        "trust": "교육부 공식 발표와 현장 교사의 인터뷰를 인용해 신뢰성을 확보한다.",
+        "conversion": "구체적인 도입 체크리스트와 비용 시뮬레이션을 제공해 바로 실행하도록 유도한다.",
         "maxDropoff": {
-          "stage": "탐색",
-          "problem": "독자는 내용이 일반적이라 실제 적용이 어려울까 우려한다",
-          "objection": "책이 이론 중심이라 현장에 바로 쓰기 힘들 것이라는 의심이 있다",
-          "solution": "구체 사례와 단계별 가이드를 상세히 제시해 실천 가능성을 높인다"
+          "stage": "의심",
+          "problem": "예산 부족과 운영 복잡성에 대한 우려가 존재한다.",
+          "objection": "“이 정도는 자체적으로 해결할 수 있지 않을까?”",
+          "solution": "구체적인 비용 절감 방안과 외부 지원 프로그램을 제시한다."
         },
-        "positioning": "현장 교사가 바로 적용할 수 있는 실전 매뉴얼로 차별화한다"
+        "positioning": "다른 안전 매뉴얼과 달리 금속탐지 검사의 실무 적용을 중심으로 차별화한다."
       },
       "devilsEditor": {
-        "failureReason": "사건 사례가 충분히 다양하지 않아 실효성에 대한 의구심이 제기될 위험이 있다",
-        "fix": "다양한 실제 사건과 현장 인터뷰를 추가해 사례 다양성을 확보한다"
+        "failureReason": "도입 비용과 운영 인력 부담이 예상보다 크게 부각될 위험이 있다.",
+        "fix": "정부 지원금 활용 방안과 단계별 파일럿 운영 모델을 제시해 문제를 사전 차단한다."
       },
       "scores": {
         "market": 89,
@@ -145,29 +144,29 @@
       "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "사건 재조명으로 추가 비난 위험이 존재한다",
-      "riskResponse": "전문가 인터뷰와 데이터 기반 사실 검증으로 투명성을 확보한다",
-      "judgment": "교사는 신뢰 회복을 위한 실천 가이드를 원하고, 출판사는 현장 적용성을 강조해 차별화된 가치를 제공한다는 판단이다",
+      "risk": "예산 초과와 장비 유지보수 비용이 예상보다 증가할 수 있다.",
+      "riskResponse": "예산 시뮬레이션과 유지보수 계약 템플릿을 제공해 사전 대비한다.",
+      "judgment": "학교 안전을 최우선 과제로 삼아 금속탐지 검사를 도입하면 교사·학생 신뢰 회복과 사고 예방이 동시에 이루어진다.",
       "evidence": [
         {
-          "text": "초등교사의 심리적 소진 회복을 위한 집단상담 프로그램 — 유형근 등저",
+          "text": "한반도 안보 리포트 2026 — 국방대학교 국가안전보장문제연구소 편/박영준,강동수 등저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/122297159"
+          "url": "https://www.yes24.com/product/goods/202440827"
         },
         {
-          "text": "'제자 성폭행 혐의' 남경주, 1심서 징역 1년 6개월‥만장일치 유죄 - MBC 뉴스",
+          "text": "CCTV 감시인력도 없는데…교육부 “외부인 금속탐지 검사” - 중앙일보",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4tNUVLQ0VCVDY4c2hSRW42c0hmTndpWkYyRzlteTcwUC1nNW1vMWs2Z2hLanppX3d1cGlUalBrSWFPYk14bDdwZGpsckRvWEJLSjRuU1VaTWFqSktVQ1RvNU5yNUt6QWNQV0ZHcnZJeFN3SW5FSm9J0gF3QVVfeXFMTkRJbTk3NlhtYXROcWdXU3pQS0ZfLWF5NTBwNFBybGVhY2ZncFFNTGtYa3ktRWNaZFB0TEdYUnVlUzdtN0FDVUJ1NXhNRjVzdmh6eFdwRE5zMmFVRm1ZSHpLeUVsc0QwbWxIWFNwdWE5Q0VFSi1EY2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVDZnUkZSaVBfTU9zbmJHQWlLN196amxQLUtOSXVtTHJTQmRRWHlna3lnVzQ3V3hESDhPN3NGM0Fmdi1tamZUcF9kVzIxdnJNNnFhMlZR?oc=5"
         },
         {
-          "text": "중등교사의 심리적 소진 회복을 위한 집단상담 프로그램 — 유형근,고윤희,김하민,김현정,오승욱 공저",
+          "text": "학교 안전관리와 안전교육 — 차우규,표석환 공저/한국교원대학교 안전교육센터 편저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/122853446"
+          "url": "https://www.yes24.com/product/goods/30977013"
         },
         {
-          "text": "아동 미술치료기법 — 이근매 저",
+          "text": "학교 안전 교육 7대 표준안에 따른 안전 동화시리즈 10권세트 — 박신식",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/69988163"
+          "url": "https://www.yes24.com/product/goods/96185614"
         }
       ],
       "sourceChannels": [
@@ -188,40 +187,40 @@
       },
       "similarBooks": [
         {
-          "title": "초등교사의 심리적 소진 회복을 위한 집단상담 프로그램",
-          "author": "유형근 등저",
-          "publisher": "학지사",
-          "publicationDate": "20230830",
-          "url": "https://www.yes24.com/product/goods/122297159",
-          "matchedQuery": "교사 신뢰 회복",
+          "title": "한반도 안보 리포트 2026",
+          "author": "국방대학교 국가안전보장문제연구소 편/박영준,강동수 등저",
+          "publisher": "사회평론아카데미",
+          "publicationDate": "20261127",
+          "url": "https://www.yes24.com/product/goods/202440827",
+          "matchedQuery": "학교 안전",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "중등교사의 심리적 소진 회복을 위한 집단상담 프로그램",
-          "author": "유형근,고윤희,김하민,김현정,오승욱 공저",
-          "publisher": "학지사",
-          "publicationDate": "20230925",
-          "url": "https://www.yes24.com/product/goods/122853446",
-          "matchedQuery": "교사 신뢰 회복",
+          "title": "학교 안전관리와 안전교육",
+          "author": "차우규,표석환 공저/한국교원대학교 안전교육센터 편저",
+          "publisher": "양서원(박철용)",
+          "publicationDate": "20160830",
+          "url": "https://www.yes24.com/product/goods/30977013",
+          "matchedQuery": "학교 안전",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "아동 미술치료기법",
-          "author": "이근매 저",
-          "publisher": "학지사",
-          "publicationDate": "20190225",
-          "url": "https://www.yes24.com/product/goods/69988163",
-          "matchedQuery": "교사 신뢰 회복",
+          "title": "학교 안전 교육 7대 표준안에 따른 안전 동화시리즈 10권세트",
+          "author": "박신식",
+          "publisher": "꿈소담이(전집)",
+          "publicationDate": "20160930",
+          "url": "https://www.yes24.com/product/goods/96185614",
+          "matchedQuery": "학교 안전",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-01T00:01:59.951Z",
+        "updatedAt": "2026-12-02T23:41:52.693Z",
         "queries": [
-          "교사 신뢰 회복",
-          "학교 성폭행 예방"
+          "학교 안전",
+          "외부인 금속탐지 검사"
         ],
         "resultCount": 3,
         "errors": []
@@ -230,950 +229,123 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-01T00:20:37.324Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "제자 성폭행 사건으로 교사 신뢰 회복하기",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "교실 안, 무거운 침묵이 흐른다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "005",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "학생이 눈물로 손을 흔들며 교실을 나간다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "011",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "그 순간, 책임감이 무게로 다가온다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "022",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 투명한 조사가 신뢰의 첫걸음이다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "019",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "함께 대화를 시작하고, 예방 교육을 실천하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "037",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "진실을 마주한 교실이 다시 웃는다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-fdb3b662"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강렬한 그래픽 대비와 타이포그래피 배치는 사건의 엄중함과 구조적 해결책을 시각화하는 데 유효한 레퍼런스임",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "주제와는 거리가 멀지만, 상징적 오브제와 여백을 활용한 감각적 구도는 신뢰와 회복을 다루는 인문/교육서의 세련된 레이아웃으로 응용 가능함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 활용은 사건의 무게감을 다루는 진중한 디자인 원리로 참고 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강렬한 그래픽 대비와 타이포그래피 배치는 사건의 엄중함과 구조적 해결책을 시각화하는 데 유효한 레퍼런스임",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "주제와는 거리가 멀지만, 상징적 오브제와 여백을 활용한 감각적 구도는 신뢰와 회복을 다루는 인문/교육서의 세련된 레이아웃으로 응용 가능함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 활용은 사건의 무게감을 다루는 진중한 디자인 원리로 참고 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "true crime learning education",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-fdb3b662",
-        "status": "ready",
-        "generatedAt": "2026-12-01T02:01:03.372Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
+      "rank": 1
     },
     {
-      "type": "IT보안",
-      "field": "IT보안",
-      "title": "데이터센터 타격 위기, 중소기업 AI 보안 전략",
-      "concept": "AI 기반 위협 탐지와 자동 대응 시스템을 도입해 제한된 예산으로도 고위험 공격을 차단한다",
-      "why": "N12 뉴스는 이란 안보수장의 발언으로 데이터센터가 전쟁 재개 시 큰 타격을 받을 위험을 강조한다. 중소기업은 이러한 위협에 대비할 필요가 있다",
-      "competition": "대형 보안 솔루션은 가격이 비싸고 맞춤형 기능이 부족해 중소기업에 적합하지 않다",
-      "reader": "중소기업 IT 담당자 40대 남성, 클라우드 운영 책임자",
-      "readerNeed": "대규모 데이터센터 공격 위험에 대비해 비용 효율적인 AI 보안 솔루션을 선택하고 적용해야 한다",
-      "marketGap": "중소기업 전용 AI 보안 도입 가이드가 부족해 실무 적용이 어려운 상황이다",
-      "differentiation": "예산 별 단계별 도입 로드맵과 오픈소스 AI 도구 활용법을 제공해 비용 부담을 최소화한다",
-      "diff": "예산 별 단계별 도입 로드맵과 오픈소스 AI 도구 활용법을 제공해 비용 부담을 최소화한다",
+      "type": "콘텐츠",
+      "field": "콘텐츠",
+      "title": "AI 생성 콘텐츠의 저작권 문제 해결하기",
+      "concept": "AI가 만든 콘텐츠의 저작권 리스크를 법적·기술적 관점에서 종합적으로 정리하는 실전 가이드",
+      "why": "최근 AI 저작권 논란이 뉴스에 집중된 상황에서, 창작자와 기업이 직면한 법적 위험을 즉시 해소해야 함을 강조한다.",
+      "competition": "기존 저작권 서적은 AI 생성물에 대한 구체적 사례와 대응 방안을 제공하지 못한다.",
+      "reader": "콘텐츠 제작자, 마케팅 담당자, 스타트업 창업자",
+      "readerNeed": "AI가 만든 이미지·텍스트를 상업적으로 활용할 때 발생하는 법적 장애물을 빠르게 극복해야 한다.",
+      "marketGap": "AI 생성물의 저작권 귀속과 사용 허가 절차에 대한 실무 지침이 부족하다.",
+      "differentiation": "법률 전문가 인터뷰와 실제 기업 사례를 통해 즉시 적용 가능한 체크리스트와 계약서 양식을 제공한다.",
+      "diff": "법률 전문가 인터뷰와 실제 기업 사례를 통해 즉시 적용 가능한 체크리스트와 계약서 양식을 제공한다.",
       "toc": [
-        "위협 시나리오 분석과 위험 평가",
-        "AI 탐지 모델 선택 및 커스터마이징",
-        "예산 기반 단계별 도입 로드맵 설계",
-        "자동 대응 워크플로우 구축 방법",
-        "운영 및 유지보수 실전 팁"
+        "AI 저작권 논란의 현황과 핵심 쟁점",
+        "법적 근거와 판례 분석",
+        "상업 활용 시 계약서 작성 가이드",
+        "리스크 최소화를 위한 기술적 방안",
+        "사후 관리와 분쟁 해결 전략"
       ],
       "searchQueries": [
-        "중소기업 AI 보안",
-        "데이터센터 위협"
+        "AI 생성 콘텐츠",
+        "저작권 문제"
       ],
       "bookworthiness": {
-        "durability": "데이터센터 공격 위험은 지속적으로 증가해 6개월 뒤에도 해결책이 필요하다",
-        "repeatNeed": "보안 업데이트와 위협 대응은 지속적인 수요가 존재한다",
-        "expansionPotential": "추가 사례와 도구 리뷰를 포함해 200쪽까지 확장 가능하며, 온라인 업데이트도 제공한다",
+        "durability": "AI 저작권 이슈는 향후 3년간 지속적으로 변동될 것이므로 장기적인 참고서가 된다.",
+        "repeatNeed": "새로운 AI 모델이 등장할 때마다 업데이트가 필요하다.",
+        "expansionPotential": "법률 해설과 기업 사례를 추가해 250쪽 규모로 확장 가능하다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "이종구",
-          "career": "《AI로 완성하는 기획·분석·제안의 기술》 저자 · 디지털콘텐츠그룹",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI로 완성하는 기획·분석·제안의 기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/187299103",
+          "name": "디지털콘텐츠그룹 편집부",
+          "career": "《AI와 스마트폰, 배우고 가르치다》 저자 · 디지털콘텐츠그룹",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI와 스마트폰, 배우고 가르치다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202170003",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "정호선",
-          "career": "《AI로 완성하는 기획·분석·제안의 기술》 저자 · 디지털콘텐츠그룹",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI로 완성하는 기획·분석·제안의 기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/187299103",
+          "name": "김민후",
+          "career": "《생성 AI를 활용한 나만의 콘텐츠 만들기》 저자 · 영진닷컴",
+          "why": "YES24에서 이 기획과 인접한 주제의 《생성 AI를 활용한 나만의 콘텐츠 만들기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/144687205",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "이중희",
-          "career": "《AI로 완성하는 기획·분석·제안의 기술》 저자 · 디지털콘텐츠그룹",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI로 완성하는 기획·분석·제안의 기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/187299103",
+          "name": "박민서",
+          "career": "《생성형 AI 콘텐츠 전략》 저자 · 커뮤니케이션북스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《생성형 AI 콘텐츠 전략》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/172984737",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "이종구",
-      "bestAuthor": "이종구",
+      "author": "디지털콘텐츠그룹 편집부",
+      "bestAuthor": "디지털콘텐츠그룹 편집부",
       "authorBrief": "",
-      "headlineCopy": "AI 보안, 예산 안에서 구현한다",
+      "headlineCopy": "AI가 만든 콘텐츠, 법적 위험 없이 안전하게 활용하는 방법을 알려드립니다.",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "법적 분쟁 없이 안전하게 사용하고 싶다",
+          "즉시 적용 가능한 계약서 양식을 원한다"
         ],
         "quadrant": {
-          "audience": "대중형",
+          "audience": "니치형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "IT 전문 포럼과 중소기업 연합 교육 프로그램을 통해 목표 독자에게 직접 홍보한다",
-        "trust": "실제 사례와 비교표, 체크리스트를 제공해 독자의 신뢰를 확보한다",
-        "conversion": "예산 별 단계별 도입 로드맵과 오픈소스 AI 도구 활용법을 무료 샘플로 제공한다",
+        "acquisition": "AI 저작권 논란이 된 최신 사건을 서두에 배치해 독자의 관심을 끈다.",
+        "trust": "법률 전문가와 기업 법무팀 인터뷰를 통해 신뢰성을 강화한다.",
+        "conversion": "무료 샘플 계약서와 체크리스트를 제공해 구매 전 체험을 가능하게 한다.",
         "maxDropoff": {
-          "stage": "의심",
-          "problem": "독자는 내용이 일반적이라 실제 현장에 적용하기 어렵다고 생각한다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심이 있다",
-          "solution": "목차와 상세 페이지에 AI 기반 위협 탐지와 자동 대응 시스템을 구체적으로 제시한다"
+          "stage": "탐색",
+          "problem": "AI 저작권이 복잡하고 이해하기 어렵다.",
+          "objection": "“전문가 없이도 스스로 해결할 수 있지 않을까?”",
+          "solution": "쉽게 이해할 수 있는 도표와 단계별 가이드를 제시한다."
         },
-        "positioning": "중소기업은 비용 대비 효과를 중시하므로, 실용적인 AI 보안 가이드는 구매 동기가 된다"
+        "positioning": "일반 저작권 서적과 달리 AI 특화 실무 솔루션을 제공한다."
       },
       "devilsEditor": {
-        "failureReason": "기술 용어가 난해해 독자의 이해도가 낮아질 위험이 존재한다",
-        "fix": "용어 해설과 시각화 자료를 추가해 접근성을 높인다"
+        "failureReason": "법률 내용이 최신 판례와 맞지 않을 경우 신뢰도가 떨어진다.",
+        "fix": "출판 전 최신 판례와 법령을 재검토하고, 업데이트 서비스를 약속한다."
       },
       "scores": {
-        "market": 92,
-        "timing": 96,
+        "market": 89,
+        "timing": 92,
         "difference": 91,
         "author": 86,
         "marketing": 96,
         "longtail": 96
       },
-      "score": 93,
+      "score": 92,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "신기술 도입 시 운영 복잡성이 증가해 시스템 장애 위험이 있다",
-      "riskResponse": "단계별 파일럿 테스트와 상세 매뉴얼 제공으로 위험을 최소화한다",
-      "judgment": "중소기업은 비용 대비 효과를 중시하므로, 실용적인 AI 보안 가이드는 구매 동기가 된다는 판단이다",
+      "risk": "법령 개정에 따라 내용이 빠르게 구식이 될 위험이 있다.",
+      "riskResponse": "온라인 업데이트 링크와 정기 리비전 서비스를 제공한다.",
+      "judgment": "AI 저작권 문제를 체계적으로 정리하면 창작자와 기업 모두가 안전하게 혁신을 지속할 수 있다.",
       "evidence": [
         {
-          "text": "AI로 완성하는 기획·분석·제안의 기술 — 이종구,정호선,이중희,박영식 저",
+          "text": "AI와 스마트폰, 배우고 가르치다 — 디지털콘텐츠그룹 편집부 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/187299103"
+          "url": "https://www.yes24.com/product/goods/202170003"
         },
         {
-          "text": "이란 안보수장 \"전쟁 재개시 美데이터센터 타격…최악 대공황 시작\" - 연합뉴스",
+          "text": "구글, 검색 넘어 맞춤형 정보 제공...없는 콘텐츠도 AI로 생성 - AI타임스",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yeFFsZGVIZFpDZ2FPX2llQnp4SlhwN2tfZ3h6Y21CT2pVZ3VkVUxRNDVvRFd5Uk5oSDhvSmNKQ0RJZTFmbFpPUThQS1lqdUFkOW9WWkVoenJ0VHfSAWBBVV95cUxOVm9QajdjdEZKVWxBQjlEa3N0YW1mYU1mZEZYNGRYT19kODFnejBWQ1pDRUVhOEFhdXZGb1k3Q01TVmR3bUhtdUNWUWZVd0wxc0ZhNUZ4dl8wazNpUTMtSG8?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WaW9nOW9QeEdHMHBKS1h0dFNIOXprdXRVcnFKV1E5U25SYUVFbmd5YW5RWHJnT2h3bDEwMy1ZZFM3MS1DRHc1QzIyYlZnQTBmdXJVaXA0aXA1V0lObEFtTktHb3AwQ2NUZnc?oc=5"
         },
         {
-          "text": "클라우드 서비스 보급, 확산을 위한 그린크라우드데이터센터 평가체계연구 — 최정열,정복래 공저",
+          "text": "생성 AI를 활용한 나만의 콘텐츠 만들기 — 김민후 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/28808849"
+          "url": "https://www.yes24.com/product/goods/144687205"
         },
         {
-          "text": "전자기기 및 데이터센터를 위한 첨단 방열 기술 집중 교육 — 한국미래기술교육연구원",
+          "text": "생성형 AI 콘텐츠 전략 — 박민서 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/169631332"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "AI로 완성하는 기획·분석·제안의 기술",
-          "author": "이종구,정호선,이중희,박영식 저",
-          "publisher": "디지털콘텐츠그룹",
-          "publicationDate": "20260421",
-          "url": "https://www.yes24.com/product/goods/187299103",
-          "matchedQuery": "중소기업 AI 보안",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "클라우드 서비스 보급, 확산을 위한 그린크라우드데이터센터 평가체계연구",
-          "author": "최정열,정복래 공저",
-          "publisher": "휴먼컬처아리랑",
-          "publicationDate": "20150112",
-          "url": "https://www.yes24.com/product/goods/28808849",
-          "matchedQuery": "데이터센터 위협",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "전자기기 및 데이터센터를 위한 첨단 방열 기술 집중 교육",
-          "author": "한국미래기술교육연구원",
-          "publisher": "미래기술",
-          "publicationDate": "20251128",
-          "url": "https://www.yes24.com/product/goods/169631332",
-          "matchedQuery": "데이터센터 위협",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-01T00:02:03.584Z",
-        "queries": [
-          "중소기업 AI 보안",
-          "데이터센터 위협"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-01T01:01:36.427Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "데이터센터 타격 위기, 중소기업 AI 보안 전략",
-        "provider": "cloudflare",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "나이 들수록 친구가 줄어드는 진짜 이유",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "006",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "일상에서\n친구를 만들기\n어려운 이유",
-            "body": "일상에서 만나는 사람들과 깊은 대화를 나누지 못하기 때문이다",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "그 이유는\n인간관계의\n원리와 관련이 있다",
-            "body": "인간관계는 신뢰와 이해를 기반으로 하기 때문이다",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "따라서\n친구를 만들기\n위해서는",
-            "body": "신뢰와 이해를 기반으로 하는 대화를 나누어야 한다",
-            "accent": "yellow",
-            "sceneId": "019",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "그렇게 하기\n위해서는",
-            "body": "자신을 이해하고 수용하는 시간을 가져야 한다",
-            "accent": "yellow",
-            "sceneId": "035",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "그리고\n그것이\n친구를 만드는\n첫걸음이다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "045",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-fdb3b662"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 그래픽보다는 타이포그래피의 배치와 여백을 활용해 IT 기술서 특유의 정갈하고 신뢰감 있는 레이아웃을 설계할 때 유용함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 그래픽보다는 타이포그래피의 강렬한 배치와 여백을 활용해 IT 기술서의 전문성과 현대적 감각을 구현할 수 있는 레퍼런스임",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 데이터 위협의 긴박함을 시각화하는 레이아웃 원리로 활용 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 35,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 그래픽보다는 타이포그래피의 배치와 여백을 활용해 IT 기술서 특유의 정갈하고 신뢰감 있는 레이아웃을 설계할 때 유용함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 그래픽보다는 타이포그래피의 강렬한 배치와 여백을 활용해 IT 기술서의 전문성과 현대적 감각을 구현할 수 있는 레퍼런스임",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 데이터 위협의 긴박함을 시각화하는 레이아웃 원리로 활용 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 35,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers artificial intelligence",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-fdb3b662",
-        "status": "ready",
-        "generatedAt": "2026-12-01T02:01:06.416Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
-    },
-    {
-      "type": "디자인",
-      "field": "디자인",
-      "title": "UX 스튜디오 최신 트렌드, 실무 적용 가이드",
-      "concept": "최근 UX 스튜디오 사례를 분석해 디자인 프로세스와 툴 활용법을 단계별로 제시한다",
-      "why": "N13 뉴스는 2026 UX 스튜디오가 최신 디자인 흐름을 소개하고 있음을 보여준다. 디자이너는 이를 실무에 바로 연결할 가이드를 원한다",
-      "competition": "기존 서적은 이론 중심으로 실제 적용 사례가 부족해 현장 적용이 어려웠다",
-      "reader": "UX 디자이너 20대 여성, 스타트업 제품 담당자",
-      "readerNeed": "2026년 최신 UX 트렌드를 파악하고 프로젝트에 바로 적용할 구체적 방법이 필요하다",
-      "marketGap": "최신 트렌드와 실무 적용을 동시에 다루는 책이 부족해 디자이너가 고민한다",
-      "differentiation": "실제 프로젝트 템플릿과 툴 설정 파일을 제공해 바로 사용 가능하도록 만든다",
-      "diff": "실제 프로젝트 템플릿과 툴 설정 파일을 제공해 바로 사용 가능하도록 만든다",
-      "toc": [
-        "2026 UX 트렌드 전체 개요와 핵심 흐름",
-        "주요 툴 최신 기능 소개와 활용 팁",
-        "프로젝트 기획 단계에서 적용하는 방법",
-        "사용자 테스트 최신 기법과 실행 가이드",
-        "디자인 시스템 구축 실전 사례와 체크리스트"
-      ],
-      "searchQueries": [
-        "UX 트렌드 2026",
-        "디자인 툴 최신"
-      ],
-      "bookworthiness": {
-        "durability": "디자인 트렌드는 빠르게 변하지만 핵심 원칙은 6개월 뒤에도 유효하다",
-        "repeatNeed": "디자이너는 매년 최신 트렌드 업데이트가 필요하다",
-        "expansionPotential": "추가 툴 튜토리얼과 사례 연구를 포함해 200쪽까지 확장 가능하며, 온라인 리소스도 제공한다",
-        "productDependency": "낮음"
-      },
-      "authors": [
-        {
-          "name": "조세훈",
-          "career": "《사모펀드와 M&A 트렌드 2026》 저자 · 지음미디어",
-          "why": "YES24에서 이 기획과 인접한 주제의 《사모펀드와 M&A 트렌드 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/167452922",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "이영호",
-          "career": "《사모펀드와 M&A 트렌드 2026》 저자 · 지음미디어",
-          "why": "YES24에서 이 기획과 인접한 주제의 《사모펀드와 M&A 트렌드 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/167452922",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "오귀환",
-          "career": "《사모펀드와 M&A 트렌드 2026》 저자 · 지음미디어",
-          "why": "YES24에서 이 기획과 인접한 주제의 《사모펀드와 M&A 트렌드 2026》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/167452922",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "조세훈",
-      "bestAuthor": "조세훈",
-      "authorBrief": "",
-      "headlineCopy": "2026 UX, 바로 적용한다",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "디자인 커뮤니티와 스타트업 네트워킹 이벤트에서 직접 홍보하고 샘플 챕터를 배포한다",
-        "trust": "실제 프로젝트 템플릿과 툴 설정 파일을 제공해 독자의 신뢰를 확보한다",
-        "conversion": "무료 체험용 템플릿을 제공해 구매 전 실사용 경험을 만든다",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "독자는 최신 트렌드가 빠르게 변해 책이 금방 구식이 될까 걱정한다",
-          "objection": "“이 정도는 인터넷에서 바로 찾을 수 있지 않나?”라는 의구심이 있다",
-          "solution": "온라인 업데이트 링크와 정기 리비전을 제공해 최신성을 보장한다"
-        },
-        "positioning": "디자이너는 최신 트렌드와 실무 도구를 동시에 원하고, 출판사는 지속적인 업데이트 서비스로 차별화한다"
-      },
-      "devilsEditor": {
-        "failureReason": "사례가 특정 기업에 편중될 위험이 있어 독자에게 일반성이 떨어질 수 있다",
-        "fix": "다양한 산업군 사례를 추가해 적용 범위를 넓힌다"
-      },
-      "scores": {
-        "market": 85,
-        "timing": 96,
-        "difference": 87,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 96
-      },
-      "score": 91,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "트렌드 급변으로 내용이 빠르게 구식될 위험이 존재한다",
-      "riskResponse": "온라인 업데이트 링크와 정기 리비전을 제공해 최신성을 유지한다",
-      "judgment": "디자이너는 최신 트렌드와 실무 도구를 동시에 원하고, 출판사는 지속적인 업데이트 서비스로 차별화한다는 판단이다",
-      "evidence": [
-        {
-          "text": "사모펀드와 M&A 트렌드 2026 — 조세훈,이영호,오귀환,이승혁,서종갑,안중성,룩센트 미래경영연구소 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/167452922"
-        },
-        {
-          "text": "2026 UX 스튜디오 서울 12월의 책 소개 | 공지 | News | UX 스튜디오 | 현대자동차그룹 - Hyundai Motor Group",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9kbE9wS01aODlWNnlKZ3hCc1NxVnVjRE5uNi16b2xJeEsxNGYzSTNIQU91RE1sVnFUZ3JiSTlXNG5aY3gyck1vZW5LRllEeHRVQWtiZUNVT3FVUWVxUmV5d3ZMUmFIRkI2SzBFM1pwWmZHOVBzOGFUNnFzY3g2QQ?oc=5"
-        },
-        {
-          "text": "Flap Design 심화 편 — Mizukami Tetsuya 저/나동규,한금동,최진 공역",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/167858088"
-        },
-        {
-          "text": "법관대표들 “부당한 탄핵 반대”…‘성찰’ 빠진 ‘강경’ 입장 - 한겨레",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uNDBYNEMwU2MydmU5bXdLVm9wd3FRTk9ad1dkM3BKOWowRTdVUkhvMHF3UlJwY3BGbGtEX2JlYTB0dXR3d1YwZmxnZHo3cVdmeUt3Y25ZbHJBaHlPbV90b25WRkNsei1DeUFLNFdGQ1gtUQ?oc=5"
+          "url": "https://www.yes24.com/product/goods/172984737"
         }
       ],
       "sourceChannels": [
@@ -1194,31 +366,196 @@
       },
       "similarBooks": [
         {
-          "title": "사모펀드와 M&A 트렌드 2026",
-          "author": "조세훈,이영호,오귀환,이승혁,서종갑,안중성,룩센트 미래경영연구소 저",
-          "publisher": "지음미디어",
-          "publicationDate": "20251208",
-          "url": "https://www.yes24.com/product/goods/167452922",
-          "matchedQuery": "UX 트렌드 2026",
+          "title": "AI와 스마트폰, 배우고 가르치다",
+          "author": "디지털콘텐츠그룹 편집부 저",
+          "publisher": "디지털콘텐츠그룹",
+          "publicationDate": "20261126",
+          "url": "https://www.yes24.com/product/goods/202170003",
+          "matchedQuery": "AI 생성 콘텐츠",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "Flap Design 심화 편",
-          "author": "Mizukami Tetsuya 저/나동규,한금동,최진 공역",
-          "publisher": "대한나래출판사",
-          "publicationDate": "20260105",
-          "url": "https://www.yes24.com/product/goods/167858088",
-          "matchedQuery": "디자인 툴 최신",
+          "title": "생성 AI를 활용한 나만의 콘텐츠 만들기",
+          "author": "김민후 저",
+          "publisher": "영진닷컴",
+          "publicationDate": "20250411",
+          "url": "https://www.yes24.com/product/goods/144687205",
+          "matchedQuery": "AI 생성 콘텐츠",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "생성형 AI 콘텐츠 전략",
+          "author": "박민서 저",
+          "publisher": "커뮤니케이션북스",
+          "publicationDate": "20260114",
+          "url": "https://www.yes24.com/product/goods/172984737",
+          "matchedQuery": "AI 생성 콘텐츠",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-01T00:02:06.481Z",
+        "updatedAt": "2026-12-02T23:41:53.991Z",
         "queries": [
-          "UX 트렌드 2026",
-          "디자인 툴 최신"
+          "AI 생성 콘텐츠",
+          "저작권 문제"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 2
+    },
+    {
+      "type": "재무",
+      "field": "재무",
+      "title": "소비자물가 상승에 대응하는 재무 관리 방법",
+      "concept": "물가 상승 시 개인 재무를 보호하고 자산을 효율적으로 운용하는 실전 전략서",
+      "why": "최근 물가 상승 뉴스와 정책 변화가 소비자의 재무 불안을 가중시키고 있어, 즉각적인 대응이 필요함을 강조한다.",
+      "competition": "전통 재무 서적은 물가 상승에 특화된 포트폴리오 재조정 방법을 다루지 않는다.",
+      "reader": "30~50대 직장인 및 가계주도자",
+      "readerNeed": "물가 상승으로 인한 가계 지출 증가에 대비해 자산을 보호하고 수익을 유지해야 한다.",
+      "marketGap": "물가 상승에 맞춘 예산 설계와 투자 포트폴리오 재구성 방법이 구체적으로 제시되지 않는다.",
+      "differentiation": "물가 연동형 예산표와 인플레이션 대비 투자 상품 비교표를 제공해 바로 적용 가능하게 만든다.",
+      "diff": "물가 연동형 예산표와 인플레이션 대비 투자 상품 비교표를 제공해 바로 적용 가능하게 만든다.",
+      "toc": [
+        "물가 상승이 가계 재무에 미치는 영향 분석",
+        "인플레이션 대비 예산 설계 원칙",
+        "안전 자산과 성장 자산의 비중 재조정",
+        "인플레이션 연동 투자 상품 선택 가이드",
+        "위기 상황에서 현금 흐름 관리와 리스크 완화 전략"
+      ],
+      "searchQueries": [
+        "소비자물가 상승",
+        "재무 관리 방법"
+      ],
+      "bookworthiness": {
+        "durability": "인플레이션 환경은 향후 5년간 지속될 가능성이 높아 장기적인 참고서가 된다.",
+        "repeatNeed": "물가 변동에 따라 예산과 투자 비중을 주기적으로 재조정해야 한다.",
+        "expansionPotential": "실제 가계 사례와 시뮬레이션을 추가해 280쪽으로 확장 가능하다.",
+        "productDependency": "낮음"
+      },
+      "authors": [
+        {
+          "name": "이석규",
+          "career": "《기업 재무 관리 개론》 저자 · 두양사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《기업 재무 관리 개론》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/3727497",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        }
+      ],
+      "author": "이석규",
+      "bestAuthor": "이석규",
+      "authorBrief": "",
+      "headlineCopy": "물가 상승에도 흔들리지 않는 가계 재무 관리 비법을 알려드립니다.",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "물가 상승에도 재산을 지키고 싶다",
+          "실제 적용 가능한 예산표와 투자 가이드를 원한다"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "최근 물가 상승률과 가계 부담 지표를 서두에 제시해 독자의 문제 의식을 고취한다.",
+        "trust": "경제학자와 재무 전문가 인터뷰를 통해 내용의 신뢰성을 확보한다.",
+        "conversion": "맞춤형 예산 시트와 투자 포트폴리오 템플릿을 무료 제공해 구매를 유도한다.",
+        "maxDropoff": {
+          "stage": "의심",
+          "problem": "예산 재조정과 투자 전환이 복잡하게 느껴진다.",
+          "objection": "“전문가 없이 스스로 할 수 있을까?”",
+          "solution": "단계별 체크리스트와 실제 사례를 통해 쉽게 따라 할 수 있게 한다."
+        },
+        "positioning": "일반 재무 서적과 달리 물가 상승에 특화된 실전 도구와 템플릿을 제공한다."
+      },
+      "devilsEditor": {
+        "failureReason": "물가 예측이 부정확하면 제시된 전략이 효과를 못할 위험이 있다.",
+        "fix": "예측 오차 범위를 제시하고, 상황별 대체 전략을 추가한다."
+      },
+      "scores": {
+        "market": 85,
+        "timing": 92,
+        "difference": 95,
+        "author": 78,
+        "marketing": 96,
+        "longtail": 99
+      },
+      "score": 91,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "예상 물가 상승률과 실제가 차이날 경우 전략이 부적합해질 수 있다.",
+      "riskResponse": "정기적인 업데이트와 상황별 시뮬레이션 표를 제공한다.",
+      "judgment": "물가 상승에 맞춘 재무 관리 전략을 제시하면 독자는 재산을 보호하고 안정적인 생활을 유지할 수 있다.",
+      "evidence": [
+        {
+          "text": "기업 재무 관리 개론 — 이석규 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/3727497"
+        },
+        {
+          "text": "11월 소비자물가 2.7%↑…3개월 연속 둔화 - 대한민국 정책브리핑",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tVko4a01uRDhSWlpCRi04WVBJVGF4b2kyOVhjczBHQkcyTUNyUmpMcFBDeFQxdDhGX2ZnTzdwbllVWVU1bWgtaXNvWE4xc281RVdPTzVURUF5dVpES1lNWVRRVnJnc3poRl9jZA?oc=5"
+        },
+        {
+          "text": "기업재무관리개론 — 이석규 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/3342006"
+        },
+        {
+          "text": "[마케팅 브리프] 내년 AI 마케팅 투자 확대 분야 1위는 GEO…불법스팸 과징금 최대 6% - 산업종합저널",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiTHNFRUEtLWxVMmFCbU83Y2VDZjNYVU9DV3JLYnhPUXFVSGNDWExoOUdTLXdhbzA3ZFlLdEdlcDJhMDBkNW1jN05QWjJtQWVTT3RN?oc=5"
+        }
+      ],
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 0,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "기업 재무 관리 개론",
+          "author": "이석규 저",
+          "publisher": "두양사",
+          "publicationDate": "20100225",
+          "url": "https://www.yes24.com/product/goods/3727497",
+          "matchedQuery": "재무 관리 방법",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "기업재무관리개론",
+          "author": "이석규 저",
+          "publisher": "두양사",
+          "publicationDate": "20090225",
+          "url": "https://www.yes24.com/product/goods/3342006",
+          "matchedQuery": "재무 관리 방법",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-02T23:41:55.752Z",
+        "queries": [
+          "소비자물가 상승",
+          "재무 관리 방법"
         ],
         "resultCount": 2,
         "errors": []
@@ -1227,338 +564,7 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-01T00:20:37.324Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "UX 스튜디오 최신 트렌드, 실무 적용 가이드",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "UX 트렌드에 뒤처지면 프로젝트는 죽는다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "002",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "디자인 회의가 오래 끌고, 시안이 계속 수정된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "030",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "툴 사용법을 몰라 일정이 지연되고 팀이 피로해진다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "023",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "이는 최신 툴과 프로세스를 몰라서 생긴 문제다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "바로 템플릿을 다운받아 적용하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "038",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "업데이트된 UX가 곧 성공을 만든다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "048",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-fdb3b662"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피 배치와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 전달하기에 매우 유효한 레퍼런스임",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 50,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1763840814282-AQFQIHJJOT6F6BY9K341/upc-header_nov25.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, November 2025",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fixed-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 전달하기에 매우 유효한 시각적 원리임",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1750701559145-E1ZEJPHR0VI62VVLM2UX/header_jun25.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, June 2025",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 주기에 충분함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피 배치와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 전달하기에 매우 유효한 레퍼런스임",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 50,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1763840814282-AQFQIHJJOT6F6BY9K341/upc-header_nov25.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, November 2025",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fixed-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 전달하기에 매우 유효한 시각적 원리임",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1750701559145-E1ZEJPHR0VI62VVLM2UX/header_jun25.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, June 2025",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 디자인 실무서의 세련된 인상을 주기에 충분함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "art creativity",
-          "sourceRevision": "zcr-fdb3b662",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-fdb3b662",
-        "status": "ready",
-        "generatedAt": "2026-12-01T02:01:09.338Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
+      "rank": 3
     }
-  ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261201-2b4495c4",
-    "file": "cardnews/2026-12-01.json",
-    "cardCount": 6
-  }
+  ]
 }
