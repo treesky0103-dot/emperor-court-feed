@@ -9,13 +9,13 @@
     "AI 생성 콘텐츠의 저작권 문제 해결하기",
     "소비자물가 상승에 대응하는 재무 관리 방법"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-03T00:18:00.002Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-03T00:19:10.549Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-03T00:18:00.002Z",
+      "generatedAt": "2026-12-03T00:18:42.430Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,10 +40,10 @@
         ]
       },
       "bookTitle": "교육부의 CCTV 감시인력 부족 문제 해결하기",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -112,15 +112,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-16ebba75"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-03T00:18:00.002Z",
+      "generatedAt": "2026-12-03T00:19:10.449Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "AI 생성 콘텐츠의 저작권 문제 해결하기",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "만든 콘텐츠, 법적 위험 없이 안전하게 활용하는 방법을 알려드립니다.",
+          "headline": "AI가 만든 콘텐츠, 저작권은 왜 위험할까",
           "body": "",
           "accent": "yellow",
           "sceneId": "003",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "상업적으로 활용할 때 발생하는 법적 장애물을 빠르게 극복해야 한다.",
+          "headline": "기업은 AI 이미지 사용 후 저작권 소송에 휘말리곤 한다",
           "body": "",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "저작권 리스크를 법적·기술적 관점에서 종합적으로 정리하는 실전 가이드.",
+          "headline": "AI가 학습한 데이터가 원작자의 권리를 그대로 이어받기 때문이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "창작자와 기업이 직면한 법적 위험을 즉시 해소해야 함을 강조한다.",
+          "headline": "학습 데이터에 포함된 저작물은 저작권 보호 대상이며, 무단 이용 시 침해가 성립한다",
           "body": "",
           "accent": "yellow",
           "sceneId": "016",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "사례를 통해 즉시 적용 가능한 체크리스트와 계약서 양식을 제공한다.",
+          "headline": "문제는 저작권이 사라지는 것이 아니라, 기존 권리가 새로운 형태로 재현되는 것이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "034",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "법률 내용이 최신 판례와 맞지 않을 경우 신뢰도가 떨어진다.",
+          "headline": "AI 콘텐츠 활용, 권리 확인이 첫 번째 안전장치다",
           "body": "",
           "accent": "yellow",
           "sceneId": "046",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-16ebba75"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-03T00:18:00.002Z",
+      "generatedAt": "2026-12-03T00:18:55.106Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "소비자물가 상승에 대응하는 재무 관리 방법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "물가 상승에도 흔들리지 않는 가계 재무 관리 비법을 알려드립니다.",
+          "headline": "가격이 오르면 지갑이 울린다",
           "body": "",
           "accent": "yellow",
           "sceneId": "009",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "인한 가계 지출 증가에 대비해 자산을 보호하고 수익을 유지해야 한다.",
+          "headline": "월세와 식비가 늘고, 저축이 사라진다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "028",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "상승 시 개인 재무를 보호하고 자산을 효율적으로 운용하는 실전 전략서.",
+          "headline": "신용카드 빚이 쌓이고, 투자 수익이 줄어든다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "027",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "재무 불안을 가중시키고 있어, 즉각적인 대응이 필요함을 강조한다.",
+          "headline": "그건 재무 관리가 뒤처졌다는 신호다",
           "body": "",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "대비 투자 상품 비교표를 제공해 바로 적용 가능하게 만든다.",
+          "headline": "지출을 재점검하고, 인플레이션 대비 포트폴리오를 바로 바꿔라",
           "body": "",
           "accent": "yellow",
           "sceneId": "040",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "물가 예측이 부정확하면 제시된 전략이 효과를 못할 위험이 있다.",
+          "headline": "지금 행동하지 않으면 내 삶은 계속 흔들린다",
           "body": "",
           "accent": "yellow",
           "sceneId": "050",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-16ebba75"
     }
   ]
