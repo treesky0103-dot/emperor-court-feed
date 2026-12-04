@@ -2,19 +2,19 @@
   "ok": true,
   "category": "global",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 03. 오후 09:47:26",
+  "updatedAt": "2026. 12. 04. 오후 05:12:10",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 115,
-    "passed": 9,
-    "deduped": 9,
-    "eventDeduped": 9,
-    "displayed": 9,
+    "raw": 190,
+    "passed": 12,
+    "deduped": 12,
+    "eventDeduped": 12,
+    "displayed": 10,
     "displayTarget": 10,
     "floorAdded": 0,
-    "targetMet": false
+    "targetMet": true
   },
   "items": [
     {
@@ -52,6 +52,30 @@
       "publishedAt": "2026-12-03T12:32:00Z",
       "summary": "",
       "url": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/"
+    },
+    {
+      "id": "https://news.az/news/oil-prices-extend-decline-as-rising-us-supply-eases-disruption-fears",
+      "title": "Oil prices extend decline as rising US supply eases disruption fears | News.az",
+      "source": "news.az",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-04",
+      "dateRaw": "2026-12-04T08:02:00Z",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "summary": "",
+      "url": "https://news.az/news/oil-prices-extend-decline-as-rising-us-supply-eases-disruption-fears"
+    },
+    {
+      "id": "https://english.news.cn/20261204/52523af2fc204b539c27b0ddbd2fe7e1/c.html",
+      "title": "India's central bank raises repo rate to 6 pct",
+      "source": "english.news.cn",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-04",
+      "dateRaw": "2026-12-04T08:02:00Z",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "summary": "",
+      "url": "https://english.news.cn/20261204/52523af2fc204b539c27b0ddbd2fe7e1/c.html"
     },
     {
       "id": "https://bworldonline.com/the-nation/2026/12/03/798621/mpic-renews-partnership-with-asean-centre-for-biodiversity/",
@@ -112,18 +136,6 @@
       "publishedAt": "2026-12-03T12:32:00Z",
       "summary": "",
       "url": "http://www.jpost.com/middle-east/article-916987"
-    },
-    {
-      "id": "https://www.tribuneindia.com/news/business/india-us-hold-positive-talks-on-trade-agreement-as-ustr-delegation-wraps-up-delhi-visit/",
-      "title": "India, US hold positive talks on trade agreement as USTR delegation wraps up Delhi visit - The Tribune",
-      "source": "tribuneindia.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-03",
-      "dateRaw": "2026-12-03T12:32:00Z",
-      "publishedAt": "2026-12-03T12:32:00Z",
-      "summary": "",
-      "url": "https://www.tribuneindia.com/news/business/india-us-hold-positive-talks-on-trade-agreement-as-ustr-delegation-wraps-up-delhi-visit/"
     }
   ],
   "trendItems": [
@@ -174,6 +186,42 @@
       "publishedAt": "2026-12-03T12:32:00Z",
       "summary": "",
       "url": "https://abc7.com/story/jobs-report-provide-snapshot-hiring-fed-weighs-interest-rate-hike/20113244/"
+    },
+    {
+      "id": "https://news.az/news/oil-prices-extend-decline-as-rising-us-supply-eases-disruption-fears",
+      "title": "Oil prices extend decline as rising US supply eases disruption fears | News.az",
+      "source": "news.az",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-04",
+      "dateRaw": "2026-12-04T08:02:00Z",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "summary": "",
+      "url": "https://news.az/news/oil-prices-extend-decline-as-rising-us-supply-eases-disruption-fears"
+    },
+    {
+      "id": "https://www.riotimesonline.com/the-big-read-brazil-4-december-2026/",
+      "title": "US Sugar Tariff and Lula Party Fiscal Plan",
+      "source": "riotimesonline.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-04",
+      "dateRaw": "2026-12-04T08:02:00Z",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "summary": "",
+      "url": "https://www.riotimesonline.com/the-big-read-brazil-4-december-2026/"
+    },
+    {
+      "id": "https://english.news.cn/20261204/52523af2fc204b539c27b0ddbd2fe7e1/c.html",
+      "title": "India's central bank raises repo rate to 6 pct",
+      "source": "english.news.cn",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-04",
+      "dateRaw": "2026-12-04T08:02:00Z",
+      "publishedAt": "2026-12-04T08:02:00Z",
+      "summary": "",
+      "url": "https://english.news.cn/20261204/52523af2fc204b539c27b0ddbd2fe7e1/c.html"
     },
     {
       "id": "https://bworldonline.com/the-nation/2026/12/03/798621/mpic-renews-partnership-with-asean-centre-for-biodiversity/",
@@ -239,10 +287,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 115,
-    "fetchedItems": 6757,
-    "relevantItems": 131,
-    "feedBytes": 1929816,
+    "poolSize": 190,
+    "fetchedItems": 5256,
+    "relevantItems": 78,
+    "feedBytes": 1442399,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
