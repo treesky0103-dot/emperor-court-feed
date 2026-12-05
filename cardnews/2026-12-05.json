@@ -9,13 +9,13 @@
     "원천 저작물을 보호하며 음원 권리를 지키는 법",
     "저사양 환경에서도 그래픽 프레임을 방어하는 법"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-05T00:18:00.002Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-05T00:19:06.950Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-05T00:18:00.002Z",
+      "generatedAt": "2026-12-05T00:18:41.886Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,10 +40,10 @@
         ]
       },
       "bookTitle": "사이버 침해가 터지기 전에 닫는 방화벽 점검표",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -112,15 +112,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7b36df1f"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-05T00:18:00.002Z",
+      "generatedAt": "2026-12-05T00:18:41.886Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,10 +142,10 @@
         ]
       },
       "bookTitle": "원천 저작물을 보호하며 음원 권리를 지키는 법",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -217,15 +214,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7b36df1f"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-05T00:18:00.002Z",
+      "generatedAt": "2026-12-05T00:18:48.143Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "저사양 환경에서도 그래픽 프레임을 방어하는 법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "그래픽 품질을 깎지 않고도 부드럽게 돌아가게 만든다",
+          "headline": "프레임이 흔들리면 게임은 죽는다",
           "body": "",
           "accent": "yellow",
           "sceneId": "007",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "유지하면서도 안정적인 프레임을 확보해야 하는 출시 직전의 결정.",
+          "headline": "저사양 PC에서\n그래픽이 끊긴다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "022",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "스케일링 기술과 자원 최적화 파이프라인으로 퍼포먼스를 극대화하는 기법.",
+          "headline": "텍스처가 깨지고\nFPS가 급락한다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "021",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "콘솔 기기에 지원하며 렌더링 한계를 돌파한 흐름을 다뤘기 때문이다.",
+          "headline": "그건 최적화가 부족한 신호다",
           "body": "",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "패스 분적을 통해 메모리 점유율을 30% 낮추는 5단계 최적화 로드맵.",
+          "headline": "동적 해상도와 파스 스플리팅을 바로 적용하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "032",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "이론적인 그래픽스 수학 공식에 치중해 개발자가 구현을 포기할 위험",
+          "headline": "성능은 선택이 아니라 기본이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "042",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7b36df1f"
     }
   ]
