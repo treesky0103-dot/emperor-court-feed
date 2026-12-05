@@ -6,7 +6,7 @@
       "planDay": "2026-12-05",
       "planSetId": "zps-20261205-d81549eb",
       "generatedAt": "2026-12-04T23:44:13.193Z",
-      "publishedAt": "2026-12-05T00:10:05.987Z",
+      "publishedAt": "2026-12-05T00:18:07.149Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -233,7 +233,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-05T00:18:00.002Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "사이버 침해가 터지기 전에 닫는 방화벽 점검표",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "공격이 시작되기 전에 취약한 통로부터 닫아라",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "010",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "받고도 내부 리소스 부족으로 방치하다 발생할 침해 사고 방어 순서.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "발생하는 잠재적 사이버 공격 경로를 5단계로 통제하는 실천 매뉴얼.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "029",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "않는 매주 발생하는 중대 사이버 공격의 위험이 경고되었기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "012",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "외부 노출 포트부터 잠그는 체크리스트와 즉시 실행 프로토콜 제공.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "032",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "명령어 위주의 매뉴얼로 흘러 일반 실무자가 지칠 위험",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "044",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7b36df1f"
+          }
         },
         {
           "type": "지식재산",
@@ -412,7 +517,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-05T00:18:00.002Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "원천 저작물을 보호하며 음원 권리를 지키는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "창작자의 결과물이 무단으로 쓰이지 않게 지키는 기준",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "006",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "무단 학습되거나 침해당하지 않도록 계약 기준을 세워야 하는 순간.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "조항과 음원 등록 절차를 통해 원작자의 권리를 사수하는 실전 지침.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "권리 보호를 위한 입법 과제가 시급히 논의되고 있기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "학습 배제 특약 문구와 저작권 침해 입증을 위한 소스 코드 보관 양식.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "033",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "법률 전문 서적처럼 보여 독자가 결정을 망설일 위험",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "041",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7b36df1f"
+          }
         },
         {
           "type": "게임 개발",
@@ -582,9 +792,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-05T00:18:00.002Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "저사양 환경에서도 그래픽 프레임을 방어하는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "그래픽 품질을 깎지 않고도 부드럽게 돌아가게 만든다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "007",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "유지하면서도 안정적인 프레임을 확보해야 하는 출시 직전의 결정.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "022",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "스케일링 기술과 자원 최적화 파이프라인으로 퍼포먼스를 극대화하는 기법.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "021",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "콘솔 기기에 지원하며 렌더링 한계를 돌파한 흐름을 다뤘기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "012",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "패스 분적을 통해 메모리 점유율을 30% 낮추는 5단계 최적화 로드맵.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "032",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "이론적인 그래픽스 수학 공식에 치중해 개발자가 구현을 포기할 위험",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "042",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7b36df1f"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261205-d81549eb",
+        "file": "cardnews/2026-12-05.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-03",
