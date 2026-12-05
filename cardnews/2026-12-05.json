@@ -10,12 +10,12 @@
     "저사양 환경에서도 그래픽 프레임을 방어하는 법"
   ],
   "provider": "partial-mixed",
-  "generatedAt": "2026-12-05T00:19:06.950Z",
+  "generatedAt": "2026-12-05T00:26:13.526Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-05T00:18:41.886Z",
+      "generatedAt": "2026-12-05T00:26:13.028Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,76 +40,76 @@
         ]
       },
       "bookTitle": "사이버 침해가 터지기 전에 닫는 방화벽 점검표",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "공격이 시작되기 전에 취약한 통로부터 닫아라",
+          "headline": "방화벽을 닫는 순간, 침입자는 멈춘다",
           "body": "",
           "accent": "yellow",
           "sceneId": "010",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "받고도 내부 리소스 부족으로 방치하다 발생할 침해 사고 방어 순서.",
+          "headline": "새벽 서버 로그에 떠오른 알 수 없는 연결 시도",
           "body": "",
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "발생하는 잠재적 사이버 공격 경로를 5단계로 통제하는 실천 매뉴얼.",
+          "headline": "그때마다 가슴이 조여오고, 무언가 놓칠까 두려워진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "029",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "않는 매주 발생하는 중대 사이버 공격의 위험이 경고되었기 때문이다.",
+          "headline": "하지만 매주 점검하는 작은 체크가 큰 방어가 된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "외부 노출 포트부터 잠그는 체크리스트와 즉시 실행 프로토콜 제공.",
+          "headline": "차분히 하나씩 확인하면 마음이 놓인다",
           "body": "",
           "accent": "yellow",
           "sceneId": "032",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "명령어 위주의 매뉴얼로 흘러 일반 실무자가 지칠 위험",
+          "headline": "보안은 매 순간의 작은 선택에서 시작된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "044",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-7b36df1f"
@@ -117,7 +117,7 @@
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-05T00:18:41.886Z",
+      "generatedAt": "2026-12-05T00:25:55.858Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
