@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 06. 오전 12:47:00",
+  "updatedAt": "2026. 12. 06. 오전 07:29:32",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -597,6 +597,18 @@
           "url": "https://www.kake.com/news/business/us-loses-6-000-jobs-but-unemployment-falls-as-retirements-immigration-crackdown-reshape-job-market/article_540162c6-3670-56eb-bb0c-de49f920ac97.html"
         },
         {
+          "id": "https://www.newson6.com/medical-minute/medical-minute-when-kids-need-mental-health-break",
+          "title": "Medical Minute: How parents can tell when kids need a mental health break",
+          "source": "newson6.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-05",
+          "dateRaw": "2026-12-05T22:16:00Z",
+          "publishedAt": "2026-12-05T22:16:00Z",
+          "summary": "",
+          "url": "https://www.newson6.com/medical-minute/medical-minute-when-kids-need-mental-health-break"
+        },
+        {
           "id": "https://www.ukiahdailyjournal.com/2026/12/05/the-art-of-talking-to-an-aging-parent-before-its-too-late/",
           "title": "The art of talking to an aging parent before it’s too late",
           "source": "ukiahdailyjournal.com",
@@ -607,18 +619,6 @@
           "publishedAt": "2026-12-05T15:31:00Z",
           "summary": "",
           "url": "https://www.ukiahdailyjournal.com/2026/12/05/the-art-of-talking-to-an-aging-parent-before-its-too-late/"
-        },
-        {
-          "id": "https://www.keenesentinel.com/news/local/regional-plan-addresses-rapidly-aging-population-southwest-nh/article_5d3864a7-46b2-4148-bd23-4d6f48b370dd.html",
-          "title": "New plan faces down challenges of rapidly aging region",
-          "source": "keenesentinel.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-05",
-          "dateRaw": "2026-12-05T15:31:00Z",
-          "publishedAt": "2026-12-05T15:31:00Z",
-          "summary": "",
-          "url": "https://www.keenesentinel.com/news/local/regional-plan-addresses-rapidly-aging-population-southwest-nh/article_5d3864a7-46b2-4148-bd23-4d6f48b370dd.html"
         }
       ],
       "keywords": [
@@ -628,10 +628,14 @@
         },
         {
           "word": "고령화",
-          "count": 2
+          "count": 1
         },
         {
           "word": "이민",
+          "count": 1
+        },
+        {
+          "word": "정신건강",
           "count": 1
         }
       ],
@@ -944,9 +948,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 774,
-    "fetchedItems": 4067,
-    "feedBytes": 1159280,
+    "poolSize": 777,
+    "fetchedItems": 2933,
+    "feedBytes": 817855,
     "rollingWindowHours": 72
   }
 }

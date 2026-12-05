@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 06. 오전 12:46:58",
+  "updatedAt": "2026. 12. 06. 오전 07:29:31",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 263,
-    "passed": 6,
-    "deduped": 6,
-    "eventDeduped": 6,
-    "displayed": 6,
+    "raw": 201,
+    "passed": 4,
+    "deduped": 4,
+    "eventDeduped": 4,
+    "displayed": 4,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -42,18 +42,6 @@
       "url": "https://www.kktv.com/community/pueblo/pueblo-officials-encouraging-deputies-to-apply-with-the-pueblo-police-department-amid-talks-of-layoffs"
     },
     {
-      "id": "http://www.shanghainews.net/news/279483948/chinese-enterprises-embrace-ai-to-reshape-workplace",
-      "title": "Chinese enterprises embrace AI to reshape workplace",
-      "source": "shanghainews.net",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-04",
-      "dateRaw": "2026-12-04T17:02:00Z",
-      "publishedAt": "2026-12-04T17:02:00Z",
-      "summary": "",
-      "url": "http://www.shanghainews.net/news/279483948/chinese-enterprises-embrace-ai-to-reshape-workplace"
-    },
-    {
       "id": "https://telecom.economictimes.indiatimes.com/news/devices/trump-highlights-jobs-tied-to-ai-boom-in-arizona-after-a-week-of-bruising-nvidia-headlines/136468839",
       "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
       "source": "telecom.economictimes.indiatimes.com",
@@ -76,18 +64,6 @@
       "publishedAt": "2026-12-05T06:01:00Z",
       "summary": "",
       "url": "https://www.freepressjournal.in/business/ai-set-to-redraw-the-employment-map-217-million-new-jobs-and-128-million-displacements-expected-by-2032"
-    },
-    {
-      "id": "https://english.aawsat.com/business/5349056-us-stocks-pressured-weak-jobs-data-ai-worries",
-      "title": "US Stocks Pressured by Weak Jobs Data, AI Worries",
-      "source": "english.aawsat.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-04",
-      "dateRaw": "2026-12-04T17:02:00Z",
-      "publishedAt": "2026-12-04T17:02:00Z",
-      "summary": "",
-      "url": "https://english.aawsat.com/business/5349056-us-stocks-pressured-weak-jobs-data-ai-worries"
     }
   ],
   "trendItems": [
@@ -116,18 +92,6 @@
       "url": "https://www.kktv.com/community/pueblo/pueblo-officials-encouraging-deputies-to-apply-with-the-pueblo-police-department-amid-talks-of-layoffs"
     },
     {
-      "id": "http://www.shanghainews.net/news/279483948/chinese-enterprises-embrace-ai-to-reshape-workplace",
-      "title": "Chinese enterprises embrace AI to reshape workplace",
-      "source": "shanghainews.net",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-04",
-      "dateRaw": "2026-12-04T17:02:00Z",
-      "publishedAt": "2026-12-04T17:02:00Z",
-      "summary": "",
-      "url": "http://www.shanghainews.net/news/279483948/chinese-enterprises-embrace-ai-to-reshape-workplace"
-    },
-    {
       "id": "https://telecom.economictimes.indiatimes.com/news/devices/trump-highlights-jobs-tied-to-ai-boom-in-arizona-after-a-week-of-bruising-nvidia-headlines/136468839",
       "title": "Trump highlights jobs tied to AI boom in Arizona after a week of bruising Nvidia headlines",
       "source": "telecom.economictimes.indiatimes.com",
@@ -150,27 +114,15 @@
       "publishedAt": "2026-12-05T06:01:00Z",
       "summary": "",
       "url": "https://www.freepressjournal.in/business/ai-set-to-redraw-the-employment-map-217-million-new-jobs-and-128-million-displacements-expected-by-2032"
-    },
-    {
-      "id": "https://english.aawsat.com/business/5349056-us-stocks-pressured-weak-jobs-data-ai-worries",
-      "title": "US Stocks Pressured by Weak Jobs Data, AI Worries",
-      "source": "english.aawsat.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-04",
-      "dateRaw": "2026-12-04T17:02:00Z",
-      "publishedAt": "2026-12-04T17:02:00Z",
-      "summary": "",
-      "url": "https://english.aawsat.com/business/5349056-us-stocks-pressured-weak-jobs-data-ai-worries"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 263,
-    "fetchedItems": 4067,
-    "relevantItems": 52,
-    "feedBytes": 1159280,
+    "poolSize": 201,
+    "fetchedItems": 2933,
+    "relevantItems": 38,
+    "feedBytes": 817855,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
