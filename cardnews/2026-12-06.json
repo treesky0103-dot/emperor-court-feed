@@ -9,13 +9,13 @@
     "협상이 막혔을 때 제삼자를 끌어들여 판을 푸는 기술",
     "공격을 끌 수 없다면 매일 아침 점검해야 할 것들"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-06T00:18:00.003Z",
+  "provider": "mixed:gemini+groq",
+  "generatedAt": "2026-12-06T00:20:03.595Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-06T00:18:00.003Z",
+      "generatedAt": "2026-12-06T00:19:53.320Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,87 +40,84 @@
         ]
       },
       "bookTitle": "섭외가 꼬여 방송이 엎어질 때 지키는 브랜드 안전선",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "수천만 원짜리 촬영본을 버려야 하는 마케터를 위한 최소한의 방어선.",
+          "headline": "모든 준비를 마쳤는데\n화면을 닫아야 할 때",
           "body": "",
           "accent": "yellow",
           "sceneId": "010",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "이해관계 충돌로 촬영분이 폐기될 위기에서 손실을 막아야 하는 순간.",
-          "body": "",
+          "headline": "자막 검수까지 끝낸\n편집 창을 멍하니 본다",
+          "body": "출연자의 한마디로 송출이 멈췄다",
           "accent": "yellow",
           "sceneId": "019",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "조건을 명시하고 비상 상황 시 대체 편성을 가동하는 5단계 프로토콜.",
-          "body": "",
+          "headline": "날아간 제작비보다\n무너진 신뢰가 무겁다",
+          "body": "수개월의 밤샘이 허공으로 흩어진다",
           "accent": "yellow",
           "sceneId": "026",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "수천만 원의 제작비를 날리고 기업 브랜드 신뢰까지 흔들기 때문이다.",
-          "body": "",
+          "headline": "하지만 엎어진 판은\n계약서의 빈칸 탓이다",
+          "body": "위험을 미리 적지 않은 대가다",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "취소 시 대체 편성 시나리오를 즉시 쓰는 실무 서식으로 제공한다.",
-          "body": "",
+          "headline": "사람의 선의 대신\n비상 규정을 믿어라",
+          "body": "대체 편성이 준비되어야 안심한다",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "법률 해설서처럼 읽혀 실무 제작자가 현장 적용을 포기할 위험이 있다.",
+          "headline": "진짜 안전선은\n카메라가 꺼진 뒤에 세워진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "043",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-024458dd"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-06T00:18:00.003Z",
+      "generatedAt": "2026-12-06T00:19:53.320Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "협상이 막혔을 때 제삼자를 끌어들여 판을 푸는 기술",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "나아갈 수 없을 때, 제3자의 손을 빌려 합의를 완성하는 우회 협상술.",
+          "headline": "테이블을 박차기 전에\n제삼자를 끌어들여라",
           "body": "",
           "accent": "yellow",
           "sceneId": "006",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "간 타협이 완전히 교착되어 새로운 중재자를 내세워야 하는 결정 순간.",
-          "body": "",
+          "headline": "마주 앉아 버티면\n자존심 싸움만 남는다",
+          "body": "둘만의 대화는 이미 막다른 길이다",
           "accent": "yellow",
           "sceneId": "025",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "우호적 제삼자의 지렛대를 활용해 교착 상태를 푸는 다자 협상 설계법.",
-          "body": "",
+          "headline": "같은 말만 맴돌고\n조건은 단 한 뼘도\n좁혀지지 않는다",
+          "body": "침묵이 길어질수록 손해만 커진다",
           "accent": "yellow",
           "sceneId": "026",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "막다른 길에서는 제3자를 통한 우회 통로가 유일한 해법이기 때문이다.",
-          "body": "",
+          "headline": "둘 사이에 갇히면\n타협은 패배가 된다",
+          "body": "체면을 지켜줄 명분이 필요하다",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "브리핑 스크립트, 비공개 라인을 통한 조건 전달 서식을 제공한다.",
-          "body": "",
+          "headline": "우호적인 중재자를 찾아\n지렛대로 활용하라",
+          "body": "제삼자의 입으로 조건을 전달하라",
           "accent": "yellow",
           "sceneId": "033",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "현장 B2B 영업 담당자가 자기 일로 느끼지 못할 위험이 있다.",
+          "headline": "출구가 보이지 않을 땐\n판을 키워 우회하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "047",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-024458dd"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-06T00:18:00.003Z",
+      "generatedAt": "2026-12-06T00:20:03.595Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "공격을 끌 수 없다면 매일 아침 점검해야 할 것들",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "솔루션 없이도 1인 전산실의 일상을 지켜내는 출근 15분 방어 루틴.",
+          "headline": "아침 보안 점검, 놓치면 큰 손실",
           "body": "",
           "accent": "yellow",
           "sceneId": "010",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "환경에서 한정된 리소스로 어디부터 방어할지 결정해야 하는 순간.",
+          "headline": "기업이 하루라도 침입을 놓치면 데이터가 유출된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "피해 최소화를 전제로 매일 아침 가동하는 5단계 보안 방어선 구축법.",
+          "headline": "이는 방어가 한 번이라도 틈을 보이면 공격자는 바로 침투하기 때문이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "중소기업 역시 일상화된 해킹 위협에 상시 노출되어 있기 때문이다.",
+          "headline": "따라서 로그를 10분마다 검토하고, 권한을 분리해 위험을 최소화한다",
           "body": "",
           "accent": "yellow",
           "sceneId": "019",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "백업 무결성 확인 도구를 실무자가 복사해 쓰는 스크립트로 제공한다.",
+          "headline": "보안은 완벽이 아니라 지속적인 작은 점검이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "실무자가 자기 회사 환경에 바로 대입하지 못하고 포기할 위험이 있다.",
+          "headline": "매일 아침 5분이 기업을 지킨다",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-024458dd"
     }
   ]
