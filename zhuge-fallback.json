@@ -3,7 +3,7 @@
   "planDay": "2026-12-06",
   "planSetId": "zps-20261206-3f45316d",
   "generatedAt": "2026-12-05T23:42:45.837Z",
-  "publishedAt": "2026-12-06T00:20:09.365Z",
+  "publishedAt": "2026-12-06T07:01:13.627Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -18,10 +18,11 @@
     "model": "gemini-3.8-flash",
     "hqReady": true,
     "contentRevision": "zcr-024458dd",
-    "hqVerifiedBy": "v2.15.99",
+    "hqVerifiedBy": "gemini-3.8-flash",
     "sealedAt": "2026-12-06T00:00:00.075Z",
     "build": "v2.15.119",
-    "hqVerificationError": ""
+    "hqVerificationError": "",
+    "hqUpgradedAt": "2026-12-06T06:59:27.665Z"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
@@ -545,7 +546,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-024458dd",
         "status": "ready",
-        "generatedAt": "2026-12-06T00:18:56.029Z",
+        "generatedAt": "2026-12-06T07:01:03.860Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,98 +554,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 8,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "penn state the human remains",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 115298,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wilfrid laurier this is not a hoax",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 35,
-              "genre": 45,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 53860,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1139,7 +1049,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-024458dd",
         "status": "ready",
-        "generatedAt": "2026-12-06T00:19:06.028Z",
+        "generatedAt": "2026-12-06T07:01:06.339Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1147,98 +1057,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 5,
-          "preShortlistCount": 5,
-          "eligibleCount": 5,
-          "scannedCount": 5,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 5,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 20,
-              "genre": 35,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "california bridge to an unseen shore",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 45,
-              "genre": 55,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 228822,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "duke ninety nine",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 35,
-              "genre": 50,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 67452,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1705,7 +1524,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-024458dd",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-06T00:19:21.839Z",
+        "generatedAt": "2026-12-06T07:01:09.578Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -1713,140 +1532,7 @@
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "qualityTier": "continuity",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 2,
-          "preShortlistCount": 2,
-          "eligibleCount": 2,
-          "scannedCount": 2,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 2,
-          "assessedCount": 2,
-          "selectedCount": 2,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 4,
-            "selected": 2,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:daily cybersecurity checks / 5 step security defense / minimum damage security practices",
-              "googlebooks": [
-                "specific:climate change leadership management=0(cooldown)",
-                "specific:climate change=0(cooldown)",
-                "ai:daily cybersecurity checks=0(cooldown)",
-                "ai:5 step security defense=0(cooldown)",
-                "specific:leadership management habits self improvement=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:climate change leadership management=17",
-                "specific:climate change=28",
-                "ai:daily cybersecurity checks=0",
-                "specific:leadership management habits self improvement=9",
-                "ai:5 step security defense=12"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "style-block": 5,
-                "offTopic": 322,
-                "low-quality": 7
-              },
-              "rawCounts": {
-                "specific": 54,
-                "nyt": 208,
-                "ai": 12,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 10,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "kentucky this is a game i play",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 175400,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "finalSlotRepair105": true,
-          "queries": [
-            "climate change leadership management",
-            "climate change",
-            "climate environment ecology science books",
-            "정보보안 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books"
-          ],
-          "google": [
-            "climate change leadership management:0(cooldown)",
-            "climate change:0(cooldown)",
-            "climate environment ecology science books:0(cooldown)",
-            "정보보안 nonfiction books:0(cooldown)"
-          ],
-          "openlibrary": [
-            "climate change leadership management:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "climate change:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "climate environment ecology science books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "정보보안 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          }
-        }
+        "diagnostics": {}
       }
     }
   ],
