@@ -2,21 +2,33 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 07. 오전 05:49:47",
+  "updatedAt": "2026. 12. 07. 오전 11:07:34",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 143,
-    "passed": 1,
-    "deduped": 1,
-    "eventDeduped": 1,
-    "displayed": 1,
+    "raw": 145,
+    "passed": 2,
+    "deduped": 2,
+    "eventDeduped": 2,
+    "displayed": 2,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
+    {
+      "id": "https://biz.heraldcorp.com/article/10961033",
+      "title": "오브젠, 마이크로소프트 ‘매니지드 파트너’ 선정…중견기업 AI 시장 공략 [종목Pick]",
+      "source": "biz.heraldcorp.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T02:02:00Z",
+      "publishedAt": "2026-12-07T02:02:00Z",
+      "summary": "",
+      "url": "https://biz.heraldcorp.com/article/10961033"
+    },
     {
       "id": "https://decrypt.co/380991/developer-cloned-photoshop-ai-just-did-same-microsoft-office&t=Developer%20Who%20Cloned%20Photoshop%20With%20AI%20Just%20Did%20the%20Same%20to%20Microsoft%20Office&fnp_t=1796587650.427fa6dd4977728c",
       "title": "Developer Who Cloned Photoshop With AI Just Did the Same to Microsoft Office - Decrypt",
@@ -31,6 +43,18 @@
     }
   ],
   "trendItems": [
+    {
+      "id": "https://biz.heraldcorp.com/article/10961033",
+      "title": "오브젠, 마이크로소프트 ‘매니지드 파트너’ 선정…중견기업 AI 시장 공략 [종목Pick]",
+      "source": "biz.heraldcorp.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T02:02:00Z",
+      "publishedAt": "2026-12-07T02:02:00Z",
+      "summary": "",
+      "url": "https://biz.heraldcorp.com/article/10961033"
+    },
     {
       "id": "https://decrypt.co/380991/developer-cloned-photoshop-ai-just-did-same-microsoft-office&t=Developer%20Who%20Cloned%20Photoshop%20With%20AI%20Just%20Did%20the%20Same%20to%20Microsoft%20Office&fnp_t=1796587650.427fa6dd4977728c",
       "title": "Developer Who Cloned Photoshop With AI Just Did the Same to Microsoft Office - Decrypt",
@@ -47,10 +71,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 143,
-    "fetchedItems": 3708,
-    "relevantItems": 45,
-    "feedBytes": 1017166,
+    "poolSize": 145,
+    "fetchedItems": 2918,
+    "relevantItems": 34,
+    "feedBytes": 771849,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
