@@ -2,21 +2,33 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 07. 오전 11:07:34",
+  "updatedAt": "2026. 12. 07. 오후 08:29:03",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 145,
-    "passed": 2,
-    "deduped": 2,
-    "eventDeduped": 2,
-    "displayed": 2,
+    "raw": 206,
+    "passed": 5,
+    "deduped": 5,
+    "eventDeduped": 5,
+    "displayed": 5,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
+    {
+      "id": "https://www.nspna.com/country/?mode=view&newsid=839499",
+      "title": "성남산업진흥원, 중장년 창업기업 ‘동반 성장’ 가속…선후배 교류에 AI 실무 교육",
+      "source": "nspna.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.nspna.com/country/?mode=view&newsid=839499"
+    },
     {
       "id": "https://biz.heraldcorp.com/article/10961033",
       "title": "오브젠, 마이크로소프트 ‘매니지드 파트너’ 선정…중견기업 AI 시장 공략 [종목Pick]",
@@ -28,6 +40,30 @@
       "publishedAt": "2026-12-07T02:02:00Z",
       "summary": "",
       "url": "https://biz.heraldcorp.com/article/10961033"
+    },
+    {
+      "id": "https://www.design-reuse.com/news/202531538-intera-unveils-cmos-based-analog-in-memory-computing-for-next-generation-ai-processors/",
+      "title": "INTERA Unveils CMOS-Based Analog In-Memory Computing for Next-Generation AI Processors",
+      "source": "design-reuse.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.design-reuse.com/news/202531538-intera-unveils-cmos-based-analog-in-memory-computing-for-next-generation-ai-processors/"
+    },
+    {
+      "id": "https://www.capitalgazette.com/2026/12/07/microchips-artificial-intelligence-maryland-school-budgets/",
+      "title": "‘Chipflation’ squeezing Maryland school budgets amid AI surge",
+      "source": "capitalgazette.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.capitalgazette.com/2026/12/07/microchips-artificial-intelligence-maryland-school-budgets/"
     },
     {
       "id": "https://decrypt.co/380991/developer-cloned-photoshop-ai-just-did-same-microsoft-office&t=Developer%20Who%20Cloned%20Photoshop%20With%20AI%20Just%20Did%20the%20Same%20to%20Microsoft%20Office&fnp_t=1796587650.427fa6dd4977728c",
@@ -44,6 +80,18 @@
   ],
   "trendItems": [
     {
+      "id": "https://www.nspna.com/country/?mode=view&newsid=839499",
+      "title": "성남산업진흥원, 중장년 창업기업 ‘동반 성장’ 가속…선후배 교류에 AI 실무 교육",
+      "source": "nspna.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.nspna.com/country/?mode=view&newsid=839499"
+    },
+    {
       "id": "https://biz.heraldcorp.com/article/10961033",
       "title": "오브젠, 마이크로소프트 ‘매니지드 파트너’ 선정…중견기업 AI 시장 공략 [종목Pick]",
       "source": "biz.heraldcorp.com",
@@ -54,6 +102,30 @@
       "publishedAt": "2026-12-07T02:02:00Z",
       "summary": "",
       "url": "https://biz.heraldcorp.com/article/10961033"
+    },
+    {
+      "id": "https://www.design-reuse.com/news/202531538-intera-unveils-cmos-based-analog-in-memory-computing-for-next-generation-ai-processors/",
+      "title": "INTERA Unveils CMOS-Based Analog In-Memory Computing for Next-Generation AI Processors",
+      "source": "design-reuse.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.design-reuse.com/news/202531538-intera-unveils-cmos-based-analog-in-memory-computing-for-next-generation-ai-processors/"
+    },
+    {
+      "id": "https://www.capitalgazette.com/2026/12/07/microchips-artificial-intelligence-maryland-school-budgets/",
+      "title": "‘Chipflation’ squeezing Maryland school budgets amid AI surge",
+      "source": "capitalgazette.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-07",
+      "dateRaw": "2026-12-07T11:16:00Z",
+      "publishedAt": "2026-12-07T11:16:00Z",
+      "summary": "",
+      "url": "https://www.capitalgazette.com/2026/12/07/microchips-artificial-intelligence-maryland-school-budgets/"
     },
     {
       "id": "https://decrypt.co/380991/developer-cloned-photoshop-ai-just-did-same-microsoft-office&t=Developer%20Who%20Cloned%20Photoshop%20With%20AI%20Just%20Did%20the%20Same%20to%20Microsoft%20Office&fnp_t=1796587650.427fa6dd4977728c",
@@ -71,10 +143,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 145,
-    "fetchedItems": 2918,
-    "relevantItems": 34,
-    "feedBytes": 771849,
+    "poolSize": 206,
+    "fetchedItems": 6124,
+    "relevantItems": 115,
+    "feedBytes": 1721594,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
