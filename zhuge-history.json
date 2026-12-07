@@ -6,7 +6,7 @@
       "planDay": "2026-12-07",
       "planSetId": "zps-20261207-e3ac6a26",
       "generatedAt": "2026-12-06T23:48:02.369Z",
-      "publishedAt": "2026-12-07T00:10:06.080Z",
+      "publishedAt": "2026-12-07T00:18:06.574Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -233,7 +233,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-07T00:18:00.060Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "신입 직장인 위한 첫 프로젝트 성공 매뉴얼",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "첫 프로젝트, 성공으로 이끄는 비법",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "007",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "수립과 팀 협업에서 막히는 순간이 많아 구체적인 가이드가 필요하다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "028",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "단계별 체크포인트와 협업 도구 활용법을 제시해 성공 확률을 높인다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "021",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "중요성을 보여주어, 신입 직장인의 협업 문제 해결을 목표로 한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "012",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "협업 툴 템플릿을 포함해 바로 적용 가능한 매뉴얼을 제공함으로써 한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "038",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "과도한 이론 위주 구성으로 실천 동기가 저하될 위험이 있다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "044",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-f7fb4415"
+          }
         },
         {
           "type": "생활건강",
@@ -412,7 +517,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-07T00:18:00.060Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "도시 거주자를 위한 병원 선택 실전 가이드",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "내 주변 병원, 현명하게 고르는 법",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "002",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "시 정보 부족과 판단 기준 혼란을 해소할 실질적인 가이드가 필요하다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "013",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "진료 품질과 접근성을 비교하는 체크리스트와 질문지를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "점을 근거로, 독자가 병원 선택에 겪는 정보 불균형을 해결하고자 한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "환자 후기, 체크리스트를 결합해 실전 선택 도구를 제공함으로써 한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "039",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "지역별 데이터 수집이 미흡해 정보 정확도가 떨어질 위험이 있다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "045",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-f7fb4415"
+          }
         },
         {
           "type": "환경",
@@ -591,9 +801,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-07T00:18:00.060Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "환경문제 해결을 위한 아이디어 공모 전략 수립하기",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "환경 아이디어 공모, 성공 전략으로 시작하라",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "008",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "참여하고 싶지만 시작 방법과 전략 수립에 대한 구체적 안내가 필요하다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "참여하고자 하는 일반인을 위해 전략과 준비 과정을 체계적으로 안내한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "024",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "참여 기회를 얻었지만, 구체적인 준비 방법이 부족하다는 점을 보완한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "가이드와 실제 성공 사례를 결합해 실전 적용이 가능한 도구를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "033",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "충분히 제공하지 못해 참가자의 성공 가능성이 낮아질 위험이 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "043",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-f7fb4415"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261207-e3ac6a26",
+        "file": "cardnews/2026-12-07.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-06",
