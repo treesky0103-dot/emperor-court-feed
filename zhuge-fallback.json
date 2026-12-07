@@ -3,7 +3,7 @@
   "planDay": "2026-12-07",
   "planSetId": "zps-20261207-e3ac6a26",
   "generatedAt": "2026-12-06T23:48:02.369Z",
-  "publishedAt": "2026-12-07T00:20:39.195Z",
+  "publishedAt": "2026-12-07T08:01:13.772Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -18,10 +18,11 @@
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
     "contentRevision": "zcr-f7fb4415",
-    "hqVerifiedBy": "v2.15.99",
+    "hqVerifiedBy": "openai/gpt-oss-120b",
     "sealedAt": "2026-12-07T00:00:00.078Z",
     "build": "v2.15.119",
-    "hqVerificationError": ""
+    "hqVerificationError": "",
+    "hqUpgradedAt": "2026-12-07T07:36:46.332Z"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
@@ -545,7 +546,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-f7fb4415",
         "status": "ready",
-        "generatedAt": "2026-12-07T00:18:52.876Z",
+        "generatedAt": "2026-12-07T08:01:03.445Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,98 +554,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 8,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "University Press Cover Round-Up",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 244716,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "kentucky carrying the bones",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 109240,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "mcgill queens batten down",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 138278,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "mit morbid",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 39520,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1139,7 +1049,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-f7fb4415",
         "status": "ready",
-        "generatedAt": "2026-12-07T00:19:03.324Z",
+        "generatedAt": "2026-12-07T08:01:06.417Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1147,98 +1057,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 5,
-          "preShortlistCount": 5,
-          "eligibleCount": 5,
-          "scannedCount": 5,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 5,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "kentucky carrying the bones",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 109240,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "newsouth the lady with the dog",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 116960,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "northwestern lamp back",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 137312,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "toronto victor pelevin",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 89346,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1705,7 +1524,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-f7fb4415",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-07T00:19:15.905Z",
+        "generatedAt": "2026-12-07T08:01:10.045Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -1713,136 +1532,7 @@
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "qualityTier": "continuity",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 2,
-          "preShortlistCount": 2,
-          "eligibleCount": 2,
-          "scannedCount": 2,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 2,
-          "assessedCount": 2,
-          "selectedCount": 2,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 4,
-            "selected": 2,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:solving environmental problems / crowdsourced environmental solution ideas / environmental problem solving strategies",
-              "googlebooks": [
-                "specific:climate change=0(cooldown)",
-                "ai:solving environmental problems=0(cooldown)",
-                "ai:crowdsourced environmental solution ideas=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:climate change=28",
-                "ai:crowdsourced environmental solution ideas=0",
-                "ai:solving environmental problems=15"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "offTopic": 303,
-                "style-block": 2,
-                "low-quality": 2
-              },
-              "rawCounts": {
-                "specific": 28,
-                "nyt": 208,
-                "ai": 15,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 10,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [
-            {
-              "title": "toronto victor pelevin",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 89346,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "yale harold cruse",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 55518,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "finalSlotRepair105": true,
-          "queries": [
-            "climate change",
-            "parenting education child development learning books",
-            "환경 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books",
-            "parenting family self-help nonfiction"
-          ],
-          "google": [
-            "climate change:0(cooldown)",
-            "parenting education child development learning books:0(cooldown)",
-            "환경 nonfiction books:0(cooldown)",
-            "practical nonfiction:0(cooldown)"
-          ],
-          "openlibrary": [
-            "climate change:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "parenting education child development learning books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "환경 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "practical nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          }
-        }
+        "diagnostics": {}
       }
     }
   ],
