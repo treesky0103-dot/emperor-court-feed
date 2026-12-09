@@ -1,12 +1,26 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 09. 오전 07:33:10",
+  "updatedAt": "2026. 12. 09. 오후 04:06:37",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
     "humanities": {
       "items": [
+        {
+          "id": "https://www.etnews.com/20261209000061",
+          "title": "“코인 투자사기 조심하세요”…닥사, 고령층 맞춤 교육 확대",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T00:25:56Z",
+          "publishedAt": "2026-12-09T00:25:56Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20261209000061",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
         {
           "id": "https://www.mk.co.kr/news/society/12227835",
           "title": "미국투자이민 EB-5, 80만 달러 시대의 끝이 다가온다",
@@ -18,20 +32,6 @@
           "publishedAt": "2026-12-07T15:30:41Z",
           "summary": "",
           "url": "https://www.mk.co.kr/news/society/12227835",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
-        },
-        {
-          "id": "https://www.etnews.com/20261207000175",
-          "title": "'대학 동아리 활동을 취업 전략으로'…미래와소프트웨어, 취업 맞춤형 캠프 '2026 트렌드 특강 넥스트 웨이브' 성료",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-07",
-          "dateRaw": "2026-12-07T02:05:03Z",
-          "publishedAt": "2026-12-07T02:05:03Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261207000175",
           "signalScopeHint": "domestic",
           "signalFieldHint": "humanities"
         },
@@ -48,18 +48,30 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=01958166645676224&mediaCodeNo=257"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261206150246",
-          "title": "행안부·세계은행, 개발도상국 공무원에 공공 AI 도입 교육",
-          "source": "zdnet.co.kr",
+          "id": "https://www.etoday.co.kr/news/view/2658893",
+          "title": "조희대 탄핵소추안 본회의 보고…국힘, 고등교육법 필버 돌입",
+          "source": "etoday.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:02:00Z",
+          "publishedAt": "2026-12-09T07:02:00Z",
+          "summary": "",
+          "url": "https://www.etoday.co.kr/news/view/2658893"
+        },
+        {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235380",
+          "title": "교육청·피해자 탓한 김건학…\"치료받고 싶다\" 구속적부심 신청",
+          "source": "mbn.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-06",
-          "dateRaw": "2026-12-06T06:03:03Z",
-          "publishedAt": "2026-12-06T06:03:03Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T05:04:00Z",
+          "publishedAt": "2026-12-09T05:04:00Z",
           "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261206150246",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235380",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
+          "signalFieldHint": "humanities"
         },
         {
           "id": "https://www.fnnews.com/news/202612080632407303",
@@ -84,20 +96,6 @@
           "publishedAt": "2026-12-08T00:31:00Z",
           "summary": "",
           "url": "https://www.kmib.co.kr/article/20261207501509"
-        },
-        {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235112",
-          "title": "영재학교 학생, 기말 앞두고 교내 서버 해킹",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-07",
-          "dateRaw": "2026-12-07T22:24:00Z",
-          "publishedAt": "2026-12-07T22:24:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235112",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
         },
         {
           "id": "https://www.nspna.com/country/?mode=view&newsid=839499",
@@ -189,16 +187,16 @@
           "signalFieldHint": "economy"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261208171535",
-          "title": "과기정통부, 디지털 이노페스타 개최…AI·ICT 기업 투자 연계",
+          "id": "https://zdnet.co.kr/view/?no=20261209121947",
+          "title": "GPU 절반도 못 쓰는데 또 투자…AI 시대 기업 전략 바뀌어야",
           "source": "zdnet.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T08:15:35Z",
-          "publishedAt": "2026-12-08T08:15:35Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T03:20:55Z",
+          "publishedAt": "2026-12-09T03:20:55Z",
           "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261208171535",
+          "url": "https://zdnet.co.kr/view/?no=20261209121947",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -227,6 +225,20 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=01869606645676224&mediaCodeNo=257"
         },
         {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235345",
+          "title": "반도체 호황에 명목 GDP 29.7% 늘어…민간소비는 뒷걸음",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T00:53:00Z",
+          "publishedAt": "2026-12-09T00:53:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235345",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
           "id": "https://www.fnnews.com/news/202612080607348145",
           "title": "수출대기업 보안인력, IT인력의 10% 미만…\"전방위 대응해야\"",
           "source": "fnnews.com",
@@ -239,18 +251,28 @@
           "url": "https://www.fnnews.com/news/202612080607348145"
         },
         {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235247",
-          "title": "환율이 이렇게 떨어질 줄이야…1550원 가더니 반년도 안 돼 1200원대 코앞",
-          "source": "mbn.co.kr",
+          "id": "https://www.etoday.co.kr/news/view/2658904",
+          "title": "NH투자증권, 임직원 성금 모아 영등포 온기창고에 생필품 전달",
+          "source": "etoday.co.kr",
           "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T08:49:00Z",
-          "publishedAt": "2026-12-08T08:49:00Z",
+          "sourceCountry": "",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:02:00Z",
+          "publishedAt": "2026-12-09T07:02:00Z",
           "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235247",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
+          "url": "https://www.etoday.co.kr/news/view/2658904"
+        },
+        {
+          "id": "https://news.mtn.co.kr/article/2026120913273398627",
+          "title": "'MBK 김병주' 처분 결과 이달 말 윤곽…영풍의 고려아연 경영권 전략에도 파장",
+          "source": "news.mtn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
+          "summary": "",
+          "url": "https://news.mtn.co.kr/article/2026120913273398627"
         },
         {
           "id": "https://www.nspna.com/country/?mode=view&newsid=839496",
@@ -263,30 +285,6 @@
           "publishedAt": "2026-12-07T11:16:00Z",
           "summary": "",
           "url": "https://www.nspna.com/country/?mode=view&newsid=839496"
-        },
-        {
-          "id": "http://www.newstomato.com/ReadNews.aspx?no=1322810",
-          "title": "[IB토마토]유진투자증권, 다올 인수로 IB 몸집 키운다…시너지 낼까",
-          "source": "newstomato.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-07",
-          "dateRaw": "2026-12-07T02:01:00Z",
-          "publishedAt": "2026-12-07T02:01:00Z",
-          "summary": "",
-          "url": "http://www.newstomato.com/ReadNews.aspx?no=1322810"
-        },
-        {
-          "id": "http://inews24.com/view/2035281",
-          "title": "25년간 선수들 숙소 지킨 미화직원의 마지막 경기 '감동'",
-          "source": "inews24.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T11:17:00Z",
-          "publishedAt": "2026-12-08T11:17:00Z",
-          "summary": "",
-          "url": "http://inews24.com/view/2035281"
         }
       ],
       "keywords": [
@@ -311,7 +309,7 @@
           "count": 1
         },
         {
-          "word": "환율",
+          "word": "소비",
           "count": 1
         }
       ],
@@ -321,6 +319,20 @@
     },
     "technology": {
       "items": [
+        {
+          "id": "https://zdnet.co.kr/view/?no=20261209140147",
+          "title": "[기고] GPU 추가 도입 전 짚어야 할 AI 데이터 전략 3단계",
+          "source": "zdnet.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T05:05:55Z",
+          "publishedAt": "2026-12-09T05:05:55Z",
+          "summary": "",
+          "url": "https://zdnet.co.kr/view/?no=20261209140147",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
         {
           "id": "https://www.etnews.com/20261207000444",
           "title": "에이블클라우드, 15년 기술력으로 국산 가상화 시장 선도…AI 인프라 시장 정조준",
@@ -336,32 +348,18 @@
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261208191025",
-          "title": "텐센트 클라우드 엔터프라이즈, 소버린 AI 클라우드 플랫폼 구축 실무 가이드 발간",
-          "source": "zdnet.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T10:10:25Z",
-          "publishedAt": "2026-12-08T10:10:25Z",
-          "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261208191025",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
-        },
-        {
-          "id": "https://www.mk.co.kr/news/business/12227938",
-          "title": "'AI 웨어러블 기기' 입어보니…걸을 때마다 로봇이 힘 보태줘",
+          "id": "https://www.mk.co.kr/news/society/12229915",
+          "title": "AI·로봇이 밤새 실험…UNIST ‘24시간 자율실험실’ 개소",
           "source": "mk.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-07",
-          "dateRaw": "2026-12-07T16:33:30Z",
-          "publishedAt": "2026-12-07T16:33:30Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T14:51:21Z",
+          "publishedAt": "2026-12-09T14:51:21Z",
           "summary": "",
-          "url": "https://www.mk.co.kr/news/business/12227938",
+          "url": "https://www.mk.co.kr/news/society/12229915",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
+          "signalFieldHint": "humanities"
         },
         {
           "id": "https://www.edaily.co.kr/News/Read?newsId=01774486645676224&mediaCodeNo=257",
@@ -412,62 +410,68 @@
           "url": "https://biz.heraldcorp.com/article/10961033"
         },
         {
-          "id": "https://newsway.co.kr/news/view?ud=2026120815174752461",
-          "title": "HD현대, 인도에 5조원 조선소···글로벌 생산기지 셈법은 - 뉴스웨이",
-          "source": "newsway.co.kr",
+          "id": "https://www.insight.co.kr/news/585416",
+          "title": "삼성전자, 반도체 특별성과급에도 ‘절대평가’ 유지...최상위 10%만 인원 제한",
+          "source": "insight.co.kr",
           "language": "Korean",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T11:17:00Z",
-          "publishedAt": "2026-12-08T11:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://newsway.co.kr/news/view?ud=2026120815174752461"
+          "url": "https://www.insight.co.kr/news/585416"
         },
         {
-          "id": "https://www.fnnews.com/news/202612080745253522",
-          "title": "[오늘의 증시]美반도체 4%↓·삼전닉스 목표가 하향…코스피 또 하락?",
-          "source": "fnnews.com",
+          "id": "https://www.etoday.co.kr/news/view/2658799",
+          "title": "세계 부채 ‘사상 최대’⋯정부·AI 기업 자금 조달 경쟁 격화",
+          "source": "etoday.co.kr",
           "language": "Korean",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T00:32:00Z",
-          "publishedAt": "2026-12-08T00:32:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.fnnews.com/news/202612080745253522"
+          "url": "https://www.etoday.co.kr/news/view/2658799"
         },
         {
-          "id": "https://www.kmib.co.kr/article/20261208500218",
-          "title": "선박·반도체 장비·화장품까지…부산 수출 8개월 연속 성장",
-          "source": "kmib.co.kr",
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235345",
+          "title": "반도체 호황에 명목 GDP 29.7% 늘어…민간소비는 뒷걸음",
+          "source": "mbn.co.kr",
           "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T00:32:00Z",
-          "publishedAt": "2026-12-08T00:32:00Z",
+          "sourceCountry": "KR",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T00:53:00Z",
+          "publishedAt": "2026-12-09T00:53:00Z",
           "summary": "",
-          "url": "https://www.kmib.co.kr/article/20261208500218"
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235345",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 5
+          "count": 6
         },
         {
           "word": "반도체",
           "count": 3
         },
         {
-          "word": "조선",
-          "count": 3
-        },
-        {
-          "word": "클라우드",
-          "count": 3
+          "word": "GPU",
+          "count": 2
         },
         {
           "word": "로봇",
           "count": 2
+        },
+        {
+          "word": "조선",
+          "count": 1
+        },
+        {
+          "word": "클라우드",
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -503,6 +507,18 @@
           "url": "https://www.tnp.no/norway/panorama/5076-school-children-in-norway-sell-their-toys-to-raise-money-for-refugee-children/"
         },
         {
+          "id": "https://www.tanzanianewsreports.com/sel-and-ecg-training-school-host-international-technical-exchange-seminar-for-engineers/",
+          "title": "SEL and ECG Training School Host International Technical Exchange Seminar for Engineers - Tanzania News Reports",
+          "source": "tanzanianewsreports.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
+          "summary": "",
+          "url": "https://www.tanzanianewsreports.com/sel-and-ecg-training-school-host-international-technical-exchange-seminar-for-engineers/"
+        },
+        {
           "id": "https://aa.com.tr/en/world/openai-ignored-warnings-over-canadian-school-shooting-suspect-months-before-attack-report/4151363",
           "title": "OpenAI ignored warnings over Canadian school shooting suspect months before attack: Report",
           "source": "aa.com.tr",
@@ -527,93 +543,77 @@
           "url": "https://www.design-reuse.com/blog/56515-research-to-real-silicon-technical-university-of-munich-advances-ai-chiplet-innovation-with-synopsys/"
         },
         {
-          "id": "https://gazettenet.com/2026/12/06/children-face-longer-wait-times-for-behavioral-healthcare-in-mass-report-finds/",
-          "title": "Children face longer wait times for behavioral healthcare in Mass., report finds - Daily Hampshire Gazette",
-          "source": "gazettenet.com",
-          "language": "English",
+          "id": "https://www.insight.co.kr/news/585461",
+          "title": "“중국에서 생명 위협” 허위 난민 신청 알선 조직 적발... 중국인 33명 검거",
+          "source": "insight.co.kr",
+          "language": "Korean",
           "sourceCountry": "",
-          "date": "2026-12-06",
-          "dateRaw": "2026-12-06T20:47:00Z",
-          "publishedAt": "2026-12-06T20:47:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:02:00Z",
+          "publishedAt": "2026-12-09T07:02:00Z",
           "summary": "",
-          "url": "https://gazettenet.com/2026/12/06/children-face-longer-wait-times-for-behavioral-healthcare-in-mass-report-finds/"
+          "url": "https://www.insight.co.kr/news/585461"
         },
         {
-          "id": "https://www.thelocal.no/20261208/the-local-invests-in-belong-europe-to-help-foreigners-navigate-immigration-bureaucracy",
-          "title": "The Local invests in Belong Europe to help foreigners navigate immigration bureaucracy",
-          "source": "thelocal.no",
+          "id": "http://www.mexicoledger.com/premium/stacker/stories/experience-gifts-may-support-mental-health-herersquos-how-to-give-something-to-look-forward-to,188508",
+          "title": "Experience gifts may support mental health. Here’s how to give something to look forward to - The Mexico Ledger",
+          "source": "mexicoledger.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:17:00Z",
-          "publishedAt": "2026-12-08T22:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.thelocal.no/20261208/the-local-invests-in-belong-europe-to-help-foreigners-navigate-immigration-bureaucracy"
+          "url": "http://www.mexicoledger.com/premium/stacker/stories/experience-gifts-may-support-mental-health-herersquos-how-to-give-something-to-look-forward-to,188508"
         },
         {
-          "id": "https://www.1073theeagle.com/news/experience-gifts-may/J7UWXLYVWUZLJG5JCOUTVW5JU4/",
-          "title": "Experience gifts may support mental health. Here’s how to give something to look forward to",
-          "source": "1073theeagle.com",
+          "id": "https://cedarnews.net/newstasks/1257560/darlington-school-celebrate-43rd-annual-lessons-carols/",
+          "title": "Darlington School to Celebrate 43rd Annual Lessons & Carols on Dec. 13 | Cedar News",
+          "source": "cedarnews.net",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:17:00Z",
-          "publishedAt": "2026-12-08T22:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.1073theeagle.com/news/experience-gifts-may/J7UWXLYVWUZLJG5JCOUTVW5JU4/"
+          "url": "https://cedarnews.net/newstasks/1257560/darlington-school-celebrate-43rd-annual-lessons-carols/"
         },
         {
-          "id": "https://www.ghanamma.com/2026/12/08/galien-africa-forum-takes-off-in-senegal-focuses-on-mental-health-equity/",
-          "title": "Galien Africa Forum takes off in Senegal, focuses on mental health equity – Ghanamma.com",
-          "source": "ghanamma.com",
+          "id": "https://news.webindia123.com/news/Articles/India/20261209/4530255.html",
+          "title": "Congress leaders recall Sonia Gandhi's contributions to party, public welfare on her 80th birthday",
+          "source": "news.webindia123.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:17:00Z",
-          "publishedAt": "2026-12-08T22:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.ghanamma.com/2026/12/08/galien-africa-forum-takes-off-in-senegal-focuses-on-mental-health-equity/"
+          "url": "https://news.webindia123.com/news/Articles/India/20261209/4530255.html"
         },
         {
-          "id": "https://www.bdtonline.com/news/state_region/lawmakers-question-morrisey-s-plan-for-child-welfare-childcare-money-with-looming-14-4m-deficit/article_60de132f-a5d1-5436-82e4-a9395fb69ada.html",
-          "title": "Lawmakers question Morrisey’s plan for child welfare, childcare money with looming $14.4M deficit",
-          "source": "bdtonline.com",
+          "id": "https://www.krgv.com/news/edinburg-cisd-expanding-middle-and-high-school-mental-health-support-with-new-grant",
+          "title": "Edinburg CISD expanding middle and high school mental health support with new grant",
+          "source": "krgv.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:17:00Z",
-          "publishedAt": "2026-12-08T22:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.bdtonline.com/news/state_region/lawmakers-question-morrisey-s-plan-for-child-welfare-childcare-money-with-looming-14-4m-deficit/article_60de132f-a5d1-5436-82e4-a9395fb69ada.html"
-        },
-        {
-          "id": "https://abc23.com/news/nation-world/fact-check-team-are-millennials-getting-the-brunt-of-todays-housing-costs-redfin-surges-pandemic-mortgage-rates-equity-generational-wealth-income",
-          "title": "Fact Check Team: Are millennials getting the brunt of today's housing costs?",
-          "source": "abc23.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:16:00Z",
-          "publishedAt": "2026-12-08T22:16:00Z",
-          "summary": "",
-          "url": "https://abc23.com/news/nation-world/fact-check-team-are-millennials-getting-the-brunt-of-todays-housing-costs-redfin-surges-pandemic-mortgage-rates-equity-generational-wealth-income"
+          "url": "https://www.krgv.com/news/edinburg-cisd-expanding-middle-and-high-school-mental-health-support-with-new-grant"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 3
-        },
-        {
-          "word": "이민",
-          "count": 2
+          "count": 6
         },
         {
           "word": "정신건강",
           "count": 2
         },
         {
-          "word": "주거비",
+          "word": "이민",
           "count": 1
         }
       ],
@@ -634,6 +634,18 @@
           "publishedAt": "2026-12-08T11:16:00Z",
           "summary": "",
           "url": "https://www.businesstoday.in/markets/stocks/story/jio-platforms-5g-tariff-hikes-broadband-expansion-to-fuel-growth-of-market-leader-says-dam-capital-571910-2026-12-08"
+        },
+        {
+          "id": "http://www.zimbabwestar.com/news/279492482/adb-raises-india-growth-forecast-to-71-on-household-spending-infrastructure-investment",
+          "title": "ADB raises India's growth forecast to 7.1% on household spending, infrastructure investment",
+          "source": "zimbabwestar.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
+          "summary": "",
+          "url": "http://www.zimbabwestar.com/news/279492482/adb-raises-india-growth-forecast-to-71-on-household-spending-infrastructure-investment"
         },
         {
           "id": "https://fortune.com/2026/12/08/we-feel-gaslit-ai-productivity-pitch-working-women-reshma-saujani-openai-foundation-brainstorm-ai/",
@@ -720,37 +732,29 @@
           "url": "https://eturbonews.com/antigua-barbuda-cruise-growth-seatrade-2026-expansion/"
         },
         {
-          "id": "https://www.cubaheadlines.com/articles/347657",
-          "title": "Dollar and Euro Begin the Day with Declines in Cuba's Currency Market: Current Exchange Rates",
-          "source": "cubaheadlines.com",
+          "id": "http://www.bozemandailychronicle.com/wire/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_090cc3d3-5423-574f-bc71-4fd980992a25.html",
+          "title": "Trump reportedly emails Federal Reserve governors directly to press for lower interest rates",
+          "source": "bozemandailychronicle.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T22:17:00Z",
-          "publishedAt": "2026-12-08T22:17:00Z",
+          "date": "2026-12-09",
+          "dateRaw": "2026-12-09T07:01:00Z",
+          "publishedAt": "2026-12-09T07:01:00Z",
           "summary": "",
-          "url": "https://www.cubaheadlines.com/articles/347657"
-        },
-        {
-          "id": "https://economictimes.indiatimes.com/world/business/us-treasury-yields-10-year-treasury-note-down-ahead-of-fed-interest-rate-announcement-what-does-this-mean-for-mortgages-stock-market/articleshow/136544797.cms",
-          "title": "US Treasury yields: 10-year Treasury note down ahead of Fed interest rate announcement. What does this mean for mortgages, Stock Market?",
-          "source": "economictimes.indiatimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-08",
-          "dateRaw": "2026-12-08T00:31:00Z",
-          "publishedAt": "2026-12-08T00:31:00Z",
-          "summary": "",
-          "url": "https://economictimes.indiatimes.com/world/business/us-treasury-yields-10-year-treasury-note-down-ahead-of-fed-interest-rate-announcement-what-does-this-mean-for-mortgages-stock-market/articleshow/136544797.cms"
+          "url": "http://www.bozemandailychronicle.com/wire/business/trump-reportedly-emails-federal-reserve-governors-directly-to-press-for-lower-interest-rates/article_090cc3d3-5423-574f-bc71-4fd980992a25.html"
         }
       ],
       "keywords": [
         {
           "word": "성장",
-          "count": 3
+          "count": 4
         },
         {
           "word": "금리",
+          "count": 3
+        },
+        {
+          "word": "투자",
           "count": 2
         },
         {
@@ -763,14 +767,6 @@
         },
         {
           "word": "무역",
-          "count": 1
-        },
-        {
-          "word": "투자",
-          "count": 1
-        },
-        {
-          "word": "환율",
           "count": 1
         }
       ],
@@ -926,9 +922,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 923,
-    "fetchedItems": 4240,
-    "feedBytes": 1169042,
+    "poolSize": 1032,
+    "fetchedItems": 4139,
+    "feedBytes": 1123489,
     "rollingWindowHours": 72
   }
 }
