@@ -9,13 +9,13 @@
     "퍼스널 브랜딩의 기록 조작을 멈추는 법",
     "고강도 운동인을 위한 염증 식단 재설계"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-09T00:18:00.001Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-09T00:19:40.589Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-09T00:18:00.001Z",
+      "generatedAt": "2026-12-09T00:19:37.644Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,43 +40,43 @@
         ]
       },
       "bookTitle": "신발 사업의 전략 수립하기",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "cloudflare",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "전략 없는 신발 사업은 시장에서 사라진다",
+          "headline": "신발 사업이\n망하는 이유",
           "body": "",
           "accent": "yellow",
           "sceneId": "005",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "사업 전환기 혹은 성장 정체기에 전략을 재정립해야 하는 절박한 순간",
-          "body": "",
+          "headline": "매출이\n오르지 않는다",
+          "body": "신발 사업이 잘 안 풀리는 이유가 무엇일까?",
           "accent": "yellow",
           "sceneId": "022",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "전략을 체계화해 경쟁력을 강화하고 시장 변동에 대응하는 실전 매뉴얼.",
-          "body": "",
+          "headline": "제대로 된\n전략이 없다",
+          "body": "제대로 된 전략이 없으면 사업이 망할 수밖에 없다.",
           "accent": "yellow",
           "sceneId": "025",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
@@ -87,40 +87,37 @@
           "accent": "yellow",
           "sceneId": "016",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "·유통 채널 최적화까지 포함한 단계별 실전 도구와 체크리스트 제공.",
-          "body": "",
+          "headline": "유통 채널을\n최적화하라",
+          "body": "유통 채널을 최적화하면 매출이 오를 수 있다.",
           "accent": "yellow",
           "sceneId": "036",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "전략 내용이 추상적이면 현장 적용이 어려워진다",
+          "headline": "전략 수립이\n첫걸음이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "048",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-a8e72bcc"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-09T00:18:00.001Z",
+      "generatedAt": "2026-12-09T00:19:26.362Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "퍼스널 브랜딩의 기록 조작을 멈추는 법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "거짓 기록은 한순간에 평판을 무너뜨린다",
+          "headline": "진짜 기록은 무게가 있다",
           "body": "",
           "accent": "yellow",
           "sceneId": "007",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "부풀린 숫자 대신 실제 역량을 투명하게 보여줄 순간이 절실히 필요하다",
+          "headline": "아침 커피를 마시며 오늘의 업무 리스트를 적는 순간",
           "body": "",
           "accent": "yellow",
           "sceneId": "019",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "가능한 성과와 스토리를 통해 신뢰받는 개인 브랜드를 구축하는 방법.",
+          "headline": "뭔가 과장된 성과를 적어두면 마음이 무거워진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "022",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "신뢰 위기를 촉발한 사례가 정직한 기록의 필요성을 강조한다.",
+          "headline": "하지만 진실된 기록은 신뢰를 쌓는 씨앗이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "011",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "검증 가능한 성과 기록법과 장기 평판 관리 체계를 단계별로 제시한다",
+          "headline": "있는 그대로의 결과를 기록하고, 꾸준히 보여주자",
           "body": "",
           "accent": "yellow",
           "sceneId": "037",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "단순 윤리 설교로 끝나면 실천 의지가 떨어진다",
+          "headline": "투명함이 곧 당신의 브랜드가 된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "045",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-a8e72bcc"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-09T00:18:00.001Z",
+      "generatedAt": "2026-12-09T00:18:42.121Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,10 +244,10 @@
         ]
       },
       "bookTitle": "고강도 운동인을 위한 염증 식단 재설계",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -322,9 +316,6 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-a8e72bcc"
     }
   ]
