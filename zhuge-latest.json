@@ -3,7 +3,7 @@
   "planDay": "2026-12-09",
   "planSetId": "zps-20261209-d1cffac6",
   "generatedAt": "2026-12-08T23:44:39.779Z",
-  "publishedAt": "2026-12-09T00:19:45.810Z",
+  "publishedAt": "2026-12-09T00:25:05.157Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -641,7 +641,9 @@
               "error": "",
               "rawPreview": ""
             }
-          ]
+          ],
+          "deadlineApprovedFallback": 0,
+          "noExternalCalls": true
         }
       }
     },
@@ -1219,7 +1221,9 @@
               "error": "",
               "rawPreview": ""
             }
-          ]
+          ],
+          "deadlineApprovedFallback": 0,
+          "noExternalCalls": true
         }
       }
     },
@@ -1502,6 +1506,147 @@
           }
         ],
         "sourceRevision": "zcr-a8e72bcc"
+      },
+      "coverRefs": [
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
+          "title": "The Slip",
+          "context": "The Slip Lucas Schaefer Jack Smyth",
+          "styleScore": 100,
+          "role": "typography",
+          "reason": "타이포 참고 · 대형 제목과 여백 활용",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71tvwKqNDAL._UF10001000_QL80_.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71tvwKqNDAL._UF10001000_QL80_.jpg",
+          "title": "Swallows",
+          "context": "Swallows Natsuo Kirino Tyler Comrie",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
+          "title": "Luminous",
+          "context": "Luminous Silvia Park Alex Merto",
+          "styleScore": 100,
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferences": [
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
+          "title": "The Slip",
+          "context": "The Slip Lucas Schaefer Jack Smyth",
+          "styleScore": 100,
+          "role": "typography",
+          "reason": "타이포 참고 · 대형 제목과 여백 활용",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71tvwKqNDAL._UF10001000_QL80_.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71tvwKqNDAL._UF10001000_QL80_.jpg",
+          "title": "Swallows",
+          "context": "Swallows Natsuo Kirino Tyler Comrie",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
+          "title": "Luminous",
+          "context": "Luminous Silvia Park Alex Merto",
+          "styleScore": 100,
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-a8e72bcc",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferenceMeta": {
+        "version": "v2.15.58-gemma4-vision-state-safe",
+        "sourceRevision": "zcr-a8e72bcc",
+        "status": "continuity-ready-hq-pending",
+        "generatedAt": "2026-12-09T00:25:01.466Z",
+        "model": "deterministic-approved-local",
+        "deadlineGuaranteed": true,
+        "deadlineAtKst": "09:25",
+        "displayGuaranteed": true,
+        "hqReady": false,
+        "upgradePending": true,
+        "qualityTier": "continuity",
+        "diagnostics": {
+          "deadlineApprovedFallback": 3,
+          "noExternalCalls": true
+        }
       }
     }
   ],
