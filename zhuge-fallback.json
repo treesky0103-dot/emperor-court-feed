@@ -3,7 +3,7 @@
   "planDay": "2026-12-09",
   "planSetId": "zps-20261209-d1cffac6",
   "generatedAt": "2026-12-08T23:44:39.779Z",
-  "publishedAt": "2026-12-09T00:25:03.195Z",
+  "publishedAt": "2026-12-09T00:26:52.651Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -1408,7 +1408,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-09T00:18:42.121Z",
+        "generatedAt": "2026-12-09T00:26:49.189Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1433,76 +1433,76 @@
           ]
         },
         "bookTitle": "고강도 운동인을 위한 염증 식단 재설계",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "gemini",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "궁금증",
-            "headline": "근육은 키우고 염증은 줄이는 식단 기준",
+            "headline": "열심히 운동할수록\n몸이 더 아픈\n진짜 이유",
             "body": "",
             "accent": "yellow",
             "sceneId": "002",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "현상",
-            "headline": "유지하면서 염증을 낮출 수 있는 구체적인 식재료와 레시피가 필요하다.",
-            "body": "",
+            "headline": "고강도 훈련을 마치고\n단백질을 챙겨 먹는데도\n관절 통증이 가시지 않는다",
+            "body": "피로는 풀리지 않고 아침마다 몸이 붓는다",
             "accent": "yellow",
             "sceneId": "017",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "analysis",
             "beat": "원리",
-            "headline": "염증을 억제하면서 근육 성장까지 지원하는 항염 식단 루틴을 제시한다.",
-            "body": "",
+            "headline": "과도하게 쏟아부은\n동물성 단백질과 파우더가\n체내 염증을 부추기기 때문이다",
+            "body": "근육을 키우려다 몸속 불길을 키우는 셈이다",
             "accent": "yellow",
             "sceneId": "014",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "설명",
-            "headline": "만성 염증을 유발한다는 사실이 밝혀져 식단 전환 필요성을 입증한다.",
-            "body": "",
+            "headline": "소화 과정에서 쌓인 찌꺼기가\n회복 속도를 늦추고\n만성적인 부상을 유발한다",
+            "body": "양을 늘리는 식단은 흡수율을 떨어뜨린다",
             "accent": "yellow",
             "sceneId": "015",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "통찰",
-            "headline": "염증 지표를 낮추는 식재료 조합표와 주간 장보기 리스트를 제공한다.",
-            "body": "",
+            "headline": "운동인의 식단은\n단백질 보충이 아니라\n불필요한 염증을 끄는 일이다",
+            "body": "항염 식재료가 받쳐줘야 근육도 온전히 붙는다",
             "accent": "yellow",
             "sceneId": "037",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "핵심 메시지",
-            "headline": "재료가 비싸거나 조리 과정이 복잡하면 실천을 포기한다",
+            "headline": "덜어내는 식단이\n가장 강력한\n회복제가 된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "049",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-a8e72bcc"
