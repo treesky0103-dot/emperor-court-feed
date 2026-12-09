@@ -1,1149 +1,139 @@
 {
-  "date": "2026-12-07",
-  "planDay": "2026-12-07",
-  "planSetId": "zps-20261207-e3ac6a26",
-  "generatedAt": "2026-12-06T23:48:02.369Z",
-  "publishedAt": "2026-12-07T08:01:16.886Z",
+  "date": "2026-12-09",
+  "planDay": "2026-12-09",
+  "planSetId": "zps-20261209-d1cffac6",
+  "generatedAt": "2026-12-08T23:44:39.779Z",
+  "publishedAt": "2026-12-09T00:00:06.524Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-07",
-    "planSetId": "zps-20261207-e3ac6a26",
+    "day": "2026-12-09",
+    "planSetId": "zps-20261209-d1cffac6",
     "titles": [
-      "신입 직장인 위한 첫 프로젝트 성공 매뉴얼",
-      "도시 거주자를 위한 병원 선택 실전 가이드",
-      "환경문제 해결을 위한 아이디어 공모 전략 수립하기"
+      "신발 사업의 전략 수립하기",
+      "퍼스널 브랜딩의 기록 조작을 멈추는 법",
+      "고강도 운동인을 위한 염증 식단 재설계"
     ],
     "generationMode": "historical-high-quality-atomic",
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-f7fb4415",
-    "hqVerifiedBy": "openai/gpt-oss-120b",
-    "sealedAt": "2026-12-07T00:00:00.078Z",
-    "build": "v2.15.119",
-    "hqVerificationError": "",
-    "hqUpgradedAt": "2026-12-07T07:36:46.332Z"
+    "contentRevision": "zcr-a8e72bcc",
+    "hqVerifiedBy": "v2.15.99",
+    "sealedAt": "2026-12-09T00:00:00.068Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 직무역량 · 생활건강 · 환경을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 경영 · 자기계발 · 건강관리을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
   "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-06T23:48:01.952Z",
+  "sourceSnapshotAt": "2026-12-08T23:44:39.506Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-06T23:38:42.268Z",
+    "newsUpdatedAt": "2026-12-08T23:12:52.760Z",
     "staleAdvisors": [
       "sima",
       "zhou",
       "pang",
-      "cheng",
-      "xunyu",
       "xunyou"
     ],
-    "bestsellerUpdatedAt": "2026-12-06T23:25:05.036Z",
-    "bestsellerDataDate": "2026-12-06",
+    "bestsellerUpdatedAt": "2026-12-08T23:25:05.202Z",
+    "bestsellerDataDate": "2026-12-08",
     "stale": true,
-    "checkedAt": "2026-12-06T23:48:02.369Z",
+    "checkedAt": "2026-12-08T23:44:39.779Z",
     "policy": "confirm-and-mark",
-    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
+    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "직무역량",
-      "field": "직무역량",
-      "title": "신입 직장인 위한 첫 프로젝트 성공 매뉴얼",
-      "concept": "프로젝트 시작부터 마무리까지 단계별 체크포인트와 협업 도구 활용법을 제시해 성공 확률을 높인다",
-      "why": "N12 뉴스에서 이스라엘 연정 구성이 조직 내 협업과 의사결정 구조 개선의 중요성을 보여주어, 신입 직장인의 협업 문제 해결을 목표로 한다",
-      "competition": "일반 직무 서적은 이론만 제공하고 실전 체크리스트가 부족해 현장 적용이 어렵다",
-      "reader": "신입 사원, 첫 프로젝트를 맡은 20대 직장인",
-      "readerNeed": "프로젝트 초기 계획 수립과 팀 협업에서 막히는 순간이 많아 구체적인 가이드가 필요하다",
-      "marketGap": "프로젝트 초반 구체적 행동 지침과 협업 툴 사용법이 결여돼 있어 실전 적용이 어려운 상황이다",
-      "differentiation": "실제 기업 사례와 협업 툴 템플릿을 포함해 바로 적용 가능한 매뉴얼을 제공함으로써 차별화한다",
-      "diff": "실제 기업 사례와 협업 툴 템플릿을 포함해 바로 적용 가능한 매뉴얼을 제공함으로써 차별화한다",
+      "type": "경영",
+      "field": "경영",
+      "title": "신발 사업의 전략 수립하기",
+      "concept": "신발 사업의 전반적인 전략을 체계화해 경쟁력을 강화하고 시장 변동에 대응하는 실전 매뉴얼",
+      "why": "룰루레몬이 신발 사업을 철수한 최신 뉴스가 신발 사업 전략 수립의 시급성을 명확히 보여준다",
+      "competition": "기존 도서는 주로 제품 디자인·생산에 초점을 맞추어 전략적 기획 부분이 미흡하다",
+      "reader": "신발 사업에 종사하는 기획·마케팅 담당자",
+      "readerNeed": "사업 전환기 혹은 성장 정체기에 전략을 재정립해야 하는 절박한 순간",
+      "marketGap": "전략 수립 방법론이 부족해 현장 담당자들이 구체적인 실행 로드맵을 찾지 못한다",
+      "differentiation": "시장 분석·브랜드 포지셔닝·유통 채널 최적화까지 포함한 단계별 실전 도구와 체크리스트 제공",
+      "diff": "시장 분석·브랜드 포지셔닝·유통 채널 최적화까지 포함한 단계별 실전 도구와 체크리스트 제공",
       "toc": [
-        "프로젝트 목표 정의와 범위 설정",
-        "팀 역할 분담과 책임 매트릭스 작성",
-        "협업 툴 초기 설정 및 사용법 안내",
-        "주간 진행 상황 점검과 리스크 관리",
-        "성과 보고와 회고를 통한 학습 정리"
+        "신발 시장 현황과 트렌드 분석",
+        "브랜드 포지셔닝과 차별화 전략 수립",
+        "유통·채널 다변화와 협력 파트너 선정",
+        "가격·프로모션 전략과 실행 로드맵",
+        "성과 측정과 지속 가능한 성장 관리"
       ],
       "searchQueries": [
-        "프로젝트 관리",
-        "신입 직장인"
+        "신발 사업",
+        "경영"
       ],
       "bookworthiness": {
-        "durability": "프로젝트 관리 능력은 경력 초기에 지속적으로 필요해 오랜 기간 활용 가능",
-        "repeatNeed": "다양한 프로젝트마다 반복 학습이 필요해 재구매와 재참조가 빈번히 일어난다",
-        "expansionPotential": "프로젝트 관리 전반을 다루어 200쪽으로 확장 가능하고 부록으로 사례집을 추가할 수 있다",
-        "productDependency": "보통"
-      },
-      "authors": [
-        {
-          "name": "안재성",
-          "career": "《쉽게 배우는 Microsoft Office Project 프로젝트 관리》 저자 · 제이에스팩토리",
-          "why": "YES24에서 이 기획과 인접한 주제의 《쉽게 배우는 Microsoft Office Project 프로젝트 관리》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/1955285",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "남웅찬",
-          "career": "《실전 프로젝트 관리를 위한 MS Project 2013》 저자 · 디지털북스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《실전 프로젝트 관리를 위한 MS Project 2013》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/14148840",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "정승렬",
-          "career": "《PMBOK 기반의 프로젝트 관리》 저자 · 국민대학교출판부",
-          "why": "YES24에서 이 기획과 인접한 주제의 《PMBOK 기반의 프로젝트 관리》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/115094502",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "안재성",
-      "bestAuthor": "안재성",
-      "authorBrief": "",
-      "headlineCopy": "첫 프로젝트, 성공으로 이끄는 비법",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "“프로젝트 초기 계획 수립과 팀 협업에서 막히는 순간이 많음”이라는 현실적인 문제를 첫 문장에 제시해 독자의 공감을 유도한다",
-        "trust": "실제 기업 사례와 체크리스트, 비교표를 통해 신입 직장인에게 신뢰할 수 있는 실전 가이드를 제공한다",
-        "conversion": "무료 정보 나열이 아니라 바로 적용 가능한 협업 툴 템플릿과 단계별 체크리스트를 강조해 구매를 촉진한다",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "N12 뉴스에서 이스라엘 연정 성공이 조직 협업 개선을 보여주었지만, 실제 적용 방법이 부족하다는 점",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심을 해소한다",
-          "solution": "목차와 상세페이지에 단계별 체크포인트와 실제 템플릿 예시를 명확히 제시한다"
-        },
-        "positioning": "구체적 단계와 도구 제공으로 신입 직장인의 성공 확률을 높이고, 출판사는 실전 역량 강화 서적으로 차별화한다"
-      },
-      "devilsEditor": {
-        "failureReason": "과도한 이론 위주 구성으로 실천 동기가 저하될 위험이 있다",
-        "fix": "실제 사례와 체크리스트 중심으로 재구성해 실천 가능성을 높인다"
-      },
-      "scores": {
-        "market": 89,
-        "timing": 96,
-        "difference": 95,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 99
-      },
-      "score": 94,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "신입이 매뉴얼에 과도하게 의존해 유연성을 잃을 위험이 존재한다",
-      "riskResponse": "핵심 원칙만 제시하고 상황별 선택지를 제공해 자율성을 유지하도록 설계한다",
-      "judgment": "구체적 단계와 실전 도구를 제공함으로써 신입 직장인의 성공 확률을 크게 높이고, 출판사는 차별화된 실전 역량 서적으로 시장을 선점한다",
-      "evidence": [
-        {
-          "text": "쉽게 배우는 Microsoft Office Project 프로젝트 관리 — 안재성 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/1955285"
-        },
-        {
-          "text": "[속보] 이스라엘 아이젠코트, 연정 구성 성공…네타냐후 19년 집권 막 내리나 - 한겨레",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHRlYxck5zS0lFb3BJRm1zTkk4X3F6bjVvQnNYSzlIc0FRRFMybTZJQmpNdVpNcUc0UU9YZng3cXVDcjdPUWE5c3kxVnlpRjFycklVUThDcVM5a2xwYkZOWEQ4X3RxMHB0Wlp2S2NpWQ?oc=5"
-        },
-        {
-          "text": "실전 프로젝트 관리를 위한 MS Project 2013 — 남웅찬 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/14148840"
-        },
-        {
-          "text": "쉽게 배우는 Microsoft Office Project 프로젝트 관리 — 안재성 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/2537117"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 4,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "쉽게 배우는 Microsoft Office Project 프로젝트 관리",
-          "author": "안재성 저",
-          "publisher": "제이에스팩토리",
-          "publicationDate": "20060220",
-          "url": "https://www.yes24.com/product/goods/1955285",
-          "matchedQuery": "프로젝트 관리",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "실전 프로젝트 관리를 위한 MS Project 2013",
-          "author": "남웅찬 저",
-          "publisher": "디지털북스",
-          "publicationDate": "20140822",
-          "url": "https://www.yes24.com/product/goods/14148840",
-          "matchedQuery": "프로젝트 관리",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "쉽게 배우는 Microsoft Office Project 프로젝트 관리",
-          "author": "안재성 저",
-          "publisher": "제이에스팩토리",
-          "publicationDate": "20070323",
-          "url": "https://www.yes24.com/product/goods/2537117",
-          "matchedQuery": "프로젝트 관리",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-06T23:43:41.653Z",
-        "queries": [
-          "프로젝트 관리",
-          "신입 직장인"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-07T00:20:24.685Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "신입 직장인 위한 첫 프로젝트 성공 매뉴얼",
-        "provider": "cloudflare",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "첫 프로젝트\n실패하지 않으려면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "007",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "팀원들과\n의견이 안 맞을 때",
-            "body": "의견이 안 맞을 때는 어떻게 해야 할까?",
-            "accent": "yellow",
-            "sceneId": "028",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "의견이\n안 맞고, 진행이 안 될 때",
-            "body": "의견이 안 맞고, 진행이 안 되면 프로젝트가 실패할 수 있다.",
-            "accent": "yellow",
-            "sceneId": "021",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "그럼 어떻게\n해야 할까?",
-            "body": "의견을 모아보고, 우선순위를 정해봐.",
-            "accent": "yellow",
-            "sceneId": "012",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "의견을\n모으고, 우선순위를 정해라",
-            "body": "의견을 모아보고, 우선순위를 정해서 프로젝트를 성공시켜라.",
-            "accent": "yellow",
-            "sceneId": "038",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "첫 프로젝트\n성공을 위한 협업",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "044",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-f7fb4415"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 활용은 실용서의 신뢰감과 가독성을 높이는 레이아웃 원리로 참고하기 좋다.",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "실용서의 명확한 정보 전달보다는 실험적 타이포그래피 중심이라, 레이아웃과 글자 배치의 리듬감을 참고하기에 적합함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1601752952862-MPX0KPXCWW4J8AUMN4JA/7_ump-giffort-c.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Cover Round-Up",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "학술적 레이아웃의 타이포그래피 질서를 활용해 실무 매뉴얼의 신뢰감과 체계성을 시각화할 수 있음",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 활용은 실용서의 신뢰감과 가독성을 높이는 레이아웃 원리로 참고하기 좋다.",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "실용서의 명확한 정보 전달보다는 실험적 타이포그래피 중심이라, 레이아웃과 글자 배치의 리듬감을 참고하기에 적합함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1601752952862-MPX0KPXCWW4J8AUMN4JA/7_ump-giffort-c.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Cover Round-Up",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "학술적 레이아웃의 타이포그래피 질서를 활용해 실무 매뉴얼의 신뢰감과 체계성을 시각화할 수 있음",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-f7fb4415",
-        "status": "ready",
-        "generatedAt": "2026-12-07T08:01:03.445Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
-    },
-    {
-      "type": "생활건강",
-      "field": "생활건강",
-      "title": "도시 거주자를 위한 병원 선택 실전 가이드",
-      "concept": "주거지 주변 병원 정보를 체계화하고 진료 품질과 접근성을 비교하는 체크리스트와 질문지를 제공한다",
-      "why": "N13 뉴스에서 부동산 전문가가 병원 주변 환경을 강조한 점을 근거로, 독자가 병원 선택에 겪는 정보 불균형을 해결하고자 한다",
-      "competition": "일반 건강 서적은 병원 선택 구체적 방법을 다루지 않아 실전 활용이 어렵다",
-      "reader": "도시 거주 30~50대, 병원 선택에 고민하는 일반인",
-      "readerNeed": "주거지 주변 병원 선택 시 정보 부족과 판단 기준 혼란을 해소할 실질적인 가이드가 필요하다",
-      "marketGap": "주거와 병원 연계 정보를 한눈에 제공하는 자료가 부족해 선택 과정이 복잡하고 비효율적이다",
-      "differentiation": "지도 기반 병원 데이터와 실제 환자 후기, 체크리스트를 결합해 실전 선택 도구를 제공함으로써 차별화한다",
-      "diff": "지도 기반 병원 데이터와 실제 환자 후기, 체크리스트를 결합해 실전 선택 도구를 제공함으로써 차별화한다",
-      "toc": [
-        "주거지와 병원 거리 분석 및 지도 활용법",
-        "진료 품질 평가 기준과 지표 설정 방법",
-        "접근성 체크리스트와 교통편 비교 전략",
-        "환자 후기 활용법과 신뢰도 검증 절차",
-        "최종 선택 의사결정 프로세스와 후속 관리"
-      ],
-      "searchQueries": [
-        "병원 선택",
-        "주거 주변 병원"
-      ],
-      "bookworthiness": {
-        "durability": "병원 선택은 지속적인 건강 관리에 필수라 6개월 뒤에도 필요성이 유지된다",
-        "repeatNeed": "새 병원 이동 시마다 재참조가 필요해 반복적인 활용 가치가 높다",
-        "expansionPotential": "다른 의료 서비스(치과, 한방)까지 확대해 200쪽 규모로 확장 가능하다",
+        "durability": "신발 시장 변동이 지속되는 한 전략 수립 필요성은 변함없이 유지된다",
+        "repeatNeed": "사업 환경이 바뀔 때마다 전략을 재점검하고 업데이트해야 한다",
+        "expansionPotential": "다양한 제품 라인과 해외 진출 전략까지 확장 가능한 내용이 포함된다",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "박창범",
-          "career": "《똑똑한 환자는 병원 선택이 다르다》 저자 · 아침사과",
-          "why": "YES24에서 이 기획과 인접한 주제의 《똑똑한 환자는 병원 선택이 다르다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/133220321",
+          "name": "이종철",
+          "career": "《신발산업론》 저자 · 글로벌",
+          "why": "YES24에서 이 기획과 인접한 주제의 《신발산업론》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/1793415",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "엄영란",
-          "career": "《병원이 선택하는 탁월한 신입 간호사 1%》 저자 · 현문사(유해영)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《병원이 선택하는 탁월한 신입 간호사 1%》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/42683688",
+          "name": "남상일",
+          "career": "《농업은 미래성장 산업인가》 저자 · 라온북",
+          "why": "YES24에서 이 기획과 인접한 주제의 《농업은 미래성장 산업인가》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/17717844",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "임숙빈",
-          "career": "《병원이 선택하는 탁월한 신입 간호사 1%》 저자 · 현문사(유해영)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《병원이 선택하는 탁월한 신입 간호사 1%》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/42683688",
+          "name": "김부식",
+          "career": "《신발 도둑으로 몰린 미천왕 (열왕)》 저자 · 한국셰익스피어",
+          "why": "YES24에서 이 기획과 인접한 주제의 《신발 도둑으로 몰린 미천왕 (열왕)》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/21392621",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "박창범",
-      "bestAuthor": "박창범",
+      "author": "이종철",
+      "bestAuthor": "이종철",
       "authorBrief": "",
-      "headlineCopy": "내 주변 병원, 현명하게 고르는 법",
+      "headlineCopy": "전략 없는 신발 사업은 시장에서 사라진다",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "시장 선점",
+          "수익성 강화"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“주거지 주변 병원 선택 시 정보 부족과 판단 기준 혼란”이라는 현실을 첫 문장에 제시해 독자의 관심을 끈다",
-        "trust": "지도 기반 데이터와 실제 환자 후기, 체크리스트를 통해 신뢰성 높은 선택 가이드를 제공한다",
-        "conversion": "무료 정보 나열이 아니라 구체적인 지도와 후기 활용법을 강조해 구매를 유도한다",
+        "acquisition": "신발 제조·유통 기업의 전략 기획 담당자가 필요성을 느낄 때",
+        "trust": "업계 현직 전문가 인터뷰와 실제 성공 사례를 기반으로 신뢰성을 확보한다",
+        "conversion": "구체적인 실행 체크리스트와 ROI 시뮬레이션 도구를 제공해 구매를 유도한다",
         "maxDropoff": {
-          "stage": "의심",
-          "problem": "N13 뉴스에서 부동산 전문가가 병원 주변 환경을 강조했지만 최신 데이터 반영이 어려울 수 있다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심을 해소한다",
-          "solution": "온라인 데이터베이스 연동과 정기 업데이트 계획을 상세히 안내한다"
+          "stage": "탐색",
+          "problem": "전략 수립이 어려워 사업이 정체되는 위험",
+          "objection": "전략서가 이론에 그칠까 우려",
+          "solution": "실제 적용 가능한 템플릿과 단계별 가이드를 제시한다"
         },
-        "positioning": "주거와 건강을 연결한 실전 가이드를 제공해 독자는 신뢰성 높은 병원 선택이 가능하고, 출판사는 차별화된 생활건강 서적으로 자리매김한다"
+        "positioning": "전략 없는 신발 사업을 위한 필수 실전 매뉴얼"
       },
       "devilsEditor": {
-        "failureReason": "지역별 데이터 수집이 미흡해 정보 정확도가 떨어질 위험이 있다",
-        "fix": "지역별 협력 병원과 데이터 공유 계약을 체결해 최신 정보를 확보한다"
-      },
-      "scores": {
-        "market": 92,
-        "timing": 96,
-        "difference": 95,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 99
-      },
-      "score": 94,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "정보 업데이트가 늦어 최신 병원 상황을 반영하지 못할 위험이 존재한다",
-      "riskResponse": "온라인 데이터베이스 연동과 정기 업데이트 계획을 수립해 최신성을 유지한다",
-      "judgment": "주거와 건강을 연결한 실전 가이드를 제공함으로써 독자는 신뢰성 높은 병원 선택이 가능하고, 출판사는 차별화된 생활건강 서적으로 시장 경쟁력을 확보한다",
-      "evidence": [
-        {
-          "text": "똑똑한 환자는 병원 선택이 다르다 — 박창범 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/133220321"
-        },
-        {
-          "text": "“아파트 주변 병원 살펴야”…부동산 200억 송희구 작가 조언 - 문화일보",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0VTZRVWZxMUdoUU9rOTJrOHo3M1JKS0VnNHctU3l3clN2TURWSDUzbGRiOG5LSHM5M3NERmNFd1ExUk1VcjBFa3k4ODBvbXNa?oc=5"
-        },
-        {
-          "text": "병원이 선택하는 탁월한 신입 간호사 1% — 엄영란,임숙빈,강소영 등저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/42683688"
-        },
-        {
-          "text": "잘 나가는 병원은 누굴 선택할까? — 정해성 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/13108314"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "똑똑한 환자는 병원 선택이 다르다",
-          "author": "박창범 저",
-          "publisher": "아침사과",
-          "publicationDate": "20240912",
-          "url": "https://www.yes24.com/product/goods/133220321",
-          "matchedQuery": "병원 선택",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "병원이 선택하는 탁월한 신입 간호사 1%",
-          "author": "엄영란,임숙빈,강소영 등저",
-          "publisher": "현문사(유해영)",
-          "publicationDate": "20170531",
-          "url": "https://www.yes24.com/product/goods/42683688",
-          "matchedQuery": "병원 선택",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "잘 나가는 병원은 누굴 선택할까?",
-          "author": "정해성 저",
-          "publisher": "말글미디어(malgulmedia)",
-          "publicationDate": "20140428",
-          "url": "https://www.yes24.com/product/goods/13108314",
-          "matchedQuery": "병원 선택",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-06T23:43:42.039Z",
-        "queries": [
-          "병원 선택",
-          "주거 주변 병원"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-07T00:20:32.571Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "도시 거주자를 위한 병원 선택 실전 가이드",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "주변 병원 선택, 놓치는 진짜 기준",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "002",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "대기시간·진료 만족도, 동네마다 크게 차이",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "013",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "차이는 병원의 진료 프로세스와 전문 인력 배치에서 온다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "전문의 비율이 높고, 전자차트 시스템을 갖춘 병원이 효율성을 높인다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "가까움이 곧 좋은 선택이 아니라, 품질·접근성 두 축을 비교해야 한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "039",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "품질과 접근성을 동시에 체크하면 내 건강을 지킬 수 있다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "045",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-f7fb4415"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "감성적 일러스트는 실용서와 거리가 멀지만, 여백을 활용한 레이아웃과 상징적 오브제의 배치는 정보 전달형 표지의 시각적 균형을 잡는 데 유용하다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 정보 전달 위주의 실용서보다는 예술적 감각을 강조한 디자인 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 정보 전달 위주의 실용서보다는 예술적 감각을 강조한 디자인 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "감성적 일러스트는 실용서와 거리가 멀지만, 여백을 활용한 레이아웃과 상징적 오브제의 배치는 정보 전달형 표지의 시각적 균형을 잡는 데 유용하다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 정보 전달 위주의 실용서보다는 예술적 감각을 강조한 디자인 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 정보 전달 위주의 실용서보다는 예술적 감각을 강조한 디자인 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "hospital patient data numbers",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-f7fb4415",
-        "status": "ready",
-        "generatedAt": "2026-12-07T08:01:06.417Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
-    },
-    {
-      "type": "환경",
-      "field": "환경",
-      "title": "환경문제 해결을 위한 아이디어 공모 전략 수립하기",
-      "concept": "환경문제 해결 아이디어 공모에 참여하고자 하는 일반인을 위해 전략과 준비 과정을 체계적으로 안내한다",
-      "why": "한전KPS의 환경문제 해결 아이디어 공모를 통해 일반인이 참여 기회를 얻었지만, 구체적인 준비 방법이 부족하다는 점을 보완한다",
-      "competition": "기존 환경 공모전 안내서는 참가 절차만 제시하고 전략적 준비 방법을 제공하지 않는다",
-      "reader": "환경문제 해결에 관심 있는 일반인",
-      "readerNeed": "아이디어 공모에 참여하고 싶지만 시작 방법과 전략 수립에 대한 구체적 안내가 필요하다",
-      "marketGap": "공모 참여자를 위한 전략과 정보를 제공하지 못해 준비 과정에서 혼란이 발생한다",
-      "differentiation": "공모 전략 수립 단계별 가이드와 실제 성공 사례를 결합해 실전 적용이 가능한 도구를 제공한다",
-      "diff": "공모 전략 수립 단계별 가이드와 실제 성공 사례를 결합해 실전 적용이 가능한 도구를 제공한다",
-      "toc": [
-        "아이디어 발굴을 위한 작업 분해와 범위 설정",
-        "AI 활용 가능 업무와 인간 판단 영역 구분 방법",
-        "핵심 판단 기준 도출과 책임 소재 명확화 절차",
-        "성과 기록과 대체 가능성 최소화 전략",
-        "1년 학습 로드맵과 경력 전환 설계 방법"
-      ],
-      "searchQueries": [
-        "환경문제 해결",
-        "아이디어 공모"
-      ],
-      "bookworthiness": {
-        "durability": "환경 아이디어 공모는 지속적인 관심사라 장기적으로 활용 가능하다",
-        "repeatNeed": "다양한 공모마다 전략을 재활용해 반복 학습이 필요하다",
-        "expansionPotential": "다른 분야 공모전 전략까지 확대해 200쪽 규모로 확장 가능하다",
-        "productDependency": "낮음"
-      },
-      "authors": [
-        {
-          "name": "고재경",
-          "career": "《환경문제 해결을 위한 시민과학의 의미와 가능성》 저자 · 경기연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《환경문제 해결을 위한 시민과학의 의미와 가능성》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/89913373",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "최인기",
-          "career": "《환경문제 내가 해결》 저자 · 한국독서지도회",
-          "why": "YES24에서 이 기획과 인접한 주제의 《환경문제 내가 해결》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/194014",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "이우범",
-          "career": "《환경문제의 이해와 해결기술》 저자 · 전남대학교출판문화원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《환경문제의 이해와 해결기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/82145478",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "고재경",
-      "bestAuthor": "고재경",
-      "authorBrief": "",
-      "headlineCopy": "환경 아이디어 공모, 성공 전략으로 시작하라",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "“환경문제 해결 아이디어 공모에 참여하고 싶지만 시작 방법을 모른다”는 현실을 첫 문장에 제시해 독자의 관심을 끈다",
-        "trust": "실제 성공 사례와 단계별 체크리스트를 통해 신뢰성 높은 전략을 제공한다",
-        "conversion": "무료 정보 나열이 아니라 구체적인 전략 수립 방법과 템플릿을 강조해 구매를 유도한다",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "한전KPS 공모가 관심을 끌지만 준비 방법이 부족해 참여가 망설여진다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심을 해소한다",
-          "solution": "목차와 상세페이지에 전략 수립 단계와 실제 템플릿을 명확히 제시한다"
-        },
-        "positioning": "환경 아이디어 공모에 필요한 전략과 정보를 제공해 참가자들이 성공적으로 참여하도록 돕고, 출판사는 차별화된 실전 가이드로 시장을 선점한다"
-      },
-      "devilsEditor": {
-        "failureReason": "전략과 정보를 충분히 제공하지 못해 참가자의 성공 가능성이 낮아질 위험이 있다",
-        "fix": "전략 수립 단계와 실제 사례를 중심으로 재구성해 실전 적용성을 높인다"
+        "failureReason": "전략 내용이 추상적이면 현장 적용이 어려워진다",
+        "fix": "구체적인 사례와 실행 양식을 풍부히 삽입해 실무 적용성을 높인다"
       },
       "scores": {
         "market": 89,
-        "timing": 96,
+        "timing": 92,
         "difference": 91,
         "author": 86,
         "marketing": 96,
@@ -1152,29 +142,387 @@
       "score": 92,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "전략 제공이 부족하면 참가자가 준비에 실패해 공모 참여율이 낮아질 위험이 있다",
-      "riskResponse": "구체적 단계와 체크리스트를 포함해 실천 가능한 전략을 제공해 위험을 최소화한다",
-      "judgment": "환경 아이디어 공모에 필요한 전략과 정보를 체계적으로 제공함으로써 참가자들의 성공 가능성을 높이고, 출판사는 차별화된 실전 가이드로 새로운 시장을 창출한다",
+      "risk": "전략을 제공하지 못하면 기업이 시장에서 도태될 위험이 있다",
+      "riskResponse": "전략 프레임워크와 실전 도구를 통해 기업이 경쟁력을 회복하도록 돕는다",
+      "judgment": "전략 부재가 사업 실패 원인인 만큼, 구체적 로드맵을 제시하는 책이 필요하다",
       "evidence": [
         {
-          "text": "환경문제 해결을 위한 시민과학의 의미와 가능성 — 고재경 저",
+          "text": "신발산업론 — 이종철 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/89913373"
+          "url": "https://www.yes24.com/product/goods/1793415"
         },
         {
-          "text": "한전KPS, 환경문제 해결 아이디어·AI 콘텐츠 공모 - 에너지데일리",
+          "text": "\"사진 몇 장이면 브랜드 홍보 영상 뚝딱\"…구글, AI 마케팅 영상 제작 도구 ‘포멜리’ 무료 제공 - 인공지능신문",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VSzJGZ0trQmNJdXhmU2hFdDVRMTV3ekdvTHVTalEwUndVV2tZQXhRZktSZnhuTnpoelBIb0VaVzlETHlvblpIalFhYmU0Tk93ckc0RXp2X216OGN5aTZIYXFOUlBJSUNZNGRmOEd3R0lOZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OaGtEMEYybzctZnh6c2RFckdwUS1XSjRCMk0zN2stY2xjWGdjNVc4anl6S3RzRTNpbURBLU1ISE5NdFBKLXBFRVBGMDFlSGJPS00tTWdkS2pVMk1TTURDS1Vsb0FrYm8?oc=5"
         },
         {
-          "text": "환경문제 내가 해결 — 최인기",
+          "text": "농업은 미래성장 산업인가 — 남상일 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/194014"
+          "url": "https://www.yes24.com/product/goods/17717844"
         },
         {
-          "text": "환경문제의 이해와 해결기술 — 이우범,김성욱 등저",
+          "text": "신발 도둑으로 몰린 미천왕 (열왕) — 김부식 글/이남영 편저/한철후 그림",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/82145478"
+          "url": "https://www.yes24.com/product/goods/21392621"
+        }
+      ],
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 1,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "신발산업론",
+          "author": "이종철 저",
+          "publisher": "글로벌",
+          "publicationDate": "20030125",
+          "url": "https://www.yes24.com/product/goods/1793415",
+          "matchedQuery": "신발 사업",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "농업은 미래성장 산업인가",
+          "author": "남상일 저",
+          "publisher": "라온북",
+          "publicationDate": "20150501",
+          "url": "https://www.yes24.com/product/goods/17717844",
+          "matchedQuery": "신발 사업",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "신발 도둑으로 몰린 미천왕 (열왕)",
+          "author": "김부식 글/이남영 편저/한철후 그림",
+          "publisher": "한국셰익스피어",
+          "publicationDate": "20150901",
+          "url": "https://www.yes24.com/product/goods/21392621",
+          "matchedQuery": "신발 사업",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-08T23:42:23.612Z",
+        "queries": [
+          "신발 사업",
+          "경영"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 1
+    },
+    {
+      "type": "자기계발",
+      "field": "자기계발",
+      "title": "퍼스널 브랜딩의 기록 조작을 멈추는 법",
+      "concept": "과장된 기록을 배제하고 검증 가능한 성과와 스토리를 통해 신뢰받는 개인 브랜드를 구축하는 방법",
+      "why": "마라톤 기록 조작 논란이 소셜미디어에서 신뢰 위기를 촉발한 사례가 정직한 기록의 필요성을 강조한다",
+      "competition": "기존 서적은 눈길 끄는 자극적 마케팅에 치중해 실질적인 기록 검증 방법을 제공하지 않는다",
+      "reader": "성과 과시 압박에 시달리는 전문직·프리랜서 종사자",
+      "readerNeed": "부풀린 숫자 대신 실제 역량을 투명하게 보여줄 순간이 절실히 필요하다",
+      "marketGap": "과장된 브랜딩이 폭로될 때 대비할 수 있는 구체적 프레임워크가 존재하지 않는다",
+      "differentiation": "검증 가능한 성과 기록법과 장기 평판 관리 체계를 단계별로 제시한다",
+      "diff": "검증 가능한 성과 기록법과 장기 평판 관리 체계를 단계별로 제시한다",
+      "toc": [
+        "과장된 기록이 초래하는 평판 리스크 분석",
+        "검증 가능한 성과 데이터 수집과 정리 방법",
+        "투명한 포트폴리오 설계와 스토리텔링 전략",
+        "평판 위기 예방을 위한 커뮤니케이션 가이드",
+        "지속 가능한 개인 브랜드 성장 로드맵"
+      ],
+      "searchQueries": [
+        "퍼스널 브랜딩",
+        "커리어 포트폴리오"
+      ],
+      "bookworthiness": {
+        "durability": "소셜미디어와 채용 시장이 지속되는 한 투명한 기록 필요성은 변하지 않는다",
+        "repeatNeed": "새 프로젝트나 이직 시마다 최신 성과를 검증하고 업데이트해야 한다",
+        "expansionPotential": "성과 지표 설계와 진정성 글쓰기까지 확장 가능한 실무 가이드가 포함된다",
+        "productDependency": "낮음"
+      },
+      "authors": [
+        {
+          "name": "이너서클 펀더멘탈",
+          "career": "《PERSONAL BRANDING 퍼스널 브랜딩》 저자 · 씨앗을뿌리는사람",
+          "why": "YES24에서 이 기획과 인접한 주제의 《PERSONAL BRANDING 퍼스널 브랜딩》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/374056",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "마이크 김",
+          "career": "《나다움으로 시작하는 퍼스널 브랜딩》 저자 · 현대지성",
+          "why": "YES24에서 이 기획과 인접한 주제의 《나다움으로 시작하는 퍼스널 브랜딩》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/124608744",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "이한이 역",
+          "career": "《나다움으로 시작하는 퍼스널 브랜딩》 저자 · 현대지성",
+          "why": "YES24에서 이 기획과 인접한 주제의 《나다움으로 시작하는 퍼스널 브랜딩》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/124608744",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        }
+      ],
+      "author": "이너서클 펀더멘탈",
+      "bestAuthor": "이너서클 펀더멘탈",
+      "authorBrief": "",
+      "headlineCopy": "거짓 기록은 한순간에 평판을 무너뜨린다",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "신뢰받는 평판",
+          "경력 성장"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "링크드인·전문가 네트워크에서 평판 관리 필요성을 느낄 때",
+        "trust": "인사 담당자와 헤드헌터 인터뷰를 통해 검증된 사례를 제시한다",
+        "conversion": "자기 진단 체크리스트와 실제 포트폴리오 템플릿을 제공해 구매를 촉진한다",
+        "maxDropoff": {
+          "stage": "탐색",
+          "problem": "과장된 스펙이 눈에 띄지만 신뢰를 잃을 위험",
+          "objection": "정직한 기록이 경쟁력에 부족할까 우려",
+          "solution": "검증된 성과가 실제 채용 성공률을 높인 데이터를 제시한다"
+        },
+        "positioning": "과장형 마케팅을 대체하는 사실 기반 퍼스널 브랜딩 가이드"
+      },
+      "devilsEditor": {
+        "failureReason": "단순 윤리 설교로 끝나면 실천 의지가 떨어진다",
+        "fix": "채용 담당자가 실제로 활용하는 객관적 증빙 서식과 사례를 상세히 제시한다"
+      },
+      "scores": {
+        "market": 89,
+        "timing": 92,
+        "difference": 87,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 96
+      },
+      "score": 91,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "책이 윤리 설교에 머물면 독자는 실천을 포기할 위험이 있다",
+      "riskResponse": "구체적인 도구와 검증 데이터를 통해 실무 적용을 강조한다",
+      "judgment": "과장된 성과가 난무하는 시대에 사실 기반 브랜드가 차별화된 경쟁력을 만든다",
+      "evidence": [
+        {
+          "text": "PERSONAL BRANDING 퍼스널 브랜딩 — 이너서클 펀더멘탈 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/374056"
+        },
+        {
+          "text": "극우 ’독일대안당’ 나치 이후 첫 독일 주정부 집권…“방화벽은 없다“ - 연합뉴스TV",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBQXRqcXZ4R0t0ckhBVzU5bEVWRFpaWGZpR2QydURfWklXc2llekcyNDM4UU83a3QyeUtNalVkYVh4NVpWNXk3V2VkSTFIZmFWRzJWbFZtYk9LSkJHUm1OWG9fQ19uVHc?oc=5"
+        },
+        {
+          "text": "내 생각과 관점을 수익화하는 퍼스널 브랜딩 — 촉촉한마케터(조한솔) 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/111392395"
+        },
+        {
+          "text": "나다움으로 시작하는 퍼스널 브랜딩 — 마이크 김 저/이한이 역",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/124608744"
+        }
+      ],
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 3,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "PERSONAL BRANDING 퍼스널 브랜딩",
+          "author": "이너서클 펀더멘탈 저",
+          "publisher": "씨앗을뿌리는사람",
+          "publicationDate": "20030623",
+          "url": "https://www.yes24.com/product/goods/374056",
+          "matchedQuery": "퍼스널 브랜딩",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "내 생각과 관점을 수익화하는 퍼스널 브랜딩",
+          "author": "촉촉한마케터(조한솔) 저",
+          "publisher": "초록비책공방",
+          "publicationDate": "20220810",
+          "url": "https://www.yes24.com/product/goods/111392395",
+          "matchedQuery": "퍼스널 브랜딩",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "나다움으로 시작하는 퍼스널 브랜딩",
+          "author": "마이크 김 저/이한이 역",
+          "publisher": "현대지성",
+          "publicationDate": "20240129",
+          "url": "https://www.yes24.com/product/goods/124608744",
+          "matchedQuery": "퍼스널 브랜딩",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-08T23:42:24.386Z",
+        "queries": [
+          "퍼스널 브랜딩",
+          "커리어 포트폴리오"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 2
+    },
+    {
+      "type": "건강관리",
+      "field": "건강관리",
+      "title": "고강도 운동인을 위한 염증 식단 재설계",
+      "concept": "고단백·고강도 운동인들을 위해 염증을 억제하면서 근육 성장까지 지원하는 항염 식단 루틴을 제시한다",
+      "why": "최근 보도에서 고기·보충제 과다 섭취가 만성 염증을 유발한다는 사실이 밝혀져 식단 전환 필요성을 입증한다",
+      "competition": "기존 서적은 근비대에만 초점을 맞추어 염증 관리와 영양 균형을 간과한다",
+      "reader": "보충제 남용 후 피로와 관절 통증을 겪는 생활체육인·크로스핏 애호가",
+      "readerNeed": "근육량은 유지하면서 염증을 낮출 수 있는 구체적인 식재료와 레시피가 필요하다",
+      "marketGap": "염증 부작용을 예방하는 항염 식단이 체계적으로 제시된 자료가 부족하다",
+      "differentiation": "단백질 흡수 효율을 유지하면서 염증 지표를 낮추는 식재료 조합표와 주간 장보기 리스트를 제공한다",
+      "diff": "단백질 흡수 효율을 유지하면서 염증 지표를 낮추는 식재료 조합표와 주간 장보기 리스트를 제공한다",
+      "toc": [
+        "만성 염증 신호와 몸의 반응 읽는 법",
+        "보충제 과다 섭취가 초래하는 염증 메커니즘",
+        "항염 효과가 뛰어난 고단백 대체 식품 소개",
+        "일주일 장보기와 식단 구성 실전 가이드",
+        "지속 가능한 클린 식단 루틴과 유지 전략"
+      ],
+      "searchQueries": [
+        "항염증 식단",
+        "헬스 영양학"
+      ],
+      "bookworthiness": {
+        "durability": "헬스와 영양에 대한 관심이 지속되는 한 항염 식단 필요성은 변하지 않는다",
+        "repeatNeed": "컨디션 저하 시마다 식단을 재조정해야 하는 반복적인 필요가 있다",
+        "expansionPotential": "영양 기전 설명과 4주치 레시피까지 확장 가능한 실용 가이드가 포함된다",
+        "productDependency": "낮음"
+      },
+      "authors": [
+        {
+          "name": "이산인군",
+          "career": "《근육과 혈당 잡는 근육테크 단백질 밥상》 저자 · 레시피팩토리(단행)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《근육과 혈당 잡는 근육테크 단백질 밥상》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/199799340",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "Melvin H. Williams",
+          "career": "《스포츠영양학》 저자 · 라이프사이언스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《스포츠영양학》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/395936",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "이명천 외 공역",
+          "career": "《스포츠영양학》 저자 · 라이프사이언스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《스포츠영양학》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/395936",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        }
+      ],
+      "author": "이산인군",
+      "bestAuthor": "이산인군",
+      "authorBrief": "",
+      "headlineCopy": "근육은 키우고 염증은 줄이는 식단 기준",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "통증 없는 운동",
+          "지속 가능한 체력"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "고강도 운동 동호회와 크로스핏 커뮤니티에서 염증 관리 필요성을 느낄 때",
+        "trust": "스포츠 영양사와 가정의학과 전문의가 검증한 식단표를 제공한다",
+        "conversion": "염증 위험도 자가 진단표와 실제 데이터 기반 식단 샘플을 공개한다",
+        "maxDropoff": {
+          "stage": "탐색",
+          "problem": "고단백 식단을 포기하면 근손실이 우려되는 상황",
+          "objection": "단백질을 줄이면 근육 성장에 지장이 있을까 하는 의구심",
+          "solution": "근손실 없이 염증 수치를 낮춘 실제 식단 결과를 제시한다"
+        },
+        "positioning": "근비대보다 관절·혈관 회복을 돕는 항염 스포츠 영양 가이드"
+      },
+      "devilsEditor": {
+        "failureReason": "재료가 비싸거나 조리 과정이 복잡하면 실천을 포기한다",
+        "fix": "마트와 편의점에서 구입 가능한 저렴한 재료와 5분 내 조리법으로 한정한다"
+      },
+      "scores": {
+        "market": 92,
+        "timing": 92,
+        "difference": 91,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 96
+      },
+      "score": 92,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "전문 의학 서적처럼 무겁게 느껴지면 독자가 포기할 위험이 있다",
+      "riskResponse": "일반 헬스인이 쉽게 이해하고 적용할 수 있는 실용적인 레시피와 도표를 제공한다",
+      "judgment": "염증 관리가 없는 고강도 운동은 장기적인 부상 위험을 높이므로, 항염 식단이 필수적이다",
+      "evidence": [
+        {
+          "text": "근육과 혈당 잡는 근육테크 단백질 밥상 — 이산인군 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/199799340"
+        },
+        {
+          "text": "붉은 고기·운동 보충제 속 영양소, 염증 악화시킬 수도 - VOA 한국어 홈페이지",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zV0d0X2ZFbTA3cFhrN0syYXdfbno3bnlVdUdGUFVMZnNPWkJ5bGVfeTAzUzFQOTRlODFvSEZwdGJpbnpRSGVJYWN6LWFmZ2JwYlh3LXVvVGYxN01uVS1yNnRETkVKdDc1cFgw0gFuQVVfeXFMTVlINlRQckg3amp0VUN4SVh1VG8yMzlJcmZyRFh0VXBycmhYVGdDZnZmRHBSYzNBRTdTN3I3ZnVEQmtTYVU4Tl84aXpqNEFXTVVybnFLUExaYWhPV0RaYTB4Z2dra3k1VFlSblVzLWc?oc=5"
+        },
+        {
+          "text": "핏블리의 헬스 다이어트 전략집 — 핏블리(문석기) 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/101893189"
+        },
+        {
+          "text": "스포츠영양학 — Melvin H. Williams 저/이명천 외 공역",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/395936"
         }
       ],
       "sourceChannels": [
@@ -1195,40 +543,40 @@
       },
       "similarBooks": [
         {
-          "title": "환경문제 해결을 위한 시민과학의 의미와 가능성",
-          "author": "고재경 저",
-          "publisher": "경기연구원",
-          "publicationDate": "20191001",
-          "url": "https://www.yes24.com/product/goods/89913373",
-          "matchedQuery": "환경문제 해결",
+          "title": "근육과 혈당 잡는 근육테크 단백질 밥상",
+          "author": "이산인군 저",
+          "publisher": "레시피팩토리(단행)",
+          "publicationDate": "20261103",
+          "url": "https://www.yes24.com/product/goods/199799340",
+          "matchedQuery": "헬스 영양학",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "환경문제 내가 해결",
-          "author": "최인기",
-          "publisher": "한국독서지도회",
-          "publicationDate": "19980331",
-          "url": "https://www.yes24.com/product/goods/194014",
-          "matchedQuery": "환경문제 해결",
+          "title": "핏블리의 헬스 다이어트 전략집",
+          "author": "핏블리(문석기) 저",
+          "publisher": "비타북스(VITABOOKS)",
+          "publicationDate": "20210531",
+          "url": "https://www.yes24.com/product/goods/101893189",
+          "matchedQuery": "헬스 영양학",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "환경문제의 이해와 해결기술",
-          "author": "이우범,김성욱 등저",
-          "publisher": "전남대학교출판문화원",
-          "publicationDate": "20190227",
-          "url": "https://www.yes24.com/product/goods/82145478",
-          "matchedQuery": "환경문제 해결",
+          "title": "스포츠영양학",
+          "author": "Melvin H. Williams 저/이명천 외 공역",
+          "publisher": "라이프사이언스",
+          "publicationDate": "20030901",
+          "url": "https://www.yes24.com/product/goods/395936",
+          "matchedQuery": "헬스 영양학",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-06T23:43:42.728Z",
+        "updatedAt": "2026-12-08T23:42:25.408Z",
         "queries": [
-          "환경문제 해결",
-          "아이디어 공모"
+          "항염증 식단",
+          "헬스 영양학"
         ],
         "resultCount": 3,
         "errors": []
@@ -1237,310 +585,7 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-07T00:20:17.806Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "환경문제 해결을 위한 아이디어 공모 전략 수립하기",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "아이디어가 빛나는 순간, 두려움은 사라진다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "008",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "당신은 조용한 카페에 앉아, 환경 문제를 해결할 작은 아이디어를 떠올린다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "019",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "그때의 설렘과 동시에 실현 가능성에 대한 불안이 교차한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "024",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 완벽한 계획보다 행동을 시작하는 용기가 더 중요하다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "작은 시도라도 꾸준히 기록하고, 피드백을 받아 성장하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "033",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "시작이 곧 변화를 만든다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-f7fb4415"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "주제 연관성은 낮으나, 실험적 타이포그래피 배치와 여백의 활용은 실용서의 세련된 레이아웃 설계에 영감을 줌.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "climate change",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "여백을 활용한 과감한 타이포그래피 배치는 실용서의 신뢰감과 전문성을 시각화하는 데 유용함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "climate change",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71bnI7s81IL._AC_UF10001000_QL80_.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71bnI7s81IL._AC_UF10001000_QL80_.jpg",
-          "title": "Blowfish",
-          "context": "Blowfish Kyung-Ran Jo (조경란) Giacomo Girardi / Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-f7fb4415",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "주제 연관성은 낮으나, 실험적 타이포그래피 배치와 여백의 활용은 실용서의 세련된 레이아웃 설계에 영감을 줌.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "climate change",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "여백을 활용한 과감한 타이포그래피 배치는 실용서의 신뢰감과 전문성을 시각화하는 데 유용함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "climate change",
-          "sourceRevision": "zcr-f7fb4415",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71bnI7s81IL._AC_UF10001000_QL80_.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/06/71bnI7s81IL._AC_UF10001000_QL80_.jpg",
-          "title": "Blowfish",
-          "context": "Blowfish Kyung-Ran Jo (조경란) Giacomo Girardi / Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-f7fb4415",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-f7fb4415",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-07T08:01:10.045Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
+      "rank": 3
     }
-  ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261207-e3ac6a26",
-    "file": "cardnews/2026-12-07.json",
-    "cardCount": 6
-  }
+  ]
 }
