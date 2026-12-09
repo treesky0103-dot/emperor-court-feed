@@ -6,7 +6,7 @@
       "planDay": "2026-12-09",
       "planSetId": "zps-20261209-d1cffac6",
       "generatedAt": "2026-12-08T23:44:39.779Z",
-      "publishedAt": "2026-12-09T00:10:06.053Z",
+      "publishedAt": "2026-12-09T00:18:07.101Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -231,7 +231,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-09T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "신발 사업의 전략 수립하기",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "전략 없는 신발 사업은 시장에서 사라진다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "005",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "사업 전환기 혹은 성장 정체기에 전략을 재정립해야 하는 절박한 순간",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "022",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "전략을 체계화해 경쟁력을 강화하고 시장 변동에 대응하는 실전 매뉴얼.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "025",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "철수한 최신 뉴스가 신발 사업 전략 수립의 시급성을 명확히 보여준다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "016",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "·유통 채널 최적화까지 포함한 단계별 실전 도구와 체크리스트 제공.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "036",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "전략 내용이 추상적이면 현장 적용이 어려워진다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "048",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-a8e72bcc"
+          }
         },
         {
           "type": "자기계발",
@@ -410,7 +515,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-09T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "퍼스널 브랜딩의 기록 조작을 멈추는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "거짓 기록은 한순간에 평판을 무너뜨린다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "007",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "부풀린 숫자 대신 실제 역량을 투명하게 보여줄 순간이 절실히 필요하다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "가능한 성과와 스토리를 통해 신뢰받는 개인 브랜드를 구축하는 방법.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "022",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "신뢰 위기를 촉발한 사례가 정직한 기록의 필요성을 강조한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "011",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "검증 가능한 성과 기록법과 장기 평판 관리 체계를 단계별로 제시한다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "037",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "단순 윤리 설교로 끝나면 실천 의지가 떨어진다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "045",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-a8e72bcc"
+          }
         },
         {
           "type": "건강관리",
@@ -589,9 +799,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-09T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "고강도 운동인을 위한 염증 식단 재설계",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "근육은 키우고 염증은 줄이는 식단 기준",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "002",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "유지하면서 염증을 낮출 수 있는 구체적인 식재료와 레시피가 필요하다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "염증을 억제하면서 근육 성장까지 지원하는 항염 식단 루틴을 제시한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "만성 염증을 유발한다는 사실이 밝혀져 식단 전환 필요성을 입증한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "염증 지표를 낮추는 식재료 조합표와 주간 장보기 리스트를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "037",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "재료가 비싸거나 조리 과정이 복잡하면 실천을 포기한다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "049",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-a8e72bcc"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261209-d1cffac6",
+        "file": "cardnews/2026-12-09.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-07",
