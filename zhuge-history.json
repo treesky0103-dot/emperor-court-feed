@@ -6,7 +6,7 @@
       "planDay": "2026-12-10",
       "planSetId": "zps-20261210-a0ba498b",
       "generatedAt": "2026-12-09T23:43:34.895Z",
-      "publishedAt": "2026-12-10T00:25:05.705Z",
+      "publishedAt": "2026-12-10T01:01:43.752Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -489,8 +489,8 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2b5d5d9a",
             "status": "continuity-ready-hq-pending",
-            "generatedAt": "2026-12-10T00:18:55.283Z",
-            "model": "deterministic-approved-local",
+            "generatedAt": "2026-12-10T01:01:04.173Z",
+            "model": "@cf/google/gemma-4-26b-a4b-it",
             "displayGuaranteed": true,
             "hqReady": false,
             "upgradePending": true,
@@ -498,107 +498,12 @@
             "deadlineAtKst": "09:25",
             "qualityTier": "continuity",
             "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 0,
-              "preShortlistCount": 0,
-              "eligibleCount": 0,
-              "scannedCount": 0,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 0,
-              "assessedCount": 0,
-              "selectedCount": 1,
-              "metadataHqRecovery": 1,
-              "expandedRecovery": {
-                "used": true,
-                "raw": 24,
-                "checked": 14,
-                "validated": 6,
-                "selected": 1,
-                "diag": {
-                  "nyt": "auth-401:208",
-                  "ai": "ok:mortgage interest rate risk / home equity loan strategy / central bank rate conflict",
-                  "googlebooks": [
-                    "specific:economics real estate home buying=0(cooldown)",
-                    "specific:economics=0(cooldown)",
-                    "ai:mortgage interest rate risk=0(cooldown)",
-                    "ai:home equity loan strategy=0(cooldown)",
-                    "specific:real estate home buying geopolitics=0(cooldown)"
-                  ],
-                  "openlibrary": [
-                    "specific:economics real estate home buying=19",
-                    "specific:economics=30",
-                    "specific:real estate home buying geopolitics=0",
-                    "ai:home equity loan strategy=6",
-                    "ai:mortgage interest rate risk=16"
-                  ],
-                  "design": "spine:30 arena:40 reedsy:24",
-                  "rejected": {
-                    "low-quality": 5,
-                    "style-block": 9,
-                    "offTopic": 302
-                  },
-                  "rawCounts": {
-                    "specific": 49,
-                    "nyt": 208,
-                    "ai": 22,
-                    "design": 94
-                  }
-                },
-                "rejected": {
-                  "badTitle": 0,
-                  "proxyHost": 0,
-                  "http": 0,
-                  "fetch": 8,
-                  "other": 0
-                }
-              },
-              "assessmentSummary": [],
-              "finalSlotRepair105": true,
-              "queries": [
-                "economics real estate home buying",
-                "economics",
-                "real estate home buying housing personal finance books",
-                "재테크 nonfiction books",
-                "practical nonfiction",
-                "popular nonfiction books"
-              ],
-              "google": [
-                "economics real estate home buying:0(cooldown)",
-                "economics:0(cooldown)",
-                "real estate home buying housing personal finance books:0(cooldown)",
-                "재테크 nonfiction books:0(cooldown)"
-              ],
-              "openlibrary": [
-                "economics real estate home buying:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "economics:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "real estate home buying housing personal finance books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "재테크 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-              ],
-              "design": "spine:30 arena:0 reedsy:24",
-              "validated": 0,
-              "gemma": 0,
-              "rejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "deadlineApprovedFallback": 2,
-              "noExternalCalls": true
+              "candidateBank": true,
+              "reusableCandidates": 6,
+              "metadataHqRecovery": 0,
+              "backfilled": 3,
+              "crossPlanReused": 0,
+              "noGemma": true
             }
           }
         },
@@ -863,26 +768,6 @@
             {
               "ok": true,
               "source": "approved60-fallback",
-              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-              "title": "The Slip",
-              "context": "The Slip Lucas Schaefer Jack Smyth",
-              "styleScore": 100,
-              "role": "typography",
-              "reason": "타이포 참고 · 대형 제목과 여백 활용",
-              "approvedFallback": true,
-              "sourceRevision": "zcr-2b5d5d9a",
-              "validated": true,
-              "validation": "approved-static-local",
-              "selectionTier": "deadline-approved-fallback",
-              "deadlineGuaranteed": true,
-              "qualityTier": "continuity",
-              "upgradePending": true,
-              "curated": true
-            },
-            {
-              "ok": true,
-              "source": "approved60-fallback",
               "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
               "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
               "title": "Dominion",
@@ -910,6 +795,26 @@
               "styleScore": 100,
               "role": "experimental",
               "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+              "approvedFallback": true,
+              "sourceRevision": "zcr-2b5d5d9a",
+              "validated": true,
+              "validation": "approved-static-local",
+              "selectionTier": "deadline-approved-fallback",
+              "deadlineGuaranteed": true,
+              "qualityTier": "continuity",
+              "upgradePending": true,
+              "curated": true
+            },
+            {
+              "ok": true,
+              "source": "approved60-fallback",
+              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
+              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
+              "title": "Minor Black Figures",
+              "context": "Minor Black Figures Brandon Taylor Grace Han",
+              "styleScore": 100,
+              "role": "typography",
+              "reason": "타이포 참고 · 대형 제목과 여백 활용",
               "approvedFallback": true,
               "sourceRevision": "zcr-2b5d5d9a",
               "validated": true,
@@ -925,26 +830,6 @@
             {
               "ok": true,
               "source": "approved60-fallback",
-              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-              "title": "The Slip",
-              "context": "The Slip Lucas Schaefer Jack Smyth",
-              "styleScore": 100,
-              "role": "typography",
-              "reason": "타이포 참고 · 대형 제목과 여백 활용",
-              "approvedFallback": true,
-              "sourceRevision": "zcr-2b5d5d9a",
-              "validated": true,
-              "validation": "approved-static-local",
-              "selectionTier": "deadline-approved-fallback",
-              "deadlineGuaranteed": true,
-              "qualityTier": "continuity",
-              "upgradePending": true,
-              "curated": true
-            },
-            {
-              "ok": true,
-              "source": "approved60-fallback",
               "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
               "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
               "title": "Dominion",
@@ -981,14 +866,34 @@
               "qualityTier": "continuity",
               "upgradePending": true,
               "curated": true
+            },
+            {
+              "ok": true,
+              "source": "approved60-fallback",
+              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
+              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
+              "title": "Minor Black Figures",
+              "context": "Minor Black Figures Brandon Taylor Grace Han",
+              "styleScore": 100,
+              "role": "typography",
+              "reason": "타이포 참고 · 대형 제목과 여백 활용",
+              "approvedFallback": true,
+              "sourceRevision": "zcr-2b5d5d9a",
+              "validated": true,
+              "validation": "approved-static-local",
+              "selectionTier": "deadline-approved-fallback",
+              "deadlineGuaranteed": true,
+              "qualityTier": "continuity",
+              "upgradePending": true,
+              "curated": true
             }
           ],
           "coverReferenceMeta": {
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2b5d5d9a",
             "status": "continuity-ready-hq-pending",
-            "generatedAt": "2026-12-10T00:25:01.680Z",
-            "model": "deterministic-approved-local",
+            "generatedAt": "2026-12-10T01:01:08.225Z",
+            "model": "@cf/google/gemma-4-26b-a4b-it",
             "deadlineGuaranteed": true,
             "deadlineAtKst": "09:25",
             "displayGuaranteed": true,
@@ -996,8 +901,12 @@
             "upgradePending": true,
             "qualityTier": "continuity",
             "diagnostics": {
-              "deadlineApprovedFallback": 3,
-              "noExternalCalls": true
+              "candidateBank": true,
+              "reusableCandidates": 7,
+              "metadataHqRecovery": 0,
+              "backfilled": 3,
+              "crossPlanReused": 0,
+              "noGemma": true
             }
           }
         },
@@ -1182,7 +1091,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-10T00:18:42.457Z",
+            "generatedAt": "2026-12-10T00:25:55.099Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -1284,6 +1193,44 @@
           "coverRefs": [
             {
               "ok": true,
+              "curated": true,
+              "validated": true,
+              "validationStatus": "image-http-ok",
+              "source": "openlibrary",
+              "sourceName": "Open Library",
+              "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
+              "sourceUrl": "https://openlibrary.org/works/OL17080845W",
+              "title": "The Life-Changing Magic of Tidying Up",
+              "subtitle": "",
+              "authors": [
+                "Marie Kondo",
+                "Yuko Uramoto",
+                "Marie Kondo"
+              ],
+              "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
+              "year": 2014,
+              "slot": "topic",
+              "selectionTier": "validated-hq-recovery-topic",
+              "curationBasis": "image-validated+source-topic-design-gate-v215103",
+              "metadataHqRecovery": true,
+              "role": "",
+              "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+              "gemmaScore": 0,
+              "gemmaTopicFit": 0,
+              "gemmaGenreFit": 0,
+              "gemmaDesignValue": 0,
+              "gemmaStatus": "metadata-validated-hq-recovery",
+              "gemmaParseStatus": "not-required",
+              "topicScore": 10.8,
+              "styleScore": 24,
+              "query": "decluttering",
+              "sourceRevision": "zcr-2b5d5d9a",
+              "deadlineGuaranteed": false,
+              "qualityTier": "hq",
+              "upgradePending": false
+            },
+            {
+              "ok": true,
               "source": "approved60-fallback",
               "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
               "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
@@ -1312,26 +1259,6 @@
               "styleScore": 100,
               "role": "graphic",
               "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-              "approvedFallback": true,
-              "sourceRevision": "zcr-2b5d5d9a",
-              "validated": true,
-              "validation": "approved-static-local",
-              "selectionTier": "deadline-approved-fallback",
-              "deadlineGuaranteed": true,
-              "qualityTier": "continuity",
-              "upgradePending": true,
-              "curated": true
-            },
-            {
-              "ok": true,
-              "source": "approved60-fallback",
-              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Mariam-Rahmani-Liquid-A-Love-Story-.jpeg",
-              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Mariam-Rahmani-Liquid-A-Love-Story-.jpeg",
-              "title": "Liquid: A Love Story",
-              "context": "Liquid: A Love Story Mariam Rahmani Sharanya Durvasala",
-              "styleScore": 100,
-              "role": "experimental",
-              "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
               "approvedFallback": true,
               "sourceRevision": "zcr-2b5d5d9a",
               "validated": true,
@@ -1346,6 +1273,44 @@
           "coverReferences": [
             {
               "ok": true,
+              "curated": true,
+              "validated": true,
+              "validationStatus": "image-http-ok",
+              "source": "openlibrary",
+              "sourceName": "Open Library",
+              "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
+              "sourceUrl": "https://openlibrary.org/works/OL17080845W",
+              "title": "The Life-Changing Magic of Tidying Up",
+              "subtitle": "",
+              "authors": [
+                "Marie Kondo",
+                "Yuko Uramoto",
+                "Marie Kondo"
+              ],
+              "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
+              "year": 2014,
+              "slot": "topic",
+              "selectionTier": "validated-hq-recovery-topic",
+              "curationBasis": "image-validated+source-topic-design-gate-v215103",
+              "metadataHqRecovery": true,
+              "role": "",
+              "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+              "gemmaScore": 0,
+              "gemmaTopicFit": 0,
+              "gemmaGenreFit": 0,
+              "gemmaDesignValue": 0,
+              "gemmaStatus": "metadata-validated-hq-recovery",
+              "gemmaParseStatus": "not-required",
+              "topicScore": 10.8,
+              "styleScore": 24,
+              "query": "decluttering",
+              "sourceRevision": "zcr-2b5d5d9a",
+              "deadlineGuaranteed": false,
+              "qualityTier": "hq",
+              "upgradePending": false
+            },
+            {
+              "ok": true,
               "source": "approved60-fallback",
               "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
               "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
@@ -1374,26 +1339,6 @@
               "styleScore": 100,
               "role": "graphic",
               "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-              "approvedFallback": true,
-              "sourceRevision": "zcr-2b5d5d9a",
-              "validated": true,
-              "validation": "approved-static-local",
-              "selectionTier": "deadline-approved-fallback",
-              "deadlineGuaranteed": true,
-              "qualityTier": "continuity",
-              "upgradePending": true,
-              "curated": true
-            },
-            {
-              "ok": true,
-              "source": "approved60-fallback",
-              "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Mariam-Rahmani-Liquid-A-Love-Story-.jpeg",
-              "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Mariam-Rahmani-Liquid-A-Love-Story-.jpeg",
-              "title": "Liquid: A Love Story",
-              "context": "Liquid: A Love Story Mariam Rahmani Sharanya Durvasala",
-              "styleScore": 100,
-              "role": "experimental",
-              "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
               "approvedFallback": true,
               "sourceRevision": "zcr-2b5d5d9a",
               "validated": true,
@@ -1409,8 +1354,8 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2b5d5d9a",
             "status": "continuity-ready-hq-pending",
-            "generatedAt": "2026-12-10T00:25:01.680Z",
-            "model": "deterministic-approved-local",
+            "generatedAt": "2026-12-10T01:01:20.828Z",
+            "model": "@cf/google/gemma-4-26b-a4b-it",
             "deadlineGuaranteed": true,
             "deadlineAtKst": "09:25",
             "displayGuaranteed": true,
@@ -1418,8 +1363,105 @@
             "upgradePending": true,
             "qualityTier": "continuity",
             "diagnostics": {
-              "deadlineApprovedFallback": 3,
-              "noExternalCalls": true
+              "rawFound": 30,
+              "sourceCounts": {
+                "bookcoverarchive": 0,
+                "spine": 30,
+                "googlebooks": 0,
+                "metmuseum": 0
+              },
+              "poolCount": 0,
+              "preShortlistCount": 0,
+              "eligibleCount": 0,
+              "scannedCount": 0,
+              "validationRejected": {
+                "badTitle": 0,
+                "proxyHost": 0,
+                "http": 0,
+                "fetch": 0,
+                "other": 0
+              },
+              "validatedCount": 6,
+              "shortlistCount": 0,
+              "assessedCount": 0,
+              "selectedCount": 1,
+              "metadataHqRecovery": 1,
+              "expandedRecovery": {
+                "used": true,
+                "raw": 24,
+                "checked": 14,
+                "validated": 6,
+                "selected": 1,
+                "diag": {
+                  "nyt": "auth-401:208",
+                  "ai": "ok:personal library management / book curation methods / library book selection",
+                  "googlebooks": [
+                    "specific:decluttering cities architecture=0(cooldown)",
+                    "specific:decluttering=0(cooldown)",
+                    "ai:personal library management=0(cooldown)",
+                    "ai:book curation methods=0(cooldown)",
+                    "specific:cities architecture reading=0(cooldown)"
+                  ],
+                  "openlibrary": [
+                    "specific:decluttering=25",
+                    "specific:decluttering cities architecture=0",
+                    "ai:book curation methods=11",
+                    "ai:personal library management=17",
+                    "specific:cities architecture reading=12"
+                  ],
+                  "design": "spine:30 arena:40 reedsy:24",
+                  "rejected": {
+                    "offTopic": 321,
+                    "low-quality": 7,
+                    "style-block": 4
+                  },
+                  "rawCounts": {
+                    "specific": 37,
+                    "nyt": 208,
+                    "ai": 28,
+                    "design": 94
+                  }
+                },
+                "rejected": {
+                  "badTitle": 0,
+                  "proxyHost": 0,
+                  "http": 0,
+                  "fetch": 8,
+                  "other": 0
+                }
+              },
+              "assessmentSummary": [],
+              "finalSlotRepair105": true,
+              "queries": [
+                "decluttering cities architecture",
+                "decluttering",
+                "philosophy humanities ideas nonfiction books",
+                "인문교양 nonfiction books",
+                "practical nonfiction",
+                "popular nonfiction books"
+              ],
+              "google": [
+                "decluttering cities architecture:0(cooldown)",
+                "decluttering:0(cooldown)",
+                "philosophy humanities ideas nonfiction books:0(cooldown)",
+                "인문교양 nonfiction books:0(cooldown)"
+              ],
+              "openlibrary": [
+                "decluttering cities architecture:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+                "decluttering:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+                "philosophy humanities ideas nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+                "인문교양 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
+              ],
+              "design": "spine:30 arena:0 reedsy:24",
+              "validated": 0,
+              "gemma": 0,
+              "rejected": {
+                "badTitle": 0,
+                "proxyHost": 0,
+                "http": 0,
+                "fetch": 0,
+                "other": 0
+              }
             }
           }
         }
