@@ -3,7 +3,7 @@
   "planDay": "2026-12-10",
   "planSetId": "zps-20261210-a0ba498b",
   "generatedAt": "2026-12-09T23:43:34.895Z",
-  "publishedAt": "2026-12-10T00:18:11.384Z",
+  "publishedAt": "2026-12-10T00:20:03.185Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -227,7 +227,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-10T00:18:00.369Z",
+        "generatedAt": "2026-12-10T00:19:42.195Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -252,82 +252,349 @@
           ]
         },
         "bookTitle": "금리 갈등 뉴스 속에서 내 주택담보대출 지키는 기준",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "cloudflare",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "금리 뉴스에 불안해하지 않고 내 통장의 상환 손익분기점을 지켜내는 법.",
+            "headline": "금리 갈등 뉴스 속에서\n내 주택담보대출 지키는 기준",
             "body": "",
             "accent": "yellow",
             "sceneId": "009",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "속에서 무작정 대환을 서두르다 중도상환수수료만 날릴까 봐 두려울 때.",
-            "body": "",
+            "headline": "매일 쏟아지는 뉴스 속에서",
+            "body": "어떤 금리 전망이 나왔는지 기억나지 않는다",
             "accent": "yellow",
             "sceneId": "012",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "위험도로 환산해 대환과 거치 여부를 결정하는 5단계 금융 방어 기준.",
-            "body": "",
+            "headline": "대출 상환 계획이\n서두르다 중도상환수수료만 날릴까 봐",
+            "body": "두려움에 사로잡혀 있다",
             "accent": "yellow",
             "sceneId": "023",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "못해 불안해하는 차주들의 현실적 대안 수요가 폭증했기 때문이다.",
-            "body": "",
+            "headline": "하지만 어떤 기준으로",
+            "body": "대환과 거치를 결정할 수 있을까",
             "accent": "yellow",
             "sceneId": "014",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "중도상환수수료 상쇄 시점 계산기를 엑셀 서식으로 함께 제공한다.",
-            "body": "",
+            "headline": "월 상환액 증감 시뮬레이션",
+            "body": "을 통해 내 주택담보대출을 지키자",
             "accent": "yellow",
             "sceneId": "040",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "기조가 바뀌는 순간 책의 유효기간이 단숨에 끝나버릴 위험이 있다.",
+            "headline": "내 주택담보대출을 지키는\n기준을 세우자",
             "body": "",
             "accent": "yellow",
             "sceneId": "046",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b5d5d9a"
+      },
+      "coverRefs": [
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL452451W",
+          "title": "The Economics of Money, Banking, and Financial Markets",
+          "subtitle": "",
+          "authors": [
+            "Frederic S. Mishkin"
+          ],
+          "publisher": "Scott, Foresman and Company",
+          "year": 1986,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 32.9,
+          "styleScore": 40,
+          "query": "economics",
+          "sourceRevision": "zcr-2b5d5d9a",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-2b5d5d9a",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "title": "The Silver Book",
+          "context": "The Silver Book Olivia Laing Na Kim",
+          "styleScore": 100,
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-2b5d5d9a",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferences": [
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL452451W",
+          "title": "The Economics of Money, Banking, and Financial Markets",
+          "subtitle": "",
+          "authors": [
+            "Frederic S. Mishkin"
+          ],
+          "publisher": "Scott, Foresman and Company",
+          "year": 1986,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 32.9,
+          "styleScore": 40,
+          "query": "economics",
+          "sourceRevision": "zcr-2b5d5d9a",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-2b5d5d9a",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "title": "The Silver Book",
+          "context": "The Silver Book Olivia Laing Na Kim",
+          "styleScore": 100,
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-2b5d5d9a",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferenceMeta": {
+        "version": "v2.15.58-gemma4-vision-state-safe",
+        "sourceRevision": "zcr-2b5d5d9a",
+        "status": "continuity-ready-hq-pending",
+        "generatedAt": "2026-12-10T00:18:55.283Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "displayGuaranteed": true,
+        "hqReady": false,
+        "upgradePending": true,
+        "deadlineGuaranteed": true,
+        "deadlineAtKst": "09:25",
+        "qualityTier": "continuity",
+        "diagnostics": {
+          "rawFound": 30,
+          "sourceCounts": {
+            "bookcoverarchive": 0,
+            "spine": 30,
+            "googlebooks": 0,
+            "metmuseum": 0
+          },
+          "poolCount": 0,
+          "preShortlistCount": 0,
+          "eligibleCount": 0,
+          "scannedCount": 0,
+          "validationRejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          },
+          "validatedCount": 6,
+          "shortlistCount": 0,
+          "assessedCount": 0,
+          "selectedCount": 1,
+          "metadataHqRecovery": 1,
+          "expandedRecovery": {
+            "used": true,
+            "raw": 24,
+            "checked": 14,
+            "validated": 6,
+            "selected": 1,
+            "diag": {
+              "nyt": "auth-401:208",
+              "ai": "ok:mortgage interest rate risk / home equity loan strategy / central bank rate conflict",
+              "googlebooks": [
+                "specific:economics real estate home buying=0(cooldown)",
+                "specific:economics=0(cooldown)",
+                "ai:mortgage interest rate risk=0(cooldown)",
+                "ai:home equity loan strategy=0(cooldown)",
+                "specific:real estate home buying geopolitics=0(cooldown)"
+              ],
+              "openlibrary": [
+                "specific:economics real estate home buying=19",
+                "specific:economics=30",
+                "specific:real estate home buying geopolitics=0",
+                "ai:home equity loan strategy=6",
+                "ai:mortgage interest rate risk=16"
+              ],
+              "design": "spine:30 arena:40 reedsy:24",
+              "rejected": {
+                "low-quality": 5,
+                "style-block": 9,
+                "offTopic": 302
+              },
+              "rawCounts": {
+                "specific": 49,
+                "nyt": 208,
+                "ai": 22,
+                "design": 94
+              }
+            },
+            "rejected": {
+              "badTitle": 0,
+              "proxyHost": 0,
+              "http": 0,
+              "fetch": 8,
+              "other": 0
+            }
+          },
+          "assessmentSummary": [],
+          "finalSlotRepair105": true,
+          "queries": [
+            "economics real estate home buying",
+            "economics",
+            "real estate home buying housing personal finance books",
+            "재테크 nonfiction books",
+            "practical nonfiction",
+            "popular nonfiction books"
+          ],
+          "google": [
+            "economics real estate home buying:0(cooldown)",
+            "economics:0(cooldown)",
+            "real estate home buying housing personal finance books:0(cooldown)",
+            "재테크 nonfiction books:0(cooldown)"
+          ],
+          "openlibrary": [
+            "economics real estate home buying:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "economics:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "real estate home buying housing personal finance books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "재테크 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
+          ],
+          "design": "spine:30 arena:0 reedsy:24",
+          "validated": 0,
+          "gemma": 0,
+          "rejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          }
+        }
       }
     },
     {
@@ -488,7 +755,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-10T00:18:00.369Z",
+        "generatedAt": "2026-12-10T00:19:44.622Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -513,81 +780,78 @@
           ]
         },
         "bookTitle": "과장된 스펙을 걷어내고 내 성과를 말하는 증명 기술",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "강한 선언",
-            "headline": "모두 걷어내고 진짜 일한 팩트만으로 인사권자를 납득시키는 법.",
+            "headline": "과장된 스펙, 이제는 버려라",
             "body": "",
             "accent": "yellow",
             "sceneId": "008",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "warning",
             "beat": "공감",
-            "headline": "사지 않으면서도 내 실질적 기여도를 숫자로 명쾌하게 입증해야 할 때.",
+            "headline": "이력서에 허풍을 적고, 면접관이 눈을 굴린다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "025",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "구체적 증상",
-            "headline": "업무 맥락으로 자신의 실무 역량을 입증하는 5단계 직무 기록법.",
+            "headline": "성과 숫자가 없고, 프로젝트 이름만 늘어났다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "026",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "판단 기준",
-            "headline": "인사권자를 설득하려는 직장인의 현실적 돌파구가 절실해졌기 때문이다.",
+            "headline": "그건 진짜 실력보다 과시가 앞선 신호다",
             "body": "",
             "accent": "yellow",
             "sceneId": "015",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "해결",
-            "headline": "비포앤애프터 이력서 대조표와 협업 기여도 분리 공식을 제공한다.",
+            "headline": "구체적인 결과와 역할을 숫자로 정리하라",
             "body": "",
             "accent": "yellow",
             "sceneId": "033",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "강한 결론",
-            "headline": "강조하다가 합격에 필요한 실전적 어필 포인트를 놓칠 우려가 있다.",
+            "headline": "진실만이 최고의 증거다",
             "body": "",
             "accent": "yellow",
             "sceneId": "049",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b5d5d9a"
       }
     },
@@ -772,7 +1036,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-10T00:18:00.369Z",
+        "generatedAt": "2026-12-10T00:18:42.457Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -797,10 +1061,10 @@
           ]
         },
         "bookTitle": "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법",
-        "provider": "deterministic-local",
+        "provider": "rule-fallback",
         "aiCards": 0,
         "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "fallbackReason": "no-ai-copy",
         "cards": [
           {
             "index": 1,
@@ -869,9 +1133,6 @@
             "source": "rule-fallback"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b5d5d9a"
       }
     }
