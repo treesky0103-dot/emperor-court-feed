@@ -9,8 +9,8 @@
     "과장된 스펙을 걷어내고 내 성과를 말하는 증명 기술",
     "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법"
   ],
-  "provider": "partial-mixed",
-  "generatedAt": "2026-12-10T00:26:56.742Z",
+  "provider": "mixed:held+gemini",
+  "generatedAt": "2026-12-10T01:02:29.206Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
@@ -219,7 +219,7 @@
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-10T00:25:55.099Z",
+      "generatedAt": "2026-12-10T01:02:29.206Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -244,43 +244,43 @@
         ]
       },
       "bookTitle": "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "gemini",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "지식 소비를 멈추고 공공관을 거쳐 진짜 남길 책만 서재에 들이는 법.",
+          "headline": "집에 쌓인 책을 버리지 못하는\n진짜 이유",
           "body": "",
           "accent": "yellow",
           "sceneId": "006",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "벗어나 빌려 읽기와 영구 소장의 경계를 명확히 긋고 싶을 때.",
-          "body": "",
+          "headline": "언젠가 읽겠지 싶어\n사 모은 책들이\n거실 벽면을 채운다",
+          "body": "읽지 않은 표지들 앞에서 죄책감만 쌓여간다",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "필터로 삼아 꼭 남길 지식만 선별 소장하는 4단계 도서 순환 관리법.",
-          "body": "",
+          "headline": "소유욕과 지적 호기심을\n구분하지 못해\n서재가 창고가 된다",
+          "body": "사는 행위만으로 공부가 끝났다고 착각하기 때문이다",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
@@ -291,29 +291,29 @@
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "영구 안착 여부를 결정하는 4단계 도서 필터링 프로토콜을 제공한다.",
-          "body": "",
+          "headline": "서재는 지식을 모아두는 곳이 아니라\n엄선된 생각만 남기는 통로다",
+          "body": "대출과 반납의 순환이 서재의 밀도를 높인다",
           "accent": "yellow",
           "sceneId": "038",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "식의 뻔한 계몽적 수필로 흐르면 실용서로서의 구매 명분이 사라집니다.",
+          "headline": "소유를 줄여 공공에 맡길 때\n내 서재는 비로소\n진짜 지식이 된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "048",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-2b5d5d9a"
