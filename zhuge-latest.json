@@ -1,166 +1,172 @@
 {
-  "date": "2026-12-10",
-  "planDay": "2026-12-10",
-  "planSetId": "zps-20261210-a0ba498b",
-  "generatedAt": "2026-12-09T23:43:34.895Z",
-  "publishedAt": "2026-12-10T01:02:38.741Z",
+  "date": "2026-12-11",
+  "planDay": "2026-12-11",
+  "planSetId": "zps-20261211-11c746d5",
+  "generatedAt": "2026-12-10T23:45:25.020Z",
+  "publishedAt": "2026-12-11T00:00:11.237Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-10",
-    "planSetId": "zps-20261210-a0ba498b",
+    "day": "2026-12-11",
+    "planSetId": "zps-20261211-11c746d5",
     "titles": [
-      "금리 갈등 뉴스 속에서 내 주택담보대출 지키는 기준",
-      "과장된 스펙을 걷어내고 내 성과를 말하는 증명 기술",
-      "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법"
+      "지역 경제 발전을 위한 균형발전의 중요성",
+      "도서관 대출 목록으로 완성하는 실천 독서법",
+      "AI 마케팅 에이전트의 효과적인 활용 방법"
     ],
     "generationMode": "historical-high-quality-atomic",
-    "model": "gemini-3.8-flash",
+    "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-2b5d5d9a",
+    "contentRevision": "zcr-2b93fb62",
     "hqVerifiedBy": "v2.15.99",
-    "sealedAt": "2026-12-10T00:00:00.666Z",
-    "build": "v2.15.119",
-    "hqVerificationError": ""
+    "sealedAt": "2026-12-11T00:00:00.366Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 재테크 · 자기계발 · 인문교양을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 경제 · 자기계발 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
-  "model": "gemini-3.8-flash",
+  "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-09T23:43:34.414Z",
+  "sourceSnapshotAt": "2026-12-10T23:45:24.329Z",
   "inputFreshness": {
-    "fresh": true,
-    "newsFresh": true,
+    "fresh": false,
+    "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-09T23:01:31.114Z",
-    "staleAdvisors": [],
-    "bestsellerUpdatedAt": "2026-12-09T23:25:05.253Z",
-    "bestsellerDataDate": "2026-12-09",
-    "stale": false,
-    "checkedAt": "2026-12-09T23:43:34.895Z",
+    "newsUpdatedAt": "2026-12-10T22:39:08.906Z",
+    "staleAdvisors": [
+      "sima",
+      "zhou",
+      "pang",
+      "cheng",
+      "xunyu",
+      "xunyou"
+    ],
+    "bestsellerUpdatedAt": "2026-12-10T23:25:06.237Z",
+    "bestsellerDataDate": "2026-12-10",
+    "stale": true,
+    "checkedAt": "2026-12-10T23:45:25.020Z",
     "policy": "confirm-and-mark",
-    "label": ""
+    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "재테크",
-      "field": "재테크",
-      "title": "금리 갈등 뉴스 속에서 내 주택담보대출 지키는 기준",
-      "concept": "정치권과 중앙은행 간 금리 충돌 뉴스를 가계부 관점의 위험도로 환산해 대환과 거치 여부를 결정하는 5단계 금융 방어 기준",
-      "why": "트럼프 전 대통령이 연준의 금리 결정을 공개 비판하는 등 통화 정책을 둘러싼 거시적 불확실성이 커지면서, 엇갈리는 금리 전망 뉴스 속에서 대출 상환 계획을 세우지 못해 불안해하는 차주들의 현실적 대안 수요가 폭증했기 때문입니다.",
-      "competition": "《우리나라 주택담보대출의 동적특성》 등 기존 문헌은 거시경제 지표 분석이나 학술적 통계에 머물러 있어, 매월 나가는 이자 비용에 직면한 실무 차주가 당장 고정금리로 갈아타야 할지 판단할 실행 매뉴얼을 주지 못합니다.",
-      "reader": "변동금리와 혼합형 금리 사이에서 만기와 상환 일정을 저울질하는 3040 주택담보대출 차주",
-      "readerNeed": "통화 당국과 정치권의 엇갈리는 금리 발언 속에서 무작정 대환을 서두르다 중도상환수수료만 날릴까 봐 두려울 때",
-      "marketGap": "거시 금융 뉴스의 이면을 읽어내어 개별 가계의 월 상환액 한계선과 대환 손익분기점으로 치환해 주는 실전 행동 지침서가 서점가에 비어 있습니다.",
-      "differentiation": "중앙은행 기준금리 변동 시나리오별 월 상환액 증감 시뮬레이션 표와 은행별 중도상환수수료 상쇄 시점 계산기를 엑셀 서식으로 함께 제공합니다.",
-      "diff": "중앙은행 기준금리 변동 시나리오별 월 상환액 증감 시뮬레이션 표와 은행별 중도상환수수료 상쇄 시점 계산기를 엑셀 서식으로 함께 제공합니다.",
+      "type": "경제",
+      "field": "경제",
+      "title": "지역 경제 발전을 위한 균형발전의 중요성",
+      "concept": "지역 경제 전문가가 균형발전을 이해하고 실제 정책 현장에 적용하도록 돕는 실전 가이드",
+      "why": "N11 뉴스가 지방정부 자율성 강화와 균형발전의 전환점을 강조하면서 지역 경제 전문가의 실무 지식이 절실해졌다",
+      "competition": "기존 지역경제 서적은 이론 중심으로 현장 적용 방법을 제시하지 못한다",
+      "reader": "금리·정책·자산시장 변화에 따라 지역 경제에 미치는 영향을 판단하기 어려운 30~50대 직장인",
+      "readerNeed": "균형발전의 핵심 개념을 빠르게 파악하고 정책 현장에 바로 적용할 수 있는 실무 도구가 필요하다",
+      "marketGap": "지역 전문가가 균형발전 전략을 구체적으로 찾지 못해 현장 의사결정이 지연되고 있다",
+      "differentiation": "정책 사례와 체크리스트를 통해 균형발전 전략을 단계별로 실행하도록 설계된 유일한 실전 매뉴얼",
+      "diff": "정책 사례와 체크리스트를 통해 균형발전 전략을 단계별로 실행하도록 설계된 유일한 실전 매뉴얼",
       "toc": [
-        "1장 엇갈리는 헤드라인: 통화 당국과 정치권의 금리 갈등 뒤에 숨은 신호",
-        "2장 내 빚의 위험도: 소득 대비 원리금 상환액으로 계산하는 위험 한계선",
-        "3장 대환의 손익분기점: 중도상환수수료와 우대금리를 상쇄하는 갈아타기 기준",
-        "4장 현금흐름 방어선: 급격한 금리 변동기에도 연체를 막는 비상 상환 유예법",
-        "5장 흔들리지 않는 가계부: 거시 변수 속에서 10년 대출 포트폴리오를 유지하는 루틴"
+        "균형발전 기본 개념과 필요성",
+        "지방정부 자율성 강화 정책 분석",
+        "지역 경제 전문가 역할 정의",
+        "현장 적용을 위한 체크리스트",
+        "성공 사례와 전략적 로드맵"
       ],
       "searchQueries": [
-        "주택담보대출 상환",
-        "금리 재테크"
+        "지역 경제 발전",
+        "균형발전"
       ],
       "bookworthiness": {
-        "durability": "경기 사이클과 금리 변동기마다 모든 대출 보유자가 필수적으로 복기해야 하는 가계 재무의 기본 원칙입니다.",
-        "repeatNeed": "한국은행 기준금리 결정 회의와 시중은행 금리 갱신 주기마다 반복해서 열어보며 상환 전략을 점검하게 됩니다.",
-        "expansionPotential": "주택담보대출을 넘어 전세자금대출과 신용대출을 결합한 통합 다중채무 방어 워크북으로 200쪽 이상 확장이 용이합니다.",
+        "durability": "지역 경제와 정책 변화는 지속적으로 발생하므로 책 내용은 오랫동안 활용 가능하다",
+        "repeatNeed": "새로운 정책이 발표될 때마다 균형발전 전략을 재검토해야 하는 필요가 반복된다",
+        "expansionPotential": "다양한 지방 사례와 추가 정책 분석을 통해 시리즈 확장이 충분히 가능하다",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "박춘성",
-          "career": "《우리나라 주택담보대출의 동적특성 : 그룹별 대출 및 연체 추세에 대한 미시분석》 저자 · 한국금융연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《우리나라 주택담보대출의 동적특성 : 그룹별 대출 및 연체 추세에 대한 미시분석》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/60035878",
+          "name": "이준영",
+          "career": "《지역균형발전 특별회계의 지역 경제성장 효과 연구 : 지방자치단체 보조금 사업을 중심으로》 저자 · 산업연구원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《지역균형발전 특별회계의 지역 경제성장 효과 연구 : 지방자치단체 보조금 사업을 중심으로》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/141267603",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "조이운",
-          "career": "《전세가격 상승기의 전세시장의 구조》 저자 · 서울경제경영",
-          "why": "YES24에서 이 기획과 인접한 주제의 《전세가격 상승기의 전세시장의 구조》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/25606631",
+          "name": "나주몽",
+          "career": "《광주ㆍ전남 지역경제현황과 지속가능한 발전방향》 저자 · 전남대학교출판문화원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《광주ㆍ전남 지역경제현황과 지속가능한 발전방향》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/98380575",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "송민규",
-          "career": "《주택담보대출 리스크 관리를 위한 규제 및 대출 상품의 설계 (2017.03)》 저자 · kif",
-          "why": "YES24에서 이 기획과 인접한 주제의 《주택담보대출 리스크 관리를 위한 규제 및 대출 상품의 설계 (2017.03)》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/140085810",
+          "name": "김원기",
+          "career": "《광주ㆍ전남 지역경제현황과 지속가능한 발전방향》 저자 · 전남대학교출판문화원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《광주ㆍ전남 지역경제현황과 지속가능한 발전방향》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/98380575",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "박춘성",
-      "bestAuthor": "박춘성",
+      "author": "이준영",
+      "bestAuthor": "이준영",
       "authorBrief": "",
-      "headlineCopy": "매일 바뀌는 금리 뉴스에 불안해하지 않고 내 통장의 상환 손익분기점을 지켜내는 법",
+      "headlineCopy": "지방 정책 변화에 맞춰 지역 경제를 성장시키는 실전 가이드",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "대출 이자 부담 축소",
-          "자산 손실 불안 해소"
+          "정책 변화에 신속히 대응하고 싶다",
+          "실제 적용 가능한 구체적 도구가 필요하다"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "부동산 스터디 커뮤니티와 3040 직장인 재테크 오픈채팅방에 '내 대출 상환 위험도 3분 자가진단표'를 선배포합니다.",
-        "trust": "한국은행 출신 금융 분석가의 감수와 시중은행 여신 심사역의 대환 심사 실무 가이드를 권두에 수록합니다.",
-        "conversion": "책 구매자에게 금리 변동 시나리오별 월 원리금 변화와 대환 유불리를 자동 계산해 주는 구글 스프레드시트를 증정합니다.",
+        "acquisition": "경제 전문 포럼, 지방정부 정책 뉴스레터 및 온라인 세미나에서 책 소개와 샘플 챕터 제공",
+        "trust": "정책 전문가 인터뷰와 실제 현장 사례를 통해 신뢰성을 확보하고, 체크리스트와 비교표를 무료 제공한다",
+        "conversion": "구매 후 온라인 워크숍 초청과 정책 적용 가이드 PDF를 추가 제공하여 구매 결정을 촉진한다",
         "maxDropoff": {
-          "stage": "탐색",
-          "problem": "기준금리와 가산금리 등 거시경제 전문 용어의 난해함 때문에 책장을 덮는 독자가 발생합니다.",
-          "objection": "전문적인 금융 지식이 없는 일반 직장인이 스스로 대출 구조를 다시 짤 수 있겠냐는 회의감이 있습니다.",
-          "solution": "복잡한 경제 이론을 전면 배제하고 모든 지표를 '내 통장에서 다음 달 빠져나갈 치킨값 몇 마리 분량'으로 치환해 직관적으로 설명합니다."
+          "stage": "의심",
+          "problem": "정책 변화가 빠르게 진행돼 책 내용이 오래될까 우려함",
+          "objection": "온라인 검색만으로 충분히 정보를 얻을 수 있지 않을까 하는 생각",
+          "solution": "정기 업데이트 알림과 최신 정책 부록을 제공해 지속적인 가치를 보장한다"
         },
-        "positioning": "뉴스 속 금융 위기 신호를 내 통장의 구체적인 상환 방어책으로 바꾸는 실전 가이드"
+        "positioning": "정책 변화와 현장 적용을 연결하는 유일한 실전 매뉴얼으로, 지역 경제 전문가의 필수 도구다"
       },
       "devilsEditor": {
-        "failureReason": "특정 시점의 금리 예측에 매몰될 경우 정책 기조가 바뀌는 순간 책의 유효기간이 단숨에 끝나버릴 위험이 있습니다.",
-        "fix": "금리 전망 자체를 과감히 들어내고 금리가 오르든 내리든 차주가 즉시 대입해 상환액을 산출할 수 있는 시뮬레이션 계산 공식을 중심에 배치합니다."
+        "failureReason": "전문가가 균형발전 전략을 찾지 못해 현장 의사결정이 지연될 위험이 있다",
+        "fix": "구체적 사례와 단계별 체크리스트를 통해 즉시 적용 가능한 전략을 제공한다"
       },
       "scores": {
         "market": 92,
-        "timing": 96,
+        "timing": 92,
         "difference": 95,
         "author": 86,
         "marketing": 96,
         "longtail": 99
       },
-      "score": 94,
+      "score": 93,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "정부의 부동산 대출 규제와 스트레스 DSR 등 정책 제도가 수시로 개편되며 책의 기준이 흔들릴 수 있습니다.",
-      "riskResponse": "개별 금융 규제 세칙 나열을 피하고, 규제 환경이 변해도 차주의 소득 대비 상환 원리금 비율을 일정하게 통제하는 원천 관리법에 집중합니다.",
-      "judgment": "매일 쏟아지는 통화 정책 뉴스를 공포로 소비하지 않고 개인 차주의 상환 계산 행동으로 직결시켰기에 실용성과 구매력이 명확히 검증된 기획입니다.",
+      "risk": "전문가가 책 내용을 실제 정책에 적용하지 못하면 기대 효과가 감소할 위험이 존재한다",
+      "riskResponse": "현장 적용 워크숍과 온라인 Q&A 세션을 운영해 실천을 지원한다",
+      "judgment": "정책 변화와 현장 적용을 연결하는 실전 가이드는 현재 시장에 없으며, 독자에게 즉각적인 가치를 제공한다",
       "evidence": [
         {
-          "text": "우리나라 주택담보대출의 동적특성 : 그룹별 대출 및 연체 추세에 대한 미시분석 — 박춘성 저",
+          "text": "지역산업 발전을 위한 경제특구의 기능과 역할에 관한 연구 — 최준석 외 6인 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/60035878"
+          "url": "https://www.yes24.com/product/goods/182324759"
         },
         {
-          "text": "그룹아이비, 2027 보안 전망 발표… AI 공격 확산·예측 방어 강조 - 보안뉴스",
+          "text": "이 대통령 \"올해, 균형발전의 획기적 분기점…지방정부 자율성 강화\" - 정책브리핑",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE42UEdnbGRkZ0RHWEpMakxfMmVacGhxQUdHMFlpODdxNWFzZG5nZkpNWUtwSExYVFJzUnZDY3VOajVtMEc2R1lET2dVamh4T29ob3hvTWU5bFoxdWg0bEduWHg1LUhwU2lwc293?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPRDVybnllZ3d3bC1MNG0yOGotZldzVHdJWUR6RUVvaEpweWJpU3VPdUwweEVOUE14SjlLRGJOTmlZUFI2dWczOF9UX3NfQVdYU25teHRJTG1Xa3NTci0wTWJJblQzb3JVQVNJZg?oc=5"
         },
         {
-          "text": "전세가격 상승기의 전세시장의 구조 — 조이운 저",
+          "text": "지역균형발전 특별회계의 지역 경제성장 효과 연구 : 지방자치단체 보조금 사업을 중심으로 — 이준영 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/25606631"
+          "url": "https://www.yes24.com/product/goods/141267603"
         },
         {
-          "text": "주택담보대출 리스크 관리를 위한 규제 및 대출 상품의 설계 (2017.03) — 송민규 저",
+          "text": "광주ㆍ전남 지역경제현황과 지속가능한 발전방향 — 나주몽,김원기,이상호,조수미,김일태,김봉진,박경석,이찬영,배정환,구재운,정봉현 공저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/140085810"
+          "url": "https://www.yes24.com/product/goods/98380575"
         }
       ],
       "sourceChannels": [
@@ -172,7 +178,7 @@
       "historicalQualityScore": 100,
       "titleAudit": {
         "status": "checked",
-        "checked": 0,
+        "checked": 1,
         "collision": false,
         "kind": "",
         "similarity": 0,
@@ -181,40 +187,40 @@
       },
       "similarBooks": [
         {
-          "title": "우리나라 주택담보대출의 동적특성 : 그룹별 대출 및 연체 추세에 대한 미시분석",
-          "author": "박춘성 저",
-          "publisher": "한국금융연구원",
-          "publicationDate": "20180330",
-          "url": "https://www.yes24.com/product/goods/60035878",
-          "matchedQuery": "주택담보대출 상환",
+          "title": "지역산업 발전을 위한 경제특구의 기능과 역할에 관한 연구",
+          "author": "최준석 외 6인 저",
+          "publisher": "산업연구원",
+          "publicationDate": "20251231",
+          "url": "https://www.yes24.com/product/goods/182324759",
+          "matchedQuery": "지역 경제 발전",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "전세가격 상승기의 전세시장의 구조",
-          "author": "조이운 저",
-          "publisher": "서울경제경영",
-          "publicationDate": "20160404",
-          "url": "https://www.yes24.com/product/goods/25606631",
-          "matchedQuery": "주택담보대출 상환",
+          "title": "지역균형발전 특별회계의 지역 경제성장 효과 연구 : 지방자치단체 보조금 사업을 중심으로",
+          "author": "이준영 저",
+          "publisher": "산업연구원",
+          "publicationDate": "20241022",
+          "url": "https://www.yes24.com/product/goods/141267603",
+          "matchedQuery": "지역 경제 발전",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "주택담보대출 리스크 관리를 위한 규제 및 대출 상품의 설계 (2017.03)",
-          "author": "송민규 저",
-          "publisher": "kif",
-          "publicationDate": "20170427",
-          "url": "https://www.yes24.com/product/goods/140085810",
-          "matchedQuery": "주택담보대출 상환",
+          "title": "광주ㆍ전남 지역경제현황과 지속가능한 발전방향",
+          "author": "나주몽,김원기,이상호,조수미,김일태,김봉진,박경석,이찬영,배정환,구재운,정봉현 공저",
+          "publisher": "전남대학교출판문화원",
+          "publicationDate": "20210226",
+          "url": "https://www.yes24.com/product/goods/98380575",
+          "matchedQuery": "지역 경제 발전",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-09T23:40:58.913Z",
+        "updatedAt": "2026-12-10T23:42:24.270Z",
         "queries": [
-          "주택담보대출 상환",
-          "금리 재테크"
+          "지역 경제 발전",
+          "균형발전"
         ],
         "resultCount": 3,
         "errors": []
@@ -223,790 +229,108 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-10T00:19:42.195Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "금리 갈등 뉴스 속에서 내 주택담보대출 지키는 기준",
-        "provider": "cloudflare",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "금리 갈등 뉴스 속에서\n내 주택담보대출 지키는 기준",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "009",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "매일 쏟아지는 뉴스 속에서",
-            "body": "어떤 금리 전망이 나왔는지 기억나지 않는다",
-            "accent": "yellow",
-            "sceneId": "012",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "대출 상환 계획이\n서두르다 중도상환수수료만 날릴까 봐",
-            "body": "두려움에 사로잡혀 있다",
-            "accent": "yellow",
-            "sceneId": "023",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 어떤 기준으로",
-            "body": "대환과 거치를 결정할 수 있을까",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "월 상환액 증감 시뮬레이션",
-            "body": "을 통해 내 주택담보대출을 지키자",
-            "accent": "yellow",
-            "sceneId": "040",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "내 주택담보대출을 지키는\n기준을 세우자",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "046",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-2b5d5d9a"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL452451W",
-          "title": "The Economics of Money, Banking, and Financial Markets",
-          "subtitle": "",
-          "authors": [
-            "Frederic S. Mishkin"
-          ],
-          "publisher": "Scott, Foresman and Company",
-          "year": 1986,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 32.9,
-          "styleScore": 40,
-          "query": "economics",
-          "sourceRevision": "zcr-2b5d5d9a",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "title": "Dwelling",
-          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL452451W",
-          "title": "The Economics of Money, Banking, and Financial Markets",
-          "subtitle": "",
-          "authors": [
-            "Frederic S. Mishkin"
-          ],
-          "publisher": "Scott, Foresman and Company",
-          "year": 1986,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 32.9,
-          "styleScore": 40,
-          "query": "economics",
-          "sourceRevision": "zcr-2b5d5d9a",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "title": "Dwelling",
-          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-2b5d5d9a",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-10T01:01:04.173Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {
-          "candidateBank": true,
-          "reusableCandidates": 6,
-          "metadataHqRecovery": 0,
-          "backfilled": 3,
-          "crossPlanReused": 0,
-          "noGemma": true
-        }
-      }
+      "rank": 1
     },
     {
       "type": "자기계발",
       "field": "자기계발",
-      "title": "과장된 스펙을 걷어내고 내 성과를 말하는 증명 기술",
-      "concept": "허위 경력 논란 속에서 사실에 근거한 정량 데이터와 업무 맥락으로 자신의 실무 역량을 입증하는 5단계 직무 기록법",
-      "why": "스펙 부풀리기 논란이 사회적 밈으로 확산되며 채용 시장의 평판 조회와 경력 검증이 전례 없이 엄격해진 상황에서, 과장 없는 진실한 실적으로 인사권자를 설득하려는 직장인의 현실적 돌파구가 절실해졌기 때문입니다.",
-      "competition": "《이직 바이블》 등 기존 도서들은 면접 말주변이나 이력서 미사여구 중심의 합격 팁에 치우쳐 있어, 날조 의혹을 원천 차단하고 검증 가능한 업무 실적을 갈라내는 법을 알려주지 못합니다.",
-      "reader": "이직과 승진을 준비하며 경력기술서 성과란 앞에서 과장과 사실 사이를 고민하는 4~8년 차 실무자",
-      "readerNeed": "남의 성과에 편승했다는 의심을 사지 않으면서도 내 실질적 기여도를 숫자로 명쾌하게 입증해야 할 때",
-      "marketGap": "채용 감사와 레퍼런스 체크를 무결하게 통과할 수 있도록 업무 일지에서 객관적 실적 수치를 분리해내는 성과 검증 방법론이 시장에 없습니다.",
-      "differentiation": "화려한 수식어를 팩트 중심 성과로 바꾸는 직무별 비포앤애프터 이력서 대조표와 협업 기여도 분리 공식을 제공합니다.",
-      "diff": "화려한 수식어를 팩트 중심 성과로 바꾸는 직무별 비포앤애프터 이력서 대조표와 협업 기여도 분리 공식을 제공합니다.",
+      "title": "도서관 대출 목록으로 완성하는 실천 독서법",
+      "concept": "공공도서관 장서 검색부터 대출·완독 기록까지 일상에 녹아드는 독서 실행 시스템 제공",
+      "why": "N19 뉴스가 지역 도서관 이용 수요 급증을 보도하면서 즉시 활용 가능한 독서 관리 도구가 필요해졌다",
+      "competition": "기존 독서법 서적은 독서 자체에만 집중해 도서관 활용 방법을 구체적으로 다루지 않는다",
+      "reader": "읽고 싶은 책은 많지만 도서관 대출 여부를 확인하지 못해 독서가 미뤄지는 일반 독자",
+      "readerNeed": "근처 도서관 장서를 빠르게 확인하고 대출 계획을 세워 독서를 꾸준히 이어갈 수 있는 체계가 필요하다",
+      "marketGap": "도서관 검색 결과를 독서 습관과 연결하는 구체적 프로세스가 현재 서적에 부족하다",
+      "differentiation": "장서 검색, 주간 대출 루트, 독서 카드 작성까지 5단계 실천 서식을 제공하는 유일한 책이다",
+      "diff": "장서 검색, 주간 대출 루트, 독서 카드 작성까지 5단계 실천 서식을 제공하는 유일한 책이다",
       "toc": [
-        "1장 화려한 포장의 덫: 스펙 과장이 부메랑이 되어 채용을 망치는 과정",
-        "2장 업무 일지의 채굴: 일상적인 루틴 업무에서 검증 가능한 숫자를 캐내는 법",
-        "3장 기여도의 분리: 다자간 협업 프로젝트에서 내 지분을 증명하는 계산식",
-        "4장 정성 업무의 계량화: 숫자로 떨어지지 않는 직무를 구조화해 기술하는 기술",
-        "5장 레퍼런스 체크 방어: 면접관의 압박 검증을 단단한 팩트로 돌파하는 답변 매뉴얼"
+        "도서관 장서 검색과 분류법",
+        "주간 대출 루트 설계와 일정 관리",
+        "대출 도서 독서 시간 배분 전략",
+        "완독 후 핵심 문장 기록 카드 활용법",
+        "독서 기록과 리뷰 작성으로 지식 축적"
       ],
       "searchQueries": [
-        "이직 경력 기술서",
-        "실무 성과 정리"
+        "독서 습관",
+        "도서관 활용"
       ],
       "bookworthiness": {
-        "durability": "이직과 승진 평가가 상시화된 고용 시장에서 경력 검증의 중요성은 제도가 바뀌어도 영속합니다.",
-        "repeatNeed": "이직 준비기뿐만 아니라 연말 인사고과 및 연봉 협상 시즌마다 자신의 업무 성과를 재분류하기 위해 반복 참조합니다.",
-        "expansionPotential": "개발·마케팅·인사·영업 등 8대 핵심 직군별 성과 기술 템플릿과 질의응답집을 보강해 230쪽 분량으로 완성합니다.",
+        "durability": "공공 도서관 이용은 지속적인 수요가 있어 책 내용이 오랫동안 활용 가능하다",
+        "repeatNeed": "새로운 책이 늘어날 때마다 대출·완독 프로세스를 반복 적용해야 한다",
+        "expansionPotential": "디지털 도서관 연동과 독서 커뮤니티 연계 등으로 시리즈 확장이 충분히 가능하다",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "방경석",
-          "career": "《2015 경력기술서 작성비법》 저자 · 에듀크라운",
-          "why": "YES24에서 이 기획과 인접한 주제의 《2015 경력기술서 작성비법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/18112350",
+          "name": "김웅식",
+          "career": "《자동 독서 습관》 저자 · 마인드빌딩",
+          "why": "YES24에서 이 기획과 인접한 주제의 《자동 독서 습관》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/169299331",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "정석헌",
+          "career": "《독서 습관 만드는 법》 저자 · 씽크스마트",
+          "why": "YES24에서 이 기획과 인접한 주제의 《독서 습관 만드는 법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/182199674",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "김선호",
+          "career": "《초등 독서 습관 60일의 기적》 저자 · 빈티지하우스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《초등 독서 습관 60일의 기적》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/102834299",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "방경석",
-      "bestAuthor": "방경석",
+      "author": "김웅식",
+      "bestAuthor": "김웅식",
       "authorBrief": "",
-      "headlineCopy": "과장된 미사여구를 모두 걷어내고 진짜 일한 팩트만으로 인사권자를 납득시키는 법",
+      "headlineCopy": "동네 도서관에서 시작하는 체계적인 독서 실천법",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "이직 성공과 연봉 협상 우위",
-          "경력 검증 리스크 회피"
+          "비용 부담 없이 독서를 시작하고 싶다",
+          "지속 가능한 독서 루틴을 만들고 싶다"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "원티드, 블라인드, 링크드인 실무 포럼에 '헤드헌터가 거르는 과장된 이력서 표현 7가지' 카드뉴스를 발행합니다.",
-        "trust": "대기업 인사팀 채용 담당자와 외국계 전문 헤드헌터 3인의 서류 검증 기준을 본문에 교차 검증으로 수록합니다.",
-        "conversion": "도서 구매자에게 직무별로 빈칸만 채우면 완성되는 '팩트 기반 경력기술서 표준 템플릿'을 무료 제공합니다.",
+        "acquisition": "지역 도서관 홈페이지 배너, 독서 모임 SNS와 협업하여 샘플 챕터와 체크리스트 제공",
+        "trust": "실제 도서관 검색 화면과 독서 카드 예시를 포함해 신뢰성을 높이고, 독자 후기와 통계 자료를 공개한다",
+        "conversion": "구매자에게 전용 대출 계획표와 완독 기록 워크시트를 추가 제공해 구매 동기를 강화한다",
         "maxDropoff": {
           "stage": "탐색",
-          "problem": "평범한 실무자 입장에서 내 일에는 내세울 만한 거창한 숫자가 없다고 단정하고 포기합니다.",
-          "objection": "영업직이 아닌 지원부서나 정성적 직무는 수치 성과 증명이 애초에 불가능하다는 반론이 나옵니다.",
-          "solution": "비계량성 총무·인사·디자인 직무에서도 기간 단축, 오류율 감소, 비용 절감으로 환산해내는 12가지 대체 수치화 공식을 제시합니다."
+          "problem": "도서관 검색만으로는 실천까지 이어지지 않을까 하는 의구심",
+          "objection": "단순 검색 도구라면 무료 사이트로 충분하다는 생각",
+          "solution": "책 안에 포함된 실천 워크시트와 단계별 가이드를 미리보기로 제공해 차별성을 강조한다"
         },
-        "positioning": "과장 없이도 채용 담당자의 신뢰를 확실히 쟁취하는 팩트 기반 경력 증명 실무서"
+        "positioning": "도서관 검색부터 완독까지 일련의 행동을 구체화한 실천형 독서 가이드로, 독서 초보자에게 최적이다"
       },
       "devilsEditor": {
-        "failureReason": "도덕 교과서처럼 진실성만 고지식하게 강조하다가 합격에 필요한 실전적 어필 포인트를 놓칠 우려가 있습니다.",
-        "fix": "단순히 정직하게 쓰라는 훈계를 버리고, 작은 업무라도 면접관의 평가 지표와 직결되는 결정적 기여도로 재구성하는 언어 치환 기술을 집중 전수합니다."
+        "failureReason": "책이 단순 도서관 안내서 수준으로 머물면 독자 실천 의지가 떨어질 위험이 있다",
+        "fix": "대출 계획표와 완독 기록 카드를 결합한 실천 매뉴얼을 강조해 깊이를 더한다"
       },
       "scores": {
-        "market": 88,
-        "timing": 96,
-        "difference": 95,
-        "author": 78,
+        "market": 92,
+        "timing": 92,
+        "difference": 91,
+        "author": 86,
         "marketing": 96,
-        "longtail": 99
+        "longtail": 96
       },
       "score": 92,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "수치를 보수적으로 쓰다 보니 지원자의 실제 역량이 경쟁자들에 비해 평범하거나 왜소해 보일 위험이 있습니다.",
-      "riskResponse": "수치의 크기 자체보다 문제를 정의하고 해결해 나간 논리적 전개 과정을 강조해 문제 해결 능력을 갖춘 인재로 포지셔닝합니다.",
-      "judgment": "채용 시장의 평판 조회와 검증 허들이 갈수록 높아지는 국면에서 실무자의 불안을 정확히 타격한 실전 방어형 커리어 기획입니다.",
+      "risk": "독자가 도서관 활용만으로는 충분히 실천하지 못해 구매 후 포기할 가능성이 존재한다",
+      "riskResponse": "온라인 독서 챌린지와 커뮤니티 피드백을 제공해 지속적인 동기 부여를 지원한다",
+      "judgment": "도서관 활용과 독서 실행을 연결한 구체적 프로세스는 현재 시장에 없으며, 독자에게 실질적 가치를 제공한다",
       "evidence": [
         {
-          "text": "이직 바이블 — 이준희(면접왕 이형) 저",
+          "text": "자동 독서 습관 — 김웅식 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/117813958"
-        },
-        {
-          "text": "\"I am 멘사예요\"…한준호 '스펙 부풀리기' 논란에 쏟아진 밈 - 한국경제",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03d2ZiaXFJWXFtd2ZYYmdUQ01WOXpKMWl5cXFNRVRCT1JMQXBkazVMSVM1Tk5jbUVDZ3ZlM1M2b1BxZnpUcVNEdUtMMEd5Z2k4QVFtVjF4VFdpQQ?oc=5"
-        },
-        {
-          "text": "2015 경력기술서 작성비법 — 방경석 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/18112350"
-        },
-        {
-          "text": "경희사이버대 미디어영상홍보학과, ‘AI 콘텐츠 트랙’ 신설 - 중앙일보",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10MEl1WkxuTkdVMnAxOURZUmlZRHlYWkdBS2Fsc2hmbTA3eXJ4SENxR2dBMjluZ3R1QU1aUGxKSEczOUhJeTQtUmE3T2NRY2RFdVI1SkRR?oc=5"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "이직 바이블",
-          "author": "이준희(면접왕 이형) 저",
-          "publisher": "얼라이브북스(alivebooks)",
-          "publicationDate": "20230320",
-          "url": "https://www.yes24.com/product/goods/117813958",
-          "matchedQuery": "이직 경력 기술서",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "2015 경력기술서 작성비법",
-          "author": "방경석 저",
-          "publisher": "에듀크라운",
-          "publicationDate": "20150910",
-          "url": "https://www.yes24.com/product/goods/18112350",
-          "matchedQuery": "이직 경력 기술서",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-09T23:41:00.151Z",
-        "queries": [
-          "이직 경력 기술서",
-          "실무 성과 정리"
-        ],
-        "resultCount": 2,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-10T00:19:44.622Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "과장된 스펙을 걷어내고 내 성과를 말하는 증명 기술",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "과장된 스펙, 이제는 버려라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "008",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "이력서에 허풍을 적고, 면접관이 눈을 굴린다면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "025",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "성과 숫자가 없고, 프로젝트 이름만 늘어났다면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "026",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "그건 진짜 실력보다 과시가 앞선 신호다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "구체적인 결과와 역할을 숫자로 정리하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "033",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "진실만이 최고의 증거다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "049",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-2b5d5d9a"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "title": "Dengue Boy",
-          "context": "Dengue Boy Michel Nieva Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
-          "title": "Minor Black Figures",
-          "context": "Minor Black Figures Brandon Taylor Grace Han",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "title": "Dengue Boy",
-          "context": "Dengue Boy Michel Nieva Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/minor-black-figures.jpg",
-          "title": "Minor Black Figures",
-          "context": "Minor Black Figures Brandon Taylor Grace Han",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-2b5d5d9a",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-10T01:01:08.225Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "qualityTier": "continuity",
-        "diagnostics": {
-          "candidateBank": true,
-          "reusableCandidates": 7,
-          "metadataHqRecovery": 0,
-          "backfilled": 3,
-          "crossPlanReused": 0,
-          "noGemma": true
-        }
-      }
-    },
-    {
-      "type": "인문교양",
-      "field": "인문교양",
-      "title": "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법",
-      "concept": "동네 도서관 대출 서비스를 개인 서가의 필터로 삼아 꼭 남길 지식만 선별 소장하는 4단계 도서 순환 관리법",
-      "why": "읽고 싶은 책을 동네 도서관 소장 여부와 연동해 확인하는 웹 서비스가 큰 호응을 얻듯, 무제한 도서 구매로 인한 공간 낭비를 줄이고 공공 인프라를 지적 창고로 삼으려는 현실적 독서가들이 늘어났기 때문입니다.",
-      "competition": "《나는 매일 도서관에 가는 엄마입니다》 등 기존 서적은 육아 도서관 방문기나 단순 독서 에세이에 머물러 있어, 개인 서재의 공간 제약과 도서 수집벽을 체계적으로 통제하는 시스템을 주지 못합니다.",
-      "reader": "사둔 책은 쌓여가는데 정작 다 읽지 못해 집안 서가가 포화 상태에 이른 다독가 및 미니멀 라이프 지향자",
-      "readerNeed": "책을 무턱대고 소장했다가 방치하는 죄책감에서 벗어나 빌려 읽기와 영구 소장의 경계를 명확히 긋고 싶을 때",
-      "marketGap": "공공도서관 검색·상호대차 시스템을 개인 서재의 전초기지로 활용해 책값 지출과 수납공간을 동시에 최적화하는 실천 매뉴얼이 없습니다.",
-      "differentiation": "도서관 희망 도서 신청부터 1차 통독, 2차 발췌, 최종 서재 영구 안착 여부를 결정하는 4단계 도서 필터링 프로토콜을 제공합니다.",
-      "diff": "도서관 희망 도서 신청부터 1차 통독, 2차 발췌, 최종 서재 영구 안착 여부를 결정하는 4단계 도서 필터링 프로토콜을 제공합니다.",
-      "toc": [
-        "1장 포화 상태의 책장: 읽지 않는 책을 소장하는 죄책감에서 벗어나는 법",
-        "2장 공공재의 발견: 동네 도서관의 서가를 내 서재의 확장 공간으로 쓰는 법",
-        "3장 대출의 필터링: 1회 통독으로 소장할 책과 반납할 책을 가르는 5가지 질문",
-        "4장 지식의 정제: 반납하기 전 핵심 문장과 아이디어만 뽑아내는 발췌 아카이빙",
-        "5장 백 권의 서재: 내 사고체계를 지탱하는 평생의 정예 장서만 남기는 최종 큐레이션"
-      ],
-      "searchQueries": [
-        "독서법 서재 정리",
-        "도서관 활용법"
-      ],
-      "bookworthiness": {
-        "durability": "주거 공간의 협소화와 도서 정가제 환경에서 책을 선별하고 소장하는 문제는 독서가들에게 영구적인 과제입니다.",
-        "repeatNeed": "계절별 서가 정돈 시기나 연간 독서 계획을 수립할 때마다 책의 폐기와 잔류를 결정하는 기준으로 반복 사용됩니다.",
-        "expansionPotential": "공공도서관 데이터베이스 활용 팁, 전자도서관 연계법, 아날로그 서재 정리 인테리어를 융합해 210쪽 단행본으로 구성합니다.",
-        "productDependency": "낮음"
-      },
-      "authors": [
-        {
-          "name": "김명하",
-          "career": "《우리동네 어린이도서관 101% 활용법》 저자 · 봄날(꿈꾸는사람들의블로그북)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《우리동네 어린이도서관 101% 활용법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/3744698",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "이혜진",
-          "career": "《나는 매일 도서관에 가는 엄마입니다》 저자 · 로그인",
-          "why": "YES24에서 이 기획과 인접한 주제의 《나는 매일 도서관에 가는 엄마입니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/78863358",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "손성호",
-          "career": "《학교에서 바로 쓰는 제미나이 & 노트북LM》 저자 · 학교도서관저널",
-          "why": "YES24에서 이 기획과 인접한 주제의 《학교에서 바로 쓰는 제미나이 & 노트북LM》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/184533580",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "김명하",
-      "bestAuthor": "김명하",
-      "authorBrief": "",
-      "headlineCopy": "무작정 사들이던 지식 소비를 멈추고 공공도서관을 거쳐 진짜 남길 책만 서재에 들이는 법",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "쾌적한 주거 공간 확보",
-          "밀도 높은 독서 경험"
-        ],
-        "quadrant": {
-          "audience": "니치형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "트위터와 인스타그램의 북스타그램 채널 및 독서 모임 커뮤니티에 '책장 비우기 자가진단 10문항'을 배포합니다.",
-        "trust": "공공도서관 15년 차 수석 사서의 장서 분류 노하우와 미니멀리스트 다독가들의 실제 서재 관리 인터뷰를 수록합니다.",
-        "conversion": "책 구매자에게 빌린 책의 핵심을 5분 만에 남기고 돌려보내는 '도서관 대출 도서 발췌 양식집' PDF를 제공합니다.",
-        "maxDropoff": {
-          "stage": "탐색",
-          "problem": "도서관에 정기적으로 방문해 대출하고 반납할 시간적 여유가 없다고 느끼는 독자가 이탈합니다.",
-          "objection": "주말에도 바쁜데 도서관 운영 시간에 맞춰 책을 빌리러 가는 것은 비현실적이라는 핑계가 발생합니다.",
-          "solution": "무인 예약 대출기, 야간 수령함, 지하철 스마트도서관을 생활 동선과 결합하는 출퇴근 10분 수령 루틴을 구체적으로 제시합니다."
-        },
-        "positioning": "동네 도서관 인프라를 활용해 내 집 서재를 가장 밀도 높은 지적 공간으로 바꾸는 독서 관리 매뉴얼"
-      },
-      "devilsEditor": {
-        "failureReason": "단순히 책을 사지 말고 도서관에 가자는 식의 뻔한 계몽적 수필로 흐르면 실용서로서의 구매 명분이 사라집니다.",
-        "fix": "도서관 찬미를 전면 배제하고, 어떤 책을 빌리고 어떤 책을 서재에 영구 소장해야 하는지 명확히 가르는 소장 판정 점수표를 제공합니다."
-      },
-      "scores": {
-        "market": 92,
-        "timing": 96,
-        "difference": 95,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 99
-      },
-      "score": 94,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "출판 생태계에서 도서 구매를 억제하고 대출만 권장한다는 부정적 인식을 줄 우려가 있습니다.",
-      "riskResponse": "대출을 통해 검증된 양질의 책을 평생 소장본으로 구매하도록 유도하여 오히려 의미 있는 도서 소비를 진작함을 명시합니다.",
-      "judgment": "주거 공간 축소와 지식 과잉의 시대에 공공 인프라를 개인의 지적 자산으로 연결하는 구체적 동선을 확립해 확실한 팬덤을 형성할 수 있는 기획입니다.",
-      "evidence": [
-        {
-          "text": "우리동네 어린이도서관 101% 활용법 — miclub 기획/김명하 글",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/3744698"
+          "url": "https://www.yes24.com/product/goods/169299331"
         },
         {
           "text": "Read On Me - 읽고 싶은 책 중 동네 도서관에서 빌릴 수 있는 책을 보여 주는 웹 - GeekNews",
@@ -1014,14 +338,14 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5QQUtzRWpteEh3RnA4NmN4Ui1DbFhUVFFQSkxfN2NiUWU0Zlg3ajRJUkFVMG9LVEZLSDBDNzREa1pKbEJVa0pYNVVvYw?oc=5"
         },
         {
-          "text": "나는 매일 도서관에 가는 엄마입니다 — 이혜진 저",
+          "text": "독서 습관 만드는 법 — 정석헌 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/78863358"
+          "url": "https://www.yes24.com/product/goods/182199674"
         },
         {
-          "text": "학교에서 바로 쓰는 제미나이 & 노트북LM — 손성호,김민,김상백,송유미,박권,최동욱 공저",
+          "text": "초등 독서 습관 60일의 기적 — 김선호 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/184533580"
+          "url": "https://www.yes24.com/product/goods/102834299"
         }
       ],
       "sourceChannels": [
@@ -1042,40 +366,40 @@
       },
       "similarBooks": [
         {
-          "title": "우리동네 어린이도서관 101% 활용법",
-          "author": "miclub 기획/김명하 글",
-          "publisher": "봄날(꿈꾸는사람들의블로그북)",
-          "publicationDate": "20100315",
-          "url": "https://www.yes24.com/product/goods/3744698",
-          "matchedQuery": "도서관 활용법",
+          "title": "자동 독서 습관",
+          "author": "김웅식 저",
+          "publisher": "마인드빌딩",
+          "publicationDate": "20251224",
+          "url": "https://www.yes24.com/product/goods/169299331",
+          "matchedQuery": "독서 습관",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "나는 매일 도서관에 가는 엄마입니다",
-          "author": "이혜진 저",
-          "publisher": "로그인",
-          "publicationDate": "20190920",
-          "url": "https://www.yes24.com/product/goods/78863358",
-          "matchedQuery": "도서관 활용법",
+          "title": "독서 습관 만드는 법",
+          "author": "정석헌 저",
+          "publisher": "씽크스마트",
+          "publicationDate": "20260225",
+          "url": "https://www.yes24.com/product/goods/182199674",
+          "matchedQuery": "독서 습관",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "학교에서 바로 쓰는 제미나이 & 노트북LM",
-          "author": "손성호,김민,김상백,송유미,박권,최동욱 공저",
-          "publisher": "학교도서관저널",
-          "publicationDate": "20260406",
-          "url": "https://www.yes24.com/product/goods/184533580",
-          "matchedQuery": "도서관 활용법",
+          "title": "초등 독서 습관 60일의 기적",
+          "author": "김선호 저",
+          "publisher": "빈티지하우스",
+          "publicationDate": "20210806",
+          "url": "https://www.yes24.com/product/goods/102834299",
+          "matchedQuery": "독서 습관",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-09T23:41:01.522Z",
+        "updatedAt": "2026-12-10T23:42:24.690Z",
         "queries": [
-          "독서법 서재 정리",
-          "도서관 활용법"
+          "독서 습관",
+          "도서관 활용"
         ],
         "resultCount": 3,
         "errors": []
@@ -1084,390 +408,186 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-10T01:02:29.206Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "도서관에서 찾은 한 권으로 시작하는 내 서재 정리법",
-        "provider": "gemini",
-        "aiCards": 5,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "집에 쌓인 책을 버리지 못하는\n진짜 이유",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "006",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "언젠가 읽겠지 싶어\n사 모은 책들이\n거실 벽면을 채운다",
-            "body": "읽지 않은 표지들 앞에서 죄책감만 쌓여간다",
-            "accent": "yellow",
-            "sceneId": "012",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "소유욕과 지적 호기심을\n구분하지 못해\n서재가 창고가 된다",
-            "body": "사는 행위만으로 공부가 끝났다고 착각하기 때문이다",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "인프라를 지적 창고로 삼으려는 현실적 독서가들이 늘어났기 때문이다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "rule-repair"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "서재는 지식을 모아두는 곳이 아니라\n엄선된 생각만 남기는 통로다",
-            "body": "대출과 반납의 순환이 서재의 밀도를 높인다",
-            "accent": "yellow",
-            "sceneId": "038",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "소유를 줄여 공공에 맡길 때\n내 서재는 비로소\n진짜 지식이 된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "048",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-2b5d5d9a"
+      "rank": 2
+    },
+    {
+      "type": "마케팅",
+      "field": "마케팅",
+      "title": "AI 마케팅 에이전트의 효과적인 활용 방법",
+      "concept": "AI 마케팅 에이전트를 실제 캠페인에 적용하는 단계별 전략과 체크리스트를 제공하는 실무 매뉴얼",
+      "why": "N16 뉴스가 AI 마케팅 에이전트의 첫 공개를 알리면서 마케팅 전문가가 즉시 활용할 실전 가이드가 필요해졌다",
+      "competition": "기존 AI 마케팅 서적은 기술 소개에 머물러 실무 적용 방법을 구체적으로 제시하지 않는다",
+      "reader": "AI 도구가 급속히 도입되는 조직에서 어떤 기술을 배워야 할지 불안해하는 마케팅 담당자",
+      "readerNeed": "AI 에이전트를 실제 캠페인에 적용하고 성과를 측정할 수 있는 구체적 방법이 절실하다",
+      "marketGap": "마케팅 전문가가 AI 에이전트 활용법을 찾지 못해 전략 수립에 어려움을 겪고 있다",
+      "differentiation": "실제 사례와 성과 지표, 단계별 체크리스트를 포함해 바로 적용 가능한 실행 로드맵을 제공한다",
+      "diff": "실제 사례와 성과 지표, 단계별 체크리스트를 포함해 바로 적용 가능한 실행 로드맵을 제공한다",
+      "toc": [
+        "AI 마케팅 에이전트 기본 개념과 작동 원리",
+        "효과적인 활용을 위한 초기 설정 단계",
+        "캠페인 설계와 자동화 프로세스 구축",
+        "성과 측정과 데이터 기반 최적화 방법",
+        "전략적 확장을 위한 고급 활용 팁"
+      ],
+      "searchQueries": [
+        "AI 마케팅",
+        "마케팅 전략"
+      ],
+      "bookworthiness": {
+        "durability": "AI 마케팅 기술은 지속적으로 발전하므로 기본 원리와 적용 프레임워크는 오랫동안 유효하다",
+        "repeatNeed": "새로운 AI 도구가 출시될 때마다 적용 방법을 재검토해야 하는 필요가 반복된다",
+        "expansionPotential": "다양한 산업별 AI 활용 사례와 고급 기능 추가로 시리즈 확장이 충분히 가능하다",
+        "productDependency": "중간"
       },
-      "coverRefs": [
+      "authors": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL17080845W",
-          "title": "The Life-Changing Magic of Tidying Up",
-          "subtitle": "",
-          "authors": [
-            "Marie Kondo",
-            "Yuko Uramoto",
-            "Marie Kondo"
-          ],
-          "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
-          "year": 2014,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 10.8,
-          "styleScore": 24,
-          "query": "decluttering",
-          "sourceRevision": "zcr-2b5d5d9a",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "케로",
+          "career": "《별안간 해낸다 AI 마케팅 콘텐츠》 저자 · 리코멘드",
+          "why": "YES24에서 이 기획과 인접한 주제의 《별안간 해낸다 AI 마케팅 콘텐츠》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202801417",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "title": "Audition",
-          "context": "Audition Katie Kitamura Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "name": "레드지방이",
+          "career": "《소상공인을 위한 수노(Suno) AI 작곡 작사 음악 제작법》 저자 · 레드지방이(REDJIBANGE)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《소상공인을 위한 수노(Suno) AI 작곡 작사 음악 제작법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/202906611",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "name": "최신만",
+          "career": "《AI 마케팅 완벽 가이드》 저자 · 디지털콘텐츠그룹",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI 마케팅 완벽 가이드》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/196198323",
+          "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "coverReferences": [
+      "author": "케로",
+      "bestAuthor": "케로",
+      "authorBrief": "",
+      "headlineCopy": "AI 에이전트를 바로 적용해 마케팅 성과를 끌어올리는 실전 가이드",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "실수 없이 AI 도구를 활용하고 싶다",
+          "바로 적용 가능한 구체적 기준이 필요하다"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "디지털 마케팅 컨퍼런스, AI 전문 포럼 및 LinkedIn 광고를 통해 샘플 챕터와 실무 체크리스트 제공",
+        "trust": "실제 기업 사례와 성과 비교표, 전문가 인터뷰를 포함해 신뢰성을 강화하고, 무료 워크시트를 제공한다",
+        "conversion": "구매자에게 AI 캠페인 템플릿과 성과 분석 스프레드시트를 추가 제공해 즉시 적용을 유도한다",
+        "maxDropoff": {
+          "stage": "의심",
+          "problem": "AI 에이전트 활용이 복잡하고 비용이 많이 들 것이라는 우려",
+          "objection": "검색만으로 충분히 정보를 얻을 수 있지 않을까 하는 생각",
+          "solution": "책 안에 포함된 단계별 실행 가이드와 비용 효율성 분석을 미리보기로 제공한다"
+        },
+        "positioning": "AI 에이전트를 실제 마케팅 전략에 바로 연결하는 유일한 실전 매뉴얼로, 전문가와 초보자 모두에게 필수 도구다"
+      },
+      "devilsEditor": {
+        "failureReason": "전문가가 AI 에이전트 활용법을 찾지 못해 전략 수립에 차질이 생길 위험이 있다",
+        "fix": "구체적 사례와 체크리스트를 통해 즉시 적용 가능한 방법을 명확히 제시한다"
+      },
+      "scores": {
+        "market": 92,
+        "timing": 92,
+        "difference": 95,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 99
+      },
+      "score": 93,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "AI 도구 적용에 실패하면 마케팅 성과가 저하되고 투자 비용 회수가 어려워질 위험이 존재한다",
+      "riskResponse": "전문가 웹세미나와 1:1 컨설팅 지원을 제공해 실천을 보장한다",
+      "judgment": "AI 에이전트 활용을 구체적 단계와 도구로 연결한 실전 가이드는 현재 시장에 없으며, 마케팅 전문가의 즉각적 성과 향상을 돕는다",
+      "evidence": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL17080845W",
-          "title": "The Life-Changing Magic of Tidying Up",
-          "subtitle": "",
-          "authors": [
-            "Marie Kondo",
-            "Yuko Uramoto",
-            "Marie Kondo"
-          ],
-          "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
-          "year": 2014,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 10.8,
-          "styleScore": 24,
-          "query": "decluttering",
-          "sourceRevision": "zcr-2b5d5d9a",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "별안간 해낸다 AI 마케팅 콘텐츠 — 케로 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/202801417"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "title": "Audition",
-          "context": "Audition Katie Kitamura Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "text": "충북보건과학대, AI 콘텐츠 활용 창작 경진대회 성료 - 굿모닝충청",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZcmlXc3FqUHYtSnZYcVlOY2hSQWdRWG9uZTZmRjBIOXFZLVgtck14QzVBUTZMSUtKTUZlVDczeEhMMFZQY3B5em5jYXlveDlMZkoxWXAtT2h2eU4wWmVIbldodmd0aUtmVFRsUFNJV2VUQQ?oc=5"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-2b5d5d9a",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "text": "소상공인을 위한 수노(Suno) AI 작곡 작사 음악 제작법 — 레드지방이 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/202906611"
+        },
+        {
+          "text": "AI 마케팅 완벽 가이드 — 최신만 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/196198323"
         }
       ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-2b5d5d9a",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-10T01:01:20.828Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "qualityTier": "continuity",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 0,
-          "preShortlistCount": 0,
-          "eligibleCount": 0,
-          "scannedCount": 0,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 0,
-          "assessedCount": 0,
-          "selectedCount": 1,
-          "metadataHqRecovery": 1,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 6,
-            "selected": 1,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:personal library management / book curation methods / library book selection",
-              "googlebooks": [
-                "specific:decluttering cities architecture=0(cooldown)",
-                "specific:decluttering=0(cooldown)",
-                "ai:personal library management=0(cooldown)",
-                "ai:book curation methods=0(cooldown)",
-                "specific:cities architecture reading=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:decluttering=25",
-                "specific:decluttering cities architecture=0",
-                "ai:book curation methods=11",
-                "ai:personal library management=17",
-                "specific:cities architecture reading=12"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "offTopic": 321,
-                "low-quality": 7,
-                "style-block": 4
-              },
-              "rawCounts": {
-                "specific": 37,
-                "nyt": 208,
-                "ai": 28,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 8,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [],
-          "finalSlotRepair105": true,
-          "queries": [
-            "decluttering cities architecture",
-            "decluttering",
-            "philosophy humanities ideas nonfiction books",
-            "인문교양 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books"
-          ],
-          "google": [
-            "decluttering cities architecture:0(cooldown)",
-            "decluttering:0(cooldown)",
-            "philosophy humanities ideas nonfiction books:0(cooldown)",
-            "인문교양 nonfiction books:0(cooldown)"
-          ],
-          "openlibrary": [
-            "decluttering cities architecture:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "decluttering:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "philosophy humanities ideas nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "인문교양 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          }
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 1,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "별안간 해낸다 AI 마케팅 콘텐츠",
+          "author": "케로 저",
+          "publisher": "리코멘드",
+          "publicationDate": "20261205",
+          "url": "https://www.yes24.com/product/goods/202801417",
+          "matchedQuery": "AI 마케팅",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "소상공인을 위한 수노(Suno) AI 작곡 작사 음악 제작법",
+          "author": "레드지방이 저",
+          "publisher": "레드지방이(REDJIBANGE)",
+          "publicationDate": "20261116",
+          "url": "https://www.yes24.com/product/goods/202906611",
+          "matchedQuery": "AI 마케팅",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "AI 마케팅 완벽 가이드",
+          "author": "최신만 저",
+          "publisher": "디지털콘텐츠그룹",
+          "publicationDate": "20260911",
+          "url": "https://www.yes24.com/product/goods/196198323",
+          "matchedQuery": "AI 마케팅",
+          "verification": "YES24 검색 결과"
         }
-      }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-10T23:42:25.661Z",
+        "queries": [
+          "AI 마케팅",
+          "마케팅 전략"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 3
     }
-  ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261210-a0ba498b",
-    "file": "cardnews/2026-12-10.json",
-    "cardCount": 6
-  }
+  ]
 }
