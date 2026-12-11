@@ -3,7 +3,7 @@
   "planDay": "2026-12-11",
   "planSetId": "zps-20261211-11c746d5",
   "generatedAt": "2026-12-10T23:45:25.020Z",
-  "publishedAt": "2026-12-11T00:19:23.480Z",
+  "publishedAt": "2026-12-11T00:19:40.563Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-11T00:18:00.045Z",
+        "generatedAt": "2026-12-11T00:19:33.144Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -259,81 +259,78 @@
           ]
         },
         "bookTitle": "지역 경제 발전을 위한 균형발전의 중요성",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "gemini",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "강한 선언",
-            "headline": "지방 정책 변화에 맞춰 지역 경제를 성장시키는 실전 가이드",
+            "headline": "서울만 보다가\n내 자산이 무너진다",
             "body": "",
             "accent": "yellow",
             "sceneId": "003",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "warning",
             "beat": "공감",
-            "headline": "파악하고 정책 현장에 바로 적용할 수 있는 실무 도구가 필요하다.",
-            "body": "",
+            "headline": "금리와 정책이 바뀔 때\n지방 자산부터 흔들린다",
+            "body": "판단 기준이 없어 불안만 커진다.",
             "accent": "yellow",
             "sceneId": "029",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "구체적 증상",
-            "headline": "균형발전을 이해하고 실제 정책 현장에 적용하도록 돕는 실전 가이드.",
-            "body": "",
+            "headline": "중앙 뉴스만 살피고\n지자체 예산을 놓치고\n현장 흐름을 무시한다면",
+            "body": "손실은 이미 시작된 셈이다.",
             "accent": "yellow",
             "sceneId": "026",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "판단 기준",
-            "headline": "전환점을 강조하면서 지역 경제 전문가의 실무 지식이 절실해졌다.",
-            "body": "",
+            "headline": "지역의 자율성은 곧\n자본의 이동 경로를 뜻한다",
+            "body": "돈이 머무는 길목을 봐야 한다.",
             "accent": "yellow",
             "sceneId": "015",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "해결",
-            "headline": "통해 균형발전 전략을 단계별로 실행하도록 설계된 유일한 실전 매뉴얼.",
-            "body": "",
+            "headline": "지방정부 투자 계획부터\n체크리스트로 대조하라",
+            "body": "정책 현장의 수치를 먼저 확인하라.",
             "accent": "yellow",
             "sceneId": "037",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "강한 결론",
-            "headline": "균형발전 전략을 찾지 못해 현장 의사결정이 지연될 위험이 있다.",
+            "headline": "지역의 흐름을 읽는 자가\n다음 판의 중심에 선다",
             "body": "",
             "accent": "yellow",
             "sceneId": "049",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b93fb62"
       },
       "coverRefs": [
@@ -831,7 +828,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-11T00:18:00.045Z",
+        "generatedAt": "2026-12-11T00:19:33.144Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -856,10 +853,10 @@
           ]
         },
         "bookTitle": "도서관 대출 목록으로 완성하는 실천 독서법",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "gemini",
+        "aiCards": 5,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
@@ -870,67 +867,64 @@
             "accent": "yellow",
             "sceneId": "005",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "rule-repair"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "대출 계획을 세워 독서를 꾸준히 이어갈 수 있는 체계가 필요하다.",
-            "body": "",
+            "headline": "퇴근길 불 켜진 열람실\n서가 사이를 천천히 걷는다",
+            "body": "종이 냄새가 마음을 차분히 누른다.",
             "accent": "yellow",
             "sceneId": "017",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "검색부터 대출·완독 기록까지 일상에 녹아드는 독서 실행 시스템 제공.",
-            "body": "",
+            "headline": "사두고 펼치지 못한\n수많은 제목이 떠올라\n가슴 한구석이 무거웠다",
+            "body": "읽지 못한 마음이 밀려온다.",
             "accent": "yellow",
             "sceneId": "024",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "수요 급증을 보도하면서 즉시 활용 가능한 독서 관리 도구가 필요해졌다.",
-            "body": "",
+            "headline": "하지만 대출 일주일은\n삶에 작은 리듬을 만든다",
+            "body": "반납 기한이 읽는 힘을 깨운다.",
             "accent": "yellow",
             "sceneId": "019",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "루트, 독서 카드 작성까지 5단계 실천 서식을 제공하는 유일한 책이다.",
-            "body": "",
+            "headline": "한 주의 빌린 기록이\n흩어진 하루를 묶어 준다",
+            "body": "작은 카드 한 장으로 족하다.",
             "accent": "yellow",
             "sceneId": "039",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "단순 관 안내서 수준으로 머물면 독자 실천 의지가 떨어질 위험이 있다.",
+            "headline": "책을 빌려오는 길\n내 계절도 조금씩 깊어진다",
             "body": "",
             "accent": "yellow",
             "sceneId": "047",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b93fb62"
       },
       "coverRefs": [
@@ -1428,7 +1422,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-11T00:18:00.045Z",
+        "generatedAt": "2026-12-11T00:19:33.144Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1453,81 +1447,78 @@
           ]
         },
         "bookTitle": "AI 마케팅 에이전트의 효과적인 활용 방법",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "gemini",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "궁금증",
-            "headline": "AI 에이전트를 바로 적용해 성과를 끌어올리는 실전 가이드",
+            "headline": "AI를 써도 성과가\n오르지 않는 진짜 이유",
             "body": "",
             "accent": "yellow",
             "sceneId": "008",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "현상",
-            "headline": "실제 캠페인에 적용하고 성과를 측정할 수 있는 구체적 방법이 절실하다.",
-            "body": "",
+            "headline": "새 도구를 계속 넣어도\n결과물은 여전히 평범하다",
+            "body": "작업 시간은 줄지 않는다.",
             "accent": "yellow",
             "sceneId": "015",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "analysis",
             "beat": "원리",
-            "headline": "캠페인에 적용하는 단계별 전략과 체크리스트를 제공하는 실무 매뉴얼.",
-            "body": "",
+            "headline": "명령어 입력이 아니라\n일의 단계를 나누지 못해\n작업이 중간에 멈춘다",
+            "body": "도구가 아닌 설계의 문제다.",
             "accent": "yellow",
             "sceneId": "012",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "설명",
-            "headline": "공개를 알리면서 마케팅 전문가가 즉시 활용할 실전 가이드가 필요해졌다.",
-            "body": "",
+            "headline": "기획부터 지표 분석까지\n에이전트에 역할을 쪼개야\n성과가 즉시 달라진다",
+            "body": "실행 로드맵이 결과를 가른다.",
             "accent": "yellow",
             "sceneId": "013",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "통찰",
-            "headline": "단계별 체크리스트를 포함해 바로 적용 가능한 실행 로드맵을 제공한다.",
-            "body": "",
+            "headline": "자동화는 기술 문제가 아니라\n측정 기준을 세우는 일이다",
+            "body": "체크리스트로 과정을 검증하라.",
             "accent": "yellow",
             "sceneId": "035",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "핵심 메시지",
-            "headline": "에이전트 활용법을 찾지 못해 전략 수립에 차질이 생길 위험이 있다.",
+            "headline": "도구에 끌려가지 않고\n목표를 쥐는 자가 이긴다",
             "body": "",
             "accent": "yellow",
             "sceneId": "045",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-2b93fb62"
       },
       "coverRefs": [
