@@ -9,13 +9,13 @@
     "주 52시간제 도입 후 중소기업 매출 회복 전략",
     "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-12T00:18:00.048Z",
+  "provider": "mixed:gemini+groq",
+  "generatedAt": "2026-12-12T00:19:21.895Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-12T00:18:00.048Z",
+      "generatedAt": "2026-12-12T00:19:15.335Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,87 +40,84 @@
         ]
       },
       "bookTitle": "AI 번역 사태에 대비하는 출판 신뢰 관리법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "AI 번역 오류, 예방과 투명 대응으로 출판 신뢰를 지킨다.",
+          "headline": "기술이 정교해질수록\n신뢰가 먼저 무너지는\n진짜 이유",
           "body": "",
           "accent": "yellow",
           "sceneId": "010",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "때 신속히 대응하고 독자 신뢰를 회복할 구체적인 방안이 필요하다.",
-          "body": "",
+          "headline": "매끄러운 결과물 속에\n치명적인 오역이 숨어\n그대로 인쇄된다",
+          "body": "겉보기엔 완벽해 보여 쉽게 지나친다",
           "accent": "yellow",
           "sceneId": "013",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "위기 커뮤니케이션 가이드를 제공해 출판사의 신뢰를 사전에 보호한다.",
-          "body": "",
+          "headline": "기계는 맥락을 모르고\n단어를 조합하기에\n그럴듯한 거짓을 낳는다",
+          "body": "출력물의 유려함이 검증을 방해한다",
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "보도하면서 AI 번역 오류가 신뢰 위기로 직결되는 현실을 보여준다.",
-          "body": "",
+          "headline": "기계의 속도에 맞추다\n인간의 교열 과정을\n생략한 구조가 화를 부른다",
+          "body": "속도를 좇다 기준선이 사라진 결과다",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "동시에 제공해 실시간 대응과 사후 모니터링까지 일괄 관리한다.",
-          "body": "",
+          "headline": "검증은 기술의 몫이 아닌\n인간 편집자의\n윤리적 원칙이어야 한다",
+          "body": "오류를 숨기지 않는 태도가 신뢰를 만든다",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "검증 절차가 복잡해 현장 적용이 어려울 수 있다.",
+          "headline": "가장 빠른 기술 앞에서도\n마지막 기준은\n언제나 인간의 눈이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-5ba95fca"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-12T00:18:00.048Z",
+      "generatedAt": "2026-12-12T00:19:21.895Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "주 52시간제 도입 후 중소기업 매출 회복 전략",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "52시간제, 매출 회복을 위한 새로운 기회가 된다.",
+          "headline": "AI 번역 실수, 바로 잡지 않으면 브랜드가 무너진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "003",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "인력 운영 혼란과 매출 감소 위기를 극복할 실질적인 전략이 필요하다.",
+          "headline": "번역 오류가 독자 불만으로 이어지고 있다",
           "body": "",
           "accent": "yellow",
           "sceneId": "029",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "인력 효율을 높이고 매출을 회복하는 구체적인 실행 로드맵을 제공한다.",
+          "headline": "잘못된 용어가 나오고, 의미가 뒤틀리고, 리뷰가 감소한다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "030",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "N14 뉴스가 ‘주 52시간제 도입 후 고용·매출 감소?",
+          "headline": "이는 출판사의 신뢰 위기이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "단계별 실행 체크리스트를 통해 바로 적용 가능한 로드맵을 제공한다.",
+          "headline": "즉시 체크리스트로 검증하고, 투명하게 사과하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "033",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "전문 용어가 과다해 실무 적용이 어려울 수 있다.",
+          "headline": "신뢰는 검증에서 시작된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "043",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-5ba95fca"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-12T00:18:00.048Z",
+      "generatedAt": "2026-12-12T00:19:15.335Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "AI 콘텐츠, 독자 설문으로 맞춤 전환한다.",
+          "headline": "화면 너머로 쏟아지는 말들,\n정작 당신의 마음은\n어디에 닿아 있을까",
           "body": "",
           "accent": "yellow",
           "sceneId": "007",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "파악하고, 이를 기반으로 맞춤형 으로 전환할 방법이 필요하다.",
-          "body": "",
+          "headline": "매일 아침 피드에 걸린\n매끄러운 문장들을\n손가락으로 무심히 넘긴다",
+          "body": "완벽하게 정돈된 글이 낯설게 스쳐 간다",
           "accent": "yellow",
           "sceneId": "013",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "세그먼트별 맞춤 메시지와 채널 전략을 설계하는 프로세스를 제공한다.",
-          "body": "",
+          "headline": "편리함 속에 담긴 말이\n내 이야기 같지 않아\n어딘가 헛헛해지는 순간",
+          "body": "기계가 건넨 답은 마음을 울리지 못한다",
           "accent": "yellow",
           "sceneId": "022",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "N16 뉴스가 ‘AI 콘텐츠 어디서 어떻게 접하나요?",
-          "body": "",
+          "headline": "하지만 한 사람의\n진짜 목소리를 묻는 순간\n차가운 글에 온기가 돈다",
+          "body": "설문 칸에 적힌 짧은 답이 길을 비춘다",
           "accent": "yellow",
           "sceneId": "011",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "데이터 시각화 예시를 제공해 바로 실행 가능한 맞춤 전략을 제시한다.",
-          "body": "",
+          "headline": "독자의 결핍을 듣고\n그들이 서 있는 자리로\n다정하게 다가서는 일",
+          "body": "기술을 빌려 사람의 안부를 묻는다",
           "accent": "yellow",
           "sceneId": "037",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "설문 도구 사용법이 복잡해 실무 적용이 어려울 수 있다.",
+          "headline": "아무리 정교한 문장도\n마음을 먼저 듣지 않으면\n결코 가닿지 못한다",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-5ba95fca"
     }
   ]
