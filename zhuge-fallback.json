@@ -3,7 +3,7 @@
   "planDay": "2026-12-12",
   "planSetId": "zps-20261212-0e2645bb",
   "generatedAt": "2026-12-11T23:47:08.871Z",
-  "publishedAt": "2026-12-12T00:10:03.863Z",
+  "publishedAt": "2026-12-12T00:18:05.274Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -221,7 +221,112 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1
+      "rank": 1,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-12T00:18:00.048Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "forest",
+          "label": "포레스트형",
+          "tone": "지식·통찰 교양형",
+          "flow": [
+            "궁금증",
+            "현상",
+            "원리",
+            "설명",
+            "통찰",
+            "핵심 메시지"
+          ]
+        },
+        "bookTitle": "AI 번역 사태에 대비하는 출판 신뢰 관리법",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "궁금증",
+            "headline": "AI 번역 오류, 예방과 투명 대응으로 출판 신뢰를 지킨다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "010",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "analysis",
+            "beat": "현상",
+            "headline": "때 신속히 대응하고 독자 신뢰를 회복할 구체적인 방안이 필요하다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "013",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "analysis",
+            "beat": "원리",
+            "headline": "위기 커뮤니케이션 가이드를 제공해 출판사의 신뢰를 사전에 보호한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "014",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "설명",
+            "headline": "보도하면서 AI 번역 오류가 신뢰 위기로 직결되는 현실을 보여준다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "015",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "통찰",
+            "headline": "동시에 제공해 실시간 대응과 사후 모니터링까지 일괄 관리한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "039",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "핵심 메시지",
+            "headline": "검증 절차가 복잡해 현장 적용이 어려울 수 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "041",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-5ba95fca"
+      }
     },
     {
       "type": "경영",
@@ -400,7 +505,112 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2
+      "rank": 2,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-12T00:18:00.048Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "heist",
+          "label": "하이스트형",
+          "tone": "직설·후킹형",
+          "flow": [
+            "강한 선언",
+            "공감",
+            "구체적 증상",
+            "판단 기준",
+            "해결",
+            "강한 결론"
+          ]
+        },
+        "bookTitle": "주 52시간제 도입 후 중소기업 매출 회복 전략",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "강한 선언",
+            "headline": "52시간제, 매출 회복을 위한 새로운 기회가 된다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "003",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "warning",
+            "beat": "공감",
+            "headline": "인력 운영 혼란과 매출 감소 위기를 극복할 실질적인 전략이 필요하다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "029",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "warning",
+            "beat": "구체적 증상",
+            "headline": "인력 효율을 높이고 매출을 회복하는 구체적인 실행 로드맵을 제공한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "030",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "판단 기준",
+            "headline": "N14 뉴스가 ‘주 52시간제 도입 후 고용·매출 감소?",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "015",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "해결",
+            "headline": "단계별 실행 체크리스트를 통해 바로 적용 가능한 로드맵을 제공한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "033",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "강한 결론",
+            "headline": "전문 용어가 과다해 실무 적용이 어려울 수 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "043",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-5ba95fca"
+      }
     },
     {
       "type": "마케팅",
@@ -579,8 +789,120 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3
+      "rank": 3,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-12T00:18:00.048Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "film",
+          "label": "필름형",
+          "tone": "감성 매거진형",
+          "flow": [
+            "감성 문장",
+            "장면",
+            "감정",
+            "관점 전환",
+            "수용",
+            "여운"
+          ]
+        },
+        "bookTitle": "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "감성 문장",
+            "headline": "AI 콘텐츠, 독자 설문으로 맞춤 전환한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "007",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "analysis",
+            "beat": "장면",
+            "headline": "파악하고, 이를 기반으로 맞춤형 으로 전환할 방법이 필요하다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "013",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "warning",
+            "beat": "감정",
+            "headline": "세그먼트별 맞춤 메시지와 채널 전략을 설계하는 프로세스를 제공한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "022",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "관점 전환",
+            "headline": "N16 뉴스가 ‘AI 콘텐츠 어디서 어떻게 접하나요?",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "011",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "수용",
+            "headline": "데이터 시각화 예시를 제공해 바로 실행 가능한 맞춤 전략을 제시한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "037",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "여운",
+            "headline": "설문 도구 사용법이 복잡해 실무 적용이 어려울 수 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "041",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-5ba95fca"
+      }
     }
   ],
+  "cardnewsAutomation": {
+    "status": "ok",
+    "version": "v2.15.24-cardnews-3styles",
+    "planSetId": "zps-20261212-0e2645bb",
+    "file": "cardnews/2026-12-12.json",
+    "cardCount": 6
+  },
   "fallback": true
 }
