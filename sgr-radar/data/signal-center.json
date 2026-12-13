@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 13. 오전 11:23:41",
+  "updatedAt": "2026. 12. 14. 오전 01:26:45",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -48,6 +48,20 @@
           "url": "https://www.hani.co.kr/arti/politics/politics_general/1291742.html"
         },
         {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236106",
+          "title": "어디 학교서 시국선언 했나…'실시간 지도'까지 등장",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T06:56:00Z",
+          "publishedAt": "2026-12-13T06:56:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236106",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
+        },
+        {
           "id": "https://www.pressian.com/pages/articles/2026121310490858099",
           "title": "[속보] 李대통령, '집값 띄우기' 정조준…\"예외없이 엄벌\"",
           "source": "pressian.com",
@@ -58,20 +72,6 @@
           "publishedAt": "2026-12-13T02:16:00Z",
           "summary": "",
           "url": "https://www.pressian.com/pages/articles/2026121310490858099"
-        },
-        {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236065",
-          "title": "또 학교에 외부인 침입…둔기 들고 모교 찾아간 20대 졸업생 체포",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-13",
-          "dateRaw": "2026-12-13T00:50:00Z",
-          "publishedAt": "2026-12-13T00:50:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236065",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
         },
         {
           "id": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291797&CMPT_CD=M0153",
@@ -110,28 +110,30 @@
           "url": "https://biz.heraldcorp.com/article/10966801"
         },
         {
-          "id": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003292935&PAGE_CD=PSTAR&CMPT_CD=S5002",
-          "title": "공장에서 번 돈 사기로 잃은 스물넷 청년... 서독제 '대상'의 이유",
-          "source": "star.ohmynews.com",
+          "id": "https://www.mk.co.kr/news/business/12231981",
+          "title": "미국투자이민·기업비자 전문 국민이주㈜, 국내 기업 미국 진출 해법 제시",
+          "source": "mk.co.kr",
           "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:33:00Z",
-          "publishedAt": "2026-12-10T10:33:00Z",
+          "sourceCountry": "KR",
+          "date": "2026-12-11",
+          "dateRaw": "2026-12-11T16:00:00Z",
+          "publishedAt": "2026-12-11T16:00:00Z",
           "summary": "",
-          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003292935&PAGE_CD=PSTAR&CMPT_CD=S5002"
+          "url": "https://www.mk.co.kr/news/business/12231981",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
         },
         {
-          "id": "https://www.etnews.com/20261210000392",
-          "title": "신용보증기금, 서울 6개 대학과 청년창업 지원",
+          "id": "https://www.etnews.com/20261213000015",
+          "title": "수출입은행, 청년·난치성 환우에 12억5000만원 후원",
           "source": "etnews.com",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T05:41:07Z",
-          "publishedAt": "2026-12-10T05:41:07Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T00:30:06Z",
+          "publishedAt": "2026-12-13T00:30:06Z",
           "summary": "",
-          "url": "https://www.etnews.com/20261210000392",
+          "url": "https://www.etnews.com/20261213000015",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         }
@@ -139,11 +141,15 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 5
+          "count": 4
         },
         {
           "word": "청년",
-          "count": 5
+          "count": 4
+        },
+        {
+          "word": "이민",
+          "count": 1
         },
         {
           "word": "주거",
@@ -157,18 +163,18 @@
     "economy": {
       "items": [
         {
-          "id": "https://www.etnews.com/20261210000476",
-          "title": "투자자 만나고 성장 전략 듣고…경기혁신센터, 판교서 '스타트업 연결의 장' 개최",
+          "id": "https://www.etnews.com/20261213000093",
+          "title": "한화손보, 소비자중심경영 10회 연속 인증…2029년까지 자격 유지",
           "source": "etnews.com",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T07:58:03Z",
-          "publishedAt": "2026-12-10T07:58:03Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T04:39:16Z",
+          "publishedAt": "2026-12-13T04:39:16Z",
           "summary": "",
-          "url": "https://www.etnews.com/20261210000476",
+          "url": "https://www.etnews.com/20261213000093",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
+          "signalFieldHint": "economy"
         },
         {
           "id": "https://www.mk.co.kr/news/society/12232130",
@@ -185,16 +191,16 @@
           "signalFieldHint": "humanities"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261210143240",
-          "title": "업무 자동화는 옛말…달파 \"AI, 기업 경영 판단까지 돕는다\"",
+          "id": "https://zdnet.co.kr/view/?no=20261213201725",
+          "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
           "source": "zdnet.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T07:41:38Z",
-          "publishedAt": "2026-12-10T07:41:38Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T11:28:24Z",
+          "publishedAt": "2026-12-13T11:28:24Z",
           "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261210143240",
+          "url": "https://zdnet.co.kr/view/?no=20261213201725",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -249,18 +255,6 @@
           "url": "https://www.radioseoul1650.com/archives/165196"
         },
         {
-          "id": "http://inews24.com/view/2036258",
-          "title": "SK하이닉스, 말레이시아에 후공정 공장 짓기로…공급망 다변화",
-          "source": "inews24.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "http://inews24.com/view/2036258"
-        },
-        {
           "id": "https://newsway.co.kr/news/view?ud=2026121310153370155",
           "title": "가계부채 비율 80%대로 '뚝'···반도체 효과 빼면 88% - 뉴스웨이",
           "source": "newsway.co.kr",
@@ -283,27 +277,31 @@
           "publishedAt": "2026-12-11T20:16:00Z",
           "summary": "",
           "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291797&CMPT_CD=M0153"
+        },
+        {
+          "id": "http://www.ihalla.com/article.php?aid=1796952559793877073",
+          "title": "제2공항 환경영향평가 쟁점 검증 기구 내년 1월 구성",
+          "source": "ihalla.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-11",
+          "dateRaw": "2026-12-11T03:47:00Z",
+          "publishedAt": "2026-12-11T03:47:00Z",
+          "summary": "",
+          "url": "http://www.ihalla.com/article.php?aid=1796952559793877073"
         }
       ],
       "keywords": [
+        {
+          "word": "소비",
+          "count": 2
+        },
         {
           "word": "투자",
           "count": 2
         },
         {
-          "word": "공급망",
-          "count": 1
-        },
-        {
           "word": "금리",
-          "count": 1
-        },
-        {
-          "word": "기업",
-          "count": 1
-        },
-        {
-          "word": "소비",
           "count": 1
         }
       ],
@@ -328,20 +326,6 @@
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://www.etnews.com/20261210000065",
-          "title": "파네시아, 美 OSS와 손잡고 AI 데이터센터 시장 공략…CXL 스위치 트레이 공동 개발",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T04:00:00Z",
-          "publishedAt": "2026-12-10T04:00:00Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261210000065",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
-        },
-        {
           "id": "https://www.mk.co.kr/news/society/12232289",
           "title": "AI 플랫폼부터 휴머노이드·미래차·바이오까지…中 선전 AI 현장 참관단 모집",
           "source": "mk.co.kr",
@@ -352,6 +336,34 @@
           "publishedAt": "2026-12-11T18:12:27Z",
           "summary": "",
           "url": "https://www.mk.co.kr/news/society/12232289",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
+          "id": "https://www.etnews.com/20261211000363",
+          "title": "베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 'GC-벤치' 공개",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-11",
+          "dateRaw": "2026-12-11T08:50:42Z",
+          "publishedAt": "2026-12-11T08:50:42Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20261211000363",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
+        {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236113",
+          "title": "삼성전자, 국내 AI 반도체 리벨리온에 3000억 투자 검토",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T07:44:00Z",
+          "publishedAt": "2026-12-13T07:44:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236113",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         },
@@ -380,70 +392,58 @@
           "url": "https://www.radioseoul1650.com/archives/165196"
         },
         {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235719",
-          "title": "방미통위, AI 서비스 이용자 선택권 보장 제도 개선 논의",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T09:40:00Z",
-          "publishedAt": "2026-12-10T09:40:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235719",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
-        },
-        {
-          "id": "http://inews24.com/view/2036258",
-          "title": "SK하이닉스, 말레이시아에 후공정 공장 짓기로…공급망 다변화",
-          "source": "inews24.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "http://inews24.com/view/2036258"
-        },
-        {
-          "id": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003292935&PAGE_CD=PSTAR&CMPT_CD=S5002",
-          "title": "공장에서 번 돈 사기로 잃은 스물넷 청년... 서독제 '대상'의 이유",
-          "source": "star.ohmynews.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:33:00Z",
-          "publishedAt": "2026-12-10T10:33:00Z",
-          "summary": "",
-          "url": "https://star.ohmynews.com/NWS_Web/OhmyStar/at_pg.aspx?CNTN_CD=A0003292935&PAGE_CD=PSTAR&CMPT_CD=S5002"
-        },
-        {
-          "id": "https://zdnet.co.kr/view/?no=20261212110241",
-          "title": "\"AI 경쟁력, 데이터센터 용량보다 운영이 좌우\"",
+          "id": "https://zdnet.co.kr/view/?no=20261213112319",
+          "title": "직업계고서 AI 에이전트·클라우드 배운다…KOSA, 교과개편 지원",
           "source": "zdnet.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-12",
-          "dateRaw": "2026-12-12T02:02:41Z",
-          "publishedAt": "2026-12-12T02:02:41Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T02:23:19Z",
+          "publishedAt": "2026-12-13T02:23:19Z",
           "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261212110241",
+          "url": "https://zdnet.co.kr/view/?no=20261213112319",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://www.etnews.com/20261211000363",
-          "title": "베슬AI, GPU 클러스터 장애 대응 AI 벤치마크 'GC-벤치' 공개",
+          "id": "https://www.etnews.com/20261211000151",
+          "title": "엔텔스, 팜스코에 'AI 에이전트' 구축…“제조 AX 사업 확대”",
           "source": "etnews.com",
           "language": "Korean",
           "sourceCountry": "KR",
           "date": "2026-12-11",
-          "dateRaw": "2026-12-11T08:50:42Z",
-          "publishedAt": "2026-12-11T08:50:42Z",
+          "dateRaw": "2026-12-11T02:09:58Z",
+          "publishedAt": "2026-12-11T02:09:58Z",
           "summary": "",
-          "url": "https://www.etnews.com/20261211000363",
+          "url": "https://www.etnews.com/20261211000151",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
+        },
+        {
+          "id": "https://www.mk.co.kr/news/business/12233024",
+          "title": "두산, 반도체 소재 영토 확장 … 실트론 이어 이번엔 유리기판",
+          "source": "mk.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T17:24:47Z",
+          "publishedAt": "2026-12-13T17:24:47Z",
+          "summary": "",
+          "url": "https://www.mk.co.kr/news/business/12233024",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
+          "id": "https://newsway.co.kr/news/view?ud=2026121310153370155",
+          "title": "가계부채 비율 80%대로 '뚝'···반도체 효과 빼면 88% - 뉴스웨이",
+          "source": "newsway.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T02:16:00Z",
+          "publishedAt": "2026-12-13T02:16:00Z",
+          "summary": "",
+          "url": "https://newsway.co.kr/news/view?ud=2026121310153370155"
         }
       ],
       "keywords": [
@@ -452,7 +452,7 @@
           "count": 10
         },
         {
-          "word": "데이터센터",
+          "word": "반도체",
           "count": 3
         },
         {
@@ -460,11 +460,23 @@
           "count": 2
         },
         {
+          "word": "데이터센터",
+          "count": 1
+        },
+        {
           "word": "로봇",
           "count": 1
         },
         {
           "word": "바이오",
+          "count": 1
+        },
+        {
+          "word": "제조",
+          "count": 1
+        },
+        {
+          "word": "클라우드",
           "count": 1
         }
       ],
@@ -525,16 +537,16 @@
           "url": "https://www.theirishfield.ie/horse-and-farm-management/general/donkey-welfare-concerns-rise-sharply-in-ireland-new-report-finds-944293?id=944293"
         },
         {
-          "id": "https://www.nbcconnecticut.com/news/health/types-of-ultraprocessed-food-faster-biological-aging-new-research/3804676/",
-          "title": "These 3 types of ultraprocessed food are linked to faster biological aging, new research shows",
-          "source": "nbcconnecticut.com",
+          "id": "https://www.niagarafallsreview.ca/news/canada/canada-welcomed-them-as-refugees-then-it-handed-them-a-medical-bill-and-impossible-choices/article_c67003f2-2d4a-5135-be5d-88058eb2ab75.html",
+          "title": "This Syrian family came to Canada as refugees. Medical bills are creating impossible choices",
+          "source": "niagarafallsreview.ca",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
           "summary": "",
-          "url": "https://www.nbcconnecticut.com/news/health/types-of-ultraprocessed-food-faster-biological-aging-new-research/3804676/"
+          "url": "https://www.niagarafallsreview.ca/news/canada/canada-welcomed-them-as-refugees-then-it-handed-them-a-medical-bill-and-impossible-choices/article_c67003f2-2d4a-5135-be5d-88058eb2ab75.html"
         },
         {
           "id": "https://www.nbcmiami.com/news/local/vance-tells-fortune-100-ceos-that-trump-won-the-argument-on-immigration/3899859/",
@@ -599,12 +611,12 @@
       ],
       "keywords": [
         {
-          "word": "고령화",
+          "word": "이민",
           "count": 2
         },
         {
-          "word": "이민",
-          "count": 2
+          "word": "고령화",
+          "count": 1
         },
         {
           "word": "정신건강",
@@ -642,18 +654,6 @@
           "url": "https://www.thehindu.com/news/national/india-uk-ease-scotch-whisky-standoff-with-release-of-50000-litres-but-tariff-dispute-persists/article71802608.ece"
         },
         {
-          "id": "http://www.bignewsnetwork.com/news/279495259/china-gcc-investment-corridor-poised-for-long-term-growth-investcorp-vice-chairman",
-          "title": "China-GCC investment corridor poised for long-term growth: Investcorp vice chairman",
-          "source": "bignewsnetwork.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "http://www.bignewsnetwork.com/news/279495259/china-gcc-investment-corridor-poised-for-long-term-growth-investcorp-vice-chairman"
-        },
-        {
           "id": "https://www.moneycontrol.com/world/india-canada-trade-could-exceed-rs-4-65-lakh-crore-by-2030-if-long-term-growth-momentum-is-restored-article-14102472.html",
           "title": "India-Canada trade could exceed Rs 4.65 lakh crore by 2030 if long-term growth momentum is restored- Moneycontrol.com",
           "source": "moneycontrol.com",
@@ -678,30 +678,6 @@
           "url": "http://www.calcuttanews.net/news/279499365/msme-growth-key-to-raising-manufacturing-share-to-25-30-for-viksit-bharat-2047-assocham-president"
         },
         {
-          "id": "https://economictimes.indiatimes.com/nri/latest-updates/eu-proposes-new-tax-on-small-parcels-adding-to-fees-on-online-imports/articleshow/136617880.cms",
-          "title": "EU proposes new tax on small parcels, adding to fees on online imports - The Economic Times",
-          "source": "economictimes.indiatimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "https://economictimes.indiatimes.com/nri/latest-updates/eu-proposes-new-tax-on-small-parcels-adding-to-fees-on-online-imports/articleshow/136617880.cms"
-        },
-        {
-          "id": "https://www.freepressjournal.in/business/indias-tyre-exports-race-ahead-with-19-growth-to-15628-crore-us-drives-demand-despite-rising-input-costs",
-          "title": "India’s Tyre Exports Race Ahead With 19% Growth To ₹15,628 Crore, US Drives Demand Despite Rising Input Costs",
-          "source": "freepressjournal.in",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "https://www.freepressjournal.in/business/indias-tyre-exports-race-ahead-with-19-growth-to-15628-crore-us-drives-demand-despite-rising-input-costs"
-        },
-        {
           "id": "https://wimsradio.com/2026/12/12/gov-braun-deploys-ai-labor-market-monitor-to-prepare-hoosiers-for-workforce-trends/",
           "title": "Gov. Braun Deploys AI Labor Market Monitor to Prepare Hoosiers for Workforce Trends",
           "source": "wimsradio.com",
@@ -714,41 +690,77 @@
           "url": "https://wimsradio.com/2026/12/12/gov-braun-deploys-ai-labor-market-monitor-to-prepare-hoosiers-for-workforce-trends/"
         },
         {
-          "id": "https://www.eadt.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/",
-          "title": "Canada and India conclude talks to cut or eliminate tariffs on 95% of trade",
-          "source": "eadt.co.uk",
+          "id": "https://www.royston-crow.co.uk/news/national/26814165.india-releases-million-litres-scotch-whisky-tariff-dispute-resolved/",
+          "title": "India releases a million litres of Scotch whisky as tariff dispute resolved",
+          "source": "royston-crow.co.uk",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-13",
-          "dateRaw": "2026-12-13T02:16:00Z",
-          "publishedAt": "2026-12-13T02:16:00Z",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
           "summary": "",
-          "url": "https://www.eadt.co.uk/news/national/26813564.canada-india-conclude-talks-cut-eliminate-tariffs-95-trade/"
+          "url": "https://www.royston-crow.co.uk/news/national/26814165.india-releases-million-litres-scotch-whisky-tariff-dispute-resolved/"
         },
         {
-          "id": "https://eturbonews.com/uganda-tourism-investment-dinner-langham-london-2026/",
-          "title": "Uganda Tourism Investment Dinner in London Inspires Confidence",
-          "source": "eturbonews.com",
+          "id": "https://chimpreports.com/uganda-seeks-more-chinese-investment-as-bilateral-trade-hits-2-1-billion/",
+          "title": "Uganda Seeks More Chinese Investment as Bilateral Trade Hits $2.1 Billion",
+          "source": "chimpreports.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-13",
-          "dateRaw": "2026-12-13T02:16:00Z",
-          "publishedAt": "2026-12-13T02:16:00Z",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
           "summary": "",
-          "url": "https://eturbonews.com/uganda-tourism-investment-dinner-langham-london-2026/"
+          "url": "https://chimpreports.com/uganda-seeks-more-chinese-investment-as-bilateral-trade-hits-2-1-billion/"
+        },
+        {
+          "id": "http://www.bruneinews.net/news/279500628/us-vp-jd-vance-bats-for-us-policy-on-immigrant-workers-says-economic-patriotism-will-be-followed",
+          "title": "US VP JD Vance bats for US policy on immigrant workers, says 'economic patriotism' will be followed",
+          "source": "bruneinews.net",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
+          "summary": "",
+          "url": "http://www.bruneinews.net/news/279500628/us-vp-jd-vance-bats-for-us-policy-on-immigrant-workers-says-economic-patriotism-will-be-followed"
+        },
+        {
+          "id": "http://www.nigeriasun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation",
+          "title": "World Insights: From APEC to G20, China's vision and actions for global economic cooperation",
+          "source": "nigeriasun.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
+          "summary": "",
+          "url": "http://www.nigeriasun.com/news/279501331/world-insights-from-apec-to-g20-china-vision-and-actions-for-global-economic-cooperation"
+        },
+        {
+          "id": "https://bworldonline.com/spotlight/2026/12/14/800383/megaworld-opens-major-access-road-in-northwin-global-city-as-bulacans-new-central-business-district-prepares-to-welcome-businesses-investments/",
+          "title": "Megaworld opens major access road in Northwin Global City as Bulacan’s new central business district prepares to welcome businesses, investments - BusinessWorld Online",
+          "source": "bworldonline.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
+          "summary": "",
+          "url": "https://bworldonline.com/spotlight/2026/12/14/800383/megaworld-opens-major-access-road-in-northwin-global-city-as-bulacans-new-central-business-district-prepares-to-welcome-businesses-investments/"
         }
       ],
       "keywords": [
         {
-          "word": "성장",
-          "count": 4
+          "word": "관세",
+          "count": 2
         },
         {
           "word": "무역",
           "count": 2
         },
         {
-          "word": "투자",
+          "word": "성장",
           "count": 2
         },
         {
@@ -760,7 +772,7 @@
           "count": 1
         },
         {
-          "word": "관세",
+          "word": "투자",
           "count": 1
         }
       ],
@@ -807,30 +819,6 @@
           "url": "https://kscj.com/2026/12/11/midamerican-energy-seeks-approval-to-charge-data-centers-for-infrastructure-costs/"
         },
         {
-          "id": "https://www.asiaone.com:443/malaysia/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid",
-          "title": "Malaysia targets 'phantom' data centre demand as AI boom strains power grid",
-          "source": "asiaone.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "https://www.asiaone.com:443/malaysia/malaysia-targets-phantom-data-centre-demand-ai-boom-strains-power-grid"
-        },
-        {
-          "id": "http://www.calcuttanews.net/news/279495184/acemicromatic-mit-amit-raises-series-a-round-from-yali-capital-to-accelerate-industrial-ai-and-smart-manufacturing-globally",
-          "title": "AceMicromatic MIT (AmiT) raises Series A Round from Yali Capital to Accelerate Industrial AI and Smart Manufacturing Globally",
-          "source": "calcuttanews.net",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
-          "summary": "",
-          "url": "http://www.calcuttanews.net/news/279495184/acemicromatic-mit-amit-raises-series-a-round-from-yali-capital-to-accelerate-industrial-ai-and-smart-manufacturing-globally"
-        },
-        {
           "id": "https://thearabianpost.com/washington-and-ai-labs-explore-classifying-advanced-research/",
           "title": "Washington and AI labs explore classifying advanced research — Arabian Post",
           "source": "thearabianpost.com",
@@ -855,62 +843,82 @@
           "url": "https://www.emsnow.com/lam-research-uc-berkeley-engineering-expand-partnership-to-support-semiconductor-innovation-and-develop-future-workforce/"
         },
         {
-          "id": "https://www.finanznachrichten.de/nachrichten-2026-12/70352818-zenity-labs-research-reveals-how-a-rogue-ai-agent-swarm-abused-public-web-services-to-escape-its-sandbox-004.htm",
-          "title": "Zenity Labs Research Reveals How a Rogue AI Agent Swarm Abused Public Web Services to Escape Its Sandbox",
-          "source": "finanznachrichten.de",
+          "id": "http://www.tennesseedaily.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies",
+          "title": "Mexico could face US trade action over manufacturing policies",
+          "source": "tennesseedaily.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
           "summary": "",
-          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70352818-zenity-labs-research-reveals-how-a-rogue-ai-agent-swarm-abused-public-web-services-to-escape-its-sandbox-004.htm"
+          "url": "http://www.tennesseedaily.com/news/279500119/mexico-could-face-us-trade-action-over-manufacturing-policies"
         },
         {
-          "id": "https://maritime-executive.com/article/congress-set-to-make-60b-investment-in-navy-shipbuilding",
-          "title": "Congress On Track for $60 Billion Investment in Navy Shipbuilding",
-          "source": "maritime-executive.com",
+          "id": "https://bworldonline.com/corporate/2026/12/13/800607/pldt-unit-awaits-pcc-nod-for-p1-73-billion-data-center-deal/",
+          "title": "PLDT unit awaits PCC nod for P1.73-billion data center deal - BusinessWorld Online",
+          "source": "bworldonline.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T16:16:00Z",
+          "publishedAt": "2026-12-13T16:16:00Z",
           "summary": "",
-          "url": "https://maritime-executive.com/article/congress-set-to-make-60b-investment-in-navy-shipbuilding"
+          "url": "https://bworldonline.com/corporate/2026/12/13/800607/pldt-unit-awaits-pcc-nod-for-p1-73-billion-data-center-deal/"
         },
         {
-          "id": "https://www.businessinsider.com/alixpartners-headless-software-ai-agents-salesforce-2026-12",
-          "title": "The firm that foresaw the software stock sell-off warns that a popular AI strategy could backfire",
-          "source": "businessinsider.com",
+          "id": "http://www.indiagazette.com/news/279500625/we-will-gain-zero-duty-preferential-access-in-canada-piyush-goyal-highlights-cepa-benefits-in-manufacturing-sector",
+          "title": "\"We will gain zero-duty preferential access in Canada\": Piyush Goyal highlights CEPA benefits in manufacturing sector",
+          "source": "indiagazette.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-10",
-          "dateRaw": "2026-12-10T10:32:00Z",
-          "publishedAt": "2026-12-10T10:32:00Z",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T02:16:00Z",
+          "publishedAt": "2026-12-13T02:16:00Z",
           "summary": "",
-          "url": "https://www.businessinsider.com/alixpartners-headless-software-ai-agents-salesforce-2026-12"
+          "url": "http://www.indiagazette.com/news/279500625/we-will-gain-zero-duty-preferential-access-in-canada-piyush-goyal-highlights-cepa-benefits-in-manufacturing-sector"
+        },
+        {
+          "id": "https://cedarnews.net/newstasks/1275845/data-center-developer-avaio-says-texts-between/",
+          "title": "Data center developer AVAIO says texts between Griffen and Pulaski County justice are grounds to dismiss ordinance | Cedar News",
+          "source": "cedarnews.net",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T02:16:00Z",
+          "publishedAt": "2026-12-13T02:16:00Z",
+          "summary": "",
+          "url": "https://cedarnews.net/newstasks/1275845/data-center-developer-avaio-says-texts-between/"
+        },
+        {
+          "id": "https://www.digbycourier.ca/shares-in-ai-chip-giant-nvidia-tumble-despite-30bn-in-sales/",
+          "title": "Shares in AI chip giant Nvidia tumble despite $30bn in sales",
+          "source": "digbycourier.ca",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-13",
+          "dateRaw": "2026-12-13T02:16:00Z",
+          "publishedAt": "2026-12-13T02:16:00Z",
+          "summary": "",
+          "url": "https://www.digbycourier.ca/shares-in-ai-chip-giant-nvidia-tumble-despite-30bn-in-sales/"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 6
-        },
-        {
-          "word": "반도체",
-          "count": 2
+          "count": 3
         },
         {
           "word": "데이터센터",
-          "count": 1
+          "count": 3
         },
         {
-          "word": "전력",
-          "count": 1
+          "word": "반도체",
+          "count": 3
         },
         {
           "word": "제조",
-          "count": 1
+          "count": 2
         },
         {
           "word": "클라우드",
@@ -924,9 +932,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 619,
-    "fetchedItems": 2576,
-    "feedBytes": 678922,
+    "poolSize": 532,
+    "fetchedItems": 3888,
+    "feedBytes": 1113849,
     "rollingWindowHours": 72
   }
 }
