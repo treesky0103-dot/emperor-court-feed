@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 12. 오후 07:43:09",
+  "updatedAt": "2026. 12. 13. 오전 11:23:40",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 154,
-    "passed": 7,
-    "deduped": 7,
-    "eventDeduped": 7,
-    "displayed": 7,
+    "raw": 132,
+    "passed": 5,
+    "deduped": 5,
+    "eventDeduped": 5,
+    "displayed": 5,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -76,30 +76,6 @@
       "publishedAt": "2026-12-12T10:31:00Z",
       "summary": "",
       "url": "https://wimsradio.com/2026/12/12/gov-braun-deploys-ai-labor-market-monitor-to-prepare-hoosiers-for-workforce-trends/"
-    },
-    {
-      "id": "https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602",
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-      "source": "abcnews.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-11",
-      "dateRaw": "2026-12-11T20:16:00Z",
-      "publishedAt": "2026-12-11T20:16:00Z",
-      "summary": "",
-      "url": "https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602"
-    },
-    {
-      "id": "https://economictimes.indiatimes.com/nri/work/indian-techies-head-home-as-american-dream-fades-h-1b-curbs-us-layoffs-and-family-priorities-drive-return-to-india/articleshow/136666289.cms",
-      "title": "Indian techies head home as American dream fades: H-1B curbs, US layoffs and family priorities drive return to India - The Economic Times",
-      "source": "economictimes.indiatimes.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-11",
-      "dateRaw": "2026-12-11T20:16:00Z",
-      "publishedAt": "2026-12-11T20:16:00Z",
-      "summary": "",
-      "url": "https://economictimes.indiatimes.com/nri/work/indian-techies-head-home-as-american-dream-fades-h-1b-curbs-us-layoffs-and-family-priorities-drive-return-to-india/articleshow/136666289.cms"
     }
   ],
   "trendItems": [
@@ -140,18 +116,6 @@
       "url": "https://thearabianpost.com/ai-factors-into-cybersecurity-layoffs-as-shortages-persist/"
     },
     {
-      "id": "https://economictimes.indiatimes.com/nri/work/indian-techies-head-home-as-american-dream-fades-h-1b-curbs-us-layoffs-and-family-priorities-drive-return-to-india/articleshow/136666289.cms",
-      "title": "Indian techies head home as American dream fades: H-1B curbs, US layoffs and family priorities drive return to India - The Economic Times",
-      "source": "economictimes.indiatimes.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-11",
-      "dateRaw": "2026-12-11T20:16:00Z",
-      "publishedAt": "2026-12-11T20:16:00Z",
-      "summary": "",
-      "url": "https://economictimes.indiatimes.com/nri/work/indian-techies-head-home-as-american-dream-fades-h-1b-curbs-us-layoffs-and-family-priorities-drive-return-to-india/articleshow/136666289.cms"
-    },
-    {
       "id": "http://www.sierraleonetimes.com/news/279499034/from-ai-next-leap-into-the-physical-world-to-the-need-for-ethical-governance-uae-ai-minister-outlines-the-future-at-igf-uae-2026",
       "title": "'From AI's Next Leap into the Physical World to the Need for Ethical Governance,' UAE AI Minister Outlines the Future at IGF UAE 2026",
       "source": "sierraleonetimes.com",
@@ -174,27 +138,15 @@
       "publishedAt": "2026-12-12T10:31:00Z",
       "summary": "",
       "url": "https://wimsradio.com/2026/12/12/gov-braun-deploys-ai-labor-market-monitor-to-prepare-hoosiers-for-workforce-trends/"
-    },
-    {
-      "id": "https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602",
-      "title": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-      "source": "abcnews.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-11",
-      "dateRaw": "2026-12-11T20:16:00Z",
-      "publishedAt": "2026-12-11T20:16:00Z",
-      "summary": "",
-      "url": "https://abcnews.com/Technology/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656602"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 154,
-    "fetchedItems": 4121,
-    "relevantItems": 113,
-    "feedBytes": 1193519,
+    "poolSize": 132,
+    "fetchedItems": 2576,
+    "relevantItems": 88,
+    "feedBytes": 678922,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
