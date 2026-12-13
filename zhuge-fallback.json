@@ -1,42 +1,41 @@
 {
-  "date": "2026-12-12",
-  "planDay": "2026-12-12",
-  "planSetId": "zps-20261212-0e2645bb",
-  "generatedAt": "2026-12-11T23:47:08.871Z",
-  "publishedAt": "2026-12-12T00:20:01.422Z",
+  "date": "2026-12-13",
+  "planDay": "2026-12-13",
+  "planSetId": "zps-20261213-b8eab79d",
+  "generatedAt": "2026-12-12T23:41:18.350Z",
+  "publishedAt": "2026-12-13T00:00:03.946Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-12",
-    "planSetId": "zps-20261212-0e2645bb",
+    "day": "2026-12-13",
+    "planSetId": "zps-20261213-b8eab79d",
     "titles": [
-      "AI 번역 사태에 대비하는 출판 신뢰 관리법",
-      "주 52시간제 도입 후 중소기업 매출 회복 전략",
-      "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략"
+      "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
+      "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
+      "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널"
     ],
     "generationMode": "historical-high-quality-atomic",
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-5ba95fca",
+    "contentRevision": "zcr-b1263326",
     "hqVerifiedBy": "v2.15.99",
-    "sealedAt": "2026-12-12T00:00:00.128Z",
-    "build": "v2.15.119",
-    "hqVerificationError": ""
+    "sealedAt": "2026-12-13T00:00:00.157Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 출판 · 경영 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 입시전략 · 자기계발 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
   "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-11T23:47:08.219Z",
+  "sourceSnapshotAt": "2026-12-12T23:41:17.876Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-11T23:39:28.284Z",
+    "newsUpdatedAt": "2026-12-12T23:38:40.669Z",
     "staleAdvisors": [
       "sima",
       "zhou",
@@ -45,129 +44,122 @@
       "xunyu",
       "xunyou"
     ],
-    "bestsellerUpdatedAt": "2026-12-11T23:30:25.695Z",
-    "bestsellerDataDate": "2026-12-11",
+    "bestsellerUpdatedAt": "2026-12-12T23:25:03.671Z",
+    "bestsellerDataDate": "2026-12-12",
     "stale": true,
-    "checkedAt": "2026-12-11T23:47:08.871Z",
+    "checkedAt": "2026-12-12T23:41:18.350Z",
     "policy": "confirm-and-mark",
     "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "출판",
-      "field": "출판",
-      "title": "AI 번역 사태에 대비하는 출판 신뢰 관리법",
-      "concept": "AI 번역 결과를 검증하는 체크리스트와 인간 교정 워크플로우를 도입하고, 오류 발생 시 투명한 위기 커뮤니케이션 가이드를 제공해 출판사의 신뢰를 사전에 보호한다.",
-      "why": "N13 뉴스가 ‘출판인회의, 글항아리 AI 번역 사태에 출판 신뢰 훼손’을 보도하면서 AI 번역 오류가 신뢰 위기로 직결되는 현실을 보여준다.",
-      "competition": "기존 가이드는 AI 도구 사용법만 다루고 실제 오류 대응 절차와 커뮤니케이션 전략은 충분히 제공하지 않는다.",
-      "reader": "출판사 편집자와 신진 저자, 30대 중반의 출판 현장 실무자",
-      "readerNeed": "AI 번역 오류가 발생했을 때 신속히 대응하고 독자 신뢰를 회복할 구체적인 방안이 필요하다.",
-      "marketGap": "편집자는 AI 번역 결과를 검증하는 체계가 없고, 오류 시 대응 전략을 찾기 어려운 상황이다.",
-      "differentiation": "검증 체크리스트와 위기 커뮤니케이션 템플릿을 동시에 제공해 실시간 대응과 사후 모니터링까지 일괄 관리한다.",
-      "diff": "검증 체크리스트와 위기 커뮤니케이션 템플릿을 동시에 제공해 실시간 대응과 사후 모니터링까지 일괄 관리한다.",
+      "type": "입시전략",
+      "field": "입시전략",
+      "title": "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
+      "concept": "점수 하락 전망과 경쟁률 착시를 걷어내고 추가 합격 확률과 군별 안전망을 구조화하는 지원 설계법",
+      "why": "N20 뉴스에서 의대 정시 합격선 하락 전망과 반도체 열풍 변수가 나타나며 학부모와 수험생의 눈치싸움 불안이 극대화되었기 때문이다",
+      "competition": "단순 배치표 점수 비교나 인터넷 강사의 자극적인 합격 예측 방송",
+      "reader": "입시 점수 변동에 불안한 수험생 학부모와 고3 수험생",
+      "readerNeed": "모의고사와 실채점 점수 변화 속에서 최종 원서 접수 조합을 확정하지 못하고 망설이는 순간",
+      "marketGap": "실제 원서 접수 마감 직전의 표본 변동과 충원율을 독자 스스로 계산해 판단하지 못함",
+      "differentiation": "표준점수 백분위 유불리 계산 서식과 가나다군 3단계 안전 마진 배치표를 제공해 오판을 막음",
+      "diff": "표준점수 백분위 유불리 계산 서식과 가나다군 3단계 안전 마진 배치표를 제공해 오판을 막음",
       "toc": [
-        "AI 번역 현황과 위험 요인 분석",
-        "오류 유형별 검증 체크리스트 작성법",
-        "인간 교정 워크플로우 설계와 적용",
-        "위기 상황 커뮤니케이션 가이드라인",
-        "사후 모니터링 및 지속 개선 프로세스"
+        "점수 착시를 걷어내는 표준점수 독해법",
+        "군별 충원율로 계산하는 실질 경쟁선",
+        "마감 직전 표본 이탈을 읽는 안전 마진",
+        "모의지원 데이터 왜곡을 걸러내는 기준",
+        "원서 접수 당일 멘탈을 지키는 최종 점검"
       ],
       "searchQueries": [
-        "AI 번역 검증",
-        "출판 신뢰 관리"
+        "정시 지원 전략",
+        "대입 합격선 분석"
       ],
       "bookworthiness": {
-        "durability": "AI 번역 오류는 지속적으로 발생해 출판사의 신뢰 위협이 장기화된다.",
-        "repeatNeed": "출판사마다 AI 도입 시마다 검증과 대응이 반복적으로 필요하다.",
-        "expansionPotential": "사전 검증, 위기 대응, 사후 모니터링까지 포함해 200쪽 규모로 확대 가능하다.",
-        "productDependency": "보통"
+        "durability": "입시 제도가 바뀌어도 군별 지원과 충원율 분석 프레임은 매년 동일하게 작동한다",
+        "repeatNeed": "수시 이월과 정시 원서 접수 시기마다 표본 분석을 위해 반복 참조된다",
+        "expansionPotential": "의약학계열부터 이공계열까지 계열별 환산식과 실제 합불 사례를 심층 분석해 200쪽 구성",
+        "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "레인 캠벨",
-          "career": "《데이터베이스 신뢰성 엔지니어링》 저자 · 에이콘출판사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《데이터베이스 신뢰성 엔지니어링》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/117303857",
+          "name": "김혜남",
+          "career": "《대학 내 맘대로 골라가기》 저자 · 조선일보사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《대학 내 맘대로 골라가기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/1426397",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "채리티 메이저스",
-          "career": "《데이터베이스 신뢰성 엔지니어링》 저자 · 에이콘출판사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《데이터베이스 신뢰성 엔지니어링》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/117303857",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "이설민 역",
-          "career": "《데이터베이스 신뢰성 엔지니어링》 저자 · 에이콘출판사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《데이터베이스 신뢰성 엔지니어링》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/117303857",
+          "name": "신동원",
+          "career": "《선생님, 어느 대학에 지원할까요?》 저자 · 동아일보사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《선생님, 어느 대학에 지원할까요?》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/2643422",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "레인 캠벨",
-      "bestAuthor": "레인 캠벨",
+      "author": "김혜남",
+      "bestAuthor": "김혜남",
       "authorBrief": "",
-      "headlineCopy": "AI 번역 오류, 예방과 투명 대응으로 출판 신뢰를 지킨다.",
+      "headlineCopy": "배치표에 휘둘리지 않고 내 점수를 지키는 법",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "원서 탈락 불안 해소",
+          "내 점수대비 최선의 합격 조합 확보"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“AI 번역 오류가 발생해 출판 신뢰가 흔들릴 때 빠른 대응 방안이 필요하다”는 상황을 첫 문장에 제시한다.",
-        "trust": "실제 사례와 비교표, 체크리스트를 통해 검증 프로세스의 신뢰성을 입증한다.",
-        "conversion": "무료 정보 나열이 아니라 체계적인 검증 체크리스트와 위기 커뮤니케이션 템플릿을 제공해 즉시 구매를 유도한다.",
+        "acquisition": "수험생 학부모 입시 커뮤니티와 진학 상담 단체대화방",
+        "trust": "최근 3개년 실제 정시 합불 데이터와 대학별 환산점수 공식 검증",
+        "conversion": "가나다군 3단계 안전 마진 자가 진단 워크시트 제공",
         "maxDropoff": {
-          "stage": "의심",
-          "problem": "N13 뉴스는 AI 번역 사태가 출판 신뢰를 훼손했다고 보도했다.",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에 검증 프로세스와 인간 교정 단계가 구체적으로 제시된다."
+          "stage": "탐색",
+          "problem": "올해 입시에는 맞지 않을 것이라는 불안",
+          "objection": "해마다 점수 컷이 바뀌는데 책이 도움 될까",
+          "solution": "점수가 아닌 지원자 심리와 충원율 구조를 읽는 원리를 제시"
         },
-        "positioning": "편집자는 신뢰 회복을 위한 실용적 도구를 원하고, 출판사는 브랜드 보호를 위해 필수적인 책으로 인식한다."
+        "positioning": "배치표 맹신을 끝내고 스스로 원서를 설계하는 입시 기준서"
       },
       "devilsEditor": {
-        "failureReason": "검증 절차가 복잡해 현장 적용이 어려울 수 있다.",
-        "fix": "단계별 간소화와 무료 툴 연동 가이드를 추가해 적용 장벽을 낮춘다."
+        "failureReason": "단순 입시 설명서로 오인되어 단기 소비 후 폐기될 위험",
+        "fix": "해마다 반복되는 정시 지원 군별 심리전과 위험 분산 수학 모델을 명확히 제시"
       },
       "scores": {
-        "market": 88,
+        "market": 92,
         "timing": 96,
         "difference": 95,
-        "author": 86,
+        "author": 82,
         "marketing": 96,
         "longtail": 99
       },
       "score": 93,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "AI 검증 비용이 예상보다 상승할 가능성이 있다.",
-      "riskResponse": "오픈소스 검증 도구와 최소 검증 단계 결합으로 비용을 절감한다.",
-      "judgment": "편집자는 신뢰 회복을 위한 실용적 도구를 원하고, 출판사는 브랜드 보호 차원에서 반드시 필요하다고 판단한다.",
+      "risk": "입시 요강 변화로 수치 신뢰도 하락 우려",
+      "riskResponse": "모든 계산식을 대학별 확정 환산점수 공식에 맞춰 직접 역산하도록 설계",
+      "judgment": "매년 입시 철마다 극심한 눈치작전으로 고통받는 독자에게 실질적인 원서 조합 원칙을 제시해 구매를 이",
       "evidence": [
         {
-          "text": "데이터베이스 신뢰성 엔지니어링 — 레인 캠벨,채리티 메이저스 저/이설민 역",
+          "text": "대학 내 맘대로 골라가기 — 김혜남 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/117303857"
+          "url": "https://www.yes24.com/product/goods/1426397"
         },
         {
-          "text": "출판인회의, 글항아리 AI 번역 사태에 \"출판 신뢰 훼손\" - MBC 뉴스",
+          "text": "의대 정시 합격선 최대 11점 하락 전망…반도체 열풍 변수 - 의학신문",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94dTlkY3oydDRGZTl4NEZ2YTQ2LW9Iay00MGZPZFN4ZXAxQ09DeTZYelV1d1FTZi14RFhqcVlIVTU0dDctcUhBUWx2SWpwQVJELTFpMGc1bnhuUWVkcnktS0tqMjNRaVIzVFc5clVMVFduNUxM0gF0QVVfeXFMTUxPWVpyTkFyeUNweHpjLW4tTVhGYnhSOUFEZW96ZHdSbWdzWVpINEltU2VsNDBqdlhaM2dydG1NOFJabkpBNE1LZnV4UFA2cjZjdWxhMndWVDVHLVRHVndXdXlGblpFZVFvOG1SSE9CZTg1S1c?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ESlpJN0xtakpZTk9QUk5iZGZhWU9ZM2xaLWF5S2duYmdhTnl5ZjgwM1dQYjNfM2JxNmYtc3dIQVdjSlRTVElaNlBMSnRBVzA4VndTMVpwZWljQlRSc3VqUXhJcnJHU3h6dXc?oc=5"
         },
         {
-          "text": "신뢰성공학 및 관리 — 백순흠 등저",
+          "text": "선생님, 어느 대학에 지원할까요? — 김혜남,신동원 공저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/183975"
+          "url": "https://www.yes24.com/product/goods/2643422"
         },
         {
-          "text": "[정책 바로보기] 주 52시간제 도입 후 고용·매출 감소? - 정책뉴스 | 뉴스 - 대한민국 정책브리핑",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oTW5leXJrNi0xcVdleWJZM0VhZDhVRThqdWZQV19YNmI2dHoybVNDaEJnNFk4TGJBT3B1WXdZUXpVM0RnN2hvMnFlTng5cUM2cU0tajZkN3V2VDFDMHFtbjE1N2cwUl8tT3pKLQ?oc=5"
+          "text": "학생부종합전형 마스터 플랜 — 투모라이즈-S 대입진학프로그램 연구진 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/36978358"
         }
       ],
       "sourceChannels": [
@@ -176,7 +168,7 @@
       ],
       "crossSourceCount": 2,
       "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
+      "historicalQualityScore": 90,
       "titleAudit": {
         "status": "checked",
         "checked": 0,
@@ -188,625 +180,40 @@
       },
       "similarBooks": [
         {
-          "title": "데이터베이스 신뢰성 엔지니어링",
-          "author": "레인 캠벨,채리티 메이저스 저/이설민 역",
-          "publisher": "에이콘출판사",
-          "publicationDate": "20230228",
-          "url": "https://www.yes24.com/product/goods/117303857",
-          "matchedQuery": "출판 신뢰 관리",
+          "title": "대학 내 맘대로 골라가기",
+          "author": "김혜남 저",
+          "publisher": "조선일보사",
+          "publicationDate": "20041110",
+          "url": "https://www.yes24.com/product/goods/1426397",
+          "matchedQuery": "정시 지원 전략",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "신뢰성공학 및 관리",
-          "author": "백순흠 등저",
-          "publisher": "웅보출판사",
-          "publicationDate": "20010131",
-          "url": "https://www.yes24.com/product/goods/183975",
-          "matchedQuery": "출판 신뢰 관리",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-11T23:42:33.081Z",
-        "queries": [
-          "AI 번역 검증",
-          "출판 신뢰 관리"
-        ],
-        "resultCount": 2,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-12T00:19:15.335Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "AI 번역 사태에 대비하는 출판 신뢰 관리법",
-        "provider": "gemini",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "기술이 정교해질수록\n신뢰가 먼저 무너지는\n진짜 이유",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "010",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "매끄러운 결과물 속에\n치명적인 오역이 숨어\n그대로 인쇄된다",
-            "body": "겉보기엔 완벽해 보여 쉽게 지나친다",
-            "accent": "yellow",
-            "sceneId": "013",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "기계는 맥락을 모르고\n단어를 조합하기에\n그럴듯한 거짓을 낳는다",
-            "body": "출력물의 유려함이 검증을 방해한다",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "기계의 속도에 맞추다\n인간의 교열 과정을\n생략한 구조가 화를 부른다",
-            "body": "속도를 좇다 기준선이 사라진 결과다",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "검증은 기술의 몫이 아닌\n인간 편집자의\n윤리적 원칙이어야 한다",
-            "body": "오류를 숨기지 않는 태도가 신뢰를 만든다",
-            "accent": "yellow",
-            "sceneId": "039",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "가장 빠른 기술 앞에서도\n마지막 기준은\n언제나 인간의 눈이다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "041",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-5ba95fca"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/0d1b4848-a326-439f-8eb0-733ad60a8c2e/penn-state_the-human-remains_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "penn state the human remains",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 여백의 대비를 통해 전문 서적의 권위와 신뢰감을 시각화하는 원리로 참고 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/407872d4-4fd1-4be3-8975-d58631b8212a/north-carolina_stray-dog-in-the-milky-way_nov26_lindsay-starr.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "north carolina stray dog in the milky way",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 이미지는 실무 지침서와 거리가 멀지만, 여백을 활용한 감각적 레이아웃과 타이포그래피 배치는 전문 서적의 세련미를 높이는 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/4947944e-d5e4-48b9-82d3-c4078152b040/wilfrid-laurier_this-is-not-a-hoax_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wilfrid laurier this is not a hoax",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 대비를 통해 '진위 여부'라는 주제를 시각화하며, 정보의 신뢰성을 다루는 실무서의 권위를 높이는 레이아웃으로 활용 가능함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 55,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/0d1b4848-a326-439f-8eb0-733ad60a8c2e/penn-state_the-human-remains_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "penn state the human remains",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 여백의 대비를 통해 전문 서적의 권위와 신뢰감을 시각화하는 원리로 참고 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/407872d4-4fd1-4be3-8975-d58631b8212a/north-carolina_stray-dog-in-the-milky-way_nov26_lindsay-starr.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "north carolina stray dog in the milky way",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 이미지는 실무 지침서와 거리가 멀지만, 여백을 활용한 감각적 레이아웃과 타이포그래피 배치는 전문 서적의 세련미를 높이는 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/4947944e-d5e4-48b9-82d3-c4078152b040/wilfrid-laurier_this-is-not-a-hoax_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wilfrid laurier this is not a hoax",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 대비를 통해 '진위 여부'라는 주제를 시각화하며, 정보의 신뢰성을 다루는 실무서의 권위를 높이는 레이아웃으로 활용 가능함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 55,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence reading",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-5ba95fca",
-        "status": "ready",
-        "generatedAt": "2026-12-12T00:18:53.975Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 8,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "penn state the human remains",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 115298,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wilfrid laurier this is not a hoax",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 45,
-              "genre": 55,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 53860,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "경영",
-      "field": "경영",
-      "title": "주 52시간제 도입 후 중소기업 매출 회복 전략",
-      "concept": "탄력 근무제와 업무 재설계, 고부가가치 제품 라인 확대를 통해 인력 효율을 높이고 매출을 회복하는 구체적인 실행 로드맵을 제공한다.",
-      "why": "N14 뉴스가 ‘주 52시간제 도입 후 고용·매출 감소?’를 보도하면서 기업이 직면한 실질적 위기를 명확히 제시한다.",
-      "competition": "기존 서적은 법령 해설에 머물러 실전 매출 회복 방안과 구체적인 실행 체크리스트가 부족하다.",
-      "reader": "중소기업 사장과 인사 담당자, 35~45세의 경영 현장 실무자",
-      "readerNeed": "주 52시간제 시행으로 인한 인력 운영 혼란과 매출 감소 위기를 극복할 실질적인 전략이 필요하다.",
-      "marketGap": "기업이 구체적인 업무 재설계와 매출 회복 전략을 찾기 어려운 상황이다.",
-      "differentiation": "실제 기업 사례와 단계별 실행 체크리스트를 통해 바로 적용 가능한 로드맵을 제공한다.",
-      "diff": "실제 기업 사례와 단계별 실행 체크리스트를 통해 바로 적용 가능한 로드맵을 제공한다.",
-      "toc": [
-        "주 52시간제 영향 분석과 핵심 문제점",
-        "탄력 근무제 설계와 적용 방안",
-        "업무 프로세스 재구성 전략",
-        "고부가가치 제품 라인 개발 로드맵",
-        "성과 측정 및 피드백 시스템 구축"
-      ],
-      "searchQueries": [
-        "주 52시간 매출",
-        "중소기업 근무제"
-      ],
-      "bookworthiness": {
-        "durability": "시간제 변화는 지속될 것이며 매출 회복 필요는 장기적인 과제이다.",
-        "repeatNeed": "법령 변화마다 새로운 운영 전략이 반복적으로 요구된다.",
-        "expansionPotential": "재무 관리와 인사 전략까지 포함해 200쪽 규모로 확장 가능하다.",
-        "productDependency": "보통"
-      },
-      "authors": [
-        {
-          "name": "이주형 김현민",
-          "career": "《주5일 근무제 도입실무》 저자 · 중앙경제",
-          "why": "YES24에서 이 기획과 인접한 주제의 《주5일 근무제 도입실무》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/1781340",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "글로비스",
-          "career": "《직장인을 위한 최소한의 비즈니스 수학》 저자 · 반니",
-          "why": "YES24에서 이 기획과 인접한 주제의 《직장인을 위한 최소한의 비즈니스 수학》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/203592316",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "시마다 쓰요시",
-          "career": "《직장인을 위한 최소한의 비즈니스 수학》 저자 · 반니",
-          "why": "YES24에서 이 기획과 인접한 주제의 《직장인을 위한 최소한의 비즈니스 수학》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/203592316",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "이주형 김현민",
-      "bestAuthor": "이주형 김현민",
-      "authorBrief": "",
-      "headlineCopy": "52시간제, 매출 회복을 위한 새로운 기회가 된다.",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "“주 52시간제 시행으로 인한 인력 운영 혼란과 매출 감소 위기를 극복해야 한다”는 상황을 첫 문장에 제시한다.",
-        "trust": "실제 기업 사례와 비교표, 체크리스트를 통해 전략의 실효성을 입증한다.",
-        "conversion": "무료 정보 나열이 아니라 단계별 실행 체크리스트와 로드맵을 제공해 즉시 구매를 유도한다.",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "N14 뉴스는 주 52시간제 도입 후 매출 감소 위험을 강조했다.",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에 구체적인 업무 재설계와 매출 회복 전략이 제시된다."
-        },
-        "positioning": "사장은 매출 회복 로드맵을 원하고, 직원은 합리적인 근무 환경을 기대해 구매를 결정한다."
-      },
-      "devilsEditor": {
-        "failureReason": "전문 용어가 과다해 실무 적용이 어려울 수 있다.",
-        "fix": "용어 해설과 실무 적용 예시를 강화해 이해도를 높인다."
-      },
-      "scores": {
-        "market": 92,
-        "timing": 92,
-        "difference": 91,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 96
-      },
-      "score": 92,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "근무제 변화에 대해 직원이 거부감을 가질 가능성이 있다.",
-      "riskResponse": "소통 워크숍과 인센티브 설계로 수용도를 높인다.",
-      "judgment": "사장은 매출 회복 로드맵을 필요로 하고, 직원은 합리적인 근무 환경을 기대해 이 책을 필수 선택으로 판단한다.",
-      "evidence": [
-        {
-          "text": "주5일 근무제 도입실무 — 이주형 김현민",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/1781340"
-        },
-        {
-          "text": "[정책 바로보기] 주 52시간제 도입 후 고용·매출 감소? - 정책뉴스 | 뉴스 - 대한민국 정책브리핑",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oTW5leXJrNi0xcVdleWJZM0VhZDhVRThqdWZQV19YNmI2dHoybVNDaEJnNFk4TGJBT3B1WXdZUXpVM0RnN2hvMnFlTng5cUM2cU0tajZkN3V2VDFDMHFtbjE1N2cwUl8tT3pKLQ?oc=5"
-        },
-        {
-          "text": "직장인을 위한 최소한의 비즈니스 수학 — 글로비스,시마다 쓰요시 저/김동준 역",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/203592316"
-        },
-        {
-          "text": "TSMC 모리스 창 — 상업주간 저/차혜정 역/정인성 감수",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/204317601"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "주5일 근무제 도입실무",
-          "author": "이주형 김현민",
-          "publisher": "중앙경제",
-          "publicationDate": "20050601",
-          "url": "https://www.yes24.com/product/goods/1781340",
-          "matchedQuery": "중소기업 근무제",
+          "title": "선생님, 어느 대학에 지원할까요?",
+          "author": "김혜남,신동원 공저",
+          "publisher": "동아일보사",
+          "publicationDate": "20070720",
+          "url": "https://www.yes24.com/product/goods/2643422",
+          "matchedQuery": "정시 지원 전략",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "직장인을 위한 최소한의 비즈니스 수학",
-          "author": "글로비스,시마다 쓰요시 저/김동준 역",
-          "publisher": "반니",
-          "publicationDate": "20261230",
-          "url": "https://www.yes24.com/product/goods/203592316",
-          "matchedQuery": "경영",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "TSMC 모리스 창",
-          "author": "상업주간 저/차혜정 역/정인성 감수",
-          "publisher": "이레미디어",
-          "publicationDate": "20261230",
-          "url": "https://www.yes24.com/product/goods/204317601",
-          "matchedQuery": "경영",
+          "title": "학생부종합전형 마스터 플랜",
+          "author": "투모라이즈-S 대입진학프로그램 연구진 저",
+          "publisher": "미디어숲",
+          "publicationDate": "20170403",
+          "url": "https://www.yes24.com/product/goods/36978358",
+          "matchedQuery": "대입 합격선 분석",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-11T23:42:35.245Z",
+        "updatedAt": "2026-12-12T23:40:35.922Z",
         "queries": [
-          "주 52시간 매출",
-          "중소기업 근무제"
+          "정시 지원 전략",
+          "대입 합격선 분석"
         ],
         "resultCount": 3,
         "errors": []
@@ -815,538 +222,123 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-12T00:19:21.895Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "주 52시간제 도입 후 중소기업 매출 회복 전략",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "AI 번역 실수, 바로 잡지 않으면 브랜드가 무너진다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "003",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "번역 오류가 독자 불만으로 이어지고 있다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "029",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "잘못된 용어가 나오고, 의미가 뒤틀리고, 리뷰가 감소한다면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "030",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "이는 출판사의 신뢰 위기이다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "즉시 체크리스트로 검증하고, 투명하게 사과하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "033",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "신뢰는 검증에서 시작된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-5ba95fca"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6cc6a24f-9171-4a72-a376-f642dbe0ec99/duke_ninety-nine_oct26_matthew-tauch_calligraphy-md-zahid-hasan.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "duke ninety nine",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 중심의 레이아웃은 경영 전략서의 신뢰감과 전문성을 시각화하는 데 유용한 참조가 된다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/172040ff-615b-4ba2-8f45-785c51260e81/princeton_the-grassland-queen_nov26_nathaniel-roy.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "princeton the grassland queen",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 풍경 이미지는 경영 전략서의 신뢰감과는 거리가 멀지만, 여백을 활용한 레이아웃과 색감의 조화는 시각적 휴식을 주는 세련된 디자인 레퍼런스로 가치가 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/43ac7906-afaf-4862-80de-fc3725d76395/california_bridge-to-an-unseen-shore_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "california bridge to an unseen shore",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 미는 경영 전략의 구조적 설계를 시각화하는 은유적 레퍼런스로 가치가 높음",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6cc6a24f-9171-4a72-a376-f642dbe0ec99/duke_ninety-nine_oct26_matthew-tauch_calligraphy-md-zahid-hasan.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "duke ninety nine",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 중심의 레이아웃은 경영 전략서의 신뢰감과 전문성을 시각화하는 데 유용한 참조가 된다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/172040ff-615b-4ba2-8f45-785c51260e81/princeton_the-grassland-queen_nov26_nathaniel-roy.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "princeton the grassland queen",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 풍경 이미지는 경영 전략서의 신뢰감과는 거리가 멀지만, 여백을 활용한 레이아웃과 색감의 조화는 시각적 휴식을 주는 세련된 디자인 레퍼런스로 가치가 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/43ac7906-afaf-4862-80de-fc3725d76395/california_bridge-to-an-unseen-shore_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "california bridge to an unseen shore",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 미는 경영 전략의 구조적 설계를 시각화하는 은유적 레퍼런스로 가치가 높음",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "career work",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-5ba95fca",
-        "status": "ready",
-        "generatedAt": "2026-12-12T00:19:15.220Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 5,
-          "preShortlistCount": 5,
-          "eligibleCount": 5,
-          "scannedCount": 5,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 5,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 75,
-              "score": 57,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "california bridge to an unseen shore",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 228822,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "duke ninety nine",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 67452,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
-      }
+      "rank": 1
     },
     {
-      "type": "마케팅",
-      "field": "마케팅",
-      "title": "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략",
-      "concept": "AI가 만든 콘텐츠에 대한 독자 설문을 자동 수집·분석하고, 세그먼트별 맞춤 메시지와 채널 전략을 설계하는 프로세스를 제공한다.",
-      "why": "N16 뉴스가 ‘AI 콘텐츠 어디서 어떻게 접하나요? 101명 독자에게 물었다’를 보도하면서 독자 반응 파악의 필요성을 강조한다.",
-      "competition": "기존 마케팅 서적은 AI 도구 사용법만 다루고 설문·분석까지 연결되는 실전 전략이 부족하다.",
-      "reader": "디지털 마케터와 콘텐츠 기획자, 28~38세의 온라인 마케팅 현장 실무자",
-      "readerNeed": "AI 콘텐츠가 독자에게 어떻게 받아들여지는지 파악하고, 이를 기반으로 맞춤형 마케팅으로 전환할 방법이 필요하다.",
-      "marketGap": "AI 콘텐츠 효과를 독자 데이터와 연결해 실전 전략을 만들기 어려운 상황이다.",
-      "differentiation": "설문 자동화 템플릿과 데이터 시각화 예시를 제공해 바로 실행 가능한 맞춤 전략을 제시한다.",
-      "diff": "설문 자동화 템플릿과 데이터 시각화 예시를 제공해 바로 실행 가능한 맞춤 전략을 제시한다.",
+      "type": "자기계발",
+      "field": "자기계발",
+      "title": "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
+      "concept": "감정적 즉각 반응을 차단하고 갈등 상황에서 침묵과 언어적 완충 지대를 만드는 방어적 대화 기술",
+      "why": "N18 뉴스에서 절대 다투지 않고 장수한 세계 최고령 인물의 삶이 주목받으며 불필요한 감정 소모를 끊어내는 소통법이 절실해졌기 때문이다",
+      "competition": "참고 넘기라는 식의 막연한 화해 권유나 원론적인 심리학 위로 서적",
+      "reader": "직장과 가정에서 반복되는 감정 싸움으로 피로감을 느끼는 직장인",
+      "readerNeed": "상대의 공격적인 말투나 사소한 지적에 욱해서 관계를 망치고 후회하는 순간",
+      "marketGap": "실제 분노가 치밀어 오르는 대화 현장에서 입을 닫고 상황을 통제할 행동 규칙이 없음",
+      "differentiation": "갈등 유발 발언을 3초 지연시키는 호흡법과 상대의 공격을 무력화하는 4가지 완충 문장 카드 수록",
+      "diff": "갈등 유발 발언을 3초 지연시키는 호흡법과 상대의 공격을 무력화하는 4가지 완충 문장 카드 수록",
       "toc": [
-        "AI 콘텐츠 현황과 주요 문제점 분석",
-        "설문 설계와 자동화 구현 방법",
-        "데이터 수집·분석 프로세스와 도구",
-        "세그먼트별 맞춤 메시지 설계 전략",
-        "성과 측정과 지속 최적화 방법"
+        "싸움이 시작되는 신체적 경고 신호 3가지",
+        "도발을 무력화하는 3초 침묵과 호흡법",
+        "관계를 지키면서 내 선을 긋는 완충 언어",
+        "감정 배설에 휘말리지 않는 물리적 거리두기",
+        "다투지 않고도 내 실리를 챙기는 종결 기술"
       ],
       "searchQueries": [
-        "AI 콘텐츠 설문",
-        "맞춤 마케팅 전략"
+        "감정 조절 대화법",
+        "갈등 관리 소통"
       ],
       "bookworthiness": {
-        "durability": "AI 콘텐츠 활용은 지속 성장 분야이며 독자 반응 분석 필요는 장기적이다.",
-        "repeatNeed": "새로운 콘텐츠마다 설문·분석이 반복적으로 필요하다.",
-        "expansionPotential": "다양한 채널 사례와 KPI 설정까지 포함해 200쪽 규모로 확대 가능하다.",
+        "durability": "직장 상사나 가족 간의 말다툼과 감정 소모는 평생에 걸쳐 반복되는 근본 문제다",
+        "repeatNeed": "대인관계 스트레스가 극에 달할 때마다 감정 방어선 점검을 위해 다시 읽힌다",
+        "expansionPotential": "직장 내 상사 대응 가정 내 부부 갈등 등 다양한 상황별 대화 시나리오를 통해 200쪽 구",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "김진희",
-          "career": "《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자 · 미디어북",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/145575183",
+          "name": "크리스티나 테바르 외",
+          "career": "《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자 · 다봄(전집)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/182640841",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "김금란",
-          "career": "《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자 · 미디어북",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/145575183",
+          "name": "마르 페레로 외 그림",
+          "career": "《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자 · 다봄(전집)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/182640841",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "강효자",
-          "career": "《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자 · 미디어북",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/145575183",
+          "name": "노은혜",
+          "career": "《말이 상처가 되지 않도록》 저자 · 위즈덤하우스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《말이 상처가 되지 않도록》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/95330882",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "김진희",
-      "bestAuthor": "김진희",
+      "author": "크리스티나 테바르 외",
+      "bestAuthor": "크리스티나 테바르 외",
       "authorBrief": "",
-      "headlineCopy": "AI 콘텐츠, 독자 설문으로 맞춤 전환한다.",
+      "headlineCopy": "상대의 도발에 말려들지 않는 마음의 브레이크",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "불필요한 감정 소모 중단",
+          "어디서나 평온하고 품격 있는 관계 유지"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“AI가 만든 콘텐츠가 독자에게 어떻게 받아들여지는지 파악하고, 맞춤형 마케팅으로 전환해야 한다”는 상황을 첫 문장에 제시한다.",
-        "trust": "실제 설문 사례와 시각화 차트를 통해 데이터 기반 전략의 신뢰성을 입증한다.",
-        "conversion": "무료 정보 나열이 아니라 설문 자동화 템플릿과 시각화 예시를 제공해 즉시 실행을 유도한다.",
+        "acquisition": "직장인 대나무숲 게시판과 마음챙김 자기계발 뉴스레터",
+        "trust": "임상 심리 및 갈등 조정 현장에서 검증된 분노 지연 모델 적용",
+        "conversion": "욱하는 순간 바로 꺼내 쓰는 갈등 완충 문장 10선 요약 카드",
         "maxDropoff": {
-          "stage": "의심",
-          "problem": "N16 뉴스는 AI 콘텐츠에 대한 독자 설문 필요성을 강조했다.",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에 설문 자동화와 데이터 시각화 프로세스가 구체적으로 제시된다."
+          "stage": "탐색",
+          "problem": "단순히 참으라는 뻔한 처세술이라는 편견",
+          "objection": "무조건 참으면 나만 손해 보는 것 아닌가요",
+          "solution": "참는 것이 아니라 상대의 도발을 무력화해 주도권을 잡는 대화법임"
         },
-        "positioning": "마케터는 데이터 기반 전략을 원하고, 실시간 설문 도구가 포함된 책을 필수 선택으로 인식한다."
+        "positioning": "감정을 낭비하지 않고 관계의 주도권을 지키는 방어 대화법"
       },
       "devilsEditor": {
-        "failureReason": "설문 도구 사용법이 복잡해 실무 적용이 어려울 수 있다.",
-        "fix": "툴별 단계별 가이드와 영상 튜토리얼을 추가해 사용 장벽을 낮춘다."
+        "failureReason": "감정 억누르기식 뻔한 힐링 에세이로 흘러갈 가능성",
+        "fix": "도발을 차단하고 상황을 장악하는 구체적 화법 매뉴얼로 서술 강화"
       },
       "scores": {
         "market": 92,
         "timing": 96,
-        "difference": 91,
+        "difference": 95,
         "author": 86,
         "marketing": 96,
-        "longtail": 96
+        "longtail": 99
       },
-      "score": 93,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "설문 응답률이 저조해 데이터가 부족할 위험이 있다.",
-      "riskResponse": "인센티브 제공과 간편 설문 설계로 참여를 유도한다.",
-      "judgment": "마케터는 데이터 기반 맞춤 전략을 원하고, 실시간 설문 도구가 포함된 책을 구매 결정의 핵심 요소로 판단한다.",
+      "risk": "소극적인 회피나 패배주의로 오해받을 소지",
+      "riskResponse": "관계를 포기하는 회피가 아니라 주도권을 쥐기 위한 전술적 무반응임을 논리적으로 증",
+      "judgment": "일상의 불필요한 말다툼으로 에너지를 낭비하지 않고 평온한 일상을 지키려는 현대인의 구매욕을 자극한다",
       "evidence": [
         {
-          "text": "AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서 — 김진희,김금란,강효자,박창선,손정영,신유림,오경희,이혜영,진현주,최재연 공저",
+          "text": "다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐 — 크리스티나 테바르 외 글/마르 페레로 외 그림",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/145575183"
+          "url": "https://www.yes24.com/product/goods/182640841"
         },
         {
-          "text": "말차 햇반은 어떻게 나왔나…CJ제일제당의 AI 마케팅 전략 - 디지털데일리",
+          "text": "’딸깍’ AI 번역 출판 이어 AI 삽화 갈등…어수선한 출판계 - 연합뉴스TV",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RVjgyakJxMHpXQWFCVGd4TUZUdGJSZUVsYjBaWXdqTVplMm1sOGJmTkNqYmNNcVFCYmxqem9kcmlTdHVmRkhCTENBZ2hVNHFHaVpQZmFmblJyR2o5MlA1OXM1Nmo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVFJfZmJBNTRLZ0lSVFI3T0ZFWldsNzRPOWZmVmdFN21GaG43UkpRNnBWLWlMdjI4Qk5UWlFFRmU1TVlRYlN6WEYyZnFJM2hKYTMyMzdROFJJR2FKc0k1clQ0QUpRbHM?oc=5"
         },
         {
-          "text": "AI시대 콘텐츠 크리에이터 실무 전략 — 이상욱 저",
+          "text": "말이 상처가 되지 않도록 — 노은혜 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/180512764"
+          "url": "https://www.yes24.com/product/goods/95330882"
         },
         {
-          "text": "AI 이미지 실무 바이블 — 황성이,하지영,최윤정 저(AI활용)",
+          "text": "다봄 사회정서 그림책 세트 (전 4권) — 크리스티나 테바르. 마르 페레로. 유 아가다",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/197096976"
+          "url": "https://www.yes24.com/product/goods/192985376"
         }
       ],
       "sourceChannels": [
@@ -1355,7 +347,7 @@
       ],
       "crossSourceCount": 2,
       "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
+      "historicalQualityScore": 90,
       "titleAudit": {
         "status": "checked",
         "checked": 0,
@@ -1367,40 +359,40 @@
       },
       "similarBooks": [
         {
-          "title": "AI 에이전트 시대, 누구나 크리에이터가 되는 콘텐츠 실무서",
-          "author": "김진희,김금란,강효자,박창선,손정영,신유림,오경희,이혜영,진현주,최재연 공저",
-          "publisher": "미디어북",
-          "publicationDate": "20250423",
-          "url": "https://www.yes24.com/product/goods/145575183",
-          "matchedQuery": "AI 콘텐츠 설문",
+          "title": "다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐",
+          "author": "크리스티나 테바르 외 글/마르 페레로 외 그림",
+          "publisher": "다봄(전집)",
+          "publicationDate": "20210622",
+          "url": "https://www.yes24.com/product/goods/182640841",
+          "matchedQuery": "감정 조절 대화법",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "AI시대 콘텐츠 크리에이터 실무 전략",
-          "author": "이상욱 저",
-          "publisher": "학고방",
-          "publicationDate": "20260226",
-          "url": "https://www.yes24.com/product/goods/180512764",
-          "matchedQuery": "AI 콘텐츠 설문",
+          "title": "말이 상처가 되지 않도록",
+          "author": "노은혜 저",
+          "publisher": "위즈덤하우스",
+          "publicationDate": "20201120",
+          "url": "https://www.yes24.com/product/goods/95330882",
+          "matchedQuery": "감정 조절 대화법",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "AI 이미지 실무 바이블",
-          "author": "황성이,하지영,최윤정 저(AI활용)",
-          "publisher": "BOOKK(부크크)",
-          "publicationDate": "20260919",
-          "url": "https://www.yes24.com/product/goods/197096976",
-          "matchedQuery": "AI 콘텐츠 설문",
+          "title": "다봄 사회정서 그림책 세트 (전 4권)",
+          "author": "크리스티나 테바르. 마르 페레로. 유 아가다",
+          "publisher": "다봄(전집)",
+          "publicationDate": "20260415",
+          "url": "https://www.yes24.com/product/goods/192985376",
+          "matchedQuery": "감정 조절 대화법",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-11T23:42:37.503Z",
+        "updatedAt": "2026-12-12T23:40:36.692Z",
         "queries": [
-          "AI 콘텐츠 설문",
-          "맞춤 마케팅 전략"
+          "감정 조절 대화법",
+          "갈등 관리 소통"
         ],
         "resultCount": 3,
         "errors": []
@@ -1409,444 +401,187 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-12T00:19:15.335Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "AI 콘텐츠 활용 독자 설문 기반 맞춤 마케팅 전략",
-        "provider": "gemini",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "화면 너머로 쏟아지는 말들,\n정작 당신의 마음은\n어디에 닿아 있을까",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "007",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "매일 아침 피드에 걸린\n매끄러운 문장들을\n손가락으로 무심히 넘긴다",
-            "body": "완벽하게 정돈된 글이 낯설게 스쳐 간다",
-            "accent": "yellow",
-            "sceneId": "013",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "편리함 속에 담긴 말이\n내 이야기 같지 않아\n어딘가 헛헛해지는 순간",
-            "body": "기계가 건넨 답은 마음을 울리지 못한다",
-            "accent": "yellow",
-            "sceneId": "022",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 한 사람의\n진짜 목소리를 묻는 순간\n차가운 글에 온기가 돈다",
-            "body": "설문 칸에 적힌 짧은 답이 길을 비춘다",
-            "accent": "yellow",
-            "sceneId": "011",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "독자의 결핍을 듣고\n그들이 서 있는 자리로\n다정하게 다가서는 일",
-            "body": "기술을 빌려 사람의 안부를 묻는다",
-            "accent": "yellow",
-            "sceneId": "037",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "아무리 정교한 문장도\n마음을 먼저 듣지 않으면\n결코 가닿지 못한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "041",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-5ba95fca"
+      "rank": 2
+    },
+    {
+      "type": "마케팅",
+      "field": "마케팅",
+      "title": "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널",
+      "concept": "콘텐츠 비공개와 메시지 재정비 프로토콜을 가동해 팬덤 이탈과 브랜드 가치 훼손을 차단하는 복구 매뉴얼",
+      "why": "N15 뉴스에서 SNS 초기화 사태와 홍보 재개 해프닝이 발생하며 채널 위기 관리와 복구 대응책의 중요성이 부각되었기 때문이다",
+      "competition": "평상시 콘텐츠 바이럴 기법이나 단순 성공 마케팅 사례 모음집",
+      "reader": "예기치 못한 이슈나 사고로 소통 위기를 맞은 기업 SNS 담당 마케터",
+      "readerNeed": "브랜드 계정에서 돌발 사태가 터졌을 때 즉각 대응과 공식 입장 표명 사이에서 갈피를 못 잡는 순간",
+      "marketGap": "계정 해킹이나 돌발 삭제 등 실제 채널 위기 상황에서 시간대별로 밟아야 할 절차 지침이 부족함",
+      "differentiation": "사고 발생 후 1시간 6시간 24시간 단위 타임라인별 계정 격리 점검표와 공식 해명문 템플릿 제공",
+      "diff": "사고 발생 후 1시간 6시간 24시간 단위 타임라인별 계정 격리 점검표와 공식 해명문 템플릿 제공",
+      "toc": [
+        "계정 이상 감지 직후 취해야 할 10분 수칙",
+        "팬덤의 오해를 차단하는 1차 메시지 설계법",
+        "침묵해야 할 순간과 해명해야 할 타이밍",
+        "채널 복구 후 신뢰를 회복하는 콘텐츠 순서",
+        "사고 후유증을 없애는 리스크 사후 점검표"
+      ],
+      "searchQueries": [
+        "SNS 위기 관리",
+        "브랜드 채널 마케팅"
+      ],
+      "bookworthiness": {
+        "durability": "플랫폼 형태가 바뀌어도 채널 위기 대응과 브랜드 평판 관리 프로토콜은 영속한다",
+        "repeatNeed": "신규 마케팅 캠페인 오픈 전이나 돌발 이슈 발생 시 필수 지침서로 반복 확인된다",
+        "expansionPotential": "다양한 브랜드 계정 사고 사례 분석과 단계별 대응 템플릿을 상세히 서술하여 200쪽 완성",
+        "productDependency": "낮음"
       },
-      "coverRefs": [
+      "authors": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ad9ecd83-14a8-42f7-a9f1-4ae2865dfac6/kentucky_this-is-a-game-i-play_oct26_michel-vrana.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky this is a game i play",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "감성적 에세이 스타일로 주제와는 거리가 멀지만, 데이터 시각화를 위한 실험적 타이포그래피 레이아웃으로 참고 가치가 높음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence marketing brand",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "한국해양수산개발원",
+          "career": "《양식산업 재난 위기관리에 관한 연구》 저자 · 휴먼컬처아리랑",
+          "why": "YES24에서 이 기획과 인접한 주제의 《양식산업 재난 위기관리에 관한 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/61274698",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/21d00b91-76b6-48f0-a852-527c6914ed03/wisconsin_losers_nov26_jeremy-john-parker.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wisconsin losers",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "주제 연관성은 낮으나, 데이터의 질서를 상징하는 과감한 타이포그래피 배치와 여백의 활용은 정보 전달 중심의 마케팅 서적에 시각적 긴장감을 줄 수 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence marketing brand",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "Stuart Hall",
+          "career": "《위기 관리 2》 저자 · 박영사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《위기 관리 2》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/119014685",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Marcy-Dermansky-Hot-Air-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Marcy-Dermansky-Hot-Air-copy.jpg",
-          "title": "Hot Air",
-          "context": "Hot Air Marcy Dermansky Janet Hansen",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-5ba95fca",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "name": "Chas Critcher",
+          "career": "《위기 관리 2》 저자 · 박영사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《위기 관리 2》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/119014685",
+          "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "coverReferences": [
+      "author": "한국해양수산개발원",
+      "bestAuthor": "한국해양수산개발원",
+      "authorBrief": "",
+      "headlineCopy": "계정 위기 앞에서 허둥대지 않는 마케터의 안전선",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "브랜드 계정 사고 예방",
+          "돌발 위기 시 직무 안전성 확보"
+        ],
+        "quadrant": {
+          "audience": "니치형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "디지털 마케터 실무 포럼 및 브랜드 매니저 오픈채팅방",
+        "trust": "실제 기업 홍보 위기대응 컨설팅 사례와 리스크 관리 가이드 검증",
+        "conversion": "골든타임 1시간 마케터 대응 체크리스트 PDF 제공",
+        "maxDropoff": {
+          "stage": "탐색",
+          "problem": "우리 브랜드에는 이런 사고가 안 날 것이라는 안일함",
+          "objection": "대기업이나 연예인 계정에만 필요한 것 아닌가",
+          "solution": "작은 계정일수록 작은 사고에도 치명타를 입는 현실과 방어 체계"
+        },
+        "positioning": "계정 중단 위기에서 브랜드를 살려내는 실무자 위기대응 매뉴얼"
+      },
+      "devilsEditor": {
+        "failureReason": "가십성 연예 뉴스 분석서처럼 가벼워 보일 위험",
+        "fix": "철저히 실무 마케터의 채널 운영 프로토콜과 법적 평판 방어 체계에 집중"
+      },
+      "scores": {
+        "market": 92,
+        "timing": 96,
+        "difference": 95,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 99
+      },
+      "score": 94,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "플랫폼별 세부 정책 변경에 따른 매뉴얼 차이",
+      "riskResponse": "기술적 조치 외에 브랜드 메시징 원칙과 커뮤니케이션 가이드라인 중심으로 체계화",
+      "judgment": "SNS 계정 하나로 브랜드 명운이 갈리는 시대에 실무자의 실수를 방지하는 필독 위기대응서가 된다",
+      "evidence": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ad9ecd83-14a8-42f7-a9f1-4ae2865dfac6/kentucky_this-is-a-game-i-play_oct26_michel-vrana.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky this is a game i play",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "감성적 에세이 스타일로 주제와는 거리가 멀지만, 데이터 시각화를 위한 실험적 타이포그래피 레이아웃으로 참고 가치가 높음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence marketing brand",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "양식산업 재난 위기관리에 관한 연구 — 한국해양수산개발원 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/61274698"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/21d00b91-76b6-48f0-a852-527c6914ed03/wisconsin_losers_nov26_jeremy-john-parker.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wisconsin losers",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "주제 연관성은 낮으나, 데이터의 질서를 상징하는 과감한 타이포그래피 배치와 여백의 활용은 정보 전달 중심의 마케팅 서적에 시각적 긴장감을 줄 수 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence marketing brand",
-          "sourceRevision": "zcr-5ba95fca",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "글로벌 브랜드 78%, AI 콘텐츠 활용한다…득실은 제각각 - 한국섬유신문",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WQTlXdlpGY0IweFgyZ3ZWTlNta04ydFd1R1d1WUdIYzFyc21MbDlCalAzc2Qzd1NyQndHMnNrREpGX3oyeG9pV0pXY3hUT01Ta083ekZBMkxEWmI3RGp3OE5DSFZVNkVl?oc=5"
         },
         {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Marcy-Dermansky-Hot-Air-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Marcy-Dermansky-Hot-Air-copy.jpg",
-          "title": "Hot Air",
-          "context": "Hot Air Marcy Dermansky Janet Hansen",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-5ba95fca",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
+          "text": "위기 관리 2 — Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/119014685"
+        },
+        {
+          "text": "위기 관리 1 — Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/119014682"
         }
       ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-5ba95fca",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-12T00:19:27.220Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 2,
-          "preShortlistCount": 2,
-          "eligibleCount": 2,
-          "scannedCount": 2,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 2,
-          "assessedCount": 2,
-          "selectedCount": 2,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 4,
-            "selected": 2,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:AI marketing segmentation / Personalized marketing with AI / Content-driven customer segmentation",
-              "googlebooks": [
-                "specific:artificial intelligence marketing brand=0(cooldown)",
-                "specific:artificial intelligence=0(cooldown)",
-                "ai:AI marketing segmentation=0(cooldown)",
-                "ai:Personalized marketing with AI=0(cooldown)",
-                "specific:marketing brand technology future=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:artificial intelligence marketing brand=9",
-                "specific:artificial intelligence=28",
-                "ai:AI marketing segmentation=2",
-                "ai:Personalized marketing with AI=5",
-                "specific:marketing brand technology future=27"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "low-quality": 8,
-                "offTopic": 324,
-                "style-block": 2
-              },
-              "rawCounts": {
-                "specific": 64,
-                "nyt": 208,
-                "ai": 7,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 10,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "kentucky this is a game i play",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 175400,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "finalSlotRepair105": true,
-          "queries": [
-            "artificial intelligence marketing brand",
-            "artificial intelligence",
-            "artificial intelligence technology future practical books",
-            "마케팅 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books"
-          ],
-          "google": [
-            "artificial intelligence marketing brand:0(cooldown)",
-            "artificial intelligence:0(cooldown)",
-            "artificial intelligence technology future practical books:0(cooldown)",
-            "마케팅 nonfiction books:0(cooldown)"
-          ],
-          "openlibrary": [
-            "artificial intelligence marketing brand:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "artificial intelligence:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "artificial intelligence technology future practical books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "마케팅 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          }
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 90,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 0,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "양식산업 재난 위기관리에 관한 연구",
+          "author": "한국해양수산개발원 저",
+          "publisher": "휴먼컬처아리랑",
+          "publicationDate": "20180516",
+          "url": "https://www.yes24.com/product/goods/61274698",
+          "matchedQuery": "SNS 위기 관리",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "위기 관리 2",
+          "author": "Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
+          "publisher": "박영사",
+          "publicationDate": "20230510",
+          "url": "https://www.yes24.com/product/goods/119014685",
+          "matchedQuery": "SNS 위기 관리",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "위기 관리 1",
+          "author": "Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
+          "publisher": "박영사",
+          "publicationDate": "20230510",
+          "url": "https://www.yes24.com/product/goods/119014682",
+          "matchedQuery": "SNS 위기 관리",
+          "verification": "YES24 검색 결과"
         }
-      }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-12T23:40:37.999Z",
+        "queries": [
+          "SNS 위기 관리",
+          "브랜드 채널 마케팅"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 3
     }
   ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261212-0e2645bb",
-    "file": "cardnews/2026-12-12.json",
-    "cardCount": 6
-  },
   "fallback": true
 }
