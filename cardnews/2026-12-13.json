@@ -1,0 +1,331 @@
+{
+  "day": "2026-12-13",
+  "planSetId": "zps-20261213-b8eab79d",
+  "sourceRevision": "zcr-b1263326",
+  "version": "v2.15.24-cardnews-3styles",
+  "signature": "ed8dd216ee",
+  "planTitles": [
+    "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
+    "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
+    "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널"
+  ],
+  "provider": "deterministic-local",
+  "generatedAt": "2026-12-13T00:18:00.029Z",
+  "sets": [
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-13T00:18:00.029Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "forest",
+        "label": "포레스트형",
+        "tone": "지식·통찰 교양형",
+        "flow": [
+          "궁금증",
+          "현상",
+          "원리",
+          "설명",
+          "통찰",
+          "핵심 메시지"
+        ]
+      },
+      "bookTitle": "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "궁금증",
+          "headline": "배치표에 휘둘리지 않고 내 점수를 지키는 법",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "002",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "현상",
+          "headline": "변화 속에서 최종 원서 접수 조합을 확정하지 못하고 망설이는 순간.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "014",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "analysis",
+          "beat": "원리",
+          "headline": "걷어내고 추가 합격 확률과 군별 안전망을 구조화하는 지원 설계법.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "017",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "설명",
+          "headline": "나타나며 학부모와 수험생의 눈치싸움 불안이 극대화되었기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "016",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "통찰",
+          "headline": "계산 서식과 가나다군 3단계 안전 마진 배치표를 제공해 오판을 막음.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "034",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "핵심 메시지",
+          "headline": "단순 입시 설명서로 오인되어 단기 소비 후 폐기될 위험",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "046",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-b1263326"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-13T00:18:00.029Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "heist",
+        "label": "하이스트형",
+        "tone": "직설·후킹형",
+        "flow": [
+          "강한 선언",
+          "공감",
+          "구체적 증상",
+          "판단 기준",
+          "해결",
+          "강한 결론"
+        ]
+      },
+      "bookTitle": "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "강한 선언",
+          "headline": "상대의 도발에 말려들지 않는 마음의 브레이크",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "009",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "warning",
+          "beat": "공감",
+          "headline": "공격적인 말투나 사소한 지적에 욱해서 관계를 망치고 후회하는 순간.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "028",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "구체적 증상",
+          "headline": "갈등 상황에서 침묵과 언어적 완충 지대를 만드는 방어적 대화 기술.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "027",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "판단 기준",
+          "headline": "주목받으며 불필요한 감정 소모를 끊어내는 소통법이 절실해졌기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "014",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "해결",
+          "headline": "호흡법과 상대의 공격을 무력화하는 4가지 완충 문장 카드 수록.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "038",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "강한 결론",
+          "headline": "감정 억누르기식 뻔한 힐링 에세이로 흘러갈 가능성",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "050",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-b1263326"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-13T00:18:00.029Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "film",
+        "label": "필름형",
+        "tone": "감성 매거진형",
+        "flow": [
+          "감성 문장",
+          "장면",
+          "감정",
+          "관점 전환",
+          "수용",
+          "여운"
+        ]
+      },
+      "bookTitle": "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "감성 문장",
+          "headline": "계정 위기 앞에서 허둥대지 않는 마케터의 안전선",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "009",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "장면",
+          "headline": "터졌을 때 즉각 대응과 공식 입장 표명 사이에서 갈피를 못 잡는 순간.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "017",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "감정",
+          "headline": "가동해 팬덤 이탈과 브랜드 가치 훼손을 차단하는 복구 매뉴얼.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "026",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "관점 전환",
+          "headline": "발생하며 채널 위기 관리와 복구 대응책의 중요성이 부각되었기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "015",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "수용",
+          "headline": "24시간 단위 타임라인별 계정 격리 점검표와 공식 해명문 템플릿 제공.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "033",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "여운",
+          "headline": "가십성 연예 뉴스 분석서처럼 가벼워 보일 위험",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "043",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-b1263326"
+    }
+  ]
+}
