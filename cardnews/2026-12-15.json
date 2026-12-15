@@ -1,0 +1,331 @@
+{
+  "day": "2026-12-15",
+  "planSetId": "zps-20261215-60e39fee",
+  "sourceRevision": "zcr-f20b7ac4",
+  "version": "v2.15.24-cardnews-3styles",
+  "signature": "0b457e5530",
+  "planTitles": [
+    "규제 묶인 집에서 실거주를 지키는 계약의 기술",
+    "사내 반복 업무를 자동화로 덜어내는 실무 프로토콜",
+    "디지털 마케팅 데이터로 고객을 모으는 운영 기준"
+  ],
+  "provider": "deterministic-local",
+  "generatedAt": "2026-12-15T00:18:00.061Z",
+  "sets": [
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-15T00:18:00.061Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "film",
+        "label": "필름형",
+        "tone": "감성 매거진형",
+        "flow": [
+          "감성 문장",
+          "장면",
+          "감정",
+          "관점 전환",
+          "수용",
+          "여운"
+        ]
+      },
+      "bookTitle": "규제 묶인 집에서 실거주를 지키는 계약의 기술",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "감성 문장",
+          "headline": "연장으로 묶인 내 집, 위약금 0원으로 안전하게 넘기는 계약 공식.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "006",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "장면",
+          "headline": "구하기 어려운 상황에서 법적 리스크 없이 이사를 결정해야 할 때.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "012",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "감정",
+          "headline": "과태료 리스크를 피하며 안전하게 계약서를 완성하는 5단계 실무 가이드.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "027",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "관점 전환",
+          "headline": "묶인 실수요자들의 거래 절벽과 계약 파기 분쟁이 급증했기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "014",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "수용",
+          "headline": "시 계약금을 무조건 전액 반환하는 실전 특약 문안 5종을 수록한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "036",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "여운",
+          "headline": "흘러가면 당장 계약을 앞둔 실수요자의 외면을 받을 위험이 있다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "048",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-f20b7ac4"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-15T00:18:00.061Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "heist",
+        "label": "하이스트형",
+        "tone": "직설·후킹형",
+        "flow": [
+          "강한 선언",
+          "공감",
+          "구체적 증상",
+          "판단 기준",
+          "해결",
+          "강한 결론"
+        ]
+      },
+      "bookTitle": "사내 반복 업무를 자동화로 덜어내는 실무 프로토콜",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "강한 선언",
+          "headline": "데이터 취합과 보고서 작성을 3단계 자동화 규칙으로 끝내는 법.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "007",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "warning",
+          "beat": "공감",
+          "headline": "실무 프로세스에 어떻게 적용해 반복 작업을 줄일지 결정하지 못할 때.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "021",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "구체적 증상",
+          "headline": "이식하여 수작업 취합과 보고서 편집 시간을 줄이는 루틴 재설계 기법.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "028",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "판단 기준",
+          "headline": "수작업에 매몰된 사무직의 업무 방식 혁신이 시급해졌기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "017",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "해결",
+          "headline": "3단계 규칙만으로 연결하는 노코드 자동화 워크플로 템플릿을 제공한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "035",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "강한 결론",
+          "headline": "경우 인터페이스 개편 시 책의 생명력이 즉시 끝날 위험이 있다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "043",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-f20b7ac4"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-15T00:18:00.061Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "forest",
+        "label": "포레스트형",
+        "tone": "지식·통찰 교양형",
+        "flow": [
+          "궁금증",
+          "현상",
+          "원리",
+          "설명",
+          "통찰",
+          "핵심 메시지"
+        ]
+      },
+      "bookTitle": "디지털 마케팅 데이터로 고객을 모으는 운영 기준",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "궁금증",
+          "headline": "치솟는 광고비에 끌려가지 않고 고객의 전환 데이터를 통제하는 법",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "002",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "현상",
+          "headline": "넘쳐나는 환경에서 데이터 기반으로 실제 팔리는 운영을 세팅해야 할 때.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "013",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "analysis",
+          "beat": "원리",
+          "headline": "데이터를 정제하고 유입부터 결제까지의 전환 경로를 최적화하는 운영법.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "014",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "설명",
+          "headline": "광고 집행을 넘어선 데이터 기반 운영 체계가 필수화되었기 때문이다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "015",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "통찰",
+          "headline": "양식과 이탈 고객을 되살리는 자동화 트리거 설계도를 도표로 제공한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "035",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "핵심 메시지",
+          "headline": "데이터 엔지니어링 이야기로 빠지면 실무 마케터가 실행할 수 없다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "049",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-f20b7ac4"
+    }
+  ]
+}
