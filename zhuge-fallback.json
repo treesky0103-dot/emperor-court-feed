@@ -1,131 +1,309 @@
 {
-  "date": "2026-12-13",
-  "planDay": "2026-12-13",
-  "planSetId": "zps-20261213-b8eab79d",
-  "generatedAt": "2026-12-12T23:41:18.350Z",
-  "publishedAt": "2026-12-13T00:19:38.583Z",
+  "date": "2026-12-15",
+  "planDay": "2026-12-15",
+  "planSetId": "zps-20261215-60e39fee",
+  "generatedAt": "2026-12-14T23:41:31.636Z",
+  "publishedAt": "2026-12-15T00:00:05.107Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-13",
-    "planSetId": "zps-20261213-b8eab79d",
+    "day": "2026-12-15",
+    "planSetId": "zps-20261215-60e39fee",
     "titles": [
-      "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
-      "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
-      "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널"
+      "규제 묶인 집에서 실거주를 지키는 계약의 기술",
+      "사내 반복 업무를 자동화로 덜어내는 실무 프로토콜",
+      "디지털 마케팅 데이터로 고객을 모으는 운영 기준"
     ],
     "generationMode": "historical-high-quality-atomic",
-    "model": "openai/gpt-oss-120b",
+    "model": "gemini-3.8-flash",
     "hqReady": true,
-    "contentRevision": "zcr-b1263326",
+    "contentRevision": "zcr-f20b7ac4",
     "hqVerifiedBy": "v2.15.99",
-    "sealedAt": "2026-12-13T00:00:00.157Z",
-    "build": "v2.15.119",
-    "hqVerificationError": ""
+    "sealedAt": "2026-12-15T00:00:00.217Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 입시전략 · 자기계발 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 부동산 · 업무생산성 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
-  "model": "openai/gpt-oss-120b",
+  "model": "gemini-3.8-flash",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-12T23:41:17.876Z",
+  "sourceSnapshotAt": "2026-12-14T23:41:31.006Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-12T23:38:40.669Z",
+    "newsUpdatedAt": "2026-12-14T23:05:43.139Z",
     "staleAdvisors": [
-      "sima",
-      "zhou",
       "pang",
       "cheng",
       "xunyu",
-      "xunyou"
+      "xunyou",
+      "sima",
+      "zhou"
     ],
-    "bestsellerUpdatedAt": "2026-12-12T23:25:03.671Z",
-    "bestsellerDataDate": "2026-12-12",
+    "bestsellerUpdatedAt": "2026-12-14T23:30:21.454Z",
+    "bestsellerDataDate": "2026-12-14",
     "stale": true,
-    "checkedAt": "2026-12-12T23:41:18.350Z",
+    "checkedAt": "2026-12-14T23:41:31.636Z",
     "policy": "confirm-and-mark",
-    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
+    "label": "일부 이전 자료 사용: 뉴스(방통·정욱·순욱·순유·사마의·주유) 이전 목록"
   },
   "plans": [
     {
-      "type": "입시전략",
-      "field": "입시전략",
-      "title": "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
-      "concept": "점수 하락 전망과 경쟁률 착시를 걷어내고 추가 합격 확률과 군별 안전망을 구조화하는 지원 설계법",
-      "why": "N20 뉴스에서 의대 정시 합격선 하락 전망과 반도체 열풍 변수가 나타나며 학부모와 수험생의 눈치싸움 불안이 극대화되었기 때문이다",
-      "competition": "단순 배치표 점수 비교나 인터넷 강사의 자극적인 합격 예측 방송",
-      "reader": "입시 점수 변동에 불안한 수험생 학부모와 고3 수험생",
-      "readerNeed": "모의고사와 실채점 점수 변화 속에서 최종 원서 접수 조합을 확정하지 못하고 망설이는 순간",
-      "marketGap": "실제 원서 접수 마감 직전의 표본 변동과 충원율을 독자 스스로 계산해 판단하지 못함",
-      "differentiation": "표준점수 백분위 유불리 계산 서식과 가나다군 3단계 안전 마진 배치표를 제공해 오판을 막음",
-      "diff": "표준점수 백분위 유불리 계산 서식과 가나다군 3단계 안전 마진 배치표를 제공해 오판을 막음",
+      "type": "부동산",
+      "field": "부동산",
+      "title": "규제 묶인 집에서 실거주를 지키는 계약의 기술",
+      "concept": "토지거래허가구역 지정과 연장 국면에서 매수·매도·임차인이 불허와 과태료 리스크를 피하며 안전하게 계약서를 완성하는 5단계 실무 가이드",
+      "why": "토지거래허가구역 1년 연장 조치 이후 집을 처분하지도 전세를 구하지도 못해 발이 묶인 실수요자들의 거래 절벽과 계약 파기 분쟁이 급증했기 때문입니다.",
+      "competition": "《2027 박문각 공인중개사 박희용 필수서 2차 부동산공법》 등 기존 도서는 자격시험용 법조문 암기나 정책 총론에 머물러 있어, 관청 불허 시 계약금을 즉시 돌려받는 특약 작성 등 현장 대처법을 주지 못합니다.",
+      "reader": "토지거래허가구역 내 주택 매매나 전세를 고민하는 3040 실수요자",
+      "readerNeed": "토허제 연장으로 집을 처분하거나 전세를 구하기 어려운 상황에서 법적 리스크 없이 이사를 결정해야 할 때",
+      "marketGap": "구청의 허가 불허 처분 시 위약금 분쟁이나 실거주 예외 입증 등 당사자가 계약 당일 겪는 실무적 불안을 서식 단위로 해결해 주는 전문서가 없습니다.",
+      "differentiation": "관청 신청 전 자격 자가점검표와 지자체 불허 처분 시 계약금을 무조건 전액 반환하는 실전 특약 문안 5종을 수록합니다.",
+      "diff": "관청 신청 전 자격 자가점검표와 지자체 불허 처분 시 계약금을 무조건 전액 반환하는 실전 특약 문안 5종을 수록합니다.",
       "toc": [
-        "점수 착시를 걷어내는 표준점수 독해법",
-        "군별 충원율로 계산하는 실질 경쟁선",
-        "마감 직전 표본 이탈을 읽는 안전 마진",
-        "모의지원 데이터 왜곡을 걸러내는 기준",
-        "원서 접수 당일 멘탈을 지키는 최종 점검"
+        "1장 규제 구역 점검: 관청 방문 전 자격과 요건 셀프 진단법",
+        "2장 계약금 방어선: 허가 불허 통보에 위약금을 막는 특약 공식",
+        "3장 세입자 갈등 정리: 실거주 의무 기간 중 전세 퇴거 대처 순서",
+        "4장 자금 소명 서류함: 국토부 자금조달계획서 소명 요구 통과법",
+        "5장 잔금 후 입주: 실거주 입증부터 명도 분쟁까지 예방하는 사후 약정"
       ],
       "searchQueries": [
-        "정시 지원 전략",
-        "대입 합격선 분석"
+        "토지거래허가구역 매매",
+        "부동산 계약 특약"
       ],
       "bookworthiness": {
-        "durability": "입시 제도가 바뀌어도 군별 지원과 충원율 분석 프레임은 매년 동일하게 작동한다",
-        "repeatNeed": "수시 이월과 정시 원서 접수 시기마다 표본 분석을 위해 반복 참조된다",
-        "expansionPotential": "의약학계열부터 이공계열까지 계열별 환산식과 실제 합불 사례를 심층 분석해 200쪽 구성",
+        "durability": "토지거래허가구역 및 실거주 의무 제도는 정책 명칭이 바뀌어도 규제 지역 거래마다 반복 발생하는 핵심 법률 이슈입니다.",
+        "repeatNeed": "매물 탐색, 가계약 체결, 관청 허가 신청, 자금 출처 소명, 잔금 및 입주 시점마다 단계별로 서식을 재확인해야 합니다.",
+        "expansionPotential": "허가 자격 판별, 특약 조항 작성법, 자금 증빙 서류 준비, 세입자 명도 협의 가이드까지 200쪽 이상의 실무 매뉴얼로 확장이 충분합니다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "김혜남",
-          "career": "《대학 내 맘대로 골라가기》 저자 · 조선일보사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《대학 내 맘대로 골라가기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/1426397",
+          "name": "이종호",
+          "career": "《2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제》 저자 · 메가랜드",
+          "why": "YES24에서 이 기획과 인접한 주제의 《2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/205196128",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "신동원",
-          "career": "《선생님, 어느 대학에 지원할까요?》 저자 · 동아일보사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《선생님, 어느 대학에 지원할까요?》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/2643422",
+          "name": "메가랜드 부동산교육연구소 편",
+          "career": "《2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제》 저자 · 메가랜드",
+          "why": "YES24에서 이 기획과 인접한 주제의 《2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/205196128",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "박희용 편저",
+          "career": "《2027 박문각 공인중개사 박희용 필수서 2차 부동산공법》 저자 · 박문각",
+          "why": "YES24에서 이 기획과 인접한 주제의 《2027 박문각 공인중개사 박희용 필수서 2차 부동산공법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/203928805",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "김혜남",
-      "bestAuthor": "김혜남",
+      "author": "이종호",
+      "bestAuthor": "이종호",
       "authorBrief": "",
-      "headlineCopy": "배치표에 휘둘리지 않고 내 점수를 지키는 법",
+      "headlineCopy": "토허제 연장으로 묶인 내 집, 위약금 0원으로 안전하게 넘기는 계약 공식",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "원서 탈락 불안 해소",
-          "내 점수대비 최선의 합격 조합 확보"
+          "계약 파기 시 계약금 손실 방지",
+          "실거주 위반 과태료 리스크 제거"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "수험생 학부모 입시 커뮤니티와 진학 상담 단체대화방",
-        "trust": "최근 3개년 실제 정시 합불 데이터와 대학별 환산점수 공식 검증",
-        "conversion": "가나다군 3단계 안전 마진 자가 진단 워크시트 제공",
+        "acquisition": "토지거래허가구역 내 입주 예정자 카페 및 실거주 갈등 전문 부동산 오픈채팅방에 '위약금 방어 특약 체크리스트'를 선배포합니다.",
+        "trust": "부동산 전문 변호사와 현직 공인중개사가 검토한 최신 불허 판례 분석표와 지자체 질의 회신문을 권두에 수록합니다.",
+        "conversion": "도서 구매자에게 '관청 불허 시 계약금 전액 반환 특약 예시문'과 '자금조달계획서 소명 체크리스트' PDF를 즉시 제공합니다.",
         "maxDropoff": {
           "stage": "탐색",
-          "problem": "올해 입시에는 맞지 않을 것이라는 불안",
-          "objection": "해마다 점수 컷이 바뀌는데 책이 도움 될까",
-          "solution": "점수가 아닌 지원자 심리와 충원율 구조를 읽는 원리를 제시"
+          "problem": "복잡한 부동산 공법 용어와 서식으로 인해 개인이 직접 작성하기 어렵다는 불안감이 듭니다.",
+          "objection": "공인중개사나 인터넷 무료 블로그 정보로도 충분히 대처할 수 있지 않은가요?",
+          "solution": "중개업소 표준 계약서가 놓치기 쉬운 불허 대비 면책 조항 원문과 지자체별 소명 반려 사례를 상세히 공개합니다."
         },
-        "positioning": "배치표 맹신을 끝내고 스스로 원서를 설계하는 입시 기준서"
+        "positioning": "규제 지역 이사 결정의 손실을 0으로 만드는 실무 계약 방어선"
       },
       "devilsEditor": {
-        "failureReason": "단순 입시 설명서로 오인되어 단기 소비 후 폐기될 위험",
-        "fix": "해마다 반복되는 정시 지원 군별 심리전과 위험 분산 수학 모델을 명확히 제시"
+        "failureReason": "부동산 법령 조문 나열이나 단순 정책 비판서로 흘러가면 당장 계약을 앞둔 실수요자의 외면을 받을 위험이 있습니다.",
+        "fix": "조문 해설을 전면 배제하고 계약서 각 조항에 실제로 삽입할 수 있는 문장 단위의 실무 워크북 형태로 본문을 구성합니다."
+      },
+      "scores": {
+        "market": 92,
+        "timing": 96,
+        "difference": 95,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 99
+      },
+      "score": 94,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "지자체별 허가 심사 기준과 실거주 예외 인정 범위의 미세한 변경으로 계약 현장의 혼선이 생길 수 있습니다.",
+      "riskResponse": "개별 조례 세칙의 나열 대신 표준 계약 기준과 국토부 표준 질의회신 해석 원칙을 부록으로 정리해 법적 안정성을 확보합니다.",
+      "judgment": "토허제 연장으로 인한 거래 절벽과 위약금 분쟁을 계약서 특약이라는 실무 도구로 정면 해결했으므로 계약을 앞둔 실수요자의 즉각적인 실구매를 끌어낼 수 있습니다.",
+      "evidence": [
+        {
+          "text": "2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제 — 이종호,메가랜드 부동산교육연구소 편",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/205196128"
+        },
+        {
+          "text": "\"집 팔기도, 전세 구하기도 힘들다\"…토허제 또 1년? [시장톡] - 한국경제",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IU0FOWDQzZXZwRHdtSUdpWWxQZlAyb3l4QUxLdXFoX3AzTnl0V2JXTUp3SVNuTjlsQ3YyZmJ3U3RVelE0MzVwLVl6NzJybzMxU05kVVQwaDQxdw?oc=5"
+        },
+        {
+          "text": "2027 박문각 공인중개사 박희용 필수서 2차 부동산공법 — 박희용 편저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/203928805"
+        },
+        {
+          "text": "2027 에듀윌 공인중개사 2차 기본서 부동산공시법 — 김민석 편저/에듀윌 공인중개사교육연구소 기획",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/204017941"
+        }
+      ],
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 0,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "2027 메가랜드 공인중개사 이종호 부동산학개론 시크릿노트+세상의 모든 계산문제",
+          "author": "이종호,메가랜드 부동산교육연구소 편",
+          "publisher": "메가랜드",
+          "publicationDate": "20261205",
+          "url": "https://www.yes24.com/product/goods/205196128",
+          "matchedQuery": "부동산",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "2027 박문각 공인중개사 박희용 필수서 2차 부동산공법",
+          "author": "박희용 편저",
+          "publisher": "박문각",
+          "publicationDate": "20261205",
+          "url": "https://www.yes24.com/product/goods/203928805",
+          "matchedQuery": "부동산",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "2027 에듀윌 공인중개사 2차 기본서 부동산공시법",
+          "author": "김민석 편저/에듀윌 공인중개사교육연구소 기획",
+          "publisher": "에듀윌",
+          "publicationDate": "20270103",
+          "url": "https://www.yes24.com/product/goods/204017941",
+          "matchedQuery": "부동산",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-14T23:40:36.320Z",
+        "queries": [
+          "토지거래허가구역 매매",
+          "부동산 계약 특약"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 1
+    },
+    {
+      "type": "업무생산성",
+      "field": "업무생산성",
+      "title": "사내 반복 업무를 자동화로 덜어내는 실무 프로토콜",
+      "concept": "도구의 매크로와 자동화 규칙을 실무에 이식하여 수작업 취합과 보고서 편집 시간을 줄이는 루틴 재설계 기법",
+      "why": "엔진과 소프트웨어가 AI를 결합해 반복 작업을 자동화하는 기능 개편을 단행하면서 수작업에 매몰된 사무직의 업무 방식 혁신이 시급해졌기 때문입니다.",
+      "competition": "《요즘 일잘러를 위한 클로드 실무 완전정복》 등 시중 도서는 특정 생성형 AI나 도구 자체의 프롬프트 기능 소개에 머물러 있어, 본인 팀의 반복 업무 흐름에 대입해 자동화하기 어렵습니다.",
+      "reader": "매주 수작업 데이터 취합과 보고서 편집으로 야근하는 기업 실무자",
+      "readerNeed": "새로운 엔진이나 도구가 나와도 실무 프로세스에 어떻게 적용해 반복 작업을 줄일지 결정하지 못할 때",
+      "marketGap": "소프트웨어 기능을 단편적으로 익혀도 부서 내 입력 데이터와 출력 보고서 사이의 연결 구조를 설계하지 못해 결국 수작업으로 회귀합니다.",
+      "differentiation": "업무 단위 분해 체크리스트와 코딩 지식 없이 3단계 규칙만으로 연결하는 노코드 자동화 워크플로 템플릿을 제공합니다.",
+      "diff": "업무 단위 분해 체크리스트와 코딩 지식 없이 3단계 규칙만으로 연결하는 노코드 자동화 워크플로 템플릿을 제공합니다.",
+      "toc": [
+        "1장 낭비 작업 분해: 매일 30분씩 버려지는 취합 업무 목록화",
+        "2장 입력 서식 표준화: 오탈자와 수식을 자동으로 거르는 표 설계",
+        "3장 자동 초안 생성: 도구 연동으로 정기 보고서 골격 완성하기",
+        "4장 오류 방어 안전망: 예외 수치 발생 시 즉시 수동 전환하는 규칙",
+        "5장 부서 내 안착: 팀원 누구나 눌러서 끝내는 업무 인수인계 매뉴얼"
+      ],
+      "searchQueries": [
+        "업무 자동화 실무",
+        "일잘러 업무 프로세스"
+      ],
+      "bookworthiness": {
+        "durability": "사용하는 소프트웨어나 도구 명칭이 바뀌더라도 업무를 구조화하고 자동화 파이프라인을 짜는 실무 원리는 유효합니다.",
+        "repeatNeed": "담당 업무가 변경되거나 월간 결산 및 분기 보고서 작성 시즌마다 반복적으로 펼쳐보는 실무 지침서입니다.",
+        "expansionPotential": "업무 분류, 자동화 트리거 설계, 서식 정제, 예외 오류 처리, 팀 내 전파까지 200쪽 이상의 실무 가이드로 확장이 가능합니다.",
+        "productDependency": "보통"
+      },
+      "authors": [
+        {
+          "name": "윤지민",
+          "career": "《요즘 일잘러를 위한 클로드 실무 완전정복》 저자 · 길벗",
+          "why": "YES24에서 이 기획과 인접한 주제의 《요즘 일잘러를 위한 클로드 실무 완전정복》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/205114383",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "액션미디어 편집부",
+          "career": "《챗GPT와 제미나이 그리고 AI 숏폼 동영상 제작과 활용법의 인공지능 입문 실무 업무 자동화 왕초보 입문 3종 패키지》 저자 · 액션미디어",
+          "why": "YES24에서 이 기획과 인접한 주제의 《챗GPT와 제미나이 그리고 AI 숏폼 동영상 제작과 활용법의 인공지능 입문 실무 업무 자동화 왕초보 입문 3종 패키지》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/192207269",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        }
+      ],
+      "author": "윤지민",
+      "bestAuthor": "윤지민",
+      "authorBrief": "",
+      "headlineCopy": "매주 반복되는 데이터 취합과 보고서 작성을 3단계 자동화 규칙으로 끝내는 법",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "야근 없는 정시 퇴근 달성",
+          "반복 수작업 중 발생하는 입력 실수 예방"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "직장인 커뮤니티 블라인드와 노션·슬랙 등 업무 생산성 도구 사용자 채널에 '반복 업무 소모 시간 자가진단표'를 배포합니다.",
+        "trust": "대기업 프로세스 혁신 담당자가 검증한 '주당 6시간 단축 실측 데이터'와 실제 부서 적용 사례를 상세히 공개합니다.",
+        "conversion": "책 구매자에게 '업무 자동화 적합도 판별 엑셀 시트'와 '반복 업무 인수인계 템플릿' 서식을 즉시 다운로드 제공합니다.",
+        "maxDropoff": {
+          "stage": "탐색",
+          "problem": "코딩이나 복잡한 개발 지식이 없으면 실무 자동화 파이프라인을 구축하지 못할 것이라는 불안감이 큽니다.",
+          "objection": "파이썬이나 매크로 프로그래밍을 모르는 비전공 사무직도 따라 할 수 있습니까?",
+          "solution": "함수나 코딩 없이 일반 엑셀과 노코드 도구의 기본 트리거만으로 연동하는 3단계 규칙을 미리보기로 제시합니다."
+        },
+        "positioning": "코딩 없이 끝내는 사무직 실무자를 위한 최단기 반복 업무 퇴치서"
+      },
+      "devilsEditor": {
+        "failureReason": "특정 소프트웨어 버전이나 메뉴 설명서로 원고가 전락할 경우 인터페이스 개편 시 책의 생명력이 즉시 끝날 위험이 있습니다.",
+        "fix": "화면 캡처 의존을 과감히 줄이고 데이터 입출력 파이프라인 설계 원리와 표준 서식 구성 논리를 중심에 둡니다."
       },
       "scores": {
         "market": 92,
@@ -138,29 +316,29 @@
       "score": 93,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "입시 요강 변화로 수치 신뢰도 하락 우려",
-      "riskResponse": "모든 계산식을 대학별 확정 환산점수 공식에 맞춰 직접 역산하도록 설계",
-      "judgment": "매년 입시 철마다 극심한 눈치작전으로 고통받는 독자에게 실질적인 원서 조합 원칙을 제시해 구매를 이",
+      "risk": "기업 보안 정책으로 인해 사내망에서 외부 자동화 도구나 연동 프로그램의 설치가 전면 제한될 수 있습니다.",
+      "riskResponse": "외부 툴 설치 없이 사내 기본 오피스 프로그램의 내장 기능만으로 구축할 수 있는 기본형 대안 루틴을 병기합니다.",
+      "judgment": "도구 기능 설명이 아닌 실무자의 야근 시간 단축이라는 명확한 결과물을 약속하므로 코딩을 두려워하는 일반 사무직 직장인에게 즉각적인 구매 설득력을 갖춥니다.",
       "evidence": [
         {
-          "text": "대학 내 맘대로 골라가기 — 김혜남 저",
+          "text": "요즘 일잘러를 위한 클로드 실무 완전정복 — 윤지민 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/1426397"
+          "url": "https://www.yes24.com/product/goods/205114383"
         },
         {
-          "text": "의대 정시 합격선 최대 11점 하락 전망…반도체 열풍 변수 - 의학신문",
+          "text": "에픽게임즈, 언리얼 엔진 5.9 출시…AI 활용 반복 작업 자동화 - 전남일보|진일보",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ESlpJN0xtakpZTk9QUk5iZGZhWU9ZM2xaLWF5S2duYmdhTnl5ZjgwM1dQYjNfM2JxNmYtc3dIQVdjSlRTVElaNlBMSnRBVzA4VndTMVpwZWljQlRSc3VqUXhJcnJHU3h6dXc?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5OUmJiZjI3ZS04dWpSUzVWcEJTWUpNTmNialY0NjZ4TnJhbGo4akdxWG9EVGNIQmFndmdEVEdUcHgwMy1CNTg1M09STWM3X19pa203bEQ0bWJjbVUxYjBIcUFKc05JZE5hYlN6MjM0OA?oc=5"
         },
         {
-          "text": "선생님, 어느 대학에 지원할까요? — 김혜남,신동원 공저",
+          "text": "챗GPT와 제미나이 그리고 AI 숏폼 동영상 제작과 활용법의 인공지능 입문 실무 업무 자동화 왕초보 입문 3종 패키지 — 액션미디어 편집부 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/2643422"
+          "url": "https://www.yes24.com/product/goods/192207269"
         },
         {
-          "text": "학생부종합전형 마스터 플랜 — 투모라이즈-S 대입진학프로그램 연구진 저",
+          "text": "실무에 바로 쓰는 일잘러의 UiPath 업무 자동화 — 잔마왕(이주석) 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/36978358"
+          "url": "https://www.yes24.com/product/goods/126520671"
         }
       ],
       "sourceChannels": [
@@ -169,7 +347,7 @@
       ],
       "crossSourceCount": 2,
       "fallbackCardComplete": true,
-      "historicalQualityScore": 90,
+      "historicalQualityScore": 100,
       "titleAudit": {
         "status": "checked",
         "checked": 0,
@@ -181,40 +359,40 @@
       },
       "similarBooks": [
         {
-          "title": "대학 내 맘대로 골라가기",
-          "author": "김혜남 저",
-          "publisher": "조선일보사",
-          "publicationDate": "20041110",
-          "url": "https://www.yes24.com/product/goods/1426397",
-          "matchedQuery": "정시 지원 전략",
+          "title": "요즘 일잘러를 위한 클로드 실무 완전정복",
+          "author": "윤지민 저",
+          "publisher": "길벗",
+          "publicationDate": "20270104",
+          "url": "https://www.yes24.com/product/goods/205114383",
+          "matchedQuery": "업무 자동화 실무",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "선생님, 어느 대학에 지원할까요?",
-          "author": "김혜남,신동원 공저",
-          "publisher": "동아일보사",
-          "publicationDate": "20070720",
-          "url": "https://www.yes24.com/product/goods/2643422",
-          "matchedQuery": "정시 지원 전략",
+          "title": "챗GPT와 제미나이 그리고 AI 숏폼 동영상 제작과 활용법의 인공지능 입문 실무 업무 자동화 왕초보 입문 3종 패키지",
+          "author": "액션미디어 편집부 저",
+          "publisher": "액션미디어",
+          "publicationDate": "20260616",
+          "url": "https://www.yes24.com/product/goods/192207269",
+          "matchedQuery": "업무 자동화 실무",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "학생부종합전형 마스터 플랜",
-          "author": "투모라이즈-S 대입진학프로그램 연구진 저",
-          "publisher": "미디어숲",
-          "publicationDate": "20170403",
-          "url": "https://www.yes24.com/product/goods/36978358",
-          "matchedQuery": "대입 합격선 분석",
+          "title": "실무에 바로 쓰는 일잘러의 UiPath 업무 자동화",
+          "author": "잔마왕(이주석) 저",
+          "publisher": "제이펍",
+          "publicationDate": "20240524",
+          "url": "https://www.yes24.com/product/goods/126520671",
+          "matchedQuery": "업무 자동화 실무",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-12T23:40:35.922Z",
+        "updatedAt": "2026-12-14T23:40:36.966Z",
         "queries": [
-          "정시 지원 전략",
-          "대입 합격선 분석"
+          "업무 자동화 실무",
+          "일잘러 업무 프로세스"
         ],
         "resultCount": 3,
         "errors": []
@@ -223,503 +401,88 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-13T00:18:59.889Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "합격선 요동칠 때 흔들리지 않는 대입 지원 기준",
-        "provider": "cloudflare",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "입시 점수\n변동에 흔들리지\n않는 지원 기준",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "002",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "모의고사 점수\n하락, 실채점 점수\n상승",
-            "body": "수험생들은 매년 모의고사와 실채점 점수의 차이로 혼란스러워한다",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "점수 하락\n전망과 경쟁률\n착시",
-            "body": "의대 정시 합격선 하락 전망과 반도체 열풍 변수로 인해 학부모와 수험생의 불안이 극대화된다",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "추가 합격\n확률과 군별\n안전망",
-            "body": "지원 설계법을 통해 추가 합격 확률과 군별 안전망을 구조화할 수 있다",
-            "accent": "yellow",
-            "sceneId": "016",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "표준점수\n백분위 유불리\n계산과 안전 마진",
-            "body": "표준점수 백분위 유불리 계산 서식과 가나다군 3단계 안전 마진 배치를 통해 오판을 막을 수 있다",
-            "accent": "yellow",
-            "sceneId": "034",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "입시 지원\n기준을 명확히",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "046",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-b1263326"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 데이터의 불확실성을 뚫고 기준을 제시하는 정보 전달형 디자인의 시각적 긴장감으로 활용 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 미를 활용해 복잡한 입시 데이터를 구조화하는 레이아웃 원리로 참고 가능함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "불안정한 상황을 통제하는 구조적 그래픽과 강렬한 타이포그래피의 대비가 입시 전략의 신뢰감을 시각화하기에 적합함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cb219d3c-876b-4bf4-bb23-0688b7ae1396/mit_morbid_oct26_margarita-encomienda.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mit morbid",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 데이터의 불확실성을 뚫고 기준을 제시하는 정보 전달형 디자인의 시각적 긴장감으로 활용 가능함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12063b90-fdde-4173-984b-81048decb32d/kentucky_carrying-the-bones_oct26_kat-lynch.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "kentucky carrying the bones",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 여백의 미를 활용해 복잡한 입시 데이터를 구조화하는 레이아웃 원리로 참고 가능함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f9eea4b6-a30d-4f0e-9da4-fde5bf049262/mcgill-queens_batten-down_oct26_david-drummond.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "mcgill queens batten down",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "불안정한 상황을 통제하는 구조적 그래픽과 강렬한 타이포그래피의 대비가 입시 전략의 신뢰감을 시각화하기에 적합함",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "data numbers",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-b1263326",
-        "status": "ready",
-        "generatedAt": "2026-12-13T00:18:54.799Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 7,
-          "preShortlistCount": 7,
-          "eligibleCount": 7,
-          "scannedCount": 7,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "kentucky carrying the bones",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 109240,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "mcgill queens batten down",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 45,
-              "genre": 30,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 138278,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "mit morbid",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 39520,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "newsouth the lady with the dog",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 116960,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
-      }
+      "rank": 2
     },
     {
-      "type": "자기계발",
-      "field": "자기계발",
-      "title": "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
-      "concept": "감정적 즉각 반응을 차단하고 갈등 상황에서 침묵과 언어적 완충 지대를 만드는 방어적 대화 기술",
-      "why": "N18 뉴스에서 절대 다투지 않고 장수한 세계 최고령 인물의 삶이 주목받으며 불필요한 감정 소모를 끊어내는 소통법이 절실해졌기 때문이다",
-      "competition": "참고 넘기라는 식의 막연한 화해 권유나 원론적인 심리학 위로 서적",
-      "reader": "직장과 가정에서 반복되는 감정 싸움으로 피로감을 느끼는 직장인",
-      "readerNeed": "상대의 공격적인 말투나 사소한 지적에 욱해서 관계를 망치고 후회하는 순간",
-      "marketGap": "실제 분노가 치밀어 오르는 대화 현장에서 입을 닫고 상황을 통제할 행동 규칙이 없음",
-      "differentiation": "갈등 유발 발언을 3초 지연시키는 호흡법과 상대의 공격을 무력화하는 4가지 완충 문장 카드 수록",
-      "diff": "갈등 유발 발언을 3초 지연시키는 호흡법과 상대의 공격을 무력화하는 4가지 완충 문장 카드 수록",
+      "type": "마케팅",
+      "field": "마케팅",
+      "title": "디지털 마케팅 데이터로 고객을 모으는 운영 기준",
+      "concept": "파운드리 관점에서 파편화된 고객 데이터를 정제하고 유입부터 결제까지의 전환 경로를 최적화하는 마케팅 운영법",
+      "why": "디지털 마케팅과 데이터, AI 기반 운영 비즈니스를 통합한 디지털 파운드리가 출범하는 등 단순 광고 집행을 넘어선 데이터 기반 운영 체계가 필수화되었기 때문입니다.",
+      "competition": "《DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드》 등 기존 문헌은 거대 담론이나 대기업용 AI 기술 소개에 치우쳐 있어, 한정된 예산으로 전환율을 개선해야 하는 실무자에게 맞지 않습니다.",
+      "reader": "예산 낭비 없이 전환율을 높여야 하는 중소규모 브랜드 마케터와 운영자",
+      "readerNeed": "디지털 채널과 솔루션이 넘쳐나는 환경에서 데이터 기반으로 실제 팔리는 마케팅 운영을 세팅해야 할 때",
+      "marketGap": "광고비를 들여 클릭과 유입을 늘려도 전환 단가 상승과 결제 이탈을 제어하지 못해 예산만 낭비하는 현장 곤란을 해결하지 못합니다.",
+      "differentiation": "유입 채널별 코호트 분석 양식과 이탈 고객을 되살리는 마케팅 자동화 트리거 설계도를 도표로 제공합니다.",
+      "diff": "유입 채널별 코호트 분석 양식과 이탈 고객을 되살리는 마케팅 자동화 트리거 설계도를 도표로 제공합니다.",
       "toc": [
-        "싸움이 시작되는 신체적 경고 신호 3가지",
-        "도발을 무력화하는 3초 침묵과 호흡법",
-        "관계를 지키면서 내 선을 긋는 완충 언어",
-        "감정 배설에 휘말리지 않는 물리적 거리두기",
-        "다투지 않고도 내 실리를 챙기는 종결 기술"
+        "1장 광고비 누수 진단: 돈만 먹는 매체와 살려야 할 유입 지표 구분법",
+        "2장 고객 여정 추적: 클릭부터 장바구니까지의 데이터 경로 연결하기",
+        "3장 이탈 구간 역추적: 결제 직전 이탈을 잡아내는 퍼널 분석 4단계",
+        "4장 재방문 트리거: 비용 들이지 않고 휴면 고객을 깨우는 자동화 메시지",
+        "5장 주간 운영 리포트: 감이 아닌 숫자로 마케팅 ROI를 증명하는 보고서"
       ],
       "searchQueries": [
-        "감정 조절 대화법",
-        "갈등 관리 소통"
+        "디지털 마케팅 실무",
+        "데이터 기반 마케팅"
       ],
       "bookworthiness": {
-        "durability": "직장 상사나 가족 간의 말다툼과 감정 소모는 평생에 걸쳐 반복되는 근본 문제다",
-        "repeatNeed": "대인관계 스트레스가 극에 달할 때마다 감정 방어선 점검을 위해 다시 읽힌다",
-        "expansionPotential": "직장 내 상사 대응 가정 내 부부 갈등 등 다양한 상황별 대화 시나리오를 통해 200쪽 구",
+        "durability": "광고 매체와 알고리즘이 바뀌어도 퍼널을 분해하고 고객 전환 경로를 최적화하는 데이터 분석 프레임워크는 변하지 않습니다.",
+        "repeatNeed": "신규 광고 캠페인을 기획하거나 분기별 마케팅 예산 효율을 점검하고 보고서를 쓸 때마다 반복 참조합니다.",
+        "expansionPotential": "지표 정의, 데이터 수집 체계 구축, 퍼널 이탈 분석, CRM 자동화, 경영진 설득 보고서까지 200쪽 이상의 실무서로 확장이 용이합니다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "크리스티나 테바르 외",
-          "career": "《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자 · 다봄(전집)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/182640841",
+          "name": "신호철",
+          "career": "《DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드》 저자 · 하움출판사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/191308661",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "마르 페레로 외 그림",
-          "career": "《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자 · 다봄(전집)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/182640841",
+          "name": "신명재",
+          "career": "《DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드》 저자 · 하움출판사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/191308661",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "노은혜",
-          "career": "《말이 상처가 되지 않도록》 저자 · 위즈덤하우스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《말이 상처가 되지 않도록》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/95330882",
+          "name": "마정산",
+          "career": "《디지털 마케팅 실전 활용(수익 창출을 위한 실무 성공 전략)》 저자 · 정보문화사",
+          "why": "YES24에서 이 기획과 인접한 주제의 《디지털 마케팅 실전 활용(수익 창출을 위한 실무 성공 전략)》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/128719817",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "크리스티나 테바르 외",
-      "bestAuthor": "크리스티나 테바르 외",
+      "author": "신호철",
+      "bestAuthor": "신호철",
       "authorBrief": "",
-      "headlineCopy": "상대의 도발에 말려들지 않는 마음의 브레이크",
+      "headlineCopy": "치솟는 광고비에 끌려가지 않고 고객의 구매 전환 데이터를 통제하는 법",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "불필요한 감정 소모 중단",
-          "어디서나 평온하고 품격 있는 관계 유지"
+          "광고 전환 단가 절감 및 매출 극대화",
+          "데이터 기반의 설득력 있는 보고서 작성"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "직장인 대나무숲 게시판과 마음챙김 자기계발 뉴스레터",
-        "trust": "임상 심리 및 갈등 조정 현장에서 검증된 분노 지연 모델 적용",
-        "conversion": "욱하는 순간 바로 꺼내 쓰는 갈등 완충 문장 10선 요약 카드",
+        "acquisition": "실무 마케터 스터디 커뮤니티와 퍼포먼스 마케팅 오픈채팅방에 '광고비 누수 탐지 진단 시트'를 배포합니다.",
+        "trust": "월 광고비 300만 원 이하 소규모 브랜드에서 전환율을 2.8배 개선한 실제 집행 전후 지표를 여과 없이 공개합니다.",
+        "conversion": "도서 구매자에게 '유입 채널별 코호트 분석 템플릿'과 '주간 마케팅 성과 보고서 구글 시트'를 제공합니다.",
         "maxDropoff": {
           "stage": "탐색",
-          "problem": "단순히 참으라는 뻔한 처세술이라는 편견",
-          "objection": "무조건 참으면 나만 손해 보는 것 아닌가요",
-          "solution": "참는 것이 아니라 상대의 도발을 무력화해 주도권을 잡는 대화법임"
+          "problem": "고급 통계 지식이나 고가의 데이터 분석 솔루션이 있어야만 적용할 수 있다는 편견이 있습니다.",
+          "objection": "작은 브랜드나 1인 마케터가 값비싼 솔루션 없이도 실무에서 바로 쓸 수 있습니까?",
+          "solution": "구글 애널리틱스 기본 세팅과 엑셀 함수만으로 매출 기여도를 역추적하는 실전 양식을 본문에 공개합니다."
         },
-        "positioning": "감정을 낭비하지 않고 관계의 주도권을 지키는 방어 대화법"
+        "positioning": "대행사에 끌려가지 않는 실무 마케터의 데이터 운영 교과서"
       },
       "devilsEditor": {
-        "failureReason": "감정 억누르기식 뻔한 힐링 에세이로 흘러갈 가능성",
-        "fix": "도발을 차단하고 상황을 장악하는 구체적 화법 매뉴얼로 서술 강화"
+        "failureReason": "대기업이 쓰는 거대 고객 데이터 플랫폼이나 복잡한 데이터 엔지니어링 이야기로 빠지면 실무 마케터가 실행할 수 없습니다.",
+        "fix": "소규모 브랜드 예산으로도 당장 오늘 세팅할 수 있는 고객 이탈 추적과 무료 CRM 트리거 메시지 설계에 집중합니다."
       },
       "scores": {
         "market": 92,
@@ -732,29 +495,29 @@
       "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "소극적인 회피나 패배주의로 오해받을 소지",
-      "riskResponse": "관계를 포기하는 회피가 아니라 주도권을 쥐기 위한 전술적 무반응임을 논리적으로 증",
-      "judgment": "일상의 불필요한 말다툼으로 에너지를 낭비하지 않고 평온한 일상을 지키려는 현대인의 구매욕을 자극한다",
+      "risk": "빅테크 플랫폼의 개인정보 보호 강화 및 서드파티 쿠키 제한 정책으로 매체 추적 정확도가 흔들릴 위험이 있습니다.",
+      "riskResponse": "플랫폼 추적 픽셀 의존도를 낮추고 자사몰 내 퍼스트파티 데이터 수집과 구매 행동 기반 여정 분석에 주력합니다.",
+      "judgment": "광고비 폭등 속에서 유입 지표를 매출 데이터로 치환하는 구체적 서식을 제공하므로 ROAS 하락으로 고통받는 중소형 브랜드 마케터의 필독서가 됩니다.",
       "evidence": [
         {
-          "text": "다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐 — 크리스티나 테바르 외 글/마르 페레로 외 그림",
+          "text": "DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드 — 신호철,신명재 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/182640841"
+          "url": "https://www.yes24.com/product/goods/191308661"
         },
         {
-          "text": "’딸깍’ AI 번역 출판 이어 AI 삽화 갈등…어수선한 출판계 - 연합뉴스TV",
+          "text": "한국 딜로이트 그룹 ‘딜로이트 디지털 파운드리’ 출범, 디지털 마케팅·데이터·AI 기반 운영 비즈니스 본격화 - Deloitte",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQVFJfZmJBNTRLZ0lSVFI3T0ZFWldsNzRPOWZmVmdFN21GaG43UkpRNnBWLWlMdjI4Qk5UWlFFRmU1TVlRYlN6WEYyZnFJM2hKYTMyMzdROFJJR2FKc0k1clQ0QUpRbHM?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsaG4xNVNJY3l4QzQ2aEFsY0pMTnM0SUMxckpIbzZ6M1I3YV9JRjVuU1pETUpoZlJ3MDRTVXc1RTlHTWFGcXZDZFYwUWNOQlBKREY3NFZiUF9qdzItSU9ic3ZXOVY4cmQtclQwR2R1OXRPU1JVb0MtNWQydUhxZEk?oc=5"
         },
         {
-          "text": "말이 상처가 되지 않도록 — 노은혜 저",
+          "text": "디지털 마케팅 실전 활용(수익 창출을 위한 실무 성공 전략) — 마정산 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/95330882"
+          "url": "https://www.yes24.com/product/goods/128719817"
         },
         {
-          "text": "다봄 사회정서 그림책 세트 (전 4권) — 크리스티나 테바르. 마르 페레로. 유 아가다",
+          "text": "디지털 마케팅 레볼루션 — 은종성 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/192985376"
+          "url": "https://www.yes24.com/product/goods/90638644"
         }
       ],
       "sourceChannels": [
@@ -763,7 +526,7 @@
       ],
       "crossSourceCount": 2,
       "fallbackCardComplete": true,
-      "historicalQualityScore": 90,
+      "historicalQualityScore": 100,
       "titleAudit": {
         "status": "checked",
         "checked": 0,
@@ -775,40 +538,40 @@
       },
       "similarBooks": [
         {
-          "title": "다봄 사회정서교육 그림책 3권 세트/감정조절그림책.몬테소리비폭력대화법/내가말할차례야.나는어떤아이일까.화가나면열을세어봐",
-          "author": "크리스티나 테바르 외 글/마르 페레로 외 그림",
-          "publisher": "다봄(전집)",
-          "publicationDate": "20210622",
-          "url": "https://www.yes24.com/product/goods/182640841",
-          "matchedQuery": "감정 조절 대화법",
+          "title": "DX에서 AI까지, 데이터 기반 디지털 마케팅 실무 가이드",
+          "author": "신호철,신명재 저",
+          "publisher": "하움출판사",
+          "publicationDate": "20260605",
+          "url": "https://www.yes24.com/product/goods/191308661",
+          "matchedQuery": "디지털 마케팅 실무",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "말이 상처가 되지 않도록",
-          "author": "노은혜 저",
-          "publisher": "위즈덤하우스",
-          "publicationDate": "20201120",
-          "url": "https://www.yes24.com/product/goods/95330882",
-          "matchedQuery": "감정 조절 대화법",
+          "title": "디지털 마케팅 실전 활용(수익 창출을 위한 실무 성공 전략)",
+          "author": "마정산 저",
+          "publisher": "정보문화사",
+          "publicationDate": "20240730",
+          "url": "https://www.yes24.com/product/goods/128719817",
+          "matchedQuery": "디지털 마케팅 실무",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "다봄 사회정서 그림책 세트 (전 4권)",
-          "author": "크리스티나 테바르. 마르 페레로. 유 아가다",
-          "publisher": "다봄(전집)",
-          "publicationDate": "20260415",
-          "url": "https://www.yes24.com/product/goods/192985376",
-          "matchedQuery": "감정 조절 대화법",
+          "title": "디지털 마케팅 레볼루션",
+          "author": "은종성 저",
+          "publisher": "책길",
+          "publicationDate": "20200701",
+          "url": "https://www.yes24.com/product/goods/90638644",
+          "matchedQuery": "디지털 마케팅 실무",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-12T23:40:36.692Z",
+        "updatedAt": "2026-12-14T23:40:37.878Z",
         "queries": [
-          "감정 조절 대화법",
-          "갈등 관리 소통"
+          "디지털 마케팅 실무",
+          "데이터 기반 마케팅"
         ],
         "resultCount": 3,
         "errors": []
@@ -817,990 +580,8 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-13T00:18:51.468Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "사소한 말다툼이 번지기 전에 멈추는 대화의 선",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "작은 말다툼, 큰 갈등으로 번진다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "009",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "상대가 한 마디에 화가 나고 대화가 끊긴다면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "028",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "반박하고, 방어하고, 다시 공격한다면",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "027",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "그 순간은 감정이 대화를 지배하고 있다는 신호다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "014",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "3초 멈추고, 한숨 쉬며, 완충 문장을 사용하라",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "038",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "침묵이 최고의 방어가 된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "050",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-b1263326"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "감정의 파동을 시각화한 그래픽적 구성과 여백의 활용이 갈등의 완충 지대라는 콘셉트 구현에 유효함",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "여백과 빛의 대비를 활용한 미니멀한 구도는 감정적 과부하를 차단하는 책의 정서적 완충 지대를 시각화하기에 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "여백을 활용한 타이포그래피 배치는 감정적 완충 지대라는 주제의 시각적 은유로 활용하기 매우 우수함",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/97b2337f-8d81-4ee5-aa8a-48e2a740275f/newsouth_the-lady-with-the-dog_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "newsouth the lady with the dog",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "감정의 파동을 시각화한 그래픽적 구성과 여백의 활용이 갈등의 완충 지대라는 콘셉트 구현에 유효함",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/46175048-405f-4d11-8e53-d2eb6049a99f/northwestern_lamp-back_oct26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "northwestern lamp back",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "여백과 빛의 대비를 활용한 미니멀한 구도는 감정적 과부하를 차단하는 책의 정서적 완충 지대를 시각화하기에 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/ecbfc4d8-4552-46bf-bd1e-9ed9399925fc/yale_harold-cruse_oct26_henry-sene-yee.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "yale harold cruse",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "여백을 활용한 타이포그래피 배치는 감정적 완충 지대라는 주제의 시각적 은유로 활용하기 매우 우수함",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "relationships communication psychology emotions",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-b1263326",
-        "status": "ready",
-        "generatedAt": "2026-12-13T00:19:05.932Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 4,
-          "preShortlistCount": 4,
-          "eligibleCount": 4,
-          "scannedCount": 4,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 4,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "newsouth the lady with the dog",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 35,
-              "genre": 40,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 116960,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "northwestern lamp back",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 35,
-              "genre": 40,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 137312,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "toronto victor pelevin",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 20,
-              "genre": 35,
-              "design": 85,
-              "score": 65,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 89346,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "yale harold cruse",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 55518,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
-      }
-    },
-    {
-      "type": "마케팅",
-      "field": "마케팅",
-      "title": "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널",
-      "concept": "콘텐츠 비공개와 메시지 재정비 프로토콜을 가동해 팬덤 이탈과 브랜드 가치 훼손을 차단하는 복구 매뉴얼",
-      "why": "N15 뉴스에서 SNS 초기화 사태와 홍보 재개 해프닝이 발생하며 채널 위기 관리와 복구 대응책의 중요성이 부각되었기 때문이다",
-      "competition": "평상시 콘텐츠 바이럴 기법이나 단순 성공 마케팅 사례 모음집",
-      "reader": "예기치 못한 이슈나 사고로 소통 위기를 맞은 기업 SNS 담당 마케터",
-      "readerNeed": "브랜드 계정에서 돌발 사태가 터졌을 때 즉각 대응과 공식 입장 표명 사이에서 갈피를 못 잡는 순간",
-      "marketGap": "계정 해킹이나 돌발 삭제 등 실제 채널 위기 상황에서 시간대별로 밟아야 할 절차 지침이 부족함",
-      "differentiation": "사고 발생 후 1시간 6시간 24시간 단위 타임라인별 계정 격리 점검표와 공식 해명문 템플릿 제공",
-      "diff": "사고 발생 후 1시간 6시간 24시간 단위 타임라인별 계정 격리 점검표와 공식 해명문 템플릿 제공",
-      "toc": [
-        "계정 이상 감지 직후 취해야 할 10분 수칙",
-        "팬덤의 오해를 차단하는 1차 메시지 설계법",
-        "침묵해야 할 순간과 해명해야 할 타이밍",
-        "채널 복구 후 신뢰를 회복하는 콘텐츠 순서",
-        "사고 후유증을 없애는 리스크 사후 점검표"
-      ],
-      "searchQueries": [
-        "SNS 위기 관리",
-        "브랜드 채널 마케팅"
-      ],
-      "bookworthiness": {
-        "durability": "플랫폼 형태가 바뀌어도 채널 위기 대응과 브랜드 평판 관리 프로토콜은 영속한다",
-        "repeatNeed": "신규 마케팅 캠페인 오픈 전이나 돌발 이슈 발생 시 필수 지침서로 반복 확인된다",
-        "expansionPotential": "다양한 브랜드 계정 사고 사례 분석과 단계별 대응 템플릿을 상세히 서술하여 200쪽 완성",
-        "productDependency": "낮음"
-      },
-      "authors": [
-        {
-          "name": "한국해양수산개발원",
-          "career": "《양식산업 재난 위기관리에 관한 연구》 저자 · 휴먼컬처아리랑",
-          "why": "YES24에서 이 기획과 인접한 주제의 《양식산업 재난 위기관리에 관한 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/61274698",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "Stuart Hall",
-          "career": "《위기 관리 2》 저자 · 박영사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《위기 관리 2》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/119014685",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "Chas Critcher",
-          "career": "《위기 관리 2》 저자 · 박영사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《위기 관리 2》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/119014685",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "한국해양수산개발원",
-      "bestAuthor": "한국해양수산개발원",
-      "authorBrief": "",
-      "headlineCopy": "계정 위기 앞에서 허둥대지 않는 마케터의 안전선",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "브랜드 계정 사고 예방",
-          "돌발 위기 시 직무 안전성 확보"
-        ],
-        "quadrant": {
-          "audience": "니치형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "디지털 마케터 실무 포럼 및 브랜드 매니저 오픈채팅방",
-        "trust": "실제 기업 홍보 위기대응 컨설팅 사례와 리스크 관리 가이드 검증",
-        "conversion": "골든타임 1시간 마케터 대응 체크리스트 PDF 제공",
-        "maxDropoff": {
-          "stage": "탐색",
-          "problem": "우리 브랜드에는 이런 사고가 안 날 것이라는 안일함",
-          "objection": "대기업이나 연예인 계정에만 필요한 것 아닌가",
-          "solution": "작은 계정일수록 작은 사고에도 치명타를 입는 현실과 방어 체계"
-        },
-        "positioning": "계정 중단 위기에서 브랜드를 살려내는 실무자 위기대응 매뉴얼"
-      },
-      "devilsEditor": {
-        "failureReason": "가십성 연예 뉴스 분석서처럼 가벼워 보일 위험",
-        "fix": "철저히 실무 마케터의 채널 운영 프로토콜과 법적 평판 방어 체계에 집중"
-      },
-      "scores": {
-        "market": 92,
-        "timing": 96,
-        "difference": 95,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 99
-      },
-      "score": 94,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "플랫폼별 세부 정책 변경에 따른 매뉴얼 차이",
-      "riskResponse": "기술적 조치 외에 브랜드 메시징 원칙과 커뮤니케이션 가이드라인 중심으로 체계화",
-      "judgment": "SNS 계정 하나로 브랜드 명운이 갈리는 시대에 실무자의 실수를 방지하는 필독 위기대응서가 된다",
-      "evidence": [
-        {
-          "text": "양식산업 재난 위기관리에 관한 연구 — 한국해양수산개발원 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/61274698"
-        },
-        {
-          "text": "글로벌 브랜드 78%, AI 콘텐츠 활용한다…득실은 제각각 - 한국섬유신문",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WQTlXdlpGY0IweFgyZ3ZWTlNta04ydFd1R1d1WUdIYzFyc21MbDlCalAzc2Qzd1NyQndHMnNrREpGX3oyeG9pV0pXY3hUT01Ta083ekZBMkxEWmI3RGp3OE5DSFZVNkVl?oc=5"
-        },
-        {
-          "text": "위기 관리 2 — Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/119014685"
-        },
-        {
-          "text": "위기 관리 1 — Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/119014682"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 90,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "양식산업 재난 위기관리에 관한 연구",
-          "author": "한국해양수산개발원 저",
-          "publisher": "휴먼컬처아리랑",
-          "publicationDate": "20180516",
-          "url": "https://www.yes24.com/product/goods/61274698",
-          "matchedQuery": "SNS 위기 관리",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "위기 관리 2",
-          "author": "Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
-          "publisher": "박영사",
-          "publicationDate": "20230510",
-          "url": "https://www.yes24.com/product/goods/119014685",
-          "matchedQuery": "SNS 위기 관리",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "위기 관리 1",
-          "author": "Stuart Hall,Chas Critcher,Tony Jefferson,John Clarke,Brian Roberts 공저/임영호 역",
-          "publisher": "박영사",
-          "publicationDate": "20230510",
-          "url": "https://www.yes24.com/product/goods/119014682",
-          "matchedQuery": "SNS 위기 관리",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-12T23:40:37.999Z",
-        "queries": [
-          "SNS 위기 관리",
-          "브랜드 채널 마케팅"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-13T00:18:51.468Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "돌발 이슈로 계정이 흔들릴 때 지키는 브랜드 채널",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "위기가 닥친 순간, 브랜드는 조용히 숨을 고른다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "009",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "갑자기 뜨거운 댓글 폭풍이 타임라인을 뒤덮는다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "당황과 불안이 뒤섞여 마음이 흔들린다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "026",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 침착함은 위기를 기회로 바꾸는 열쇠다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "잠시 멈추고, 상황을 정리하며, 차분히 대응하자",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "033",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "침착함이 브랜드의 신뢰를 만든다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-b1263326"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 대비를 통해 위기 상황의 긴박함과 매뉴얼의 정돈된 질서를 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "marketing brand",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/09/hot-wax-9781668070024_hr.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/09/hot-wax-9781668070024_hr.jpg",
-          "title": "Hot Wax",
-          "context": "Hot Wax M. L. Rio Ella Laytham",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-b1263326",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
-          "title": "Luminous",
-          "context": "Luminous Silvia Park Alex Merto",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-b1263326",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6b06a45d-f068-4fec-b25f-3c727dbda3c4/toronto_victor-pelevin_oct26_design-pickle_art-masakatsu-sashie.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-october-2026",
-          "title": "toronto victor pelevin",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 대비를 통해 위기 상황의 긴박함과 매뉴얼의 정돈된 질서를 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "marketing brand",
-          "sourceRevision": "zcr-b1263326",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/09/hot-wax-9781668070024_hr.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/09/hot-wax-9781668070024_hr.jpg",
-          "title": "Hot Wax",
-          "context": "Hot Wax M. L. Rio Ella Laytham",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-b1263326",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/11/luminous-silvia-park.jpg",
-          "title": "Luminous",
-          "context": "Luminous Silvia Park Alex Merto",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-b1263326",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-b1263326",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-13T00:19:17.650Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 1,
-          "preShortlistCount": 1,
-          "eligibleCount": 1,
-          "scannedCount": 1,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 9,
-          "shortlistCount": 1,
-          "assessedCount": 1,
-          "selectedCount": 1,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 8,
-            "selected": 1,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:brand crisis recovery marketing / fan engagement crisis management / brand reputation damage control",
-              "googlebooks": [
-                "specific:marketing brand=0(cooldown)",
-                "ai:brand crisis recovery marketing=0(cooldown)",
-                "ai:fan engagement crisis management=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:marketing brand=26",
-                "ai:brand crisis recovery marketing=1",
-                "ai:fan engagement crisis management=2"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "style-block": 2,
-                "offTopic": 301,
-                "low-quality": 3
-              },
-              "rawCounts": {
-                "specific": 26,
-                "nyt": 208,
-                "ai": 3,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 0,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [
-            {
-              "title": "toronto victor pelevin",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 89346,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "finalSlotRepair105": true,
-          "queries": [
-            "marketing brand",
-            "마케팅 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books",
-            "마케팅 nonfiction",
-            "new nonfiction books"
-          ],
-          "google": [
-            "marketing brand:0(cooldown)",
-            "마케팅 nonfiction books:0(cooldown)",
-            "practical nonfiction:0(cooldown)",
-            "popular nonfiction books:0(cooldown)"
-          ],
-          "openlibrary": [
-            "marketing brand:22",
-            "마케팅 nonfiction books:0",
-            "practical nonfiction:24",
-            "popular nonfiction books:19"
-          ],
-          "design": "spine:30 arena:40 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 20,
-            "other": 0
-          }
-        }
-      }
+      "rank": 3
     }
   ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261213-b8eab79d",
-    "file": "cardnews/2026-12-13.json",
-    "cardCount": 6
-  },
   "fallback": true
 }
