@@ -9,13 +9,13 @@
     "AI 콘텐츠 플랫폼을 활용한 콘텐츠 관리하기",
     "도서관에서 책을 찾는 방법"
   ],
-  "provider": "partial-mixed",
-  "generatedAt": "2026-12-17T00:19:07.137Z",
+  "provider": "mixed:groq+held",
+  "generatedAt": "2026-12-17T00:27:36.375Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-17T00:18:42.198Z",
+      "generatedAt": "2026-12-17T00:27:36.375Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,76 +40,76 @@
         ]
       },
       "bookTitle": "중소기업을 위한 경제동향 분석과 전망 수립하기",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "경제 변동에 흔들리지 않고, 내 기업만의 성장 로드맵을 만든다",
+          "headline": "경제 변동에 무관심하면 기업은 뒤처진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "009",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "대응 방안을 즉시 도출해야 하는 상황에서 정보와 분석 능력이 부족하다.",
+          "headline": "금리 인상 소식이 들릴 때마다 매출 전망이 흐려진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "026",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "파악하고 실질적인 성장 전략을 세울 수 있도록 돕는 실전 가이드.",
+          "headline": "은행 대출이 줄고, 원자재 비용이 올라, 경쟁사가 빠르게 전략을 바꾸고 있다면",
           "body": "",
           "accent": "yellow",
           "sceneId": "029",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "한다는 지적이 있었으며, 이는 경영 방향을 재정립할 시점임을 보여준다.",
+          "headline": "이는 현재 시장 흐름에 즉각 대응하지 못하고 있다는 신호다",
           "body": "",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "적용 사례와 체크리스트를 제공해 누구나 손쉽게 전략을 만들 수 있다.",
+          "headline": "핵심 지표 5단계 체크리스트를 오늘 바로 적용하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "036",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "지표 설명이 지나치게 전문 용어 위주라 독자가 이해하기 힘들 수 있다.",
+          "headline": "빠른 판단이 성장의 열쇠다",
           "body": "",
           "accent": "yellow",
           "sceneId": "044",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-f73e256d"
