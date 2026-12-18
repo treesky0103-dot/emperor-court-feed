@@ -2,33 +2,21 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 18. 오후 11:42:59",
+  "updatedAt": "2026. 12. 19. 오전 04:19:27",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 555,
-    "passed": 10,
-    "deduped": 10,
-    "eventDeduped": 10,
-    "displayed": 10,
+    "raw": 455,
+    "passed": 7,
+    "deduped": 7,
+    "eventDeduped": 7,
+    "displayed": 7,
     "displayTarget": 10,
     "floorAdded": 0,
-    "targetMet": true
+    "targetMet": false
   },
   "items": [
-    {
-      "id": "https://www.edaily.co.kr/News/Read?newsId=01226726645679832&mediaCodeNo=257",
-      "title": "AI 비용이 직원 연봉 맞먹을 판…메타, 내년부터 '토큰 예산제'",
-      "source": "edaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01226726645679832&mediaCodeNo=257"
-    },
     {
       "id": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html",
       "title": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push | Company Business News",
@@ -40,18 +28,6 @@
       "publishedAt": "2026-12-18T07:47:00Z",
       "summary": "",
       "url": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html"
-    },
-    {
-      "id": "https://africa.com/arts-culture-society/why-african-theatre-must-rethink-its-business-model",
-      "title": "Why African Theatre Must Rethink Its Business Model",
-      "source": "africa.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://africa.com/arts-culture-society/why-african-theatre-must-rethink-its-business-model"
     },
     {
       "id": "https://www.newspim.com/news/view/20261218000995",
@@ -100,18 +76,6 @@
       "publishedAt": "2026-12-18T01:46:00Z",
       "summary": "",
       "url": "https://www.hcamag.com/us/news/general/ai-isnt-making-your-workers-dumber-how-they-use-it-might-be/601564"
-    },
-    {
-      "id": "https://www.computerworld.dk/partner/131999/93-af-alle-job-paavirkes-af-ai-hvad-betyder-det-for-danske-virksomheder",
-      "title": "93 % af alle job påvirkes af AI. Hvad betyder det for danske virksomheder?",
-      "source": "computerworld.dk",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://www.computerworld.dk/partner/131999/93-af-alle-job-paavirkes-af-ai-hvad-betyder-det-for-danske-virksomheder"
     },
     {
       "id": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent",
@@ -140,18 +104,6 @@
   ],
   "trendItems": [
     {
-      "id": "https://www.edaily.co.kr/News/Read?newsId=01226726645679832&mediaCodeNo=257",
-      "title": "AI 비용이 직원 연봉 맞먹을 판…메타, 내년부터 '토큰 예산제'",
-      "source": "edaily.co.kr",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://www.edaily.co.kr/News/Read?newsId=01226726645679832&mediaCodeNo=257"
-    },
-    {
       "id": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html",
       "title": "Oracle layoffs: Mike Sicilia explains which jobs the company will cut and add amid AI push | Company Business News",
       "source": "livemint.com",
@@ -162,18 +114,6 @@
       "publishedAt": "2026-12-18T07:47:00Z",
       "summary": "",
       "url": "https://www.livemint.com/companies/news/oracle-layoffs-mike-sicilia-explains-which-jobs-the-company-will-cut-and-add-amid-ai-push-11797577053583.html"
-    },
-    {
-      "id": "https://africa.com/arts-culture-society/why-african-theatre-must-rethink-its-business-model",
-      "title": "Why African Theatre Must Rethink Its Business Model",
-      "source": "africa.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://africa.com/arts-culture-society/why-african-theatre-must-rethink-its-business-model"
     },
     {
       "id": "https://www.newspim.com/news/view/20261218000995",
@@ -246,27 +186,15 @@
       "publishedAt": "2026-12-18T01:46:00Z",
       "summary": "",
       "url": "https://www.hcamag.com/us/news/general/ai-isnt-making-your-workers-dumber-how-they-use-it-might-be/601564"
-    },
-    {
-      "id": "https://www.computerworld.dk/partner/131999/93-af-alle-job-paavirkes-af-ai-hvad-betyder-det-for-danske-virksomheder",
-      "title": "93 % af alle job påvirkes af AI. Hvad betyder det for danske virksomheder?",
-      "source": "computerworld.dk",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T19:02:00Z",
-      "publishedAt": "2026-12-17T19:02:00Z",
-      "summary": "",
-      "url": "https://www.computerworld.dk/partner/131999/93-af-alle-job-paavirkes-af-ai-hvad-betyder-det-for-danske-virksomheder"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 555,
-    "fetchedItems": 5791,
-    "relevantItems": 163,
-    "feedBytes": 1648540,
+    "poolSize": 455,
+    "fetchedItems": 631,
+    "relevantItems": 5,
+    "feedBytes": 181429,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
