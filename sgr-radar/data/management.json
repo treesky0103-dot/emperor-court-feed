@@ -2,15 +2,15 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 18. 오후 04:56:09",
+  "updatedAt": "2026. 12. 18. 오후 11:42:59",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 565,
-    "passed": 11,
-    "deduped": 11,
-    "eventDeduped": 11,
+    "raw": 555,
+    "passed": 10,
+    "deduped": 10,
+    "eventDeduped": 10,
     "displayed": 10,
     "displayTarget": 10,
     "floorAdded": 0,
@@ -90,30 +90,6 @@
       "url": "https://securitybrief.news/story/cyber-leaders-warn-of-ai-coding-security-blind-spots"
     },
     {
-      "id": "http://www.azerbaijannews.net/news/279509633/manipal-university-jaipur-brings-global-experts-together-for-south-asian-conference-on-election-law-governance-and-ai",
-      "title": "Manipal University Jaipur Brings Global Experts Together for South Asian Conference on Election Law, Governance and AI",
-      "source": "azerbaijannews.net",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T14:17:00Z",
-      "publishedAt": "2026-12-17T14:17:00Z",
-      "summary": "",
-      "url": "http://www.azerbaijannews.net/news/279509633/manipal-university-jaipur-brings-global-experts-together-for-south-asian-conference-on-election-law-governance-and-ai"
-    },
-    {
-      "id": "https://www.aol.co.uk/articles/little-bit-scary-ai-clones-140042000.html",
-      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up - AOL",
-      "source": "aol.co.uk",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T14:17:00Z",
-      "publishedAt": "2026-12-17T14:17:00Z",
-      "summary": "",
-      "url": "https://www.aol.co.uk/articles/little-bit-scary-ai-clones-140042000.html"
-    },
-    {
       "id": "https://www.hcamag.com/us/news/general/ai-isnt-making-your-workers-dumber-how-they-use-it-might-be/601564",
       "title": "AI isn't making your workers dumber. How they use it might be",
       "source": "hcamag.com",
@@ -136,6 +112,30 @@
       "publishedAt": "2026-12-17T19:02:00Z",
       "summary": "",
       "url": "https://www.computerworld.dk/partner/131999/93-af-alle-job-paavirkes-af-ai-hvad-betyder-det-for-danske-virksomheder"
+    },
+    {
+      "id": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent",
+      "title": "Qualcomm job cuts will hit about 5% of the Alphawave staff it took on",
+      "source": "thenextweb.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-18",
+      "dateRaw": "2026-12-18T14:32:00Z",
+      "publishedAt": "2026-12-18T14:32:00Z",
+      "summary": "",
+      "url": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent"
+    },
+    {
+      "id": "https://www.indiablooms.com/finance/ibm-layoffs-230-employees-sacked-in-costa-rica/details",
+      "title": "IBM layoffs: 230 employees sacked in Costa Rica | Indiablooms - First Portal on Digital News Management",
+      "source": "indiablooms.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-18",
+      "dateRaw": "2026-12-18T14:31:00Z",
+      "publishedAt": "2026-12-18T14:31:00Z",
+      "summary": "",
+      "url": "https://www.indiablooms.com/finance/ibm-layoffs-230-employees-sacked-in-costa-rica/details"
     }
   ],
   "trendItems": [
@@ -188,6 +188,30 @@
       "url": "https://www.newspim.com/news/view/20261218000995"
     },
     {
+      "id": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent",
+      "title": "Qualcomm job cuts will hit about 5% of the Alphawave staff it took on",
+      "source": "thenextweb.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-18",
+      "dateRaw": "2026-12-18T14:32:00Z",
+      "publishedAt": "2026-12-18T14:32:00Z",
+      "summary": "",
+      "url": "https://thenextweb.com/news/qualcomm-job-cuts-alphawave-5-percent"
+    },
+    {
+      "id": "https://www.indiablooms.com/finance/ibm-layoffs-230-employees-sacked-in-costa-rica/details",
+      "title": "IBM layoffs: 230 employees sacked in Costa Rica | Indiablooms - First Portal on Digital News Management",
+      "source": "indiablooms.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-18",
+      "dateRaw": "2026-12-18T14:31:00Z",
+      "publishedAt": "2026-12-18T14:31:00Z",
+      "summary": "",
+      "url": "https://www.indiablooms.com/finance/ibm-layoffs-230-employees-sacked-in-costa-rica/details"
+    },
+    {
       "id": "https://www.moneycontrol.com/technology/microsoft-azure-engineering-manager-quits-says-internal-ai-adoption-is-uneven-and-security-fixes-are-eating-team-time-article-14106926.html",
       "title": "Microsoft Azure engineering manager quits, says internal AI adoption is uneven and security fixes are eating team time- Moneycontrol.com",
       "source": "moneycontrol.com",
@@ -200,18 +224,6 @@
       "url": "https://www.moneycontrol.com/technology/microsoft-azure-engineering-manager-quits-says-internal-ai-adoption-is-uneven-and-security-fixes-are-eating-team-time-article-14106926.html"
     },
     {
-      "id": "https://www.wmuk.org/npr-news/2026-12-17/the-china-shock-led-to-mass-layoffs-in-the-2000s-how-can-the-u-s-better-prepare-for-ai",
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "source": "wmuk.org",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T14:17:00Z",
-      "publishedAt": "2026-12-17T14:17:00Z",
-      "summary": "",
-      "url": "https://www.wmuk.org/npr-news/2026-12-17/the-china-shock-led-to-mass-layoffs-in-the-2000s-how-can-the-u-s-better-prepare-for-ai"
-    },
-    {
       "id": "https://securitybrief.news/story/cyber-leaders-warn-of-ai-coding-security-blind-spots",
       "title": "Cyber leaders warn of AI coding security blind spots",
       "source": "securitybrief.news",
@@ -222,30 +234,6 @@
       "publishedAt": "2026-12-17T22:47:00Z",
       "summary": "",
       "url": "https://securitybrief.news/story/cyber-leaders-warn-of-ai-coding-security-blind-spots"
-    },
-    {
-      "id": "http://www.azerbaijannews.net/news/279509633/manipal-university-jaipur-brings-global-experts-together-for-south-asian-conference-on-election-law-governance-and-ai",
-      "title": "Manipal University Jaipur Brings Global Experts Together for South Asian Conference on Election Law, Governance and AI",
-      "source": "azerbaijannews.net",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T14:17:00Z",
-      "publishedAt": "2026-12-17T14:17:00Z",
-      "summary": "",
-      "url": "http://www.azerbaijannews.net/news/279509633/manipal-university-jaipur-brings-global-experts-together-for-south-asian-conference-on-election-law-governance-and-ai"
-    },
-    {
-      "id": "https://www.aol.co.uk/articles/little-bit-scary-ai-clones-140042000.html",
-      "title": "‘It’s a little bit scary’: AI clones are flooding the gaming market – and developers can’t keep up - AOL",
-      "source": "aol.co.uk",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-17",
-      "dateRaw": "2026-12-17T14:17:00Z",
-      "publishedAt": "2026-12-17T14:17:00Z",
-      "summary": "",
-      "url": "https://www.aol.co.uk/articles/little-bit-scary-ai-clones-140042000.html"
     },
     {
       "id": "https://www.hcamag.com/us/news/general/ai-isnt-making-your-workers-dumber-how-they-use-it-might-be/601564",
@@ -275,10 +263,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 565,
-    "fetchedItems": 5170,
-    "relevantItems": 153,
-    "feedBytes": 1456343,
+    "poolSize": 555,
+    "fetchedItems": 5791,
+    "relevantItems": 163,
+    "feedBytes": 1648540,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }

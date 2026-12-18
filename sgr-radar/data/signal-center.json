@@ -1,25 +1,25 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 18. 오후 04:56:12",
+  "updatedAt": "2026. 12. 18. 오후 11:43:03",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
     "humanities": {
       "items": [
         {
-          "id": "https://www.mk.co.kr/news/it/12235820",
-          "title": "병원 중심에서 지역ㆍ돌봄 중심으로⋯정부, 2045년 의료체계 바꾼다",
+          "id": "https://www.mk.co.kr/news/business/12238064",
+          "title": "서울경제진흥원·한국장애인고용공단, 청년 장애인 AI 교육·취업 지원 맞손",
           "source": "mk.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T17:21:45Z",
-          "publishedAt": "2026-12-16T17:21:45Z",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T18:26:42Z",
+          "publishedAt": "2026-12-18T18:26:42Z",
           "summary": "",
-          "url": "https://www.mk.co.kr/news/it/12235820",
+          "url": "https://www.mk.co.kr/news/business/12238064",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
+          "signalFieldHint": "economy"
         },
         {
           "id": "https://www.etnews.com/20261216000342",
@@ -139,15 +139,15 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 7
-        },
-        {
-          "word": "돌봄",
-          "count": 2
+          "count": 8
         },
         {
           "word": "청년",
-          "count": 2
+          "count": 3
+        },
+        {
+          "word": "돌봄",
+          "count": 1
         },
         {
           "word": "복지",
@@ -165,16 +165,16 @@
     "economy": {
       "items": [
         {
-          "id": "https://www.etnews.com/20261217000091",
-          "title": "[기고] 손안에서 눈앞으로, AI+AR 안경과 인재에 함께 투자하자!",
+          "id": "https://www.etnews.com/20261218000310",
+          "title": "이세훈 금감원 수석부원장, AI 위협 확산에 금융권 보안 투자·인력 확충 주문",
           "source": "etnews.com",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:00:00Z",
-          "publishedAt": "2026-12-17T07:00:00Z",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T05:14:59Z",
+          "publishedAt": "2026-12-18T05:14:59Z",
           "summary": "",
-          "url": "https://www.etnews.com/20261217000091",
+          "url": "https://www.etnews.com/20261218000310",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         },
@@ -231,6 +231,20 @@
           "url": "https://www.hani.co.kr/arti/society/labor/1292590.html"
         },
         {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237183",
+          "title": "'AI 강국' 시급한데…'국민성장펀드 투자' AI데이터센터도 반년째 '제자리'",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T09:31:00Z",
+          "publishedAt": "2026-12-18T09:31:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237183",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
           "id": "https://www.etoday.co.kr/news/view/2662814",
           "title": "F&F, 테일러메이드 인수 포기…매각 후 투자금 회수",
           "source": "etoday.co.kr",
@@ -253,20 +267,6 @@
           "publishedAt": "2026-12-18T07:46:00Z",
           "summary": "",
           "url": "https://www.newspim.com/news/view/20261214001073"
-        },
-        {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237097",
-          "title": "다리 꼰 채 휴대폰 쓰는 '테라' 권도형…\"수감 중 코딩에 투자까지\"",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T06:31:00Z",
-          "publishedAt": "2026-12-18T06:31:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237097",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
         },
         {
           "id": "http://www.knnews.co.kr/news/articleView.php?idxno=1557810",
@@ -309,6 +309,10 @@
         {
           "word": "물가",
           "count": 1
+        },
+        {
+          "word": "인력",
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -317,6 +321,20 @@
     },
     "technology": {
       "items": [
+        {
+          "id": "https://zdnet.co.kr/view/?no=20261218181443",
+          "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 참여…\"GPU 공급\"",
+          "source": "zdnet.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T09:14:43Z",
+          "publishedAt": "2026-12-18T09:14:43Z",
+          "summary": "",
+          "url": "https://zdnet.co.kr/view/?no=20261218181443",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
         {
           "id": "https://www.mk.co.kr/news/economy/12237647",
           "title": "내년 정책금융 260조 공급…AI·반도체에 160조 쏟는다",
@@ -344,20 +362,6 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=02545286645679832&mediaCodeNo=257"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261217080906",
-          "title": "\"AI 데이터센터 투자 광풍, 금융시스템 흔들 뇌관\"",
-          "source": "zdnet.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T23:18:56Z",
-          "publishedAt": "2026-12-16T23:18:56Z",
-          "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261217080906",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
-        },
-        {
           "id": "https://www.etnews.com/20261216000387",
           "title": "상인 떠난 밤, AI 로봇이 전통시장 불씨 찾는다…버넥트, 서울 화재순찰로봇 공급",
           "source": "etnews.com",
@@ -372,16 +376,16 @@
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237088",
-          "title": "현대차그룹, 새만금 AI 데이터센터 투자 10조로 확대…내년 3월 첫삽",
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237183",
+          "title": "'AI 강국' 시급한데…'국민성장펀드 투자' AI데이터센터도 반년째 '제자리'",
           "source": "mbn.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
           "date": "2026-12-18",
-          "dateRaw": "2026-12-18T05:58:00Z",
-          "publishedAt": "2026-12-18T05:58:00Z",
+          "dateRaw": "2026-12-18T09:31:00Z",
+          "publishedAt": "2026-12-18T09:31:00Z",
           "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237088",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237183",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         },
@@ -460,12 +464,16 @@
           "count": 4
         },
         {
+          "word": "GPU",
+          "count": 2
+        },
+        {
           "word": "로봇",
           "count": 2
         },
         {
           "word": "전력",
-          "count": 1
+          "count": 2
         }
       ],
       "displayed": 10,
@@ -476,6 +484,18 @@
   "global": {
     "humanities": {
       "items": [
+        {
+          "id": "https://www.enfieldindependent.co.uk/news/26619174.home-mental-health-support-neurodivergent-young-people/",
+          "title": "Nearly 100 neurodivergent young people to receive mental health support at home",
+          "source": "enfieldindependent.co.uk",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:31:00Z",
+          "publishedAt": "2026-12-18T14:31:00Z",
+          "summary": "",
+          "url": "https://www.enfieldindependent.co.uk/news/26619174.home-mental-health-support-neurodivergent-young-people/"
+        },
         {
           "id": "https://www.thehindu.com/news/national/telangana/police-have-no-role-in-fertility-clinic-cases-under-art-act-brs/article71828277.ece",
           "title": "Police have no role in fertility clinic cases under ART Act: BRS",
@@ -511,6 +531,18 @@
           "publishedAt": "2026-12-15T22:02:00Z",
           "summary": "",
           "url": "https://karennews.org/2011/08/back-to-school-for-refugee-camp-students/"
+        },
+        {
+          "id": "https://www.stcatharinesstandard.ca/news/niagara-region/st-catharines-daystarter-121726/article_8a9696bc-422f-529f-87ce-62ef53765204.html",
+          "title": "St. Catharines Today: Welcoming Streets Initiative gets regional lifeline + Niagara job market cools in November as youth unemployment climbs",
+          "source": "stcatharinesstandard.ca",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:32:00Z",
+          "publishedAt": "2026-12-18T14:32:00Z",
+          "summary": "",
+          "url": "https://www.stcatharinesstandard.ca/news/niagara-region/st-catharines-daystarter-121726/article_8a9696bc-422f-529f-87ce-62ef53765204.html"
         },
         {
           "id": "https://www.tahlequahdailypress.com/news/crime_courts/the-frontier-detainees-report-dirty-water-pepper-spray-at-oklahoma-immigration-detention-center/article_e9ce7a99-201f-45f3-a4e6-7e79ec1e54f0.html",
@@ -571,36 +603,16 @@
           "publishedAt": "2026-12-17T07:01:00Z",
           "summary": "",
           "url": "http://www.northkoreatimes.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan"
-        },
-        {
-          "id": "https://www.eastlondonadvertiser.co.uk/news/25933813.queens-hospital-opens-new-research-centre-romford/",
-          "title": "NHS trust opens new research unit inspired by critical care worker",
-          "source": "eastlondonadvertiser.co.uk",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:01:00Z",
-          "publishedAt": "2026-12-17T07:01:00Z",
-          "summary": "",
-          "url": "https://www.eastlondonadvertiser.co.uk/news/25933813.queens-hospital-opens-new-research-centre-romford/"
-        },
-        {
-          "id": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/",
-          "title": "Your Child's School Has a New Report Card. Here's How to Find It",
-          "source": "kdat.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T19:32:00Z",
-          "publishedAt": "2026-12-16T19:32:00Z",
-          "summary": "",
-          "url": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 6
+          "count": 5
+        },
+        {
+          "word": "청년",
+          "count": 3
         },
         {
           "word": "이민",
@@ -608,11 +620,7 @@
         },
         {
           "word": "정신건강",
-          "count": 1
-        },
-        {
-          "word": "청년",
-          "count": 1
+          "count": 2
         }
       ],
       "displayed": 10,
@@ -622,16 +630,52 @@
     "economy": {
       "items": [
         {
-          "id": "https://economictimes.indiatimes.com/lifestyle/human-interest/bengaluru-auto-rickshaw-driver-class-12-dropout-turns-rs-35-lakh-investment-into-rs-900-crore-business-empire-how-a-trip-to-north-india-inspired-his-successful-soda-venture/articleshow/136842995.cms",
-          "title": "Bengaluru auto-rickshaw driver, Class 12 dropout, turns Rs 35 lakh investment into Rs 900 crore business empire. How a trip to North India inspired his successful soda venture - The Economic Times",
+          "id": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-upholds-electricity-regulatory-commissions-power-to-review-revise-tariffs-to-adjust-subsidy-deficit-from-state-government/article71831412.ece",
+          "title": "Karnataka HC upholds Electricity Regulatory Commission’s power to review, revise tariffs to adjust subsidy deficit from State government",
+          "source": "thehindu.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:32:00Z",
+          "publishedAt": "2026-12-18T14:32:00Z",
+          "summary": "",
+          "url": "https://www.thehindu.com/news/national/karnataka/karnataka-hc-upholds-electricity-regulatory-commissions-power-to-review-revise-tariffs-to-adjust-subsidy-deficit-from-state-government/article71831412.ece"
+        },
+        {
+          "id": "https://civic.md/anunturi/angajare/92616-economic-policy-expert-for-medds-national-investment-fund.html",
+          "title": "Economic Policy Expert for MEDD’s National Investment Fund",
+          "source": "civic.md",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:32:00Z",
+          "publishedAt": "2026-12-18T14:32:00Z",
+          "summary": "",
+          "url": "https://civic.md/anunturi/angajare/92616-economic-policy-expert-for-medds-national-investment-fund.html"
+        },
+        {
+          "id": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-future-tariff-changes-will-be-downward-only-says-piyush-goyal-services-critical-minerals-likely-in-next-phase/articleshow/136854282.cms",
+          "title": "India-US trade deal: Future tariff changes will be downward only, says Piyush Goyal; services, critical minerals likely in next phase - The Economic Times",
           "source": "economictimes.indiatimes.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-18",
-          "dateRaw": "2026-12-18T07:47:00Z",
-          "publishedAt": "2026-12-18T07:47:00Z",
+          "dateRaw": "2026-12-18T14:31:00Z",
+          "publishedAt": "2026-12-18T14:31:00Z",
           "summary": "",
-          "url": "https://economictimes.indiatimes.com/lifestyle/human-interest/bengaluru-auto-rickshaw-driver-class-12-dropout-turns-rs-35-lakh-investment-into-rs-900-crore-business-empire-how-a-trip-to-north-india-inspired-his-successful-soda-venture/articleshow/136842995.cms"
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-future-tariff-changes-will-be-downward-only-says-piyush-goyal-services-critical-minerals-likely-in-next-phase/articleshow/136854282.cms"
+        },
+        {
+          "id": "https://www.edaily.co.kr/News/Read?newsId=04434566645679832&mediaCodeNo=257",
+          "title": "[TODAY엔비디아]중국 칩 우회 유출 의혹에도 투자의견 '매수'…\"펀더멘털 견고\"-레...",
+          "source": "edaily.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:31:00Z",
+          "publishedAt": "2026-12-18T14:31:00Z",
+          "summary": "",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04434566645679832&mediaCodeNo=257"
         },
         {
           "id": "https://www.moneycontrol.com/world/lot-of-deals-in-the-wings-trump-touts-major-economic-pacts-highlights-tariff-free-business-in-india-article-14106571.html",
@@ -704,49 +748,9 @@
           "publishedAt": "2026-12-17T07:02:00Z",
           "summary": "",
           "url": "https://english.news.cn/20261217/0e7f4d45d2d24f3d8dbba32cdbe84af4/c.html"
-        },
-        {
-          "id": "https://www.edaily.co.kr/News/Read?newsId=03647366645679504&mediaCodeNo=257",
-          "title": "지리, 볼보 유럽공장 손댄다…'EU 관세장벽' 우회로 찾나",
-          "source": "edaily.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:02:00Z",
-          "publishedAt": "2026-12-17T07:02:00Z",
-          "summary": "",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=03647366645679504&mediaCodeNo=257"
-        },
-        {
-          "id": "https://www.businesstoday.in/latest/economy/story/us-india-trade-deal-offers-downside-protection-not-export-growth-axis-bank-573718-2026-12-16",
-          "title": "US India trade deal offers downside protection, not export growth: Axis Bank - BusinessToday",
-          "source": "businesstoday.in",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T09:46:00Z",
-          "publishedAt": "2026-12-16T09:46:00Z",
-          "summary": "",
-          "url": "https://www.businesstoday.in/latest/economy/story/us-india-trade-deal-offers-downside-protection-not-export-growth-axis-bank-573718-2026-12-16"
-        },
-        {
-          "id": "https://www.actionforex.com/live-comments/664569-german-consumer-confidence-falls-to-31-2-nim-sees-little-consumption-boost-to-2027-growth/",
-          "title": "German Consumer Confidence Falls to -31.2, NIM Sees Little Consumption Boost to 2027 Growth - ActionForex",
-          "source": "actionforex.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T07:47:00Z",
-          "publishedAt": "2026-12-18T07:47:00Z",
-          "summary": "",
-          "url": "https://www.actionforex.com/live-comments/664569-german-consumer-confidence-falls-to-31-2-nim-sees-little-consumption-boost-to-2027-growth/"
         }
       ],
       "keywords": [
-        {
-          "word": "성장",
-          "count": 4
-        },
         {
           "word": "무역",
           "count": 3
@@ -760,8 +764,8 @@
           "count": 2
         },
         {
-          "word": "수출",
-          "count": 1
+          "word": "성장",
+          "count": 2
         }
       ],
       "displayed": 10,
@@ -770,6 +774,18 @@
     },
     "technology": {
       "items": [
+        {
+          "id": "https://www.edaily.co.kr/News/Read?newsId=04457526645679832&mediaCodeNo=257",
+          "title": "AI 빅테크, 자사주 대신 데이터센터 올인…월가 \"성과부터 보여라\"",
+          "source": "edaily.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:32:00Z",
+          "publishedAt": "2026-12-18T14:32:00Z",
+          "summary": "",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04457526645679832&mediaCodeNo=257"
+        },
         {
           "id": "https://www.thehindubusinessline.com/info-tech/us-secures-additional-96-billion-samsung-investment-taking-chip-manufacturing-commitment-to-133-billion/article71825526.ece",
           "title": "US secures additional $96 billion Samsung investment, taking chip manufacturing commitment to $133 billion",
@@ -795,6 +811,18 @@
           "url": "https://247wallst.com/companies/tsm/"
         },
         {
+          "id": "http://www.singaporestar.com/news/279511481/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield",
+          "title": "Sharon AI Secures US$400 Million GPU-Backed Debt Facility with Brookfield",
+          "source": "singaporestar.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T14:32:00Z",
+          "publishedAt": "2026-12-18T14:32:00Z",
+          "summary": "",
+          "url": "http://www.singaporestar.com/news/279511481/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield"
+        },
+        {
           "id": "https://www.newspim.com/news/view/20261218001011",
           "title": "[일본 증시] 닛케이 1.2% 상승...AI·반도체주 강세에 6만선 회복",
           "source": "newspim.com",
@@ -805,18 +833,6 @@
           "publishedAt": "2026-12-18T07:47:00Z",
           "summary": "",
           "url": "https://www.newspim.com/news/view/20261218001011"
-        },
-        {
-          "id": "https://www.edaily.co.kr/News/Read?newsId=02364886645679832&mediaCodeNo=257",
-          "title": "'제조업의 교과서' 토요타, 이젠 중국에 한 수 배운다",
-          "source": "edaily.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T01:46:00Z",
-          "publishedAt": "2026-12-18T01:46:00Z",
-          "summary": "",
-          "url": "https://www.edaily.co.kr/News/Read?newsId=02364886645679832&mediaCodeNo=257"
         },
         {
           "id": "https://kenya-today.com/report-oracle-expands-universal-credits-to-cover-cloud-ai-and-applications-in-single-deal-44554/",
@@ -877,36 +893,32 @@
           "publishedAt": "2026-12-15T22:02:00Z",
           "summary": "",
           "url": "https://www.ibtimes.co.uk/apple-siri-ai-usage-limits-uk-icloud-plus-1838978"
-        },
-        {
-          "id": "https://www.moneycontrol.com/news/business/economy/india-in-talks-with-uae-dutch-japanese-korean-shipbuilders-to-attract-investments-damen-group-dubai-shipbuilding-engineering-among-firms-14106939.html",
-          "title": "India in talks with UAE, Dutch, Japan, Korea shipbuilders to attract investments; Damen group, Dubai Shipbuilding among firms- Moneycontrol.com",
-          "source": "moneycontrol.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T07:46:00Z",
-          "publishedAt": "2026-12-18T07:46:00Z",
-          "summary": "",
-          "url": "https://www.moneycontrol.com/news/business/economy/india-in-talks-with-uae-dutch-japanese-korean-shipbuilders-to-attract-investments-damen-group-dubai-shipbuilding-engineering-among-firms-14106939.html"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 6
+          "count": 8
         },
         {
           "word": "반도체",
           "count": 3
         },
         {
-          "word": "제조",
+          "word": "클라우드",
           "count": 3
         },
         {
-          "word": "클라우드",
-          "count": 3
+          "word": "GPU",
+          "count": 2
+        },
+        {
+          "word": "제조",
+          "count": 2
+        },
+        {
+          "word": "데이터센터",
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -916,9 +928,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1631,
-    "fetchedItems": 5170,
-    "feedBytes": 1456343,
+    "poolSize": 1787,
+    "fetchedItems": 5791,
+    "feedBytes": 1648540,
     "rollingWindowHours": 72
   }
 }
