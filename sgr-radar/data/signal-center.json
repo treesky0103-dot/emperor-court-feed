@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 19. 오전 10:54:56",
+  "updatedAt": "2026. 12. 19. 오후 04:29:59",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -22,20 +22,6 @@
           "signalFieldHint": "economy"
         },
         {
-          "id": "https://www.etnews.com/20261216000342",
-          "title": "경인여대, '2026년 방과후 돌봄·교육 시상식' 우수기관 선정…교육부장관상 수상",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T06:11:42Z",
-          "publishedAt": "2026-12-16T06:11:42Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261216000342",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
-        },
-        {
           "id": "https://zdnet.co.kr/view/?no=20261218140225",
           "title": "녹음 진료 분석해 기록 초안 자동 생성…액티메디·명지병원, AI 의료 협력",
           "source": "zdnet.co.kr",
@@ -46,6 +32,20 @@
           "publishedAt": "2026-12-18T05:02:25Z",
           "summary": "",
           "url": "https://zdnet.co.kr/view/?no=20261218140225",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
+        {
+          "id": "https://www.etnews.com/20261218000438",
+          "title": "유밥 스마트러닝, 'AI서비스어워드 2026' 교육 AX분야 대상 수상",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-18",
+          "dateRaw": "2026-12-18T21:00:00Z",
+          "publishedAt": "2026-12-18T21:00:00Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20261218000438",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -139,15 +139,11 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 8
+          "count": 7
         },
         {
           "word": "청년",
           "count": 3
-        },
-        {
-          "word": "돌봄",
-          "count": 1
         },
         {
           "word": "복지",
@@ -243,6 +239,30 @@
           "url": "https://www.hani.co.kr/arti/society/labor/1292590.html"
         },
         {
+          "id": "https://www.fnnews.com/news/202612191610035869",
+          "title": "트럼프 '900억 달러' 무역적자 압박에…韓, 삼성·SK '1770억 달러' 투자 부각",
+          "source": "fnnews.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:17:00Z",
+          "publishedAt": "2026-12-19T07:17:00Z",
+          "summary": "",
+          "url": "https://www.fnnews.com/news/202612191610035869"
+        },
+        {
+          "id": "https://www.ddaily.co.kr:443/page/view/2026121410022132288",
+          "title": "[2026결산/카드] 수수료·고금리 이중고…결제 주도권 사수 총력전",
+          "source": "ddaily.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:17:00Z",
+          "publishedAt": "2026-12-19T07:17:00Z",
+          "summary": "",
+          "url": "https://www.ddaily.co.kr:443/page/view/2026121410022132288"
+        },
+        {
           "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237183",
           "title": "'AI 강국' 시급한데…'국민성장펀드 투자' AI데이터센터도 반년째 '제자리'",
           "source": "mbn.co.kr",
@@ -267,30 +287,6 @@
           "publishedAt": "2026-12-18T07:47:00Z",
           "summary": "",
           "url": "https://www.etoday.co.kr/news/view/2662814"
-        },
-        {
-          "id": "https://www.newspim.com/news/view/20261214001073",
-          "title": "[2027 ETF 전략] ② 고물가 장기화 공포 속 인플레 방어 해법",
-          "source": "newspim.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T07:46:00Z",
-          "publishedAt": "2026-12-18T07:46:00Z",
-          "summary": "",
-          "url": "https://www.newspim.com/news/view/20261214001073"
-        },
-        {
-          "id": "http://www.knnews.co.kr/news/articleView.php?idxno=1557810",
-          "title": "[춘추칼럼] 냉정과 열정 사이 - 코스피 9000이 남긴 교훈- 오연석(THE벤처캐피탈 CEO전국대학생가치 투자대회 위원장)",
-          "source": "knnews.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T14:16:00Z",
-          "publishedAt": "2026-12-17T14:16:00Z",
-          "summary": "",
-          "url": "http://www.knnews.co.kr/news/articleView.php?idxno=1557810"
         }
       ],
       "keywords": [
@@ -299,15 +295,11 @@
           "count": 5
         },
         {
-          "word": "고용",
-          "count": 1
-        },
-        {
           "word": "금리",
-          "count": 1
+          "count": 2
         },
         {
-          "word": "물가",
+          "word": "고용",
           "count": 1
         },
         {
@@ -402,6 +394,18 @@
           "url": "https://www.etoday.co.kr/news/view/2662631"
         },
         {
+          "id": "https://www.ddaily.co.kr:443/page/view/2026121901424938382",
+          "title": "기름과 전기가 곧 경쟁력…GS그룹이 AI 데이터센터에 뛰어든 이유",
+          "source": "ddaily.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:17:00Z",
+          "publishedAt": "2026-12-19T07:17:00Z",
+          "summary": "",
+          "url": "https://www.ddaily.co.kr:443/page/view/2026121901424938382"
+        },
+        {
           "id": "https://seoul.co.kr:443/news/economy/2026/12/17/20261217006001",
           "title": "반도체·AI 수요에 석탄발전 폐쇄 늦춘다… 최대 9기 비상용 남겨",
           "source": "seoul.co.kr",
@@ -436,32 +440,20 @@
           "publishedAt": "2026-12-17T22:47:00Z",
           "summary": "",
           "url": "https://www.munhwa.com:443/article/11639567"
-        },
-        {
-          "id": "https://www.koreatimes.com/article/11635735",
-          "title": "中 “미중 정상, 반도체 협력 합의…한반도 문제 등 논의”(종합2보)",
-          "source": "koreatimes.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:02:00Z",
-          "publishedAt": "2026-12-17T07:02:00Z",
-          "summary": "",
-          "url": "https://www.koreatimes.com/article/11635735"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 7
-        },
-        {
-          "word": "반도체",
-          "count": 6
+          "count": 8
         },
         {
           "word": "데이터센터",
-          "count": 4
+          "count": 5
+        },
+        {
+          "word": "반도체",
+          "count": 5
         },
         {
           "word": "GPU",
@@ -507,6 +499,54 @@
           "publishedAt": "2026-12-17T19:02:00Z",
           "summary": "",
           "url": "https://www.thehindu.com/news/national/telangana/police-have-no-role-in-fertility-clinic-cases-under-art-act-brs/article71828277.ece"
+        },
+        {
+          "id": "https://timesofindia.indiatimes.com/science/discovery/texas-am-and-rice-university-researchers-fire-aluminium-projectiles-at-nearly-eight-times-the-speed-of-sound-at-a-diamond-composite-parts-transform-into-graphite-helping-absorb-and-redistribute-the-impact-force/articleshow/136870239.cms",
+          "title": "Texas A&M and Rice University researchers fire aluminium projectiles at nearly eight times the speed of sound at a diamond composite; parts transform into graphite, helping absorb and redistribute the impact force",
+          "source": "timesofindia.indiatimes.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:17:00Z",
+          "publishedAt": "2026-12-19T07:17:00Z",
+          "summary": "",
+          "url": "https://timesofindia.indiatimes.com/science/discovery/texas-am-and-rice-university-researchers-fire-aluminium-projectiles-at-nearly-eight-times-the-speed-of-sound-at-a-diamond-composite-parts-transform-into-graphite-helping-absorb-and-redistribute-the-impact-force/articleshow/136870239.cms"
+        },
+        {
+          "id": "https://news.tulane.edu/news/president-fitts-celebrates-research-advances-employee-achievements-tnbrc-state-university",
+          "title": "President Fitts celebrates research advances, employee achievements at TNBRC State of the University address",
+          "source": "news.tulane.edu",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:17:00Z",
+          "publishedAt": "2026-12-19T07:17:00Z",
+          "summary": "",
+          "url": "https://news.tulane.edu/news/president-fitts-celebrates-research-advances-employee-achievements-tnbrc-state-university"
+        },
+        {
+          "id": "https://www.yankton.net/community/article_f78aa714-3ce8-4016-9541-825d603a5984.html",
+          "title": "Report: National Healthcare Spending In 2025 Outpaced Economy For Third Year",
+          "source": "yankton.net",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:16:00Z",
+          "publishedAt": "2026-12-19T07:16:00Z",
+          "summary": "",
+          "url": "https://www.yankton.net/community/article_f78aa714-3ce8-4016-9541-825d603a5984.html"
+        },
+        {
+          "id": "https://www.tnp.no/norway/politics/1576-sv-surrenders-in-immigration-policy/",
+          "title": "SV Surrenders in Immigration Policy: - The Nordic Page",
+          "source": "tnp.no",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T07:16:00Z",
+          "publishedAt": "2026-12-19T07:16:00Z",
+          "summary": "",
+          "url": "https://www.tnp.no/norway/politics/1576-sv-surrenders-in-immigration-policy/"
         },
         {
           "id": "https://www.stcatharinesstandard.ca/news/niagara-region/st-catharines-daystarter-121726/article_8a9696bc-422f-529f-87ce-62ef53765204.html",
@@ -555,68 +595,20 @@
           "publishedAt": "2026-12-17T14:17:00Z",
           "summary": "",
           "url": "http://www.mexicostar.com/news/279509445/healthcare-data-emerges-as-new-investment-tool-for-hedge-funds-and-vc-firms-report"
-        },
-        {
-          "id": "https://www.theboltonnews.co.uk/news/26807279.breightmet-primary-school-pupils-flourish-celebrate-good-ofsted/",
-          "title": "Bolton school where pupils 'flourish' ends the year with a first class report",
-          "source": "theboltonnews.co.uk",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:01:00Z",
-          "publishedAt": "2026-12-17T07:01:00Z",
-          "summary": "",
-          "url": "https://www.theboltonnews.co.uk/news/26807279.breightmet-primary-school-pupils-flourish-celebrate-good-ofsted/"
-        },
-        {
-          "id": "http://www.northkoreatimes.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan",
-          "title": "Agoda Partners Pusan National University to Explore Urban Research and AI-Powered Local Discovery in Busan",
-          "source": "northkoreatimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:01:00Z",
-          "publishedAt": "2026-12-17T07:01:00Z",
-          "summary": "",
-          "url": "http://www.northkoreatimes.com/news/279508979/agoda-partners-pusan-national-university-to-explore-urban-research-and-ai-powered-local-discovery-in-busan"
-        },
-        {
-          "id": "https://www.eastlondonadvertiser.co.uk/news/25933813.queens-hospital-opens-new-research-centre-romford/",
-          "title": "NHS trust opens new research unit inspired by critical care worker",
-          "source": "eastlondonadvertiser.co.uk",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T07:01:00Z",
-          "publishedAt": "2026-12-17T07:01:00Z",
-          "summary": "",
-          "url": "https://www.eastlondonadvertiser.co.uk/news/25933813.queens-hospital-opens-new-research-centre-romford/"
-        },
-        {
-          "id": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/",
-          "title": "Your Child's School Has a New Report Card. Here's How to Find It",
-          "source": "kdat.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T19:32:00Z",
-          "publishedAt": "2026-12-16T19:32:00Z",
-          "summary": "",
-          "url": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 5
+          "count": 4
+        },
+        {
+          "word": "이민",
+          "count": 2
         },
         {
           "word": "청년",
           "count": 2
-        },
-        {
-          "word": "이민",
-          "count": 1
         },
         {
           "word": "정신건강",
@@ -932,9 +924,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1789,
-    "fetchedItems": 3119,
-    "feedBytes": 810663,
+    "poolSize": 1813,
+    "fetchedItems": 3614,
+    "feedBytes": 1012514,
     "rollingWindowHours": 72
   }
 }
