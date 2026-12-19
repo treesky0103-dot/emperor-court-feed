@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 19. 오후 10:30:51",
+  "updatedAt": "2026. 12. 20. 오전 02:53:10",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -622,6 +622,18 @@
     "economy": {
       "items": [
         {
+          "id": "https://sana.sy/en/economic/2369845/",
+          "title": "Syrian, Lebanese economy ministers discuss trade, investment cooperation",
+          "source": "sana.sy",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T17:47:00Z",
+          "publishedAt": "2026-12-19T17:47:00Z",
+          "summary": "",
+          "url": "https://sana.sy/en/economic/2369845/"
+        },
+        {
           "id": "https://english.news.cn/20261219/ca98e78a688149ef94f7577df1c9a5f8/c.html",
           "title": "Economic Watch: Myanmar-China trade, investment cooperation boosts business prospects for local enterprises",
           "source": "english.news.cn",
@@ -728,27 +740,15 @@
           "publishedAt": "2026-12-17T19:02:00Z",
           "summary": "",
           "url": "http://www.calcuttanews.net/news/279510134/odisha-plans-rs-80000-90000-crore-investment-for-bhubaneswar-kataka-puri-paradip-economic-region"
-        },
-        {
-          "id": "https://www.prokerala.com/news/articles/a1850308.html",
-          "title": "International leaders hail India-EU FTA as historic milestone, see new opportunities for trade and growth",
-          "source": "prokerala.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T14:17:00Z",
-          "publishedAt": "2026-12-17T14:17:00Z",
-          "summary": "",
-          "url": "https://www.prokerala.com/news/articles/a1850308.html"
         }
       ],
       "keywords": [
         {
-          "word": "무역",
-          "count": 3
+          "word": "투자",
+          "count": 4
         },
         {
-          "word": "투자",
+          "word": "무역",
           "count": 3
         },
         {
@@ -757,7 +757,7 @@
         },
         {
           "word": "성장",
-          "count": 2
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -924,9 +924,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1739,
-    "fetchedItems": 4227,
-    "feedBytes": 1203991,
+    "poolSize": 1734,
+    "fetchedItems": 3357,
+    "feedBytes": 950041,
     "rollingWindowHours": 72
   }
 }
