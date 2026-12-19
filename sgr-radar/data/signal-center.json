@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 19. 오전 07:54:56",
+  "updatedAt": "2026. 12. 19. 오전 10:54:56",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -509,18 +509,6 @@
           "url": "https://www.thehindu.com/news/national/telangana/police-have-no-role-in-fertility-clinic-cases-under-art-act-brs/article71828277.ece"
         },
         {
-          "id": "https://panow.com/2026/12/16/youth-are-turning-to-ai-for-mental-health-support-heres-what-parents-need-to-know-2/",
-          "title": "Youth are turning to AI for mental health support. Here’s what parents need to know",
-          "source": "panow.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T19:32:00Z",
-          "publishedAt": "2026-12-16T19:32:00Z",
-          "summary": "",
-          "url": "https://panow.com/2026/12/16/youth-are-turning-to-ai-for-mental-health-support-heres-what-parents-need-to-know-2/"
-        },
-        {
           "id": "https://www.stcatharinesstandard.ca/news/niagara-region/st-catharines-daystarter-121726/article_8a9696bc-422f-529f-87ce-62ef53765204.html",
           "title": "St. Catharines Today: Welcoming Streets Initiative gets regional lifeline + Niagara job market cools in November as youth unemployment climbs",
           "source": "stcatharinesstandard.ca",
@@ -603,23 +591,35 @@
           "publishedAt": "2026-12-17T07:01:00Z",
           "summary": "",
           "url": "https://www.eastlondonadvertiser.co.uk/news/25933813.queens-hospital-opens-new-research-centre-romford/"
+        },
+        {
+          "id": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/",
+          "title": "Your Child's School Has a New Report Card. Here's How to Find It",
+          "source": "kdat.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-16",
+          "dateRaw": "2026-12-16T19:32:00Z",
+          "publishedAt": "2026-12-16T19:32:00Z",
+          "summary": "",
+          "url": "https://kdat.com/ixp/676/p/iowa-school-ratings-2026/"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 4
+          "count": 5
         },
         {
           "word": "청년",
-          "count": 3
-        },
-        {
-          "word": "정신건강",
           "count": 2
         },
         {
           "word": "이민",
+          "count": 1
+        },
+        {
+          "word": "정신건강",
           "count": 1
         }
       ],
@@ -811,6 +811,18 @@
           "url": "https://247wallst.com/companies/tsm/"
         },
         {
+          "id": "https://dailypioneer.com/business/data-centres-to-push-electricity-needs-manohar",
+          "title": "Data centres to push electricity needs: Manohar",
+          "source": "dailypioneer.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-19",
+          "dateRaw": "2026-12-19T01:46:00Z",
+          "publishedAt": "2026-12-19T01:46:00Z",
+          "summary": "",
+          "url": "https://dailypioneer.com/business/data-centres-to-push-electricity-needs-manohar"
+        },
+        {
           "id": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
           "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China | TechCrunch",
           "source": "techcrunch.com",
@@ -871,18 +883,6 @@
           "url": "https://www.crn.com/news/cloud/2026/td-synnex-on-huge-google-cloud-ai-push-we-only-grow-if-our-partners-grow"
         },
         {
-          "id": "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/",
-          "title": "Upgraded Siri AI hits strict 20-request daily limit in iOS 27.3, prompting iCloud+ upgrade prompts",
-          "source": "macdailynews.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-16",
-          "dateRaw": "2026-12-16T19:32:00Z",
-          "publishedAt": "2026-12-16T19:32:00Z",
-          "summary": "",
-          "url": "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/"
-        },
-        {
           "id": "https://www.biometricupdate.com/202612/microsoft-wants-cloud-providers-to-know-their-ai-customers-the-way-banks-do",
           "title": "Microsoft wants cloud providers to know their AI customers the way banks do | Biometric Update",
           "source": "biometricupdate.com",
@@ -898,7 +898,7 @@
       "keywords": [
         {
           "word": "AI",
-          "count": 7
+          "count": 6
         },
         {
           "word": "반도체",
@@ -919,6 +919,10 @@
         {
           "word": "데이터센터",
           "count": 1
+        },
+        {
+          "word": "전력",
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -928,9 +932,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1760,
-    "fetchedItems": 3417,
-    "feedBytes": 934378,
+    "poolSize": 1789,
+    "fetchedItems": 3119,
+    "feedBytes": 810663,
     "rollingWindowHours": 72
   }
 }
