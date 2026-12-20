@@ -2,15 +2,15 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 21. 오전 03:56:25",
+  "updatedAt": "2026. 12. 21. 오전 07:10:43",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 251,
-    "passed": 10,
-    "deduped": 10,
-    "eventDeduped": 10,
+    "raw": 282,
+    "passed": 11,
+    "deduped": 11,
+    "eventDeduped": 11,
     "displayed": 10,
     "displayTarget": 10,
     "floorAdded": 0,
@@ -40,6 +40,18 @@
       "publishedAt": "2026-12-20T14:47:00Z",
       "summary": "",
       "url": "https://cheknews.ca/boating-licence-changes-and-federal-worker-layoffs-cheks-most-read-in-january-2026-1367412/"
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261120000302",
+      "title": "美, 6개월간 中 기업에 AI 반도체 약 88만개 수출 허가…수출 통제 논란",
+      "source": "newspim.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-20",
+      "dateRaw": "2026-12-20T22:01:00Z",
+      "publishedAt": "2026-12-20T22:01:00Z",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261120000302"
     },
     {
       "id": "https://www.gdnonline.com:443/Details/1416320/Youth-increasingly-worried-about-AI-driven-job-losses",
@@ -124,18 +136,6 @@
       "publishedAt": "2026-12-20T14:46:00Z",
       "summary": "",
       "url": "http://www.londonmercury.com/news/279514265/higher-taxes-redistribution-only-viable-answer-to-ai-job-displacement-microsoft-ai-ceo-mustafa-suleyman"
-    },
-    {
-      "id": "https://www.mirror.co.uk/news/world-news/ai-chernobyl-neel-nanda-google-37995946",
-      "title": "Leading Google researcher quits job and issues chilling 'AI Chernobyl' warning",
-      "source": "mirror.co.uk",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-19",
-      "dateRaw": "2026-12-19T23:31:00Z",
-      "publishedAt": "2026-12-19T23:31:00Z",
-      "summary": "",
-      "url": "https://www.mirror.co.uk/news/world-news/ai-chernobyl-neel-nanda-google-37995946"
     }
   ],
   "trendItems": [
@@ -162,6 +162,18 @@
       "publishedAt": "2026-12-20T14:47:00Z",
       "summary": "",
       "url": "https://cheknews.ca/boating-licence-changes-and-federal-worker-layoffs-cheks-most-read-in-january-2026-1367412/"
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261120000302",
+      "title": "美, 6개월간 中 기업에 AI 반도체 약 88만개 수출 허가…수출 통제 논란",
+      "source": "newspim.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-20",
+      "dateRaw": "2026-12-20T22:01:00Z",
+      "publishedAt": "2026-12-20T22:01:00Z",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261120000302"
     },
     {
       "id": "https://www.gdnonline.com:443/Details/1416320/Youth-increasingly-worried-about-AI-driven-job-losses",
@@ -263,10 +275,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 251,
-    "fetchedItems": 3273,
-    "relevantItems": 73,
-    "feedBytes": 927270,
+    "poolSize": 282,
+    "fetchedItems": 2979,
+    "relevantItems": 65,
+    "feedBytes": 830690,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
