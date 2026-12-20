@@ -2,19 +2,19 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 20. 오후 11:50:00",
+  "updatedAt": "2026. 12. 21. 오전 03:56:25",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 218,
-    "passed": 9,
-    "deduped": 9,
-    "eventDeduped": 9,
-    "displayed": 9,
+    "raw": 251,
+    "passed": 10,
+    "deduped": 10,
+    "eventDeduped": 10,
+    "displayed": 10,
     "displayTarget": 10,
     "floorAdded": 0,
-    "targetMet": false
+    "targetMet": true
   },
   "items": [
     {
@@ -52,6 +52,18 @@
       "publishedAt": "2026-12-20T02:17:00Z",
       "summary": "",
       "url": "https://www.gdnonline.com:443/Details/1416320/Youth-increasingly-worried-about-AI-driven-job-losses"
+    },
+    {
+      "id": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/",
+      "title": "Nairobi Internet Governance Forum urges stronger AI safeguards, child protection and fair pay for journalists",
+      "source": "kenya-today.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-20",
+      "dateRaw": "2026-12-20T18:46:00Z",
+      "publishedAt": "2026-12-20T18:46:00Z",
+      "summary": "",
+      "url": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/"
     },
     {
       "id": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
@@ -164,6 +176,18 @@
       "url": "https://www.gdnonline.com:443/Details/1416320/Youth-increasingly-worried-about-AI-driven-job-losses"
     },
     {
+      "id": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/",
+      "title": "Nairobi Internet Governance Forum urges stronger AI safeguards, child protection and fair pay for journalists",
+      "source": "kenya-today.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-20",
+      "dateRaw": "2026-12-20T18:46:00Z",
+      "publishedAt": "2026-12-20T18:46:00Z",
+      "summary": "",
+      "url": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/"
+    },
+    {
       "id": "https://www.ign.com/articles/paradox-reportedly-tells-employees-ai-is-mandatory-after-crusader-kings-3-dlc-controversy",
       "title": "For Paradox, Using AI is 'Company Direction, Not a Personal Choice' – Leaked Town Hall Suggests Using the Tech is Now Mandatory For Employees",
       "source": "ign.com",
@@ -239,10 +263,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 218,
-    "fetchedItems": 3932,
-    "relevantItems": 58,
-    "feedBytes": 1121198,
+    "poolSize": 251,
+    "fetchedItems": 3273,
+    "relevantItems": 73,
+    "feedBytes": 927270,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
