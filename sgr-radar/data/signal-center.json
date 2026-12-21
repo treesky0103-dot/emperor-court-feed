@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 21. 오전 07:10:45",
+  "updatedAt": "2026. 12. 21. 오전 10:22:32",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -86,6 +86,32 @@
           "url": "https://www.newspim.com/news/view/20261219000017"
         },
         {
+          "id": "https://biz.heraldcorp.com/article/10975679",
+          "title": "부산항만공사, 부산 ‘교육메세나탑’ 총 10회 수상",
+          "source": "biz.heraldcorp.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
+          "summary": "",
+          "url": "https://biz.heraldcorp.com/article/10975679"
+        },
+        {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237426",
+          "title": "노년의 새로운 보금자리…공공 치매 돌봄 '첫 발'",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-20",
+          "dateRaw": "2026-12-20T23:50:00Z",
+          "publishedAt": "2026-12-20T23:50:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237426",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
+        },
+        {
           "id": "https://www.hankookilbo.com/news/article/A2026122011380000775",
           "title": "\"독재 맞선 당신들, 그때 그 꼰대는 되지 말라\"…대학생들 탄핵 앞 '정치의 기본' 묻다-사회ㅣ한국일보",
           "source": "hankookilbo.com",
@@ -108,32 +134,6 @@
           "publishedAt": "2026-12-20T22:01:00Z",
           "summary": "",
           "url": "https://www.kmib.co.kr/article/20261220501148"
-        },
-        {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237365",
-          "title": "동탄 '월 200만 원 이상' 계약 3배로…경기남부 월세도 뛰었다",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T09:36:00Z",
-          "publishedAt": "2026-12-20T09:36:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237365",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
-        },
-        {
-          "id": "http://inews24.com/view/9990081",
-          "title": "서울대, 22일 학생총회⋯'대법원장 탄핵소추' 대학가 논의 확산",
-          "source": "inews24.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T08:31:00Z",
-          "publishedAt": "2026-12-20T08:31:00Z",
-          "summary": "",
-          "url": "http://inews24.com/view/9990081"
         }
       ],
       "keywords": [
@@ -142,11 +142,11 @@
           "count": 7
         },
         {
-          "word": "복지",
+          "word": "돌봄",
           "count": 1
         },
         {
-          "word": "주거",
+          "word": "복지",
           "count": 1
         },
         {
@@ -189,6 +189,20 @@
           "signalFieldHint": "economy"
         },
         {
+          "id": "https://zdnet.co.kr/view/?no=20261221082608",
+          "title": "오픈AI, AI 인프라 투자 확대 속 자금 조달 '빨간불'",
+          "source": "zdnet.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T00:05:41Z",
+          "publishedAt": "2026-12-21T00:05:41Z",
+          "summary": "",
+          "url": "https://zdnet.co.kr/view/?no=20261221082608",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
+        {
           "id": "https://biz.chosun.com/stock/stock_general/2026/12/21/G5QTMNLDGE3TCMDGMY3DCODGG4/",
           "title": "美 상장된 한국 ETF 하나에, 환율 출렁였다",
           "source": "biz.chosun.com",
@@ -199,20 +213,6 @@
           "publishedAt": "2026-12-20T18:47:00Z",
           "summary": "",
           "url": "https://biz.chosun.com/stock/stock_general/2026/12/21/G5QTMNLDGE3TCMDGMY3DCODGG4/"
-        },
-        {
-          "id": "https://zdnet.co.kr/view/?no=20261220161003",
-          "title": "세미콘 재팬 2026: 투자와 파트너십에 초점",
-          "source": "zdnet.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T07:10:03Z",
-          "publishedAt": "2026-12-20T07:10:03Z",
-          "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261220161003",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
         },
         {
           "id": "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257",
@@ -239,6 +239,30 @@
           "url": "https://www.hani.co.kr/arti/culture/culture_general/1292758.html"
         },
         {
+          "id": "https://www.wikitree.co.kr/articles/1184941",
+          "title": "배달비 3000원 내면 주문 반토막…서울소비자공익네트워크 조사, 식당 방문은 늘지 않는다",
+          "source": "wikitree.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:17:00Z",
+          "publishedAt": "2026-12-21T01:17:00Z",
+          "summary": "",
+          "url": "https://www.wikitree.co.kr/articles/1184941"
+        },
+        {
+          "id": "https://biz.heraldcorp.com/article/10975645",
+          "title": "외국인 12거래일째 ‘팔자’에도…코스피 1% 가까이 상승 [투자360]",
+          "source": "biz.heraldcorp.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
+          "summary": "",
+          "url": "https://biz.heraldcorp.com/article/10975645"
+        },
+        {
           "id": "https://www.newspim.com/news/view/20261120000302",
           "title": "美, 6개월간 中 기업에 AI 반도체 약 88만개 수출 허가…수출 통제 논란",
           "source": "newspim.com",
@@ -261,38 +285,12 @@
           "publishedAt": "2026-12-20T14:47:00Z",
           "summary": "",
           "url": "https://www.kmib.co.kr/article/20261220501404"
-        },
-        {
-          "id": "http://inews24.com/view/9990045",
-          "title": "4조 3000억 투자유치 이끈 구미시...경북도 투자유치대상 6년 연속 수상",
-          "source": "inews24.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T08:31:00Z",
-          "publishedAt": "2026-12-20T08:31:00Z",
-          "summary": "",
-          "url": "http://inews24.com/view/9990045"
-        },
-        {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237319",
-          "title": "한은 \"긴축 기조 유지 시 2028년 물가안정…유가·반도체 변수\"",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T04:29:00Z",
-          "publishedAt": "2026-12-20T04:29:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237319",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
         }
       ],
       "keywords": [
         {
           "word": "투자",
-          "count": 5
+          "count": 4
         },
         {
           "word": "금리",
@@ -307,7 +305,7 @@
           "count": 2
         },
         {
-          "word": "물가",
+          "word": "소비",
           "count": 1
         },
         {
@@ -662,6 +660,18 @@
           "url": "https://english.news.cn/20261219/ca98e78a688149ef94f7577df1c9a5f8/c.html"
         },
         {
+          "id": "https://zdnet.co.kr/view/?no=20261221100323",
+          "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…탈중국 공급망 구축 속도",
+          "source": "zdnet.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
+          "summary": "",
+          "url": "https://zdnet.co.kr/view/?no=20261221100323"
+        },
+        {
           "id": "http://www.australianherald.com/news/279515177/doors-to-nearly-half-of-world-economy-open-for-india-pm-modi-highlights-trade-deals-worth-rs-1500-lakh-crore",
           "title": "\"Doors to nearly half of world's economy open for India\": PM Modi highlights trade deals worth Rs 1,500 lakh crore",
           "source": "australianherald.com",
@@ -744,18 +754,6 @@
           "publishedAt": "2026-12-18T14:31:00Z",
           "summary": "",
           "url": "https://www.edaily.co.kr/News/Read?newsId=04434566645679832&mediaCodeNo=257"
-        },
-        {
-          "id": "https://www.moneycontrol.com/world/lot-of-deals-in-the-wings-trump-touts-major-economic-pacts-highlights-tariff-free-business-in-india-article-14106571.html",
-          "title": "'Lot of deals in the wings': Trump touts major economic pacts, highlights 'tariff-free' business in India- Moneycontrol.com",
-          "source": "moneycontrol.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-18",
-          "dateRaw": "2026-12-18T01:46:00Z",
-          "publishedAt": "2026-12-18T01:46:00Z",
-          "summary": "",
-          "url": "https://www.moneycontrol.com/world/lot-of-deals-in-the-wings-trump-touts-major-economic-pacts-highlights-tariff-free-business-in-india-article-14106571.html"
         }
       ],
       "keywords": [
@@ -772,7 +770,7 @@
           "count": 2
         },
         {
-          "word": "관세",
+          "word": "공급망",
           "count": 1
         },
         {
@@ -797,6 +795,18 @@
           "publishedAt": "2026-12-18T14:32:00Z",
           "summary": "",
           "url": "https://www.edaily.co.kr/News/Read?newsId=04457526645679832&mediaCodeNo=257"
+        },
+        {
+          "id": "https://www.arnnet.com.au/article/4263566/beyond-cpus-and-gpus-ai-demands-more-from-channel-partners.html",
+          "title": "Beyond CPUs and GPUs: AI demands more from channel partners - ARN",
+          "source": "arnnet.com.au",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
+          "summary": "",
+          "url": "https://www.arnnet.com.au/article/4263566/beyond-cpus-and-gpus-ai-demands-more-from-channel-partners.html"
         },
         {
           "id": "https://www.wri.org/technical-perspectives/leveraging-data-center-demand-build-clean-energy-workforce",
@@ -859,16 +869,28 @@
           "url": "http://www.singaporestar.com/news/279511481/sharon-ai-secures-us400-million-gpu-backed-debt-facility-with-brookfield"
         },
         {
-          "id": "https://kenya-today.com/report-oracle-expands-universal-credits-to-cover-cloud-ai-and-applications-in-single-deal-44554/",
-          "title": "Oracle expands Universal Credits to cover cloud, AI and applications in single deal",
-          "source": "kenya-today.com",
+          "id": "https://zdnet.co.kr/view/?no=20261221100323",
+          "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…탈중국 공급망 구축 속도",
+          "source": "zdnet.co.kr",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
+          "summary": "",
+          "url": "https://zdnet.co.kr/view/?no=20261221100323"
+        },
+        {
+          "id": "https://www.statepress.com/article/2026/12/scitech-asu-researchers-preprints-growth",
+          "title": "ASU-affiliated research papers in several fields increased 30% in two years. Is AI responsible? - The Arizona State Press",
+          "source": "statepress.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-17",
-          "dateRaw": "2026-12-17T22:47:00Z",
-          "publishedAt": "2026-12-17T22:47:00Z",
+          "date": "2026-12-21",
+          "dateRaw": "2026-12-21T01:16:00Z",
+          "publishedAt": "2026-12-21T01:16:00Z",
           "summary": "",
-          "url": "https://kenya-today.com/report-oracle-expands-universal-credits-to-cover-cloud-ai-and-applications-in-single-deal-44554/"
+          "url": "https://www.statepress.com/article/2026/12/scitech-asu-researchers-preprints-growth"
         },
         {
           "id": "https://www.digbycourier.ca/nvidia-announces-new-ai-chips-as-market-competition-heats-up/",
@@ -881,30 +903,6 @@
           "publishedAt": "2026-12-20T22:01:00Z",
           "summary": "",
           "url": "https://www.digbycourier.ca/nvidia-announces-new-ai-chips-as-market-competition-heats-up/"
-        },
-        {
-          "id": "https://www.stcatharinesstandard.ca/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_f26b0076-c6b9-53ee-9205-6e00967a26ec.html",
-          "title": "Led by Alberta, Canada’s data centre boom is set to be the dirtiest in the world: report",
-          "source": "stcatharinesstandard.ca",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T14:47:00Z",
-          "publishedAt": "2026-12-20T14:47:00Z",
-          "summary": "",
-          "url": "https://www.stcatharinesstandard.ca/news/canada/led-by-alberta-canada-s-data-centre-boom-is-set-to-be-the-dirtiest-in-the-world-report/article_f26b0076-c6b9-53ee-9205-6e00967a26ec.html"
-        },
-        {
-          "id": "https://www.mirror.co.uk/news/world-news/ai-chernobyl-neel-nanda-google-37995946",
-          "title": "Leading Google researcher quits job and issues chilling 'AI Chernobyl' warning",
-          "source": "mirror.co.uk",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-19",
-          "dateRaw": "2026-12-19T23:31:00Z",
-          "publishedAt": "2026-12-19T23:31:00Z",
-          "summary": "",
-          "url": "https://www.mirror.co.uk/news/world-news/ai-chernobyl-neel-nanda-google-37995946"
         }
       ],
       "keywords": [
@@ -931,10 +929,6 @@
         {
           "word": "전력",
           "count": 1
-        },
-        {
-          "word": "클라우드",
-          "count": 1
         }
       ],
       "displayed": 10,
@@ -944,9 +938,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1265,
-    "fetchedItems": 2979,
-    "feedBytes": 830690,
+    "poolSize": 1189,
+    "fetchedItems": 2616,
+    "feedBytes": 690764,
     "rollingWindowHours": 72
   }
 }
