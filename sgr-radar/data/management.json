@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 22. 오전 02:13:34",
+  "updatedAt": "2026. 12. 22. 오전 08:38:55",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 406,
-    "passed": 8,
-    "deduped": 8,
-    "eventDeduped": 8,
-    "displayed": 8,
+    "raw": 350,
+    "passed": 6,
+    "deduped": 6,
+    "eventDeduped": 6,
+    "displayed": 6,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -40,18 +40,6 @@
       "publishedAt": "2026-12-21T01:16:00Z",
       "summary": "",
       "url": "https://zdnet.co.kr/view/?no=20261221090149"
-    },
-    {
-      "id": "https://www.newspim.com/news/view/20261120000302",
-      "title": "美, 6개월간 中 기업에 AI 반도체 약 88만개 수출 허가…수출 통제 논란",
-      "source": "newspim.com",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-20",
-      "dateRaw": "2026-12-20T22:01:00Z",
-      "publishedAt": "2026-12-20T22:01:00Z",
-      "summary": "",
-      "url": "https://www.newspim.com/news/view/20261120000302"
     },
     {
       "id": "http://www.massachusettssun.com/news/279516869/phenom-launches-ai-innovations-to-move-enterprises-from-experimentation-to-execution-in-days-at-iamphenom-india-2026",
@@ -88,18 +76,6 @@
       "publishedAt": "2026-12-21T07:31:00Z",
       "summary": "",
       "url": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found"
-    },
-    {
-      "id": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/",
-      "title": "Nairobi Internet Governance Forum urges stronger AI safeguards, child protection and fair pay for journalists",
-      "source": "kenya-today.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-20",
-      "dateRaw": "2026-12-20T18:46:00Z",
-      "publishedAt": "2026-12-20T18:46:00Z",
-      "summary": "",
-      "url": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/"
     },
     {
       "id": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/",
@@ -140,18 +116,6 @@
       "url": "https://zdnet.co.kr/view/?no=20261221090149"
     },
     {
-      "id": "https://www.newspim.com/news/view/20261120000302",
-      "title": "美, 6개월간 中 기업에 AI 반도체 약 88만개 수출 허가…수출 통제 논란",
-      "source": "newspim.com",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-20",
-      "dateRaw": "2026-12-20T22:01:00Z",
-      "publishedAt": "2026-12-20T22:01:00Z",
-      "summary": "",
-      "url": "https://www.newspim.com/news/view/20261120000302"
-    },
-    {
       "id": "http://www.massachusettssun.com/news/279516869/phenom-launches-ai-innovations-to-move-enterprises-from-experimentation-to-execution-in-days-at-iamphenom-india-2026",
       "title": "Phenom launches AI innovations to move enterprises from experimentation to execution in days at IAMPHENOM India 2026",
       "source": "massachusettssun.com",
@@ -188,18 +152,6 @@
       "url": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found"
     },
     {
-      "id": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/",
-      "title": "Nairobi Internet Governance Forum urges stronger AI safeguards, child protection and fair pay for journalists",
-      "source": "kenya-today.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-20",
-      "dateRaw": "2026-12-20T18:46:00Z",
-      "publishedAt": "2026-12-20T18:46:00Z",
-      "summary": "",
-      "url": "https://kenya-today.com/report-nairobi-internet-governance-forum-urges-stronger-ai-safeguards-child-protection-and-fair-pay-for-journalists-45391/"
-    },
-    {
       "id": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/",
       "title": "Lookman Returns To Training After Injury Layoff",
       "source": "thetidenewsonline.com",
@@ -215,10 +167,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 406,
-    "fetchedItems": 5895,
-    "relevantItems": 126,
-    "feedBytes": 1692521,
+    "poolSize": 350,
+    "fetchedItems": 3888,
+    "relevantItems": 85,
+    "feedBytes": 1066044,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
