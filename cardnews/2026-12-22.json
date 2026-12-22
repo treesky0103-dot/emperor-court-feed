@@ -10,7 +10,7 @@
     "읽는 사람에서 기록하는 사람으로 나아가는 법"
   ],
   "provider": "partial-mixed",
-  "generatedAt": "2026-12-22T00:20:38.604Z",
+  "generatedAt": "2026-12-22T00:27:30.835Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
@@ -117,7 +117,7 @@
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-22T00:18:42.176Z",
+      "generatedAt": "2026-12-22T00:27:30.196Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -142,43 +142,43 @@
         ]
       },
       "bookTitle": "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "groq",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "행정 정책을 440만 시민이 몰입하는 영상으로 바꾸는 정책 기획 공식.",
+          "headline": "정책 영상은 사람의 일상을 비춘다",
           "body": "",
           "accent": "yellow",
           "sceneId": "006",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "안에 몰입하는 영상 대본과 장면으로 연출하는 구체적인 기준이 없다.",
+          "headline": "시민이 거리에서 스마트폰으로 복잡한 조례를 찾아본다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "시민 눈높이의 영상 시나리오와 콘티로 탈바꿈시키는 정책 시각화 기획법.",
+          "headline": "그때마다 머리가 복잡하고 답답함이 밀려온다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "026",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
@@ -189,29 +189,29 @@
           "accent": "yellow",
           "sceneId": "019",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "템플릿과 메시지 집중도를 유지하는 콘티 구조화 가이드를 제공한다.",
+          "headline": "그 순간을 그대로 담아 영상으로 풀어보자.",
           "body": "",
           "accent": "yellow",
           "sceneId": "035",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "프로그램 조작 설명서로 변질되어 후 빠르게 진부화될 위험이 있다.",
+          "headline": "복잡함은 사라지고, 이해는 눈앞에 있다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "045",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-00229fc5"
@@ -219,7 +219,7 @@
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-22T00:18:42.176Z",
+      "generatedAt": "2026-12-22T00:25:56.176Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
