@@ -1,6 +1,592 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "planDay": "2026-12-22",
+      "planSetId": "zps-20261222-fbcbd860",
+      "generatedAt": "2026-12-21T23:42:18.927Z",
+      "publishedAt": "2026-12-22T00:00:07.598Z",
+      "publisher": "emperor-court-worker",
+      "publisherVersion": "v2.15.119",
+      "morningEdition": {
+        "day": "2026-12-22",
+        "planSetId": "zps-20261222-fbcbd860",
+        "titles": [
+          "가짜 정보가 퍼지기 전에 사실을 확인하는 기술",
+          "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
+          "읽는 사람에서 기록하는 사람으로 나아가는 법"
+        ],
+        "generationMode": "historical-high-quality-atomic",
+        "model": "gemini-3.8-flash",
+        "hqReady": true,
+        "contentRevision": "zcr-00229fc5",
+        "hqVerifiedBy": "v2.15.99",
+        "sealedAt": "2026-12-22T00:00:00.173Z",
+        "build": "v2.15.119"
+      },
+      "title": "제갈량의 출판 기획 3선",
+      "intro": [
+        "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 미디어 리터러시 · 콘텐츠 기획 · 글쓰기을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+      ],
+      "model": "gemini-3.8-flash",
+      "pipeline": "v2.15.71-historical-high-quality-preserve",
+      "generationMode": "historical-high-quality-atomic",
+      "generationLabel": "",
+      "sourceSnapshotAt": "2026-12-21T23:42:18.665Z",
+      "inputFreshness": {
+        "fresh": true,
+        "newsFresh": true,
+        "bestsellerFresh": true,
+        "newsUpdatedAt": "2026-12-21T23:01:14.667Z",
+        "staleAdvisors": [],
+        "bestsellerUpdatedAt": "2026-12-21T23:25:03.717Z",
+        "bestsellerDataDate": "2026-12-21",
+        "stale": false,
+        "checkedAt": "2026-12-21T23:42:18.927Z",
+        "policy": "confirm-and-mark",
+        "label": ""
+      },
+      "plans": [
+        {
+          "type": "미디어 리터러시",
+          "field": "미디어 리터러시",
+          "title": "가짜 정보가 퍼지기 전에 사실을 확인하는 기술",
+          "concept": "출처 역추적과 공공 데이터베이스 교차 검증을 통해 악성 루머와 왜곡 정보를 즉각 소명하는 5단계 위기 대응 매뉴얼",
+          "why": "SNS상 '중국산 쌀 국산 둔갑' 의혹처럼 악성 정보가 확산되면 사실 규명 이전이라도 조직 평판 훼손과 막대한 해명 비용이 발생하기 때문입니다.",
+          "competition": "《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 같은 아동용 교양서나 포괄적 담론서 중심이며, 실무자가 악성 루머에 맞닥뜨렸을 때 즉각 대입할 팩트체크 지침서는 전무합니다.",
+          "reader": "SNS상 왜곡된 소문이나 허위 루머로 기업 이미지 실추와 업무 혼선을 겪는 중소기업 홍보·대외협력 담당자",
+          "readerNeed": "악의적 의혹 제기에 맞서 공식 해명 자료를 낼 때 출처를 역추적하고 진위를 과학적으로 입증할 검증 절차가 절실합니다.",
+          "marketGap": "허위 조작 정보의 폐해를 고발하는 비평서는 많으나, 실제 루머 확산 국면에서 1시간 내 가동하는 실무 대조표와 해명문 서식을 다룬 책은 없습니다.",
+          "differentiation": "유포 경로 역추적 체크리스트와 국가 공공 데이터베이스 교차 검증 절차, 그리고 법적 분쟁을 예방하는 5단계 공식 해명문 템플릿을 제공합니다.",
+          "diff": "유포 경로 역추적 체크리스트와 국가 공공 데이터베이스 교차 검증 절차, 그리고 법적 분쟁을 예방하는 5단계 공식 해명문 템플릿을 제공합니다.",
+          "toc": [
+            "1단계 의혹 경로 추적: 온라인 커뮤니티 확산 패턴과 최초 유포지 식별",
+            "2단계 공공 데이터 교차 검증: 정부 공개 시스템과 통계로 진위 대조하기",
+            "3단계 증거 구조화: 왜곡된 프레임을 깨뜨리는 객관적 사실 데이터셋 정리",
+            "4단계 반박문 작성: 오해와 악의적 의혹을 불식하는 공식 해명문 문안 설계",
+            "5단계 사후 관리: 언론 정정 요청과 재발 방지를 위한 온라인 기록 관리법"
+          ],
+          "searchQueries": [
+            "팩트체크 실무",
+            "위기관리 홍보"
+          ],
+          "bookworthiness": {
+            "durability": "가짜 뉴스와 정보 조작의 수법이 고도화될수록 공공 데이터 기반의 사실 판별 수요는 플랫폼과 무관하게 지속됩니다.",
+            "repeatNeed": "기업이나 기관에 루머와 악의적 의혹이 발생할 때마다 매뉴얼처럼 꺼내 대조하는 상비 지침서 역할을 합니다.",
+            "expansionPotential": "공공기관 팩트체크 사례, 역추적 툴 활용법, 법적 분쟁 방어 서식을 결합해 200쪽 이상의 실무서로 확장 가능합니다.",
+            "productDependency": "낮음"
+          },
+          "authors": [
+            {
+              "name": "토머스 카나반",
+              "career": "《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자 · 북멘토",
+              "why": "YES24에서 이 기획과 인접한 주제의 《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/102221030",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "루크 세갱 머기 그림",
+              "career": "《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자 · 북멘토",
+              "why": "YES24에서 이 기획과 인접한 주제의 《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/102221030",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "문주선 역",
+              "career": "《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자 · 북멘토",
+              "why": "YES24에서 이 기획과 인접한 주제의 《엉뚱한 질문으로 배우는 우주와 지구의 수수께끼》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/102221030",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "토머스 카나반",
+          "bestAuthor": "토머스 카나반",
+          "authorBrief": "",
+          "headlineCopy": "악성 루머가 걷잡을 수 없이 퍼지기 전, 1시간 안에 팩트로 소명하는 위기 대응법",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "평판위기 방어",
+              "즉각적 사실 증명"
+            ],
+            "quadrant": {
+              "audience": "니치형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "기업 홍보인 오픈채팅방과 위기관리 실무 포럼에 '악성 루머 1시간 진위 판별 체크리스트'를 선배포합니다.",
+            "trust": "실제 정부 부처 정정 보도 사례와 공공 데이터 검증 실무 기록을 권두에 수록해 신뢰성을 확보합니다.",
+            "conversion": "도서 구매자에게 '유포 경로 역추적 점검 시트'와 '대언론 공식 해명문 표준 양식' PDF를 즉시 제공합니다.",
+            "maxDropoff": {
+              "stage": "탐색",
+              "problem": "단순 언론학 비평서나 교양서로 오해하여 실무 가치를 의심하고 이탈함",
+              "objection": "단순 포털 검색만으로도 충분히 사실 확인이 가능한 것 아닌가",
+              "solution": "공공 DB 교차 검증 프로세스와 공식 해명문 전후 비교표를 무료 공개해 차별성을 증명합니다."
+            },
+            "positioning": "루머 유포 즉시 1시간 안에 사실을 입증하고 해명하는 실무자 전용 위기대응 프로토콜"
+          },
+          "devilsEditor": {
+            "failureReason": "학술적 미디어 리터러시 개론서나 언론 비평서처럼 보여 실무자의 실구매로 이어지지 못할 위험이 있습니다.",
+            "fix": "미디어 비평 담론을 배제하고 유포 경로 추적표와 해명문 작성 템플릿을 전면에 배치한 실무 워크북 형태로 구성합니다."
+          },
+          "scores": {
+            "market": 92,
+            "timing": 96,
+            "difference": 95,
+            "author": 86,
+            "marketing": 96,
+            "longtail": 99
+          },
+          "score": 94,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "SNS 플랫폼 알고리즘 변경으로 특정 검색 기법의 유효기간이 단축될 수 있습니다.",
+          "riskResponse": "플랫폼 기능에 의존하는 기술 대신 공공기관 원천 데이터 대조와 법적 소명 원칙 중심으로 서술합니다.",
+          "judgment": "기업 평판 위기 대응과 실무 팩트체크 수요를 명확한 소명 서식으로 해결하므로 홍보 실무자의 즉각적인 실구매를 끌어낼 수 있습니다.",
+          "evidence": [
+            {
+              "text": "엉뚱한 질문으로 배우는 우주와 지구의 수수께끼 — 토머스 카나반 글/루크 세갱 머기 그림/문주선 역/정근탁 감수",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/102221030"
+            },
+            {
+              "text": "SNS 확산 ‘중국산 쌀 국산 둔갑’ 의혹, 정부 점검 결과 “사실 아냐” - 농어업경제귀농신문",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WUGJZOFJUWU5mZXJBVlZpM3Z5c3o5dlRTNm9Nak03SGFJdVRvYmJSUlZMV2lkU2NwZTlWMTVlVEwydWt1TklQZ0tQV2EtMks1YlJBenFaM0VMOTNfOW4zWFpTb0xfMURLN08w?oc=5"
+            },
+            {
+              "text": "기독교 팩트체크 — 안환균 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/90263326"
+            },
+            {
+              "text": "엉뚱한 질문으로 배우는 공룡의 수수께끼 — 토머스 카나반 글/루크 세갱 머기 그림/문주선 역/임종덕 감수",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/97704000"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 100,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "엉뚱한 질문으로 배우는 우주와 지구의 수수께끼",
+              "author": "토머스 카나반 글/루크 세갱 머기 그림/문주선 역/정근탁 감수",
+              "publisher": "북멘토",
+              "publicationDate": "20210610",
+              "url": "https://www.yes24.com/product/goods/102221030",
+              "matchedQuery": "팩트체크 실무",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "기독교 팩트체크",
+              "author": "안환균 저",
+              "publisher": "두란노",
+              "publicationDate": "20200513",
+              "url": "https://www.yes24.com/product/goods/90263326",
+              "matchedQuery": "팩트체크 실무",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "엉뚱한 질문으로 배우는 공룡의 수수께끼",
+              "author": "토머스 카나반 글/루크 세갱 머기 그림/문주선 역/임종덕 감수",
+              "publisher": "북멘토",
+              "publicationDate": "20210302",
+              "url": "https://www.yes24.com/product/goods/97704000",
+              "matchedQuery": "팩트체크 실무",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-21T23:41:23.515Z",
+            "queries": [
+              "팩트체크 실무",
+              "위기관리 홍보"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 1
+        },
+        {
+          "type": "콘텐츠 기획",
+          "field": "콘텐츠 기획",
+          "title": "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
+          "concept": "딱딱한 행정 제도와 복잡한 법률 정보를 시민 눈높이의 영상 시나리오와 콘티로 탈바꿈시키는 정책 시각화 기획법",
+          "why": "소비자원 홍보영상이 440만 조회를 넘긴 사례처럼, 공공기관과 기업 ESG 부서에서 난해한 정책을 대중 친화적 영상으로 풀어내는 능력이 조직의 핵심 과제가 되었기 때문입니다.",
+          "competition": "《디지털 영상콘텐츠 기획론》 등 학술 이론서나 《캔바 AI》 같은 툴 기능서는 행정 용어를 일상 스토리로 바꾸는 정책 특화 기획법을 다루지 못합니다.",
+          "reader": "복잡한 법률·행정 제도나 공공 프로젝트를 영상으로 알기 쉽게 전달해야 하는 지자체·공공기관·기업 ESG 홍보 실무자",
+          "readerNeed": "난해한 정책 용어를 일반 시민이 3초 안에 몰입하는 영상 대본과 장면으로 연출하는 구체적인 기준이 없습니다.",
+          "marketGap": "영상 편집 기술 책은 넘치지만, 복잡한 정책 조문과 행정 프로세스를 시민의 일상 문제로 번역하는 시나리오 설계 전문서는 비어 있습니다.",
+          "differentiation": "어려운 조례·제도를 4단계 일상 서사로 바꾸는 정책 시나리오 템플릿과 메시지 집중도를 유지하는 콘티 구조화 가이드를 제공합니다.",
+          "diff": "어려운 조례·제도를 4단계 일상 서사로 바꾸는 정책 시나리오 템플릿과 메시지 집중도를 유지하는 콘티 구조화 가이드를 제공합니다.",
+          "toc": [
+            "1장 제도 번역: 딱딱한 법률 용어를 시민의 일상 언어로 치환하는 법",
+            "2장 문제 포착: 시청자가 3초 만에 멈추게 만드는 도입부 갈등 설계",
+            "3장 정보 시각화: 복잡한 행정 절차를 한눈에 보여주는 도식 연출법",
+            "4장 각본 완성: 이탈 없이 끝까지 보게 하는 3분 정책 영상 시나리오",
+            "5장 성과 증명: 기관 보고와 대외 확산을 동시에 잡는 데이터 분석법"
+          ],
+          "searchQueries": [
+            "영상 콘텐츠 기획",
+            "공공 홍보 실무"
+          ],
+          "bookworthiness": {
+            "durability": "복잡한 정부 정책과 공공 복지 제도를 대중에게 전달해야 하는 과제는 제도가 존재하는 한 영구적입니다.",
+            "repeatNeed": "새로운 정책이 발표되거나 캠페인을 론칭할 때마다 기획안 작성의 표준 준거로 반복 활용됩니다.",
+            "expansionPotential": "공공 시나리오 작성법, 장면별 콘티 설계, 메시지 전달 지표까지 200쪽 이상의 실무 전문서로 확장이 용이합니다.",
+            "productDependency": "낮음"
+          },
+          "authors": [
+            {
+              "name": "문만기",
+              "career": "《디지털 영상콘텐츠 기획론》 저자 · 정보와사람",
+              "why": "YES24에서 이 기획과 인접한 주제의 《디지털 영상콘텐츠 기획론》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/1989066",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "신승희",
+              "career": "《캔바 AI》 저자 · 생능북스",
+              "why": "YES24에서 이 기획과 인접한 주제의 《캔바 AI》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/180209658",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "앤미디어",
+              "career": "《캔바 AI》 저자 · 생능북스",
+              "why": "YES24에서 이 기획과 인접한 주제의 《캔바 AI》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/180209658",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "문만기",
+          "bestAuthor": "문만기",
+          "authorBrief": "",
+          "headlineCopy": "난해한 행정 정책을 440만 시민이 몰입하는 영상으로 바꾸는 정책 기획 공식",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "홍보성과 입증",
+              "시청 지속시간 확보"
+            ],
+            "quadrant": {
+              "audience": "대중형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "지자체 미디어 담당자 네트워크와 공공기관 홍보 협의체 채널에 '정책 번역 시나리오 가이드'를 배포합니다.",
+            "trust": "수백만 조회수를 기록한 실제 공공기관 영상의 콘티 구조와 기획안 전후 분석 데이터를 상세히 공개합니다.",
+            "conversion": "도서 구매자에게 '공공정책 3분 영상 표준 시나리오 템플릿'과 '스토리보드 양식'을 다운로드 제공합니다.",
+            "maxDropoff": {
+              "stage": "탐색",
+              "problem": "단순 유튜브 편집 기술서나 흔한 AI 툴 매뉴얼로 착각하여 이탈함",
+              "objection": "시중에 넘쳐나는 무료 영상 제작 툴 설명서와 무엇이 다른가",
+              "solution": "행정 용어 보고서가 대중적인 3분 영상 각본으로 전환된 실제 대조 사례를 본문 미리보기로 제시합니다."
+            },
+            "positioning": "딱딱한 정책 보고서를 100만 조회의 일상 스토리로 전환하는 공공 실무자 전용 영상 기획서"
+          },
+          "devilsEditor": {
+            "failureReason": "특정 AI 툴이나 영상 편집 프로그램 조작 설명서로 변질되어 출간 후 빠르게 진부화될 위험이 있습니다.",
+            "fix": "소프트웨어 기능 소개를 철저히 배제하고 행정 메시지 번역과 시나리오 작법, 정보 시각화 원리 중심으로 기술합니다."
+          },
+          "scores": {
+            "market": 92,
+            "timing": 96,
+            "difference": 95,
+            "author": 86,
+            "marketing": 96,
+            "longtail": 99
+          },
+          "score": 94,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "공공기관별 엄격한 심의 규정이나 메시지 검열로 인해 파격적인 영상 기획이 현장에서 반려될 수 있습니다.",
+          "riskResponse": "감사실과 정책 부서의 검토를 한 번에 통과하는 공공 안전 가이드라인과 사전 체크리스트를 부록으로 싣습니다.",
+          "judgment": "공공기관 및 기업 ESG 홍보팀의 조회수와 정보 전달 고민을 콘티와 시나리오라는 실물 도구로 해결하므로 현업 실무자의 구매 명분이 확고합니다.",
+          "evidence": [
+            {
+              "text": "디지털 영상콘텐츠 기획론 — 문만기 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/1989066"
+            },
+            {
+              "text": "\"오픈AI, 언론·출판 저작물 무단 사용\"…뉴스위크, 첫 집단소송 - 연합뉴스TV",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxX0ZkbE9HdUVvVVlCX1Nydnh6REhPWnkzbTVDcDB6dF8tWkhEVkFpOTg2WGE0SWpUeHp3cHB3UUFkdUxUT043YnRHVjRkQmppMnptNm8wdEUwQXM0MDl3N0thTjZvVm8?oc=5"
+            },
+            {
+              "text": "캔바 AI — 신승희,앤미디어 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/180209658"
+            },
+            {
+              "text": "BTS 러브유어셀프전티어 피아노 스코어 — 콘텐츠기획개발팀 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/61793713"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 100,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "디지털 영상콘텐츠 기획론",
+              "author": "문만기 저",
+              "publisher": "정보와사람",
+              "publicationDate": "20060411",
+              "url": "https://www.yes24.com/product/goods/1989066",
+              "matchedQuery": "영상 콘텐츠 기획",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "캔바 AI",
+              "author": "신승희,앤미디어 저",
+              "publisher": "생능북스",
+              "publicationDate": "20260316",
+              "url": "https://www.yes24.com/product/goods/180209658",
+              "matchedQuery": "영상 콘텐츠 기획",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "BTS 러브유어셀프전티어 피아노 스코어",
+              "author": "콘텐츠기획개발팀 저",
+              "publisher": "삼호ETM",
+              "publicationDate": "20180625",
+              "url": "https://www.yes24.com/product/goods/61793713",
+              "matchedQuery": "영상 콘텐츠 기획",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-21T23:41:24.075Z",
+            "queries": [
+              "영상 콘텐츠 기획",
+              "공공 홍보 실무"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 2
+        },
+        {
+          "type": "글쓰기",
+          "field": "글쓰기",
+          "title": "읽는 사람에서 기록하는 사람으로 나아가는 법",
+          "concept": "책 속에 남긴 밑줄과 단편적인 메모를 논리적인 칼럼과 완성도 높은 개인 저술 프로젝트로 전환하는 5단계 글쓰기 루틴",
+          "why": "독자에서 작가로 나아가는 교육 모델이 확산되는 것처럼, 단순히 책을 읽고 소비하는 데 그치지 않고 자신의 전문성을 글과 책으로 남기려는 수요가 폭증했기 때문입니다.",
+          "competition": "《초등 독서 & 글쓰기 습관 60일의 기적 세트》 등 학원 학습서나 일반 감상 에세이는 독서 메모를 기획서나 칼럼으로 승화하는 실전 기술을 주지 못합니다.",
+          "reader": "책을 꾸준히 읽지만 독후감 단계를 넘지 못해 자신의 전문적인 글이나 출간 기획으로 연결하지 못하는 3040 직장인 독자",
+          "readerNeed": "책에서 얻은 인사이트를 산발적인 메모로 흘려보내지 않고, 구조화된 한 편의 완결된 글로 완성하는 구체적인 프레임워크가 필요합니다.",
+          "marketGap": "다독을 권장하는 독서법 책이나 투고 요령만 다룬 출판 기술서는 많으나, 발췌 메모에서 질문을 뽑아 글감을 조립하는 중간 전환서가 없습니다.",
+          "differentiation": "발췌 문장에서 질문을 도출하는 3단계 질문 프레임과 서로 다른 책의 관점을 교차해 단락을 조립하는 글감 설계 워크북을 제공합니다.",
+          "diff": "발췌 문장에서 질문을 도출하는 3단계 질문 프레임과 서로 다른 책의 관점을 교차해 단락을 조립하는 글감 설계 워크북을 제공합니다.",
+          "toc": [
+            "1장 질문 추출: 책 속의 밑줄 친 문장에서 나만의 문제의식 발견하기",
+            "2장 단락 조립: 산발적인 독서 메모를 하나의 논리 구조로 엮는 법",
+            "3장 관점 교차: 서로 다른 두 권의 책을 연결해 독창적 글감 만들기",
+            "4장 칼럼 완성: 독자의 관점을 벗어나 내 목소리로 완결된 한 편 쓰기",
+            "5장 저술 기획: 쌓인 기록을 묶어 한 권의 책과 기획안으로 발전시키기"
+          ],
+          "searchQueries": [
+            "독서 글쓰기",
+            "기록과 출판"
+          ],
+          "bookworthiness": {
+            "durability": "책을 읽고 지적 결과물이나 글로 남기고자 하는 자기계발 욕구는 시대를 막론하고 지속되는 본원적 수요입니다.",
+            "repeatNeed": "새로운 분야의 책을 읽고 독서 노트를 작성할 때마다 글감 추출의 도구로 반복해서 꺼내보는 가이드입니다.",
+            "expansionPotential": "문장 수집법, 단락 구성 공식, 글감 구조화 훈련 등 단계별 실전 워크북으로 200쪽 분량을 풍부하게 채울 수 있습니다.",
+            "productDependency": "낮음"
+          },
+          "authors": [
+            {
+              "name": "김선호",
+              "career": "《초등 독서 & 글쓰기 습관 60일의 기적 세트》 저자 · 빈티지하우스",
+              "why": "YES24에서 이 기획과 인접한 주제의 《초등 독서 & 글쓰기 습관 60일의 기적 세트》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/103097645",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "민병곤",
+              "career": "《미래엔 고등 독서 토론과 글쓰기 자습서》 저자 · 미래엔",
+              "why": "YES24에서 이 기획과 인접한 주제의 《미래엔 고등 독서 토론과 글쓰기 자습서》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/195123559",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "편집부",
+              "career": "《고등학교 독서 토론과 글쓰기 자습서 (2027년용)》 저자 · 지학사(학습)",
+              "why": "YES24에서 이 기획과 인접한 주제의 《고등학교 독서 토론과 글쓰기 자습서 (2027년용)》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/171566038",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "김선호",
+          "bestAuthor": "김선호",
+          "authorBrief": "",
+          "headlineCopy": "읽기만 하던 독자에서 내 글을 쓰는 생산자로 거듭나는 독서 기록의 기술",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "지적 생산성 확보",
+              "자기표현 및 저술"
+            ],
+            "quadrant": {
+              "audience": "대중형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "노션 독서 기록 템플릿 배포 채널 및 온라인 독서 모임 커뮤니티에 '발췌문 질문 변환표'를 무료 배포합니다.",
+            "trust": "단순 독서 메모에서 시작해 완결된 칼럼과 저술로 이어진 실제 집필 과정과 구조화 초안을 상세히 공개합니다.",
+            "conversion": "도서 구매자에게 '독서 메모를 글로 바꾸는 7일 완성 워크시트'와 '글감 조립용 노션 템플릿'을 증정합니다.",
+            "maxDropoff": {
+              "stage": "탐색",
+              "problem": "단순 감상용 독서 에세이나 흔한 일기 쓰기 안내서로 오인하여 구매를 주저함",
+              "objection": "SNS에 짧은 독서 후기를 남기는 것과 이 책의 방식이 무엇이 다른가",
+              "solution": "단순 한 줄 감상문이 논리적인 기획 칼럼으로 탈바꿈하는 단락 구성 전후 예시를 상세히 제시합니다."
+            },
+            "positioning": "소비하는 독서에서 생산하는 글쓰기로 나아가는 독서 메모 구조화 실전 가이드"
+          },
+          "devilsEditor": {
+            "failureReason": "저자의 주관적 독서 소회나 감상적 에세이로 흘러가 실용적인 글쓰기 도구성을 잃을 위험이 있습니다.",
+            "fix": "감상 서술을 배제하고 밑줄에서 질문을 뽑아 단락을 설계하는 글쓰기 프로세스와 워크북 문항을 중심에 둡니다."
+          },
+          "scores": {
+            "market": 92,
+            "timing": 96,
+            "difference": 95,
+            "author": 86,
+            "marketing": 96,
+            "longtail": 99
+          },
+          "score": 94,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "독자의 개인적 독서 편차와 문장력 차이로 인해 글감 추출 과정에서 중도 포기자가 발생할 수 있습니다.",
+          "riskResponse": "문장력이 부족해도 빈칸만 채우면 단락이 완성되는 표준 문장 뼈대 10종을 부록으로 제공합니다.",
+          "judgment": "단순 독서에 머물지 않고 글과 책이라는 지적 산출물을 남기려는 성인 독자의 실질적 결핍을 워크북으로 해결하므로 시장성이 뚜렷합니다.",
+          "evidence": [
+            {
+              "text": "초등 독서 & 글쓰기 습관 60일의 기적 세트 — 김선호 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/103097645"
+            },
+            {
+              "text": "충북교육청, 책 읽는 독자에서 책 쓰는 작가로 : 네이버 블로그 - Naver Blog",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDAyejg4cTNkblRVd0pGbnYxck5TOXBwaWhRQm8teHczM1h4MVVFV2VKbzBWUFhsRXpMVUFGQXByTzREeG5LT3NMOWRTRURNVDQ3LVJsTG0wUWY0QnUtYS1kcW5BMWxNOGhWLUpOMFNIS2xxQ3RNZzBRVF9CR0Iwb3ZPMmpreFNXMmpzdFJmYw?oc=5"
+            },
+            {
+              "text": "미래엔 고등 독서 토론과 글쓰기 자습서 — 민병곤",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/195123559"
+            },
+            {
+              "text": "미래엔 고등학교 독서 토론과 글쓰기 자습서 (민병곤) — 민병곤",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/183678231"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 100,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "초등 독서 & 글쓰기 습관 60일의 기적 세트",
+              "author": "김선호 저",
+              "publisher": "빈티지하우스",
+              "publicationDate": "20210816",
+              "url": "https://www.yes24.com/product/goods/103097645",
+              "matchedQuery": "독서 글쓰기",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "미래엔 고등 독서 토론과 글쓰기 자습서",
+              "author": "민병곤",
+              "publisher": "미래엔",
+              "publicationDate": "20260813",
+              "url": "https://www.yes24.com/product/goods/195123559",
+              "matchedQuery": "독서 글쓰기",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "미래엔 고등학교 독서 토론과 글쓰기 자습서 (민병곤)",
+              "author": "민병곤",
+              "publisher": "미래엔",
+              "publicationDate": "20260228",
+              "url": "https://www.yes24.com/product/goods/183678231",
+              "matchedQuery": "독서 글쓰기",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-21T23:41:24.377Z",
+            "queries": [
+              "독서 글쓰기",
+              "기록과 출판"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 3
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "planDay": "2026-12-17",
@@ -46547,1587 +47133,9 @@
         "file": "cardnews/2026-10-16.json",
         "cardCount": 6
       }
-    },
-    {
-      "date": "2026-10-15",
-      "planDay": "2026-10-15",
-      "planSetId": "zps-20261015-7aa42187",
-      "generatedAt": "2026-10-14T23:43:34.646Z",
-      "publishedAt": "2026-10-15T09:00:42.681Z",
-      "publisher": "emperor-court-worker",
-      "publisherVersion": "v2.15.119",
-      "morningEdition": {
-        "day": "2026-10-15",
-        "planSetId": "zps-20261015-7aa42187",
-        "titles": [
-          "금리 인상 종료 시그널과 내 돈의 우선순위: 거시 지표를 가계 대출·적금·연금으로 번역하는 5단계 재무 기준",
-          "AI 마케팅 자동화의 일 분할 기준: 툴 도입 전 업무 재설계와 성과 증명 프로토콜",
-          "물가 변곡점의 가계 현금흐름 생존법: 거시 충격에 흔들리지 않는 4단계 생활재무 방어선"
-        ],
-        "generationMode": "historical-high-quality-atomic",
-        "model": "gemini-3.8-flash",
-        "hqReady": true,
-        "contentRevision": "zcr-f5dff082",
-        "hqVerifiedBy": "gemini-3.8-flash",
-        "sealedAt": "2026-10-15T00:00:00.065Z",
-        "build": "v2.15.119",
-        "hqVerificationError": "",
-        "hqUpgradedAt": "2026-10-15T02:38:33.983Z"
-      },
-      "title": "제갈량의 출판 기획 3선",
-      "intro": [
-        "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 경제 · 마케팅 · 경영을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
-      ],
-      "model": "gemini-3.8-flash",
-      "pipeline": "v2.15.71-historical-high-quality-preserve",
-      "generationMode": "historical-high-quality-atomic",
-      "generationLabel": "",
-      "sourceSnapshotAt": "2026-10-14T23:43:27.861Z",
-      "inputFreshness": {
-        "fresh": false,
-        "newsFresh": false,
-        "bestsellerFresh": true,
-        "newsUpdatedAt": "2026-10-14T23:39:17.875Z",
-        "staleAdvisors": [
-          "sima",
-          "zhou",
-          "pang",
-          "cheng",
-          "xunyu",
-          "xunyou"
-        ],
-        "bestsellerUpdatedAt": "2026-10-14T23:30:28.840Z",
-        "bestsellerDataDate": "2026-10-14",
-        "stale": true,
-        "checkedAt": "2026-10-14T23:43:34.646Z",
-        "policy": "confirm-and-mark",
-        "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
-      },
-      "plans": [
-        {
-          "type": "경제",
-          "field": "경제",
-          "title": "금리 인상 종료 시그널과 내 돈의 우선순위: 거시 지표를 가계 대출·적금·연금으로 번역하는 5단계 재무 기준",
-          "concept": "미 연준의 금리 동결 및 물가 둔화 신호 속에서 뉴스에 흔들리지 않고 대출 상환, 안전 예적금, 연금 포트폴리오를 재배치하는 가계 재무 의사결정 프레임워크",
-          "why": "미 연준 주요 인사의 '추가 금리 인상 불필요' 발언 및 물가 둔화 기대감이 커지며 거시 환경의 변곡점이 형성되었으나, 개인은 대출 금리 하락 시점과 채권·적금·주식 간 자금 이동 순서를 잡지 못하고 있기 때문이다.",
-          "competition": "조경엽의 《법인세 인상이 자본유출입에 미치는 영향》 같은 도서는 거시 경제학적 국가 단위 분석에 치중해 개인 가계 재무 적용이 불가능하고, 수능 경제 교재는 원론에 그쳐 금리 변곡점의 가계 자금 우선순위를 알려주지 못한다.",
-          "reader": "금리 동결이나 물가 둔화 뉴스가 나올 때마다 영끌 대출 갈아타기, 예금 만기 재예치, 연금저축 펀드 비중 조절을 어떻게 해야 할지 혼란스러운 30~50대 직장인",
-          "readerNeed": "경제 기사의 거시 지표(CPI, 기준금리)를 내 통장의 생활비, 주택담보대출 이자 부담, 확정금리 파킹 여부로 즉각 번역하는 명확한 기준표를 원한다.",
-          "marketGap": "거시 경제 전망서나 개별 종목 주식 투자서는 풍부하지만, '금리 인상 사이클의 종료 국면'에서 개인의 부채 감축과 고정금리 락인(Lock-in), 연금 자산 리밸런싱 순서를 짚어주는 실전 가이드가 없다.",
-          "differentiation": "CPI·금리 지표 발표 당일 체크리스트, 변동금리 대출 대환 시점 판별 계산식, 금리 하락 전환기 만기별 채권·예금 3분할 배치 매트릭스를 제공한다.",
-          "diff": "CPI·금리 지표 발표 당일 체크리스트, 변동금리 대출 대환 시점 판별 계산식, 금리 하락 전환기 만기별 채권·예금 3분할 배치 매트릭스를 제공한다.",
-          "toc": [
-            "1장. 시그널 읽기: 연준의 발언과 CPI 수치가 내 월급 통장에 도달하는 3단계 경로",
-            "2장. 부채 방어선: 금리 동결 국면에서 변동금리를 고정금리로 갈아타야 하는 임계점",
-            "3장. 현산 잠그기: 금리 하락 전 막차 타는 장기 확정금리 예금 및 국채 파킹 공식",
-            "4장. 연금 리밸런싱: 물가 둔화기 TDF·배당형 ETF 자산 배분 비중 조정표",
-            "5장. 실행 루틴: 분기별 통화정책 회의 전후 30분 만에 끝내는 가계 재무 점검 프로토콜"
-          ],
-          "searchQueries": [
-            "물가 둔화 투자 전략",
-            "미 연준 금리 인상"
-          ],
-          "bookworthiness": {
-            "durability": "중앙은행의 금리 인상·동결·인하 사이클은 경제 국면마다 주기적으로 반복되므로 장기 보존 가치가 높다.",
-            "repeatNeed": "CPI 발표 및 FOMC 정례회의마다 대출 연장과 예적금 갱신 판단을 내려야 하므로 상시 참조 수요가 존재한다.",
-            "expansionPotential": "금리 인하기 부채 구조조정, 부동산 갈아타기, 연금 인출 설계 등 생애주기 재무 의사결정 시리즈로 확장이 가능하다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "조경엽",
-              "career": "《법인세 인상이 자본유출입에 미치는 영향》 저자 · 한국경제연구원",
-              "why": "YES24에서 이 기획과 인접한 주제의 《법인세 인상이 자본유출입에 미치는 영향》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/33184023",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "이민희",
-              "career": "《빠작 수능 국어 비문학 법·경제》 저자 · 동아출판",
-              "why": "YES24에서 이 기획과 인접한 주제의 《빠작 수능 국어 비문학 법·경제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/197973285",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "이윤정",
-              "career": "《빠작 수능 국어 비문학 법·경제》 저자 · 동아출판",
-              "why": "YES24에서 이 기획과 인접한 주제의 《빠작 수능 국어 비문학 법·경제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/197973285",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "조경엽",
-          "bestAuthor": "조경엽",
-          "authorBrief": "",
-          "headlineCopy": "연준이 금리 인상을 멈추는 날, 당신의 대출 이자와 연금 계좌는 무엇부터 바꿔야 하는가",
-          "marketingStrategy": {
-            "sampleBreadth": "넓음",
-            "coreDesires": [
-              "금리 변곡점에서 대출 이자 손실을 보지 않고 싶다",
-              "경제 뉴스를 볼 때 내 자산을 어떻게 지킬지 즉시 결정하고 싶다"
-            ],
-            "quadrant": {
-              "audience": "대중형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "“연준이 금리를 멈춘다는데, 내 주택담보대출은 언제 갈아타고 적금은 어디로 옮겨야 할까?”를 헤드카피로 삼아 부동산·재테크 커뮤니티 및 직장인 타깃 채널에 배포한다.",
-            "trust": "역대 금리 동결 및 인하기 코스피·채권 수익률과 가계 대출 금리 시차 데이터 대조표를 수록해 객관적 설득력을 확보한다.",
-            "conversion": "도서 구매 즉시 인쇄해 벽에 붙여둘 수 있는 ‘FOMC 발표 직후 48시간 가계 자금 행동 가이드 및 대환대출 자가진단표’를 부록으로 제공한다.",
-            "maxDropoff": {
-              "stage": "의심",
-              "problem": "단순 거시 경제 해설 뉴스나 유튜브 영상 클립으로 충분하다고 생각할 위험",
-              "objection": "“어차피 금리 뉴스는 유튜브나 뉴스레터 보면 다 나오지 않나?”",
-              "solution": "유튜브가 다루지 못하는 ‘내 소득과 대출액 기준 대환대출 손익분기점 산출 엑셀 로직’을 상세페이지에 명시해 실무 도구로서의 차별점을 각인시킨다."
-            },
-            "positioning": "거시 경제 뉴스를 개인의 부채·연금 실행 지침으로 바꾸는 실물 가계 재무 지침서"
-          },
-          "devilsEditor": {
-            "failureReason": "거시 경제 지표 해설에 지면을 과도하게 할애해 일반 경제 교양서처럼 밋밋해지고 독자의 실제 계좌 행동으로 연결되지 못할 위험",
-            "fix": "거시 지표 설명은 각 장의 20% 이내로 제한하고, 독자가 자신의 대출 원리금 상환액과 적금 만기 구조를 대입해 채워 넣는 워크북 워크시트 비중을 50% 이상으로 유지한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 96,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 94,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "예상과 달리 중앙은행의 고금리 장기화 기조가 유지되거나 물가가 재반등할 경우 책의 전제가 흔들릴 위험",
-          "riskResponse": "금리 하락 단일 시나리오가 아니라 '동결 장기화'와 '급격한 인하'의 2가지 경로별 대응 매트릭스를 병렬 수록해 시나리오 대응력을 갖춘다.",
-          "judgment": "단순한 금리 전망 교양서가 아니라, 직장인이 당장 내 대출과 적금 통장을 열어두고 따라 쓰는 '가계 대환·파킹 매뉴얼'로 완성해야 실구매로 이어진다.",
-          "evidence": [
-            {
-              "text": "법인세 인상이 자본유출입에 미치는 영향 — 조경엽 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/33184023"
-            },
-            {
-              "text": "美 연준 윌리엄스 \"내년 추가 금리 인상 불필요 전망\"…물가 둔화 기대 By The Guru - Investing.com 한국어",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41RllYTGhaUkFOb09NZEt2T1lyT2dzbm8xLWhyNFVhbUl3dEZwcWhMUUMySWc5YWIzc3RFR0NCbk1SeTJGMGFHZi00MmduM0lMWGJYaFNkeGpPM1RfLVNhN2hIRjBPSldIV1RiQkhLcEQ?oc=5"
-            },
-            {
-              "text": "빠작 수능 국어 비문학 법·경제 — 이민희,이윤정,황재진 공저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/197973285"
-            },
-            {
-              "text": "무대 인간 — 김용태 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/198060434"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 100,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 0,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "법인세 인상이 자본유출입에 미치는 영향",
-              "author": "조경엽 저",
-              "publisher": "한국경제연구원",
-              "publicationDate": "20160728",
-              "url": "https://www.yes24.com/product/goods/33184023",
-              "matchedQuery": "미 연준 금리 인상",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "빠작 수능 국어 비문학 법·경제",
-              "author": "이민희,이윤정,황재진 공저",
-              "publisher": "동아출판",
-              "publicationDate": "20261010",
-              "url": "https://www.yes24.com/product/goods/197973285",
-              "matchedQuery": "경제",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "무대 인간",
-              "author": "김용태 저",
-              "publisher": "한국경제신문사(한경비피)",
-              "publicationDate": "20261019",
-              "url": "https://www.yes24.com/product/goods/198060434",
-              "matchedQuery": "경제",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-14T23:41:22.686Z",
-            "queries": [
-              "물가 둔화 투자 전략",
-              "미 연준 금리 인상"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 1,
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-15T00:18:34.197Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "film",
-              "label": "필름형",
-              "tone": "감성 매거진형",
-              "flow": [
-                "감성 문장",
-                "장면",
-                "감정",
-                "관점 전환",
-                "수용",
-                "여운"
-              ]
-            },
-            "bookTitle": "금리 인상 종료 시그널과 내 돈의 우선순위: 거시 지표를 가계 대출·적금·연금으로 번역하는 5단계 재무 기준",
-            "provider": "groq",
-            "aiCards": 6,
-            "fallback": false,
-            "fallbackReason": "",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "감성 문장",
-                "headline": "돈은 늘어나는 게 아니라, 선택이 늘어나는 순간이다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "010",
-                "sceneCategory": "cover",
-                "source": "ai"
-              },
-              {
-                "index": 2,
-                "role": "analysis",
-                "beat": "장면",
-                "headline": "월말, 대출 이자 내역을 보며 커피를 마신다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "015",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 3,
-                "role": "warning",
-                "beat": "감정",
-                "headline": "가슴이 조여오고, 내일이 불안해진다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "030",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "관점 전환",
-                "headline": "하지만 금리 변동은 선택지를 재배열하는 신호다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "017",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "수용",
-                "headline": "그 순간을 받아들이면, 재무는 스스로 길을 찾는다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "031",
-                "sceneCategory": "fix",
-                "source": "ai"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "여운",
-                "headline": "우선순위는 삶의 리듬을 맞추는 지표다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "047",
-                "sceneCategory": "final",
-                "source": "ai"
-              }
-            ],
-            "sourceRevision": "zcr-f5dff082"
-          },
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/a3412e1c-b45b-41ac-9df6-b3f44e5265d0/vanderbuilt_felix-faure-street_aug26_alissa-faden.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "vanderbuilt felix faure street",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 과감한 타이포그래피와 정제된 레이아웃은 신뢰감이 중요한 경제 실용서의 권위적 미감을 구현하기에 탁월한 레퍼런스임",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 40,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/70e98857-ee63-4610-a9a5-2c2cdb469ba3/west-virginia_what-kind-of-mother_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "west virginia what kind of mother",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "서정적 에세이의 레이아웃이나, 여백을 활용한 타이포그래피 배치와 절제된 색감은 경제 실용서의 신뢰감을 주는 미니멀 디자인으로 응용 가능함",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 20,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1790535572163-C67AL4CYV9G4J3R5TQ9I/Luke+Bird.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "September Book Covers We Love!",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치는 복잡한 경제 지표를 시각적 질서로 변환하는 레이아웃 설계에 유용함",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/a3412e1c-b45b-41ac-9df6-b3f44e5265d0/vanderbuilt_felix-faure-street_aug26_alissa-faden.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "vanderbuilt felix faure street",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 과감한 타이포그래피와 정제된 레이아웃은 신뢰감이 중요한 경제 실용서의 권위적 미감을 구현하기에 탁월한 레퍼런스임",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 40,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/70e98857-ee63-4610-a9a5-2c2cdb469ba3/west-virginia_what-kind-of-mother_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "west virginia what kind of mother",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "서정적 에세이의 레이아웃이나, 여백을 활용한 타이포그래피 배치와 절제된 색감은 경제 실용서의 신뢰감을 주는 미니멀 디자인으로 응용 가능함",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 20,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1790535572163-C67AL4CYV9G4J3R5TQ9I/Luke+Bird.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "September Book Covers We Love!",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치는 복잡한 경제 지표를 시각적 질서로 변환하는 레이아웃 설계에 유용함",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "economics personal finance",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-f5dff082",
-            "status": "ready",
-            "generatedAt": "2026-10-15T09:00:33.915Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {}
-          }
-        },
-        {
-          "type": "마케팅",
-          "field": "마케팅",
-          "title": "AI 마케팅 자동화의 일 분할 기준: 툴 도입 전 업무 재설계와 성과 증명 프로토콜",
-          "concept": "마케팅 전 과정 자동화 솔루션 도입 시, AI에 넘길 반복 작업과 마케터가 쥐어야 할 의사결정·데이터 검증 책임을 구분하는 실무 업무 설계서",
-          "why": "스토어링크 등 AI가 마케팅 전 과정을 대행하는 엔드투엔드 솔루션이 본격 가동되면서, 실무자들은 툴의 사용법을 몰라서가 아니라 '무엇을 자동화하고 무엇을 검증해야 내 직무 가치가 입증되는가'에 대한 혼란을 겪고 있기 때문이다.",
-          "competition": "《챗대리의 따라하면 바로 되는 AI 마케팅 자동화》나 《인스타그램 마케팅 자동화》는 챗GPT 프롬프트나 인스타그램 DM 세팅 등 개별 툴 조작법 위주라, 전체 마케팅 퍼널에서 AI의 출력물을 검증하고 마케터의 성과를 경영진에게 증명하는 업무 프로세스를 다루지 못한다.",
-          "reader": "회사에 AI 마케팅 자동화 솔루션이 도입되면서 본인의 직무 축소나 역할 모호성을 우려하는 3~7년 차 마케팅 실무자 및 팀장",
-          "readerNeed": "단순 카피 생성이나 광고 세팅을 넘어, AI 도입 전후의 퍼널 데이터 무결성을 검증하고 사람이 개입해야 할 고부가가치 기획 영역을 명확히 하고 싶다.",
-          "marketGap": "개별 AI 툴의 기능 실습서나 프롬프트 모음집은 넘쳐나지만, 솔루션이 광고 집행 전 과정을 자동화할 때 실무자가 '품질 감사자'이자 '전략 책임자'로 서기 위한 업무 재정의 가이드가 전무하다.",
-          "differentiation": "마케팅 직무별 AI 위임 가능 업무 R&R 매트릭스, AI 생성 광고 카피·소재의 브랜드 리스크 검수 7단계, 솔루션 도입 전후 마케터의 기여도 증명 보고서 양식을 제공한다.",
-          "diff": "마케팅 직무별 AI 위임 가능 업무 R&R 매트릭스, AI 생성 광고 카피·소재의 브랜드 리스크 검수 7단계, 솔루션 도입 전후 마케터의 기여도 증명 보고서 양식을 제공한다.",
-          "toc": [
-            "1장. 자동화의 충격: 풀 퍼널 AI 솔루션 가동과 마케터의 역할 변화",
-            "2장. 직무 분해와 위임: 카피라이팅·타깃팅·세팅 중 AI에 넘길 것과 쥐어야 할 것",
-            "3장. 데이터 품질 감사: AI 알고리즘의 오디언스 왜곡과 허수 트래픽 필터링 기준",
-            "4장. 브랜드 리스크 방어: AI 생성 콘텐츠의 저작권·표현 리스크 차단 7단계 체크리스트",
-            "5장. 성과 증명 보고서: 툴 운영자가 아닌 '마케팅 디렉터'로 평가받는 PoC 지표 설계"
-          ],
-          "searchQueries": [
-            "AI 마케팅 효율성",
-            "마케팅 자동화"
-          ],
-          "bookworthiness": {
-            "durability": "툴 자체는 바뀌어도 '기계 자동화 영역과 인간 의사결정 영역의 R&R 설계' 방법론은 장기적인 직무 표준으로 존속한다.",
-            "repeatNeed": "새로운 SaaS 마케팅 툴이 출시되거나 조직 개편이 일어날 때마다 실무 분장과 성과 평가 기준을 위해 상시 재열람된다.",
-            "expansionPotential": "AI 시대 기획자, 디자이너, 영업직의 업무 재설계 시리즈로 확장이 용이하다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "손힘찬",
-              "career": "《인스타그램 마케팅 자동화》 저자 · 비책",
-              "why": "YES24에서 이 기획과 인접한 주제의 《인스타그램 마케팅 자동화》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/128702200",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "노희석",
-              "career": "《인스타그램 마케팅 자동화》 저자 · 비책",
-              "why": "YES24에서 이 기획과 인접한 주제의 《인스타그램 마케팅 자동화》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/128702200",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "장현수",
-              "career": "《인스타그램 마케팅 자동화》 저자 · 비책",
-              "why": "YES24에서 이 기획과 인접한 주제의 《인스타그램 마케팅 자동화》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/128702200",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "손힘찬",
-          "bestAuthor": "손힘찬",
-          "authorBrief": "",
-          "headlineCopy": "AI가 광고를 다 집행하는 시대, 마케터는 무엇으로 자신의 몸값을 증명할 것인가",
-          "marketingStrategy": {
-            "sampleBreadth": "보통",
-            "coreDesires": [
-              "AI에 대체되지 않고 내 전문성을 인정받고 싶다",
-              "툴 도입 후 경영진에게 마케팅 성과를 숫자로 당당히 보고하고 싶다"
-            ],
-            "quadrant": {
-              "audience": "니치형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "“스토어링크 같은 AI 자동화 툴이 들어오면 마케터는 무엇을 보고해야 할까?”라는 화두로 마케팅 실무 오픈채팅방 및 링크드인 직무 채널을 공략한다.",
-            "trust": "실제 B2B 기업의 AI 마케팅 솔루션 도입 실패 및 성공 사례 비교와 실무 R&R 템플릿 샘플을 선공개해 전문성을 입증한다.",
-            "conversion": "팀장과 C-레벨에게 즉시 제출할 수 있는 ‘AI 솔루션 도입 시 마케팅 직무 R&R 분장표 및 리스크 감사 시트’ 다운로드 링크를 제공한다.",
-            "maxDropoff": {
-              "stage": "의심",
-              "problem": "또 다른 챗GPT 활용법이나 툴 매뉴얼 소개서로 오인될 위험",
-              "objection": "“어차피 프롬프트 몇 개 알려주고 툴 화면 캡처한 책 아닌가?”",
-              "solution": "툴 UI 캡처 화면을 일절 배제하고, 업무 프로세스 플로우차트와 경영진 보고서 양식 중심의 목차 구성을 미리보기로 노출한다."
-            },
-            "positioning": "마케팅 자동화 툴 조작법이 아닌 AI 시대 마케터의 일 분할과 커리어 방어 기준서"
-          },
-          "devilsEditor": {
-            "failureReason": "특정 광고 대행 SaaS 솔루션의 브로슈어나 기능 해설로 흘러가 출간 1년 내에 내용이 구식이 될 위험",
-            "fix": "개별 플랫폼 이름을 익명화하고, '소재 생성-타깃팅-입찰 최적화-성과 분석'이라는 보편적 마케팅 파이프라인의 인간 감사 원칙을 정립하는 데 집중한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 96,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 94,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "광고 플랫폼의 자동화 정책(예: 메타 Advantage+, 구글 PMax) 고도화로 인간의 개입 여지 자체가 지나치게 축소될 위험",
-          "riskResponse": "플랫폼 알고리즘이 해결할 수 없는 '브랜드 메시지 일관성', '고객 퍼스트파티 데이터 결합', '예산 최종 배분 의사결정' 등 고유 권한 영역을 집중 조명한다.",
-          "judgment": "개별 소프트웨어 사용법을 완전히 덜어내고, 'AI 솔루션을 통제하는 마케터의 품질 감사 체크리스트'로 끝까지 밀어붙여야 B2B 팀 단위 구매를 이끌어낸다.",
-          "evidence": [
-            {
-              "text": "챗대리의 따라하면 바로 되는 AI 마케팅 자동화 — 챗대리(박진주) 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/143053307"
-            },
-            {
-              "text": "스토어링크, AI가 마케팅 전 과정 수행하는 자동화 체계 가동 - 스트레이트뉴스",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9YSVpzaTd4ZlRObm5wRktZVnNESDNFVkRQY2JORVhaRWgxQ2xFd0JHbXNySlhlRVRscGVDNkpPQkpudnVTSHprVFJ4WUVGVUZ0akhIbDhLVWk0VVlFZGFiTjRaVGs0dEh4U3ZLY2piYjI5blhHTWZr0gF3QVVfeXFMT1hJWnNpN3hmVE5ubnBGS1lWc0RIM0VWRFBjYk5FWFpFaDFDbEV3Qkdtc3JKWGVFVGxwZUM2Sk9CSm52dVNIemtUUnhZRUZVRnRqSEhsOEtVaTRVWUVkYWJONFpUazR0SHhTdktjamJiMjluWEdNZms?oc=5"
-            },
-            {
-              "text": "인스타그램 마케팅 자동화 — 손힘찬,노희석,장현수,황준연,임형순,이홍규,박가원 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/128702200"
-            },
-            {
-              "text": "AI를 직원처럼 쓰는 마케팅 자동화 시스템 — 이종구,이정화,김회균,손정화 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/189378838"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 100,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 0,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "챗대리의 따라하면 바로 되는 AI 마케팅 자동화",
-              "author": "챗대리(박진주) 저",
-              "publisher": "로드북",
-              "publicationDate": "20250310",
-              "url": "https://www.yes24.com/product/goods/143053307",
-              "matchedQuery": "마케팅 자동화",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "인스타그램 마케팅 자동화",
-              "author": "손힘찬,노희석,장현수,황준연,임형순,이홍규,박가원 저",
-              "publisher": "비책",
-              "publicationDate": "20240715",
-              "url": "https://www.yes24.com/product/goods/128702200",
-              "matchedQuery": "마케팅 자동화",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "AI를 직원처럼 쓰는 마케팅 자동화 시스템",
-              "author": "이종구,이정화,김회균,손정화 저",
-              "publisher": "디지털콘텐츠그룹",
-              "publicationDate": "20260514",
-              "url": "https://www.yes24.com/product/goods/189378838",
-              "matchedQuery": "마케팅 자동화",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-14T23:41:25.819Z",
-            "queries": [
-              "AI 마케팅 효율성",
-              "마케팅 자동화"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 2,
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-15T00:18:43.955Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "heist",
-              "label": "하이스트형",
-              "tone": "직설·후킹형",
-              "flow": [
-                "강한 선언",
-                "공감",
-                "구체적 증상",
-                "판단 기준",
-                "해결",
-                "강한 결론"
-              ]
-            },
-            "bookTitle": "AI 마케팅 자동화의 일 분할 기준: 툴 도입 전 업무 재설계와 성과 증명 프로토콜",
-            "provider": "groq",
-            "aiCards": 6,
-            "fallback": false,
-            "fallbackReason": "",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "강한 선언",
-                "headline": "AI에 일 맡기면 직무가 사라진다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "003",
-                "sceneCategory": "cover",
-                "source": "ai"
-              },
-              {
-                "index": 2,
-                "role": "warning",
-                "beat": "공감",
-                "headline": "툴을 쓰는데도 왜 내 역할이 흐려지는지 고민하고 있지",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "023",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 3,
-                "role": "warning",
-                "beat": "구체적 증상",
-                "headline": "캠페인 설정만 자동화되고, 데이터 검증은 손에 잡히지 않으며, 성과 보고서가 불투명해진다면",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "024",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "판단 기준",
-                "headline": "이는 AI가 반복 작업만 담당하고, 인간의 판단과 검증을 빼앗았다는 신호다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "019",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "해결",
-                "headline": "AI 도입 전, 검증 포인트와 책임 구역을 문서화하고 체크리스트로 관리하라",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "031",
-                "sceneCategory": "fix",
-                "source": "ai"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "강한 결론",
-                "headline": "통제 없는 자동화는 위험, 직접 검증하라",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "043",
-                "sceneCategory": "final",
-                "source": "ai"
-              }
-            ],
-            "sourceRevision": "zcr-f5dff082"
-          },
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/bc6c4ddd-440f-4c1d-b48d-5b385c83969d/yale_hidden-scrolls-buried-bibles_aug26_vera-villanueva_see-email..jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "yale hidden scrolls buried bibles",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "고전적이고 권위 있는 타이포그래피 배치를 통해 실무 가이드의 신뢰성과 전문성을 시각화하는 레퍼런스로 유효함",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1787665874006-V932WL1R4771NB1RVOIT/upc-hdr_aug26.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, August 2026",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fixed-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 타이포그래피 중심의 레이아웃은 전문성과 신뢰감이 중요한 실무 가이드북의 권위를 높이는 데 유효함",
-              "gemmaScore": 74,
-              "gemmaTopicFit": 45,
-              "gemmaGenreFit": 60,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1789844542579-OSJCOJPA91MTUZAH7KF7/upc-hdr_sept26.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, September 2026",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 업무 설계서의 신뢰감과 권위를 전달하기에 탁월한 시각적 원리를 제공함",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/bc6c4ddd-440f-4c1d-b48d-5b385c83969d/yale_hidden-scrolls-buried-bibles_aug26_vera-villanueva_see-email..jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "yale hidden scrolls buried bibles",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "고전적이고 권위 있는 타이포그래피 배치를 통해 실무 가이드의 신뢰성과 전문성을 시각화하는 레퍼런스로 유효함",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1787665874006-V932WL1R4771NB1RVOIT/upc-hdr_aug26.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, August 2026",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fixed-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 타이포그래피 중심의 레이아웃은 전문성과 신뢰감이 중요한 실무 가이드북의 권위를 높이는 데 유효함",
-              "gemmaScore": 74,
-              "gemmaTopicFit": 45,
-              "gemmaGenreFit": 60,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1789844542579-OSJCOJPA91MTUZAH7KF7/upc-hdr_sept26.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, September 2026",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "미니멀한 타이포그래피와 여백의 활용은 전문적인 업무 설계서의 신뢰감과 권위를 전달하기에 탁월한 시각적 원리를 제공함",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "artificial intelligence marketing brand",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-f5dff082",
-            "status": "ready",
-            "generatedAt": "2026-10-15T09:00:36.170Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {}
-          }
-        },
-        {
-          "type": "경영",
-          "field": "경영",
-          "title": "물가 변곡점의 가계 현금흐름 생존법: 거시 충격에 흔들리지 않는 4단계 생활재무 방어선",
-          "concept": "CPI 발표 등 거시 경제 지표 충격이 식비·공과금·주거비 등 실질 생활비와 장기 자산으로 번지는 것을 차단하는 생활재무 리스크 관리서",
-          "why": "美 CPI 발표 전후 코스피 경계심리 확대 등 거시 지표 발표 때마다 금융시장의 변동성이 극대화되고 생활 물가 압박이 이어지지만, 개인은 이에 맞춰 가계 지출과 비상 현금흐름을 통제하는 시스템을 갖추지 못했기 때문이다.",
-          "competition": "《CFO 강의노트》나 《AI가 경영자를 대체하기 전에》 같은 도서는 기업 경영진 대상의 거시 전략이나 의사결정을 다루고 있어 직장인이 본인의 월급 통장과 가계 지출 흐름에 적용하기에는 지나치게 이론적이다.",
-          "reader": "뉴스에서 물가와 주가 하락 신호가 나올 때마다 심리적 불안을 겪지만, 당장 이번 달 가계부와 부채 이자를 어떻게 조절해야 할지 모르는 3040 맞벌이 직장인",
-          "readerNeed": "거시 경제 불확실성이 지속되는 환경에서 일상 지출이 자산 붕괴로 이어지지 않도록 생활비-비상금-투자금의 안전한 방어벽을 구축하고 싶다.",
-          "marketGap": "수익률을 좇는 주식·부동산 테크닉 책은 많지만, 물가 변동과 시장 경계 심리가 극에 달했을 때 가계의 현금흐름을 지키고 자산 누수를 막는 '다운사이드 리스크 관리형 생활재무서'가 시장에 드물다.",
-          "differentiation": "체감 물가 지수와 공식 CPI의 괴리를 반영한 필수 지출 방어 3계좌 시스템, 부채 상환과 비상 예비금의 황금 비율 산출표, 거시 지표 발표 주기 맞춤 가계 점검 캘린더를 제공한다.",
-          "diff": "체감 물가 지수와 공식 CPI의 괴리를 반영한 필수 지출 방어 3계좌 시스템, 부채 상환과 비상 예비금의 황금 비율 산출표, 거시 지표 발표 주기 맞춤 가계 점검 캘린더를 제공한다.",
-          "toc": [
-            "1장. 충격의 전이: 증시를 흔드는 CPI와 환율이 내 장바구니 영수증을 바꾸는 방식",
-            "2장. 현금흐름의 방어벽: 물가 급등기 고정 지출을 15% 덜어내는 강제 예산 분할",
-            "3장. 비상 자금의 락인: 시장 불안기에 원금을 지키며 유동성을 확보하는 파킹 룰",
-            "4장. 부채와 생활비의 정돈: 고물가·고금리 장기화에 맞춘 대출 원리금 압축 순서",
-            "5장. 흔들리지 않는 1년: 거시 지표 캘린더를 바탕으로 가계 재무를 리셋하는 분기 루틴"
-          ],
-          "searchQueries": [
-            "기업 지속가능성 전략",
-            "경영 전략"
-          ],
-          "bookworthiness": {
-            "durability": "고물가와 거시 경제 변동성은 주기적으로 가계를 위협하는 영구적 문제이므로 스테디셀러 구조를 갖는다.",
-            "repeatNeed": "매월 생활비 결산 및 연간 가계 예산 수립 시마다 점검해야 하므로 1회독으로 끝나지 않는다.",
-            "expansionPotential": "신혼부부형, 은퇴 준비형 등 생애주기별 현금흐름 방어 시리즈로 확장이 가능하다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "밥 랭거트",
-              "career": "《햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까?》 저자 · 성안당",
-              "why": "YES24에서 이 기획과 인접한 주제의 《햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까?》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/95612868",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "이지민 역",
-              "career": "《햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까?》 저자 · 성안당",
-              "why": "YES24에서 이 기획과 인접한 주제의 《햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까?》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/95612868",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "윤여현",
-              "career": "《AI가 경영자를 대체하기 전에》 저자 · 나무와바다",
-              "why": "YES24에서 이 기획과 인접한 주제의 《AI가 경영자를 대체하기 전에》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/198057096",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "밥 랭거트",
-          "bestAuthor": "밥 랭거트",
-          "authorBrief": "",
-          "headlineCopy": "CPI와 금리 뉴스에 일희일비하지 마라: 당신의 월급과 계좌를 지키는 4단계 생활재무 방어선",
-          "marketingStrategy": {
-            "sampleBreadth": "넓음",
-            "coreDesires": [
-              "물가가 올라도 계좌가 마이너스 통장으로 굴러떨어지지 않게 막고 싶다",
-              "불안한 뉴스에 휘둘리지 않고 단단한 가계 재무 틀을 세우고 싶다"
-            ],
-            "quadrant": {
-              "audience": "대중형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "“물가는 안 떨어지고 월급은 그대로인데, 거시 경제 충격 어떻게 버텨야 할까?”를 콘셉트로 가계부·절약 커뮤니티 및 맘카페 타깃 공감형 콘텐츠를 배포한다.",
-            "trust": "실제 물가 상승률 대비 가계 실질소득 하락 시뮬레이션 데이터와 맞벌이 가구의 현금흐름 개선 실사례를 제시한다.",
-            "conversion": "도서 구매자에게 거시 지표 발표 일정과 연동된 ‘2026-2027 가계 현금흐름 방어 엑셀 템플릿’을 부록으로 제공한다.",
-            "maxDropoff": {
-              "stage": "의심",
-              "problem": "단순 가계부 쓰기나 절약 팁 모음집으로 오해받아 소구력이 떨어질 위험",
-              "objection": "“결국 덜 쓰고 아끼라는 뻔한 짠테크 이야기 아닌가?”",
-              "solution": "단순 절약이 아닌 ‘거시 지표에 따른 자산 배분과 부채 상환의 우선순위 결정 프레임’임을 상세페이지 1단에 강력히 증명한다."
-            },
-            "positioning": "짠테크가 아닌 거시 경제 충격을 흡수하는 가계 현금흐름 방어 시스템"
-          },
-          "devilsEditor": {
-            "failureReason": "거시 경제 해설과 단순 짠테크 절약 팁이 어설프게 섞여 둘 다 만족시키지 못하는 어중간한 책이 될 위험",
-            "fix": "절약 테크닉 서술을 배제하고, 가계 현금흐름을 기업 CFO처럼 체계적으로 관리하는 '가계 재무상태표 및 자금 유동성 방어선' 중심의 프레임워크로 일관되게 집필한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 96,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 94,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "물가 지표가 급격히 안정되거나 디플레이션 우려로 돌아설 경우 '고물가 방어' 콘셉트의 시의성이 약화될 위험",
-          "riskResponse": "물가 고점뿐 아니라 '변동성 확대 국면 전체'에서 가계의 유동성을 지키는 위기 대응 원칙으로 서술 범위를 확장한다.",
-          "judgment": "단순 절약서가 아닌 거시 경제 뉴스를 가계 재무제표로 번역해 주는 '직장인 가계 CFO 매뉴얼'로 자리매김해야 장기 판매가 보장된다.",
-          "evidence": [
-            {
-              "text": "햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까? — 밥 랭거트 저/이지민 역",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/95612868"
-            },
-            {
-              "text": "코스피, 美 CPI 발표 앞두고 경계심리↑… 물가둔화 확인할까 - 머니투데이 - 머니투데이",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mMm9aMEpGVENuaFBLaUxSSmJfTlE3U2w2TXRBTk10LTR5ZGFHRlJ6aTN6azZFTXZDeEVJYVBad3ZuOXh2dlZiemQ5NnU3UVp0WFdpVi1xRHdLal82NFdSMWhsa1FRZmhT0gFuQVVfeXFMTVlmandDM2pRdG01Tl9hUFRaalh6SVpWX0ZlcFV0LVpqLVF4bnBkaENOUXd3ZUp4Yzh0dWF2c2RLMzR2dm9ZOHBBemxXZ2JJVzNQUzQ5UzdTUnZsR0tmeHd2Q0VrOXNtdkgybF9hN1E?oc=5"
-            },
-            {
-              "text": "AI가 경영자를 대체하기 전에 — 윤여현 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/198057096"
-            },
-            {
-              "text": "CFO 강의노트 — 황이석,이우종,이문영 공저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/197648318"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 100,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 0,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "햄버거 하나로 시작한 기업이 어떻게 세계 최대 프랜차이즈로 성장했을까?",
-              "author": "밥 랭거트 저/이지민 역",
-              "publisher": "성안당",
-              "publicationDate": "20201125",
-              "url": "https://www.yes24.com/product/goods/95612868",
-              "matchedQuery": "기업 지속가능성 전략",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "AI가 경영자를 대체하기 전에",
-              "author": "윤여현 저",
-              "publisher": "나무와바다",
-              "publicationDate": "20261020",
-              "url": "https://www.yes24.com/product/goods/198057096",
-              "matchedQuery": "경영 전략",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "CFO 강의노트",
-              "author": "황이석,이우종,이문영 공저",
-              "publisher": "서울경제경영",
-              "publicationDate": "20261030",
-              "url": "https://www.yes24.com/product/goods/197648318",
-              "matchedQuery": "경영 전략",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-14T23:41:27.118Z",
-            "queries": [
-              "기업 지속가능성 전략",
-              "경영 전략"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 3,
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-15T09:00:32.273Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "forest",
-              "label": "포레스트형",
-              "tone": "지식·통찰 교양형",
-              "flow": [
-                "궁금증",
-                "현상",
-                "원리",
-                "설명",
-                "통찰",
-                "핵심 메시지"
-              ]
-            },
-            "bookTitle": "물가 변곡점의 가계 현금흐름 생존법: 거시 충격에 흔들리지 않는 4단계 생활재무 방어선",
-            "provider": "rule-fallback",
-            "aiCards": 0,
-            "fallback": true,
-            "fallbackReason": "no-ai-copy",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "궁금증",
-                "headline": "마라: 당신의 월급과 계좌를 지키는 4단계 생활재무 방어선.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "005",
-                "sceneCategory": "cover",
-                "source": "rule-fallback"
-              },
-              {
-                "index": 2,
-                "role": "analysis",
-                "beat": "현상",
-                "headline": "않도록 생활비-비상금-투자금의 안전한 방어벽을 구축하고 싶다.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "017",
-                "sceneCategory": "analysis",
-                "source": "rule-fallback"
-              },
-              {
-                "index": 3,
-                "role": "analysis",
-                "beat": "원리",
-                "headline": "생활비와 장기 자산으로 번지는 것을 차단하는 생활재무 리스크 관리서.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "018",
-                "sceneCategory": "analysis",
-                "source": "rule-fallback"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "설명",
-                "headline": "지출과 비상 현금흐름을 통제하는 시스템을 갖추지 못했기 때문이다.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "019",
-                "sceneCategory": "analysis",
-                "source": "rule-fallback"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "통찰",
-                "headline": "산출표, 거시 지표 발표 주기 맞춤 가계 점검 캘린더를 제공한다.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "033",
-                "sceneCategory": "fix",
-                "source": "rule-fallback"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "핵심 메시지",
-                "headline": "팁이 어설프게 섞여 둘 다 만족시키지 못하는 어중간한 책이 될 위험.",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "043",
-                "sceneCategory": "final",
-                "source": "rule-fallback"
-              }
-            ],
-            "sourceRevision": "zcr-f5dff082"
-          },
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "openlibrary",
-              "sourceName": "Open Library",
-              "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
-              "sourceUrl": "https://openlibrary.org/works/OL452451W",
-              "title": "The Economics of Money, Banking, and Financial Markets",
-              "subtitle": "",
-              "authors": [
-                "Frederic S. Mishkin"
-              ],
-              "publisher": "Scott, Foresman and Company",
-              "year": 1986,
-              "slot": "topic",
-              "selectionTier": "validated-hq-recovery-topic",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 31.2,
-              "styleScore": 40,
-              "query": "inflation risk management",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "reedsy",
-              "sourceName": "Reedsy",
-              "imageUrl": "https://blog-cdn.reedsy.com/directories/gallery/184/large_d4e380f82edbc98d7d35214be46de3b5.jpg",
-              "sourceUrl": "https://reedsy.com/resources/book-covers/self-help/",
-              "title": "The Money Pizza personal finance book cover design by David T. featuring a navy cover with pizza slices marked with dollar, pound, and euro signs beneath retro outlined title text.",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "validated-hq-recovery-genre",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 17.3,
-              "styleScore": 49,
-              "query": "personal finance economics",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "openlibrary",
-              "sourceName": "Open Library",
-              "imageUrl": "https://covers.openlibrary.org/b/id/8093865-L.jpg?default=false",
-              "sourceUrl": "https://openlibrary.org/works/OL17807523W",
-              "title": "Bellmore Group Management Services, Tokyo Japan on There are 3 things to understand about investing if you want to make money in the stock market",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "Riley Harrison",
-              "year": 2017,
-              "slot": "design",
-              "selectionTier": "validated-hq-recovery-design",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 디자인 참고 가치 기준을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 17,
-              "styleScore": 40,
-              "query": "inflation risk management",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "openlibrary",
-              "sourceName": "Open Library",
-              "imageUrl": "https://covers.openlibrary.org/b/id/12685805-L.jpg?default=false",
-              "sourceUrl": "https://openlibrary.org/works/OL452451W",
-              "title": "The Economics of Money, Banking, and Financial Markets",
-              "subtitle": "",
-              "authors": [
-                "Frederic S. Mishkin"
-              ],
-              "publisher": "Scott, Foresman and Company",
-              "year": 1986,
-              "slot": "topic",
-              "selectionTier": "validated-hq-recovery-topic",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 31.2,
-              "styleScore": 40,
-              "query": "inflation risk management",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "reedsy",
-              "sourceName": "Reedsy",
-              "imageUrl": "https://blog-cdn.reedsy.com/directories/gallery/184/large_d4e380f82edbc98d7d35214be46de3b5.jpg",
-              "sourceUrl": "https://reedsy.com/resources/book-covers/self-help/",
-              "title": "The Money Pizza personal finance book cover design by David T. featuring a navy cover with pizza slices marked with dollar, pound, and euro signs beneath retro outlined title text.",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "validated-hq-recovery-genre",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 17.3,
-              "styleScore": 49,
-              "query": "personal finance economics",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "openlibrary",
-              "sourceName": "Open Library",
-              "imageUrl": "https://covers.openlibrary.org/b/id/8093865-L.jpg?default=false",
-              "sourceUrl": "https://openlibrary.org/works/OL17807523W",
-              "title": "Bellmore Group Management Services, Tokyo Japan on There are 3 things to understand about investing if you want to make money in the stock market",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "Riley Harrison",
-              "year": 2017,
-              "slot": "design",
-              "selectionTier": "validated-hq-recovery-design",
-              "curationBasis": "image-validated+source-topic-design-gate-v215103",
-              "metadataHqRecovery": true,
-              "role": "",
-              "reason": "이미지 검증과 디자인 참고 가치 기준을 함께 통과한 참고 표지입니다.",
-              "gemmaScore": 0,
-              "gemmaTopicFit": 0,
-              "gemmaGenreFit": 0,
-              "gemmaDesignValue": 0,
-              "gemmaStatus": "metadata-validated-hq-recovery",
-              "gemmaParseStatus": "not-required",
-              "topicScore": 17,
-              "styleScore": 40,
-              "query": "inflation risk management",
-              "sourceRevision": "zcr-f5dff082",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-f5dff082",
-            "status": "ready",
-            "generatedAt": "2026-10-15T09:00:38.378Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {}
-          }
-        }
-      ],
-      "cardnewsAutomation": {
-        "status": "ok",
-        "version": "v2.15.24-cardnews-3styles",
-        "planSetId": "zps-20261015-7aa42187",
-        "file": "cardnews/2026-10-15.json",
-        "cardCount": 6
-      }
     }
   ],
-  "activePlanSetId": "zps-20261217-1ebbd413",
+  "activePlanSetId": "zps-20261222-fbcbd860",
   "discardedDays": [
     {
       "date": "2026-09-29",
