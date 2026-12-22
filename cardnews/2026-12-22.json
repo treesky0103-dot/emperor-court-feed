@@ -9,13 +9,13 @@
     "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
     "읽는 사람에서 기록하는 사람으로 나아가는 법"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-22T00:18:00.066Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-22T00:20:38.604Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-22T00:18:00.066Z",
+      "generatedAt": "2026-12-22T00:20:17.804Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,87 +40,84 @@
         ]
       },
       "bookTitle": "가짜 정보가 퍼지기 전에 사실을 확인하는 기술",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "cloudflare",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "걷잡을 수 없이 퍼지기 전, 1시간 안에 팩트로 소명하는 위기 대응법.",
+          "headline": "가짜 정보가 퍼지기 전에\n사실을 확인하는 기술",
           "body": "",
           "accent": "yellow",
           "sceneId": "006",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "때 출처를 역추적하고 진위를 과학적으로 입증할 검증 절차가 절실한다.",
-          "body": "",
+          "headline": "악성 루머가 퍼지는\n일상적인 상황",
+          "body": "소셜미디어에서 허위 정보가 확산",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "통해 악성 루머와 왜곡 정보를 즉각 소명하는 5단계 위기 대응 매뉴얼.",
-          "body": "",
+          "headline": "루머가 퍼지는 이유",
+          "body": "출처 불분명, 사실 확인 안 됨",
           "accent": "yellow",
           "sceneId": "011",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "이전이라도 조직 평판 훼손과 막대한 해명 비용이 발생하기 때문이다.",
-          "body": "",
+          "headline": "루머를 확인하는 방법",
+          "body": "출처 역추적, 공공 데이터베이스 교차 검증",
           "accent": "yellow",
           "sceneId": "020",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "그리고 법적 분쟁을 예방하는 5단계 공식 해명문 템플릿을 제공한다.",
-          "body": "",
+          "headline": "루머를 즉각 소명하는\n5단계 위기 대응",
+          "body": "즉각적인 사실 확인과 공식 해명",
           "accent": "yellow",
           "sceneId": "034",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "언론 비평서처럼 보여 실무자의 실로 이어지지 못할 위험이 있다.",
+          "headline": "악성 정보에 대처하는\n핵심 기술",
           "body": "",
           "accent": "yellow",
           "sceneId": "042",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-00229fc5"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-22T00:18:00.066Z",
+      "generatedAt": "2026-12-22T00:18:42.176Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,10 +142,10 @@
         ]
       },
       "bookTitle": "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -217,15 +214,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-00229fc5"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-22T00:18:00.066Z",
+      "generatedAt": "2026-12-22T00:18:42.176Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,10 +244,10 @@
         ]
       },
       "bookTitle": "읽는 사람에서 기록하는 사람으로 나아가는 법",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -322,9 +316,6 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-00229fc5"
     }
   ]
