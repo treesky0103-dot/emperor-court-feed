@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 22. 오전 08:38:57",
+  "updatedAt": "2026. 12. 22. 오후 01:14:44",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -22,6 +22,20 @@
           "signalFieldHint": "economy"
         },
         {
+          "id": "https://www.mk.co.kr/news/economy/12240073",
+          "title": "연 4.5% 민생지킴크레딧 신설…버팀목 전세대출 요건 완화 [2027년 경제정책방향]",
+          "source": "mk.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T10:33:44Z",
+          "publishedAt": "2026-12-22T10:33:44Z",
+          "summary": "",
+          "url": "https://www.mk.co.kr/news/economy/12240073",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
           "id": "https://zdnet.co.kr/view/?no=20261221142235",
           "title": "전체 고용 늘었지만 청년층은 감소…NIA, AI 직업군 분석",
           "source": "zdnet.co.kr",
@@ -34,20 +48,6 @@
           "url": "https://zdnet.co.kr/view/?no=20261221142235",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
-        },
-        {
-          "id": "https://www.mk.co.kr/news/economy/12239855",
-          "title": "“8년 동안 아르바이트 한 번 안 하네요”...이런 미취업 청년 ‘6명 중 1명’",
-          "source": "mk.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-22",
-          "dateRaw": "2026-12-22T06:10:54Z",
-          "publishedAt": "2026-12-22T06:10:54Z",
-          "summary": "",
-          "url": "https://www.mk.co.kr/news/economy/12239855",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
         },
         {
           "id": "https://www.hani.co.kr/arti/society/schooling/1292946.html",
@@ -88,6 +88,18 @@
           "url": "https://www.newspim.com/news/view/20261219000017"
         },
         {
+          "id": "https://www.donga.com/news/Politics/article/all/20261222/135245411/1",
+          "title": "與서 또 대학생 비판…“曺 비판 않는건 이해안돼”",
+          "source": "donga.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T04:01:00Z",
+          "publishedAt": "2026-12-22T04:01:00Z",
+          "summary": "",
+          "url": "https://www.donga.com/news/Politics/article/all/20261222/135245411/1"
+        },
+        {
           "id": "https://biz.heraldcorp.com/article/10976626?sec=006",
           "title": "김민석, 23일 총학 행진 앞두고 “오늘 오전 대학생들과 대화 나눌 것”",
           "source": "biz.heraldcorp.com",
@@ -122,31 +134,15 @@
           "publishedAt": "2026-12-21T07:32:00Z",
           "summary": "",
           "url": "https://cunews.net/detail.php?number=174812&thread=22r12r03"
-        },
-        {
-          "id": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296139&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147",
-          "title": "허태정 \"공공기관 이전, 종사자 주거·처우까지 대책 마련하라\"",
-          "source": "ohmynews.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-21",
-          "dateRaw": "2026-12-21T07:32:00Z",
-          "publishedAt": "2026-12-21T07:32:00Z",
-          "summary": "",
-          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296139&PAGE_CD=N0002&BLCK_NO=&CMPT_CD=M0147"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 6
+          "count": 7
         },
         {
           "word": "복지",
-          "count": 2
-        },
-        {
-          "word": "청년",
           "count": 2
         },
         {
@@ -156,6 +152,10 @@
         {
           "word": "주거",
           "count": 1
+        },
+        {
+          "word": "청년",
+          "count": 1
         }
       ],
       "displayed": 10,
@@ -164,6 +164,20 @@
     },
     "economy": {
       "items": [
+        {
+          "id": "https://www.etnews.com/20261222000222",
+          "title": "[2027년 경제정책방향] 국내주식 장기투자에 세제 혜택…자본시장·공급망 경쟁력 강화",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T03:57:57Z",
+          "publishedAt": "2026-12-22T03:57:57Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20261222000222",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
         {
           "id": "https://www.mk.co.kr/news/economy/12239248",
           "title": "[단독] 요소 수입선 확대·전구체 국산화…수은, 공급망기금 승인액 10조 돌파",
@@ -189,20 +203,6 @@
           "publishedAt": "2026-12-21T07:32:00Z",
           "summary": "",
           "url": "https://www.hani.co.kr/arti/international/china/1292947.html"
-        },
-        {
-          "id": "https://www.etnews.com/20261221000164",
-          "title": "씨엔티테크, AI 이너웨어 기업 라이크낫에 세 번째 후속투자 단독 집행",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-21",
-          "dateRaw": "2026-12-21T01:44:40Z",
-          "publishedAt": "2026-12-21T01:44:40Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261221000164",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
         },
         {
           "id": "https://zdnet.co.kr/view/?no=20261221211002",
@@ -243,6 +243,18 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=03995046645679832&mediaCodeNo=257"
         },
         {
+          "id": "https://www.koreatimes.com/article/11636338",
+          "title": "美의회, 대중 첨단 AI칩 수출통제법 가결…中 대응조치 예고(종합)",
+          "source": "koreatimes.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T04:01:00Z",
+          "publishedAt": "2026-12-22T04:01:00Z",
+          "summary": "",
+          "url": "https://www.koreatimes.com/article/11636338"
+        },
+        {
           "id": "https://news.mtn.co.kr/article/2026122111354253947",
           "title": "베니스에서 오스카까지…넷플릭스 콘텐츠 투자의 또 다른 결실 [엔터코노미]",
           "source": "news.mtn.co.kr",
@@ -277,18 +289,6 @@
           "publishedAt": "2026-12-21T07:32:00Z",
           "summary": "",
           "url": "https://www.seoul.co.kr/news/economy/2026/12/21/20261221500205"
-        },
-        {
-          "id": "https://www.wikitree.co.kr/articles/1184941",
-          "title": "배달비 3000원 내면 주문 반토막…서울소비자공익네트워크 조사, 식당 방문은 늘지 않는다",
-          "source": "wikitree.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-21",
-          "dateRaw": "2026-12-21T01:17:00Z",
-          "publishedAt": "2026-12-21T01:17:00Z",
-          "summary": "",
-          "url": "https://www.wikitree.co.kr/articles/1184941"
         }
       ],
       "keywords": [
@@ -297,15 +297,15 @@
           "count": 5
         },
         {
-          "word": "기업",
+          "word": "공급망",
           "count": 3
         },
         {
-          "word": "공급망",
+          "word": "기업",
           "count": 2
         },
         {
-          "word": "소비",
+          "word": "수출",
           "count": 1
         },
         {
@@ -481,18 +481,6 @@
     "humanities": {
       "items": [
         {
-          "id": "https://www.mprnews.org/story/2026/12/19/new-minnesota-report-shows-shortage-of-healthcare-workers",
-          "title": "New report illuminates shortage of healthcare workers in Minnesota",
-          "source": "mprnews.org",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-19",
-          "dateRaw": "2026-12-19T13:17:00Z",
-          "publishedAt": "2026-12-19T13:17:00Z",
-          "summary": "",
-          "url": "https://www.mprnews.org/story/2026/12/19/new-minnesota-report-shows-shortage-of-healthcare-workers"
-        },
-        {
           "id": "https://www.biospectrumindia.com/news/16/29061/5c-network-launches-bionic-academy-to-build-indias-next-generation-ai-native-healthcare-workforce.html",
           "title": "5C Network launches Bionic Academy to build India’s next-generation AI-native healthcare workforce",
           "source": "biospectrumindia.com",
@@ -515,6 +503,18 @@
           "publishedAt": "2026-12-21T17:01:00Z",
           "summary": "",
           "url": "https://www.thehindu.com/news/national/andhra-pradesh/mental-health-screening-in-focus-at-mega-ptm-50-in-visakhapatnam-schools/article71842302.ece"
+        },
+        {
+          "id": "https://local21news.com/news/local/injuries-reported-after-school-bus-horse-and-buggy-crash-in-perry-county-troopers-saville-township-students",
+          "title": "Injuries reported after school bus, horse-and-buggy crash in Perry County: troopers",
+          "source": "local21news.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T04:01:00Z",
+          "publishedAt": "2026-12-22T04:01:00Z",
+          "summary": "",
+          "url": "https://local21news.com/news/local/injuries-reported-after-school-bus-horse-and-buggy-crash-in-perry-county-troopers-saville-township-students"
         },
         {
           "id": "https://www.digbycourier.ca/immigrant-workers-are-reportedly-being-driven-out-of-florida-by-new-immigration-laws/",
@@ -604,7 +604,7 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 5
+          "count": 6
         },
         {
           "word": "이민",
@@ -644,6 +644,18 @@
           "publishedAt": "2026-12-19T13:17:00Z",
           "summary": "",
           "url": "https://english.news.cn/20261219/ca98e78a688149ef94f7577df1c9a5f8/c.html"
+        },
+        {
+          "id": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms",
+          "title": "India trade deals with Western countries: India finds trade allies in West to counter China’s dominance - The Economic Times",
+          "source": "economictimes.indiatimes.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T04:01:00Z",
+          "publishedAt": "2026-12-22T04:01:00Z",
+          "summary": "",
+          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms"
         },
         {
           "id": "https://eturbonews.com/africa-tourism-growth-aviation-infrastructure-investments/",
@@ -718,18 +730,6 @@
           "url": "http://www.australianherald.com/news/279515177/doors-to-nearly-half-of-world-economy-open-for-india-pm-modi-highlights-trade-deals-worth-rs-1500-lakh-crore"
         },
         {
-          "id": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-hails-womens-quota-trade-deals-shah-targets-rahul-gandhi/articleshow/136903294.cms",
-          "title": "BJP hails women's quota, trade deals; shah targets Rahul Gandhi - The Economic Times",
-          "source": "economictimes.indiatimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-20",
-          "dateRaw": "2026-12-20T18:46:00Z",
-          "publishedAt": "2026-12-20T18:46:00Z",
-          "summary": "",
-          "url": "https://economictimes.indiatimes.com/news/politics-and-nation/bjp-hails-womens-quota-trade-deals-shah-targets-rahul-gandhi/articleshow/136903294.cms"
-        },
-        {
           "id": "http://www.milwaukeesun.com/news/279513057/india-future-growth-hinges-on-effective-mobilisation-of-savings-investments-nse-ceo",
           "title": "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
           "source": "milwaukeesun.com",
@@ -745,7 +745,7 @@
       "keywords": [
         {
           "word": "무역",
-          "count": 6
+          "count": 7
         },
         {
           "word": "성장",
@@ -851,18 +851,6 @@
           "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
         },
         {
-          "id": "https://dailypioneer.com/business/data-centres-to-push-electricity-needs-manohar",
-          "title": "Data centres to push electricity needs: Manohar",
-          "source": "dailypioneer.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-19",
-          "dateRaw": "2026-12-19T01:46:00Z",
-          "publishedAt": "2026-12-19T01:46:00Z",
-          "summary": "",
-          "url": "https://dailypioneer.com/business/data-centres-to-push-electricity-needs-manohar"
-        },
-        {
           "id": "https://zdnet.co.kr/view/?no=20261221100323",
           "title": "LS전선, 美 희토류 영구자석 공장 부지 확보…탈중국 공급망 구축 속도",
           "source": "zdnet.co.kr",
@@ -873,6 +861,18 @@
           "publishedAt": "2026-12-21T01:16:00Z",
           "summary": "",
           "url": "https://zdnet.co.kr/view/?no=20261221100323"
+        },
+        {
+          "id": "https://fox8tv.com/news/nation-world/warnings-of-an-ai-catastrophe-grow-as-researchers-lawmakers-call-for-safeguards-national-security",
+          "title": "Warnings of an AI catastrophe grow as researchers, lawmakers call for safeguards",
+          "source": "fox8tv.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-22",
+          "dateRaw": "2026-12-22T04:01:00Z",
+          "publishedAt": "2026-12-22T04:01:00Z",
+          "summary": "",
+          "url": "https://fox8tv.com/news/nation-world/warnings-of-an-ai-catastrophe-grow-as-researchers-lawmakers-call-for-safeguards-national-security"
         },
         {
           "id": "https://www.livemint.com/market/ai-chip-financing-is-key-credit-challenge-of-2027-jpmorgan-says-11797889832101.html",
@@ -890,7 +890,7 @@
       "keywords": [
         {
           "word": "AI",
-          "count": 6
+          "count": 7
         },
         {
           "word": "반도체",
@@ -909,10 +909,6 @@
           "count": 1
         },
         {
-          "word": "전력",
-          "count": 1
-        },
-        {
           "word": "클라우드",
           "count": 1
         }
@@ -924,9 +920,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1158,
-    "fetchedItems": 3888,
-    "feedBytes": 1066044,
+    "poolSize": 1184,
+    "fetchedItems": 2765,
+    "feedBytes": 741397,
     "rollingWindowHours": 72
   }
 }
