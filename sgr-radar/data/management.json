@@ -2,34 +2,22 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 22. 오후 01:14:43",
+  "updatedAt": "2026. 12. 22. 오후 08:46:10",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
     "raw": 360,
-    "passed": 6,
-    "deduped": 6,
-    "eventDeduped": 6,
-    "displayed": 6,
+    "passed": 4,
+    "deduped": 4,
+    "eventDeduped": 4,
+    "displayed": 4,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
     {
-      "id": "https://www.hani.co.kr/arti/economy/finance/1292960.html",
-      "title": "이찬진, 금감원 임원의 피감독기관 회장 지원 논란에 “엄격 검증” 입장",
-      "source": "hani.co.kr",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:31:00Z",
-      "publishedAt": "2026-12-21T07:31:00Z",
-      "summary": "",
-      "url": "https://www.hani.co.kr/arti/economy/finance/1292960.html"
-    },
-    {
       "id": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/",
       "title": "Enron at 25: Three corporate governance failures that still haunt compliance today - Compliance Week",
       "source": "complianceweek.com",
@@ -40,6 +28,18 @@
       "publishedAt": "2026-12-22T04:01:00Z",
       "summary": "",
       "url": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/"
+    },
+    {
+      "id": "http://www.vietnamtribune.com/news/279518183/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report",
+      "title": "Developer confidence in AI remains high, but nearly nine in ten still check its output, according to new Agoda report",
+      "source": "vietnamtribune.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-22",
+      "dateRaw": "2026-12-22T11:32:00Z",
+      "publishedAt": "2026-12-22T11:32:00Z",
+      "summary": "",
+      "url": "http://www.vietnamtribune.com/news/279518183/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report"
     },
     {
       "id": "http://www.massachusettssun.com/news/279516869/phenom-launches-ai-innovations-to-move-enterprises-from-experimentation-to-execution-in-days-at-iamphenom-india-2026",
@@ -64,46 +64,10 @@
       "publishedAt": "2026-12-21T17:02:00Z",
       "summary": "",
       "url": "https://www.biospectrumindia.com/news/16/29061/5c-network-launches-bionic-academy-to-build-indias-next-generation-ai-native-healthcare-workforce.html"
-    },
-    {
-      "id": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found",
-      "title": "Mumbai Railway Ticket Fraud: GRP Books 23-Year-Old IT Employee For Creating Fake AI-Powered App, 65 Forged Tickets Found",
-      "source": "freepressjournal.in",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:31:00Z",
-      "publishedAt": "2026-12-21T07:31:00Z",
-      "summary": "",
-      "url": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found"
-    },
-    {
-      "id": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/",
-      "title": "Lookman Returns To Training After Injury Layoff",
-      "source": "thetidenewsonline.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:32:00Z",
-      "publishedAt": "2026-12-21T07:32:00Z",
-      "summary": "",
-      "url": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/"
     }
   ],
   "trendItems": [
     {
-      "id": "https://www.hani.co.kr/arti/economy/finance/1292960.html",
-      "title": "이찬진, 금감원 임원의 피감독기관 회장 지원 논란에 “엄격 검증” 입장",
-      "source": "hani.co.kr",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:31:00Z",
-      "publishedAt": "2026-12-21T07:31:00Z",
-      "summary": "",
-      "url": "https://www.hani.co.kr/arti/economy/finance/1292960.html"
-    },
-    {
       "id": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/",
       "title": "Enron at 25: Three corporate governance failures that still haunt compliance today - Compliance Week",
       "source": "complianceweek.com",
@@ -114,6 +78,18 @@
       "publishedAt": "2026-12-22T04:01:00Z",
       "summary": "",
       "url": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/"
+    },
+    {
+      "id": "http://www.vietnamtribune.com/news/279518183/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report",
+      "title": "Developer confidence in AI remains high, but nearly nine in ten still check its output, according to new Agoda report",
+      "source": "vietnamtribune.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-22",
+      "dateRaw": "2026-12-22T11:32:00Z",
+      "publishedAt": "2026-12-22T11:32:00Z",
+      "summary": "",
+      "url": "http://www.vietnamtribune.com/news/279518183/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report"
     },
     {
       "id": "http://www.massachusettssun.com/news/279516869/phenom-launches-ai-innovations-to-move-enterprises-from-experimentation-to-execution-in-days-at-iamphenom-india-2026",
@@ -138,39 +114,15 @@
       "publishedAt": "2026-12-21T17:02:00Z",
       "summary": "",
       "url": "https://www.biospectrumindia.com/news/16/29061/5c-network-launches-bionic-academy-to-build-indias-next-generation-ai-native-healthcare-workforce.html"
-    },
-    {
-      "id": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found",
-      "title": "Mumbai Railway Ticket Fraud: GRP Books 23-Year-Old IT Employee For Creating Fake AI-Powered App, 65 Forged Tickets Found",
-      "source": "freepressjournal.in",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:31:00Z",
-      "publishedAt": "2026-12-21T07:31:00Z",
-      "summary": "",
-      "url": "https://www.freepressjournal.in/mumbai/mumbai-railway-ticket-fraud-grp-books-23-year-old-it-employee-for-creating-fake-ai-powered-app-65-forged-tickets-found"
-    },
-    {
-      "id": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/",
-      "title": "Lookman Returns To Training After Injury Layoff",
-      "source": "thetidenewsonline.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-21",
-      "dateRaw": "2026-12-21T07:32:00Z",
-      "publishedAt": "2026-12-21T07:32:00Z",
-      "summary": "",
-      "url": "https://www.thetidenewsonline.com/2026/12/lookman-returns-to-training-after-injury-layoff/"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
     "poolSize": 360,
-    "fetchedItems": 2765,
-    "relevantItems": 95,
-    "feedBytes": 741397,
+    "fetchedItems": 5905,
+    "relevantItems": 134,
+    "feedBytes": 1724048,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
