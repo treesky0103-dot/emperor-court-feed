@@ -3,7 +3,7 @@
   "planDay": "2026-12-22",
   "planSetId": "zps-20261222-fbcbd860",
   "generatedAt": "2026-12-21T23:42:18.927Z",
-  "publishedAt": "2026-12-22T00:25:03.585Z",
+  "publishedAt": "2026-12-22T00:30:09.105Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -538,7 +538,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:18:52.371Z",
+        "generatedAt": "2026-12-22T00:25:58.241Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -547,96 +547,6 @@
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 21,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "penn state the human remains",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 25,
-              "genre": 30,
-              "design": 85,
-              "score": 67,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 115298,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wilfrid laurier this is not a hoax",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 85,
-              "genre": 70,
-              "design": 92,
-              "score": 93,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 53860,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
           "deadlineApprovedFallback": 0,
           "noExternalCalls": true
         }
@@ -823,7 +733,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:18:42.176Z",
+        "generatedAt": "2026-12-22T00:27:30.196Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -848,43 +758,43 @@
           ]
         },
         "bookTitle": "공공정책을 쉽게 풀어내는 영상 기획의 원칙",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "groq",
+        "aiCards": 5,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "행정 정책을 440만 시민이 몰입하는 영상으로 바꾸는 정책 기획 공식.",
+            "headline": "정책 영상은 사람의 일상을 비춘다",
             "body": "",
             "accent": "yellow",
             "sceneId": "006",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "안에 몰입하는 영상 대본과 장면으로 연출하는 구체적인 기준이 없다.",
+            "headline": "시민이 거리에서 스마트폰으로 복잡한 조례를 찾아본다.",
             "body": "",
             "accent": "yellow",
             "sceneId": "017",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "시민 눈높이의 영상 시나리오와 콘티로 탈바꿈시키는 정책 시각화 기획법.",
+            "headline": "그때마다 머리가 복잡하고 답답함이 밀려온다.",
             "body": "",
             "accent": "yellow",
             "sceneId": "026",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
@@ -895,29 +805,29 @@
             "accent": "yellow",
             "sceneId": "019",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "rule-repair"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "템플릿과 메시지 집중도를 유지하는 콘티 구조화 가이드를 제공한다.",
+            "headline": "그 순간을 그대로 담아 영상으로 풀어보자.",
             "body": "",
             "accent": "yellow",
             "sceneId": "035",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "프로그램 조작 설명서로 변질되어 후 빠르게 진부화될 위험이 있다.",
+            "headline": "복잡함은 사라지고, 이해는 눈앞에 있다.",
             "body": "",
             "accent": "yellow",
             "sceneId": "045",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-00229fc5"
@@ -1134,7 +1044,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:19:10.523Z",
+        "generatedAt": "2026-12-22T00:26:01.265Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1143,96 +1053,6 @@
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 18,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "california bridge to an unseen shore",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 35,
-              "genre": 40,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 228822,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "duke ninety nine",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 45,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 67452,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
           "deadlineApprovedFallback": 0,
           "noExternalCalls": true
         }
@@ -1419,7 +1239,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:18:42.176Z",
+        "generatedAt": "2026-12-22T00:25:56.176Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1730,7 +1550,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:19:21.033Z",
+        "generatedAt": "2026-12-22T00:26:04.932Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1739,96 +1559,6 @@
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 15,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "University Press Coverage, June 2025",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 45,
-              "genre": 60,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 199328,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "The Avian Hourglass - An Interview with Author Lindsey Drager and Designer Steven Seighman",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 45,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 357770,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wisconsin losers",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 184402,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "hopkins persecuted",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 35,
-              "genre": 45,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 36284,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
           "deadlineApprovedFallback": 0,
           "noExternalCalls": true
         }
