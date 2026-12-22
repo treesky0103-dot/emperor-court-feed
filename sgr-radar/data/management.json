@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 23. 오전 03:21:07",
+  "updatedAt": "2026. 12. 23. 오전 08:22:06",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 374,
-    "passed": 7,
-    "deduped": 7,
-    "eventDeduped": 7,
-    "displayed": 7,
+    "raw": 471,
+    "passed": 8,
+    "deduped": 8,
+    "eventDeduped": 8,
+    "displayed": 8,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -52,6 +52,18 @@
       "publishedAt": "2026-12-22T04:01:00Z",
       "summary": "",
       "url": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/"
+    },
+    {
+      "id": "https://www.edaily.co.kr/News/Read?newsId=02686326645681472&mediaCodeNo=257",
+      "title": "아이엠바이오로직스 “AI 전담조직 가동…외부 기술도 함께 쓴다”",
+      "source": "edaily.co.kr",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-22",
+      "dateRaw": "2026-12-22T23:17:00Z",
+      "publishedAt": "2026-12-22T23:17:00Z",
+      "summary": "",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02686326645681472&mediaCodeNo=257"
     },
     {
       "id": "http://www.vietnamtribune.com/news/279518183/developer-confidence-in-ai-remains-high-but-nearly-nine-in-ten-still-check-its-output-according-to-new-agoda-report",
@@ -152,6 +164,18 @@
       "url": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/"
     },
     {
+      "id": "https://www.edaily.co.kr/News/Read?newsId=02686326645681472&mediaCodeNo=257",
+      "title": "아이엠바이오로직스 “AI 전담조직 가동…외부 기술도 함께 쓴다”",
+      "source": "edaily.co.kr",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-22",
+      "dateRaw": "2026-12-22T23:17:00Z",
+      "publishedAt": "2026-12-22T23:17:00Z",
+      "summary": "",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=02686326645681472&mediaCodeNo=257"
+    },
+    {
       "id": "https://www.forbes.com/councils/forbestechcouncil/2026/12/22/how-leaders-can-prevent-shadow-ai-use-at-their-organizations/",
       "title": "How Leaders Can Prevent Shadow AI Use At Their Organizations",
       "source": "forbes.com",
@@ -191,10 +215,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 374,
-    "fetchedItems": 5331,
-    "relevantItems": 147,
-    "feedBytes": 1502024,
+    "poolSize": 471,
+    "fetchedItems": 3785,
+    "relevantItems": 110,
+    "feedBytes": 1008862,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
