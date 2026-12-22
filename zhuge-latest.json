@@ -3,7 +3,7 @@
   "planDay": "2026-12-22",
   "planSetId": "zps-20261222-fbcbd860",
   "generatedAt": "2026-12-21T23:42:18.927Z",
-  "publishedAt": "2026-12-22T00:30:11.270Z",
+  "publishedAt": "2026-12-22T01:02:44.747Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -538,7 +538,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:25:58.241Z",
+        "generatedAt": "2026-12-22T01:01:00.421Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -546,10 +546,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1044,7 +1041,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:26:01.265Z",
+        "generatedAt": "2026-12-22T01:01:02.385Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1052,10 +1049,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1239,7 +1233,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:25:56.176Z",
+        "generatedAt": "2026-12-22T01:02:38.468Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1264,76 +1258,76 @@
           ]
         },
         "bookTitle": "읽는 사람에서 기록하는 사람으로 나아가는 법",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "강한 선언",
-            "headline": "하던 독자에서 내 글을 쓰는 생산자로 거듭나는 독서 기록의 기술.",
+            "headline": "글쓰기는 독서를 넘어 행동이다",
             "body": "",
             "accent": "yellow",
             "sceneId": "002",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "warning",
             "beat": "공감",
-            "headline": "한 편의 완결된 글로 완성하는 구체적인 프레임워크가 필요하다.",
+            "headline": "읽은 책을 메모만 하고 잊어버린 적 있다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "021",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "구체적 증상",
-            "headline": "칼럼과 완성도 높은 개인 저술 프로젝트로 전환하는 5단계 글쓰기 루틴.",
+            "headline": "노트에 줄만 적고, 완성된 글은 나오지 않는다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "022",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "판단 기준",
-            "headline": "않고 자신의 전문성을 글과 책으로 남기려는 수요가 폭증했기 때문이다.",
+            "headline": "그것은 생각을 정리하지 못한 증거다",
             "body": "",
             "accent": "yellow",
             "sceneId": "017",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "해결",
-            "headline": "책의 관점을 교차해 단락을 조립하는 글감 설계 워크북을 제공한다.",
+            "headline": "지금 바로 질문 프레임으로 문장을 재구성하라",
             "body": "",
             "accent": "yellow",
             "sceneId": "035",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "강한 결론",
-            "headline": "감상적 에세이로 흘러가 실용적인 글쓰기 도구성을 잃을 위험이 있다.",
+            "headline": "메모는 글이 되고, 글은 당신의 목소리가 된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "047",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-00229fc5"
@@ -1550,7 +1544,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-00229fc5",
         "status": "ready",
-        "generatedAt": "2026-12-22T00:26:04.932Z",
+        "generatedAt": "2026-12-22T01:01:04.380Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1558,10 +1552,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     }
   ],
