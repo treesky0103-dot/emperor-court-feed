@@ -6,7 +6,7 @@
       "planDay": "2026-12-23",
       "planSetId": "zps-20261223-d538ebc9",
       "generatedAt": "2026-12-22T23:45:34.410Z",
-      "publishedAt": "2026-12-23T00:29:37.035Z",
+      "publishedAt": "2026-12-23T01:01:21.867Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -237,7 +237,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-23T00:25:55.381Z",
+            "generatedAt": "2026-12-23T01:01:13.704Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -262,76 +262,76 @@
               ]
             },
             "bookTitle": "내 삶을 책으로 펴내는 법",
-            "provider": "rule-fallback",
-            "aiCards": 0,
-            "fallback": true,
-            "fallbackReason": "no-ai-copy",
+            "provider": "cloudflare",
+            "aiCards": 6,
+            "fallback": false,
+            "fallbackReason": "",
             "cards": [
               {
                 "index": 1,
                 "role": "cover",
                 "beat": "감성 문장",
-                "headline": "속에 잠자던 내 글을 서점에 진열되는 진짜 책으로 만드는 출판 수업.",
+                "headline": "어른이 된다는 건,\n조금씩 혼자가 되는 일이다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "005",
                 "sceneCategory": "cover",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 2,
                 "role": "analysis",
                 "beat": "장면",
-                "headline": "양식과 주문형 인쇄(POD), 전자책 등록 절차를 몰라 포기하는 문제.",
-                "body": "",
+                "headline": "아침에 눈을 떠\n혼자 있는 방이 보인다",
+                "body": "아무도 없는 침묵",
                 "accent": "yellow",
                 "sceneId": "015",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 3,
                 "role": "warning",
                 "beat": "감정",
-                "headline": "및 디지털 유통까지 한 권으로 완성하는 청소년 실전 출판 가이드.",
-                "body": "",
+                "headline": "그 속에서 나는\n무슨 말을 해야 할까",
+                "body": "말을 찾지 못하고",
                 "accent": "yellow",
                 "sceneId": "024",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 4,
                 "role": "analysis",
                 "beat": "관점 전환",
-                "headline": "10대 글쓰기 및 자가출판 수요가 빠르게 확대되고 있기 때문이다.",
-                "body": "",
+                "headline": "하지만 어떤 순간은\n나를 위해 말해준다",
+                "body": "그 말은 나의 힘",
                 "accent": "yellow",
                 "sceneId": "013",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 5,
                 "role": "fix",
                 "beat": "수용",
-                "headline": "발급 및 POD 등록 체크리스트를 단계별 실무 서식으로 제공한다.",
-                "body": "",
+                "headline": "그 힘으로 나는\n나를 찾을 수 있다",
+                "body": "나의 목소리를",
                 "accent": "yellow",
                 "sceneId": "039",
                 "sceneCategory": "fix",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 6,
                 "role": "final",
                 "beat": "여운",
-                "headline": "매뉴얼의 축약본처럼 보여 실제 학생 독자가 흥미를 잃을 수 있다.",
+                "headline": "나의 삶을 책으로 펴내는 법",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "045",
                 "sceneCategory": "final",
-                "source": "rule-fallback"
+                "source": "ai"
               }
             ],
             "sourceRevision": "zcr-2e9d59ef"
@@ -548,7 +548,7 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2e9d59ef",
             "status": "ready",
-            "generatedAt": "2026-12-23T00:29:01.816Z",
+            "generatedAt": "2026-12-23T01:01:00.660Z",
             "model": "@cf/google/gemma-4-26b-a4b-it",
             "displayGuaranteed": true,
             "hqReady": true,
@@ -1051,7 +1051,7 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2e9d59ef",
             "status": "ready",
-            "generatedAt": "2026-12-23T00:29:24.331Z",
+            "generatedAt": "2026-12-23T01:01:04.000Z",
             "model": "@cf/google/gemma-4-26b-a4b-it",
             "deadlineGuaranteed": false,
             "deadlineAtKst": "09:25",
@@ -1059,98 +1059,7 @@
             "hqReady": true,
             "upgradePending": false,
             "qualityTier": "hq",
-            "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 23,
-              "preShortlistCount": 8,
-              "eligibleCount": 8,
-              "scannedCount": 8,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 4,
-              "assessedCount": 4,
-              "selectedCount": 3,
-              "metadataHqRecovery": 0,
-              "expandedRecovery": null,
-              "assessmentSummary": [
-                {
-                  "title": "hopkins of grammatology",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "topic",
-                  "topic": 30,
-                  "genre": 45,
-                  "design": 85,
-                  "score": 69,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 185458,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "leuven a kinshasa star",
-                  "source": "spine",
-                  "status": "fallback",
-                  "parseStatus": "exception",
-                  "slot": "",
-                  "topic": 36,
-                  "genre": 0,
-                  "design": 90,
-                  "score": 74,
-                  "selected": false,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 188188,
-                  "error": "GEMMA_COVER_TIMEOUT",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "University Press Cover Round-Up",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "genre",
-                  "topic": 45,
-                  "genre": 60,
-                  "design": 85,
-                  "score": 74,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 244716,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "cornell anti tech",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "design",
-                  "topic": 45,
-                  "genre": 60,
-                  "design": 85,
-                  "score": 74,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 177534,
-                  "error": "",
-                  "rawPreview": ""
-                }
-              ]
-            }
+            "diagnostics": {}
           }
         },
         {
@@ -1645,7 +1554,7 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-2e9d59ef",
             "status": "ready",
-            "generatedAt": "2026-12-23T00:29:32.892Z",
+            "generatedAt": "2026-12-23T01:01:06.822Z",
             "model": "@cf/google/gemma-4-26b-a4b-it",
             "deadlineGuaranteed": false,
             "deadlineAtKst": "09:25",
@@ -1653,98 +1562,7 @@
             "hqReady": true,
             "upgradePending": false,
             "qualityTier": "hq",
-            "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 21,
-              "preShortlistCount": 8,
-              "eligibleCount": 8,
-              "scannedCount": 8,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 4,
-              "assessedCount": 4,
-              "selectedCount": 3,
-              "metadataHqRecovery": 0,
-              "expandedRecovery": null,
-              "assessmentSummary": [
-                {
-                  "title": "leuven a kinshasa star",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "genre",
-                  "topic": 15,
-                  "genre": 20,
-                  "design": 85,
-                  "score": 64,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 188188,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "mcgill queens vox populi",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "topic",
-                  "topic": 20,
-                  "genre": 30,
-                  "design": 85,
-                  "score": 65,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 257664,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "minn text and image",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "design",
-                  "topic": 30,
-                  "genre": 45,
-                  "design": 85,
-                  "score": 69,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 66282,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "missouri dorothy b hughes",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "",
-                  "topic": 15,
-                  "genre": 20,
-                  "design": 85,
-                  "score": 64,
-                  "selected": false,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 42120,
-                  "error": "",
-                  "rawPreview": ""
-                }
-              ]
-            }
+            "diagnostics": {}
           }
         }
       ],
