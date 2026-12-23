@@ -9,13 +9,13 @@
     "내 삶을 디지털로 관리하는 법",
     "내 삶을 경제적으로 관리하는 법"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-23T00:18:00.041Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-23T00:19:21.655Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-23T00:18:00.041Z",
+      "generatedAt": "2026-12-23T00:18:42.152Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,10 +40,10 @@
         ]
       },
       "bookTitle": "내 삶을 책으로 펴내는 법",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -112,15 +112,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-2e9d59ef"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-23T00:18:00.041Z",
+      "generatedAt": "2026-12-23T00:19:14.675Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,32 +142,32 @@
         ]
       },
       "bookTitle": "내 삶을 디지털로 관리하는 법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "cloudflare",
+      "aiCards": 5,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "일을 넘기되 주도권은 뺏기지 않는 실무자의 똑똑한 업무 재설계법.",
+          "headline": "직무 경쟁력\n없어지는가",
           "body": "",
           "accent": "yellow",
           "sceneId": "003",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "작업과 사람이 최종 검증해야 할 판단을 명확히 가르는 기준의 부재.",
-          "body": "",
+          "headline": "업무 자동화\n도구가 늘어나고",
+          "body": "직무 불안감이 높아지고 있다",
           "accent": "yellow",
           "sceneId": "028",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
@@ -181,51 +178,48 @@
           "accent": "yellow",
           "sceneId": "027",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "rule-repair"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "전반에 걸친 AI 자동화 도입으로 직무 불안감이 급증했기 때문이다.",
-          "body": "",
+          "headline": "자동화와\n판단을 가르는",
+          "body": "기준이 필요하다",
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "조직 내 대체 불가능성을 수치화하는 성과 기술서 템플릿을 제공한다.",
-          "body": "",
+          "headline": "직무를\n재설계하라",
+          "body": "대체되지 않는 업무 영역을 찾고 의사결정 역량을 강화하라",
           "accent": "yellow",
           "sceneId": "032",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "소개에 치우쳐 프로그램 업데이트 시 가치가 급격히 하락할 수 있다.",
+          "headline": "의사결정\n역량을 강화하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "050",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-2e9d59ef"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-23T00:18:00.041Z",
+      "generatedAt": "2026-12-23T00:19:21.580Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "내 삶을 경제적으로 관리하는 법",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "cloudflare",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "경제 뉴스가 나올 때마다 내 통장 잔고를 지키는 명쾌한 생활재무 공식.",
+          "headline": "거시경제 뉴스를\n보면 내 삶이\n어떻게 달라질까",
           "body": "",
           "accent": "yellow",
           "sceneId": "006",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "내가 당장 이번 달 저축과 소비를 어떻게 바꿔야 할지 모르는 답답함.",
-          "body": "",
+          "headline": "일상에서 경제 뉴스가\n영향을 미치는 구체적인\n장면",
+          "body": "월급이 오르거나\n내 대출이자에 변동이 생기는 경우",
           "accent": "yellow",
           "sceneId": "016",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "자산의 4단계 생활재무 결정으로 번역하는 실전 행동 매뉴얼.",
-          "body": "",
+          "headline": "그 이유는 무엇일까",
+          "body": "정부의 경제성장률 전망이나\n금리 인상이 내 삶에\n어떻게 영향을 미치는지",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "쏟아지지만 정작 개인의 가계 지출 판단으로 연결하지 못하기 때문이다.",
-          "body": "",
+          "headline": "구체적인 상황에서\n원리를 적용하는 방법",
+          "body": "내가 가진 대출이나\n적금, 투자 자산을\n분석해 보는 것",
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "상환 시뮬레이터, 불확실성 국면의 4단계 생활재무 판단표를 제공한다.",
-          "body": "",
+          "headline": "이런 상황에서\n어떻게 행동해야 할까",
+          "body": "내가 취할 수 있는\n실제적인 행동을\n찾아보는 것",
           "accent": "yellow",
           "sceneId": "040",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "설명에 매몰되어 독자가 자신의 통장과 무관하다고 느낄 위험이 있다.",
+          "headline": "내 삶을 경제적으로\n관리하는 첫걸음은\n어디부터 시작할까",
           "body": "",
           "accent": "yellow",
           "sceneId": "044",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-2e9d59ef"
     }
   ]
