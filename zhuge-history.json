@@ -6,7 +6,7 @@
       "planDay": "2026-12-23",
       "planSetId": "zps-20261223-d538ebc9",
       "generatedAt": "2026-12-22T23:45:34.410Z",
-      "publishedAt": "2026-12-23T00:10:06.608Z",
+      "publishedAt": "2026-12-23T00:18:07.329Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -233,7 +233,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-23T00:18:00.041Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "내 삶을 책으로 펴내는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "속에 잠자던 내 글을 서점에 진열되는 진짜 책으로 만드는 출판 수업.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "005",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "양식과 주문형 인쇄(POD), 전자책 등록 절차를 몰라 포기하는 문제.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "및 디지털 유통까지 한 권으로 완성하는 청소년 실전 출판 가이드.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "024",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "10대 글쓰기 및 자가출판 수요가 빠르게 확대되고 있기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "013",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "발급 및 POD 등록 체크리스트를 단계별 실무 서식으로 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "039",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "매뉴얼의 축약본처럼 보여 실제 학생 독자가 흥미를 잃을 수 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "045",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-2e9d59ef"
+          }
         },
         {
           "type": "디지털",
@@ -412,7 +517,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-23T00:18:00.041Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "내 삶을 디지털로 관리하는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "일을 넘기되 주도권은 뺏기지 않는 실무자의 똑똑한 업무 재설계법.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "003",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "작업과 사람이 최종 검증해야 할 판단을 명확히 가르는 기준의 부재.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "028",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "영역을 식별하고 사람만의 의사결정 역량을 강화하는 업무 재설계 지침서.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "027",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "전반에 걸친 AI 자동화 도입으로 직무 불안감이 급증했기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "조직 내 대체 불가능성을 수치화하는 성과 기술서 템플릿을 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "032",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "소개에 치우쳐 프로그램 업데이트 시 가치가 급격히 하락할 수 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "050",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-2e9d59ef"
+          }
         },
         {
           "type": "경제",
@@ -591,9 +801,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-23T00:18:00.041Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "내 삶을 경제적으로 관리하는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "경제 뉴스가 나올 때마다 내 통장 잔고를 지키는 명쾌한 생활재무 공식.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "006",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "내가 당장 이번 달 저축과 소비를 어떻게 바꿔야 할지 모르는 답답함.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "016",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "자산의 4단계 생활재무 결정으로 번역하는 실전 행동 매뉴얼.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "쏟아지지만 정작 개인의 가계 지출 판단으로 연결하지 못하기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "014",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "상환 시뮬레이터, 불확실성 국면의 4단계 생활재무 판단표를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "040",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "설명에 매몰되어 독자가 자신의 통장과 무관하다고 느낄 위험이 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "044",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-2e9d59ef"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261223-d538ebc9",
+        "file": "cardnews/2026-12-23.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-22",
