@@ -9,13 +9,13 @@
     "내 삶을 디지털로 관리하는 법",
     "내 삶을 경제적으로 관리하는 법"
   ],
-  "provider": "partial-mixed",
-  "generatedAt": "2026-12-23T00:27:30.226Z",
+  "provider": "mixed:cloudflare+held",
+  "generatedAt": "2026-12-23T01:01:13.704Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-23T00:25:55.381Z",
+      "generatedAt": "2026-12-23T01:01:13.704Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,76 +40,76 @@
         ]
       },
       "bookTitle": "내 삶을 책으로 펴내는 법",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "cloudflare",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "속에 잠자던 내 글을 서점에 진열되는 진짜 책으로 만드는 출판 수업.",
+          "headline": "어른이 된다는 건,\n조금씩 혼자가 되는 일이다",
           "body": "",
           "accent": "yellow",
           "sceneId": "005",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "양식과 주문형 인쇄(POD), 전자책 등록 절차를 몰라 포기하는 문제.",
-          "body": "",
+          "headline": "아침에 눈을 떠\n혼자 있는 방이 보인다",
+          "body": "아무도 없는 침묵",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "및 디지털 유통까지 한 권으로 완성하는 청소년 실전 출판 가이드.",
-          "body": "",
+          "headline": "그 속에서 나는\n무슨 말을 해야 할까",
+          "body": "말을 찾지 못하고",
           "accent": "yellow",
           "sceneId": "024",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "10대 글쓰기 및 자가출판 수요가 빠르게 확대되고 있기 때문이다.",
-          "body": "",
+          "headline": "하지만 어떤 순간은\n나를 위해 말해준다",
+          "body": "그 말은 나의 힘",
           "accent": "yellow",
           "sceneId": "013",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "발급 및 POD 등록 체크리스트를 단계별 실무 서식으로 제공한다.",
-          "body": "",
+          "headline": "그 힘으로 나는\n나를 찾을 수 있다",
+          "body": "나의 목소리를",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "매뉴얼의 축약본처럼 보여 실제 학생 독자가 흥미를 잃을 수 있다.",
+          "headline": "나의 삶을 책으로 펴내는 법",
           "body": "",
           "accent": "yellow",
           "sceneId": "045",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-2e9d59ef"
