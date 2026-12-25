@@ -2,15 +2,15 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 25. 오전 06:40:05",
+  "updatedAt": "2026. 12. 25. 오전 10:51:03",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 386,
-    "passed": 13,
-    "deduped": 13,
-    "eventDeduped": 13,
+    "raw": 380,
+    "passed": 12,
+    "deduped": 12,
+    "eventDeduped": 12,
     "displayed": 10,
     "displayTarget": 10,
     "floorAdded": 0,
@@ -78,18 +78,6 @@
       "url": "https://www.moneycontrol.com/news/business/economy/banking-corporate-governance-reforms-bill-introduced-in-lok-sabha-referred-to-standing-committee-on-finance-14110825.html"
     },
     {
-      "id": "http://www.tennesseedaily.com/news/279521281/lumia-security-expands-deployment-flexibility-for-enterprise-ai-usage-control",
-      "title": "Lumia Security Expands Deployment Flexibility for Enterprise AI Usage Control",
-      "source": "tennesseedaily.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-23",
-      "dateRaw": "2026-12-23T22:01:00Z",
-      "publishedAt": "2026-12-23T22:01:00Z",
-      "summary": "",
-      "url": "http://www.tennesseedaily.com/news/279521281/lumia-security-expands-deployment-flexibility-for-enterprise-ai-usage-control"
-    },
-    {
       "id": "http://inews24.com/view/9991573",
       "title": "지배구조 개선 외치던 금감원⋯현직 2인자 NH농협금융 회장 내정",
       "source": "inews24.com",
@@ -136,6 +124,18 @@
       "publishedAt": "2026-12-24T02:31:00Z",
       "summary": "",
       "url": "https://www.wesh.com/article/sumter-county-wildwood-police-substation-the-villages/74785370"
+    },
+    {
+      "id": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better",
+      "title": "AI is speeding up work. But is it making jobs better?",
+      "source": "delawarepublic.org",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-24",
+      "dateRaw": "2026-12-24T21:31:00Z",
+      "publishedAt": "2026-12-24T21:31:00Z",
+      "summary": "",
+      "url": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better"
     }
   ],
   "trendItems": [
@@ -210,18 +210,6 @@
       "publishedAt": "2026-12-24T09:17:00Z",
       "summary": "",
       "url": "https://www.thehindubusinessline.com/news/banking-corporate-governance-reforms-bill-to-adversely-impact-psbs-alleges-opposition/article71852085.ece"
-    },
-    {
-      "id": "http://www.tennesseedaily.com/news/279521281/lumia-security-expands-deployment-flexibility-for-enterprise-ai-usage-control",
-      "title": "Lumia Security Expands Deployment Flexibility for Enterprise AI Usage Control",
-      "source": "tennesseedaily.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-23",
-      "dateRaw": "2026-12-23T22:01:00Z",
-      "publishedAt": "2026-12-23T22:01:00Z",
-      "summary": "",
-      "url": "http://www.tennesseedaily.com/news/279521281/lumia-security-expands-deployment-flexibility-for-enterprise-ai-usage-control"
     },
     {
       "id": "http://inews24.com/view/9991573",
@@ -299,10 +287,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 386,
-    "fetchedItems": 3186,
-    "relevantItems": 58,
-    "feedBytes": 891338,
+    "poolSize": 380,
+    "fetchedItems": 2630,
+    "relevantItems": 89,
+    "feedBytes": 697078,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
