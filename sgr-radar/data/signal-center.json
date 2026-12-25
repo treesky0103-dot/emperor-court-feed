@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 26. 오전 12:58:35",
+  "updatedAt": "2026. 12. 26. 오전 06:14:23",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -122,16 +122,16 @@
           "url": "https://www.newspim.com/news/view/20261222000223"
         },
         {
-          "id": "https://www.busan.com/view/busan/view.php?code=2026122515173197010",
-          "title": "합천군, 경남 첫 ‘청년 기금’ 조성… 2030년까지 20억 적립",
-          "source": "busan.com",
+          "id": "https://www.segye.com:443/newsView/20261226500473",
+          "title": "월급 200만원 간호사의 ‘27억’…아파트 2채 두고 월세 25만원 원룸 신혼",
+          "source": "segye.com",
           "language": "Korean",
           "sourceCountry": "",
           "date": "2026-12-25",
-          "dateRaw": "2026-12-25T15:46:00Z",
-          "publishedAt": "2026-12-25T15:46:00Z",
+          "dateRaw": "2026-12-25T21:01:00Z",
+          "publishedAt": "2026-12-25T21:01:00Z",
           "summary": "",
-          "url": "https://www.busan.com/view/busan/view.php?code=2026122515173197010"
+          "url": "https://www.segye.com:443/newsView/20261226500473"
         }
       ],
       "keywords": [
@@ -141,14 +141,14 @@
         },
         {
           "word": "청년",
-          "count": 5
-        },
-        {
-          "word": "돌봄",
-          "count": 2
+          "count": 4
         },
         {
           "word": "주거",
+          "count": 3
+        },
+        {
+          "word": "돌봄",
           "count": 2
         }
       ],
@@ -682,18 +682,6 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=02696166645681472&mediaCodeNo=257"
         },
         {
-          "id": "http://www.myeasternshoremd.com/queen_annes/community/qac-economic-outlook-2027-to-explore-future-of-business-industry-and-investment/article_576f7a35-2870-4c35-a586-6df4c8712a0a.html",
-          "title": "QAC Economic Outlook 2027 to explore future of business, industry and investment",
-          "source": "myeasternshoremd.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-22",
-          "dateRaw": "2026-12-22T18:17:00Z",
-          "publishedAt": "2026-12-22T18:17:00Z",
-          "summary": "",
-          "url": "http://www.myeasternshoremd.com/queen_annes/community/qac-economic-outlook-2027-to-explore-future-of-business-industry-and-investment/article_576f7a35-2870-4c35-a586-6df4c8712a0a.html"
-        },
-        {
           "id": "https://ianslive.in/indias-3-back-to-back-trade-pacts-reflect-pm-modis-economic-diplomacy--20261225132703",
           "title": "India’s 3 back-to-back trade pacts reflect PM Modi’s economic diplomacy",
           "source": "ianslive.in",
@@ -752,12 +740,24 @@
           "publishedAt": "2026-12-23T17:32:00Z",
           "summary": "",
           "url": "https://lakeshowlife.com/mindset-just-as-important-as-skill-walker-kessler-lakers-growth"
+        },
+        {
+          "id": "http://www.asiabulletin.com/news/279520780/tata-aia-life-launches-global-leaders-fund-to-help-consumers-participate-in-global-growth-while-protecting-their-families",
+          "title": "Tata AIA Life launches Global Leaders Fund to help consumers participate in global growth while protecting their families",
+          "source": "asiabulletin.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-23",
+          "dateRaw": "2026-12-23T17:32:00Z",
+          "publishedAt": "2026-12-23T17:32:00Z",
+          "summary": "",
+          "url": "http://www.asiabulletin.com/news/279520780/tata-aia-life-launches-global-leaders-fund-to-help-consumers-participate-in-global-growth-while-protecting-their-families"
         }
       ],
       "keywords": [
         {
           "word": "성장",
-          "count": 3
+          "count": 4
         },
         {
           "word": "무역",
@@ -768,11 +768,11 @@
           "count": 2
         },
         {
-          "word": "투자",
-          "count": 2
+          "word": "고용",
+          "count": 1
         },
         {
-          "word": "고용",
+          "word": "투자",
           "count": 1
         }
       ],
@@ -944,9 +944,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1399,
-    "fetchedItems": 3637,
-    "feedBytes": 1060179,
+    "poolSize": 1323,
+    "fetchedItems": 2687,
+    "feedBytes": 753638,
     "rollingWindowHours": 72
   }
 }
