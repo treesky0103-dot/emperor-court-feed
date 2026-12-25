@@ -1,12 +1,26 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 25. 오전 10:51:05",
+  "updatedAt": "2026. 12. 25. 오후 05:38:22",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
     "humanities": {
       "items": [
+        {
+          "id": "https://www.mk.co.kr/news/society/12242818",
+          "title": "“바질 키운다”던 중학교 동창 청년 농업인, 10억 받아 대마 제조",
+          "source": "mk.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-25",
+          "dateRaw": "2026-12-25T14:45:34Z",
+          "publishedAt": "2026-12-25T14:45:34Z",
+          "summary": "",
+          "url": "https://www.mk.co.kr/news/society/12242818",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
+        },
         {
           "id": "https://www.etnews.com/20261224000021",
           "title": "청년취업사관학교 동문 한자리에…SBA, '새싹 동문인의 날' 개최",
@@ -20,20 +34,6 @@
           "url": "https://www.etnews.com/20261224000021",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
-        },
-        {
-          "id": "https://www.mk.co.kr/news/society/12241390",
-          "title": "“대학생들에 국밥 보내줘”…아이유 SNS에 쏟아진 ‘선결제 요구’",
-          "source": "mk.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-23",
-          "dateRaw": "2026-12-23T16:51:56Z",
-          "publishedAt": "2026-12-23T16:51:56Z",
-          "summary": "",
-          "url": "https://www.mk.co.kr/news/society/12241390",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
         },
         {
           "id": "https://zdnet.co.kr/view/?no=20261222174354",
@@ -122,16 +122,16 @@
           "url": "https://www.newspim.com/news/view/20261222000223"
         },
         {
-          "id": "https://www.insight.co.kr/news/587493",
-          "title": "조희대 탄핵 반대 대학생들에 김어준 “무슨 짓을 하는 거야”...김민석 형 “美의 뒷배공작 의심”",
-          "source": "insight.co.kr",
+          "id": "https://www.kmib.co.kr/article/20261225500251",
+          "title": "대학·기업에서 비트코인 65개 뜯어낸 우크라 해커 국내송환",
+          "source": "kmib.co.kr",
           "language": "Korean",
           "sourceCountry": "",
           "date": "2026-12-25",
-          "dateRaw": "2026-12-25T01:46:00Z",
-          "publishedAt": "2026-12-25T01:46:00Z",
+          "dateRaw": "2026-12-25T08:31:00Z",
+          "publishedAt": "2026-12-25T08:31:00Z",
           "summary": "",
-          "url": "https://www.insight.co.kr/news/587493"
+          "url": "https://www.kmib.co.kr/article/20261225500251"
         }
       ],
       "keywords": [
@@ -141,7 +141,7 @@
         },
         {
           "word": "청년",
-          "count": 3
+          "count": 4
         },
         {
           "word": "돌봄",
@@ -159,20 +159,6 @@
     "economy": {
       "items": [
         {
-          "id": "https://www.etnews.com/20261222000222",
-          "title": "[2027년 경제정책방향] 국내주식 장기투자에 세제 혜택…자본시장·공급망 경쟁력 강화",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-22",
-          "dateRaw": "2026-12-22T03:57:57Z",
-          "publishedAt": "2026-12-22T03:57:57Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261222000222",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
-        },
-        {
           "id": "https://www.mk.co.kr/news/business/12241055",
           "title": "새 軍 수송기 덕에 부품 수출길도…국내 기업들, 글로벌 공급망 진입",
           "source": "mk.co.kr",
@@ -183,6 +169,20 @@
           "publishedAt": "2026-12-23T10:40:18Z",
           "summary": "",
           "url": "https://www.mk.co.kr/news/business/12241055",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
+        {
+          "id": "https://www.etnews.com/20261225000042",
+          "title": "4대 금융지주 연말 조직개편…포용금융·AI 보안 강화",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-25",
+          "dateRaw": "2026-12-25T03:46:10Z",
+          "publishedAt": "2026-12-25T03:46:10Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20261225000042",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         },
@@ -287,20 +287,20 @@
       ],
       "keywords": [
         {
-          "word": "투자",
-          "count": 3
-        },
-        {
-          "word": "공급망",
-          "count": 2
-        },
-        {
           "word": "금리",
           "count": 2
         },
         {
           "word": "기업",
           "count": 2
+        },
+        {
+          "word": "투자",
+          "count": 2
+        },
+        {
+          "word": "공급망",
+          "count": 1
         },
         {
           "word": "수출",
@@ -358,16 +358,16 @@
           "url": "https://www.edaily.co.kr/News/Read?newsId=02709286645681472&mediaCodeNo=257"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261224105940",
-          "title": "티엑스알로보틱스, 내년 AI 피킹 로봇 출시…고부가 사업 확대",
+          "id": "https://zdnet.co.kr/view/?no=20261224223949",
+          "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
           "source": "zdnet.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-24",
-          "dateRaw": "2026-12-24T02:11:13Z",
-          "publishedAt": "2026-12-24T02:11:13Z",
+          "date": "2026-12-25",
+          "dateRaw": "2026-12-25T03:24:31Z",
+          "publishedAt": "2026-12-25T03:24:31Z",
           "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261224105940",
+          "url": "https://zdnet.co.kr/view/?no=20261224223949",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -464,11 +464,11 @@
           "count": 1
         },
         {
-          "word": "로봇",
+          "word": "전력",
           "count": 1
         },
         {
-          "word": "전력",
+          "word": "제조",
           "count": 1
         },
         {
@@ -702,16 +702,16 @@
           "url": "http://www.myeasternshoremd.com/queen_annes/community/qac-economic-outlook-2027-to-explore-future-of-business-industry-and-investment/article_576f7a35-2870-4c35-a586-6df4c8712a0a.html"
         },
         {
-          "id": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms",
-          "title": "India trade deals with Western countries: India finds trade allies in West to counter China’s dominance - The Economic Times",
-          "source": "economictimes.indiatimes.com",
+          "id": "https://ianslive.in/indias-3-back-to-back-trade-pacts-reflect-pm-modis-economic-diplomacy--20261225132703",
+          "title": "India’s 3 back-to-back trade pacts reflect PM Modi’s economic diplomacy",
+          "source": "ianslive.in",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-22",
-          "dateRaw": "2026-12-22T04:01:00Z",
-          "publishedAt": "2026-12-22T04:01:00Z",
+          "date": "2026-12-25",
+          "dateRaw": "2026-12-25T08:31:00Z",
+          "publishedAt": "2026-12-25T08:31:00Z",
           "summary": "",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-trade-deals-g7-five-eyes-western-countries-us-eu-canada-china-economic-dominance-modi-trade-strategy/articleshow/136937660.cms"
+          "url": "https://ianslive.in/indias-3-back-to-back-trade-pacts-reflect-pm-modis-economic-diplomacy--20261225132703"
         },
         {
           "id": "https://www.ktvh.com/us-news/us-manufacturing-rebounds-to-pre-pandemic-employment-levels-as-industry-optimism-hits-a-four-year-high",
@@ -752,16 +752,16 @@
       ],
       "keywords": [
         {
-          "word": "무역",
-          "count": 3
-        },
-        {
           "word": "성장",
           "count": 3
         },
         {
           "word": "투자",
           "count": 3
+        },
+        {
+          "word": "무역",
+          "count": 2
         },
         {
           "word": "수출",
@@ -948,9 +948,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1520,
-    "fetchedItems": 2630,
-    "feedBytes": 697078,
+    "poolSize": 1470,
+    "fetchedItems": 3976,
+    "feedBytes": 1098140,
     "rollingWindowHours": 72
   }
 }
