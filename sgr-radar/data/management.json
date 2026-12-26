@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 27. 오전 04:00:18",
+  "updatedAt": "2026. 12. 27. 오전 07:42:46",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 204,
-    "passed": 2,
-    "deduped": 2,
-    "eventDeduped": 2,
-    "displayed": 2,
+    "raw": 205,
+    "passed": 3,
+    "deduped": 3,
+    "eventDeduped": 3,
+    "displayed": 3,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -40,6 +40,18 @@
       "publishedAt": "2026-12-26T18:47:00Z",
       "summary": "",
       "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/"
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance | The National",
+      "source": "thenationalnews.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-26",
+      "dateRaw": "2026-12-26T22:31:00Z",
+      "publishedAt": "2026-12-26T22:31:00Z",
+      "summary": "",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/"
     }
   ],
   "trendItems": [
@@ -66,15 +78,27 @@
       "publishedAt": "2026-12-26T18:47:00Z",
       "summary": "",
       "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/"
+    },
+    {
+      "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
+      "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance | The National",
+      "source": "thenationalnews.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-26",
+      "dateRaw": "2026-12-26T22:31:00Z",
+      "publishedAt": "2026-12-26T22:31:00Z",
+      "summary": "",
+      "url": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 204,
-    "fetchedItems": 3378,
-    "relevantItems": 44,
-    "feedBytes": 947199,
+    "poolSize": 205,
+    "fetchedItems": 2364,
+    "relevantItems": 31,
+    "feedBytes": 668139,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
