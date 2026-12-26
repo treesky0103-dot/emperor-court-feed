@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 26. 오전 06:14:21",
+  "updatedAt": "2026. 12. 26. 오전 10:18:50",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 242,
-    "passed": 3,
-    "deduped": 3,
-    "eventDeduped": 3,
-    "displayed": 3,
+    "raw": 225,
+    "passed": 2,
+    "deduped": 2,
+    "eventDeduped": 2,
+    "displayed": 2,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -40,18 +40,6 @@
       "publishedAt": "2026-12-25T15:46:00Z",
       "summary": "",
       "url": "https://memeburn.com/how-to-use-ai-for-coding/"
-    },
-    {
-      "id": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better",
-      "title": "AI is speeding up work. But is it making jobs better?",
-      "source": "delawarepublic.org",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-24",
-      "dateRaw": "2026-12-24T21:31:00Z",
-      "publishedAt": "2026-12-24T21:31:00Z",
-      "summary": "",
-      "url": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better"
     }
   ],
   "trendItems": [
@@ -78,27 +66,15 @@
       "publishedAt": "2026-12-25T15:46:00Z",
       "summary": "",
       "url": "https://memeburn.com/how-to-use-ai-for-coding/"
-    },
-    {
-      "id": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better",
-      "title": "AI is speeding up work. But is it making jobs better?",
-      "source": "delawarepublic.org",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-24",
-      "dateRaw": "2026-12-24T21:31:00Z",
-      "publishedAt": "2026-12-24T21:31:00Z",
-      "summary": "",
-      "url": "https://www.delawarepublic.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 242,
-    "fetchedItems": 2687,
-    "relevantItems": 31,
-    "feedBytes": 753638,
+    "poolSize": 225,
+    "fetchedItems": 2090,
+    "relevantItems": 41,
+    "feedBytes": 568637,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
