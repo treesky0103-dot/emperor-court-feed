@@ -6,7 +6,7 @@
       "planDay": "2026-12-26",
       "planSetId": "zps-20261226-0b89a848",
       "generatedAt": "2026-12-25T23:42:12.335Z",
-      "publishedAt": "2026-12-26T00:10:05.803Z",
+      "publishedAt": "2026-12-26T00:18:06.813Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -233,7 +233,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-26T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "새 도구를 들이기 전에 고객 동선부터 봅니다",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "비싼 새 기기를 들이기 전에 멈춰 선 고객의 결제창 동선부터 살핀다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "010",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "온·오프라인 고객 결제 전환율이 오히려 급락하고 예산만 낭비되는 순간.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "027",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "전 고객의 접점을 재분석하여 솔루션 결합 순서를 세우는 실무 기술.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "024",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "흐름에 맞춘 실행 인력 배치가 실질적 매출 성패를 가르기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "분석표와 온·오프라인 매장 동선 접점 진단 체크리스트를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "033",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "어려운 추상적인 고객 중심주의 원론만 지루하게 반복할 위험이 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "045",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-5fafc407"
+          }
         },
         {
           "type": "IT기획",
@@ -412,7 +517,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-26T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "현장 데이터를 모아 실용적인 서비스로 바꾸는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "속에 잠자던 거친 현장 메모를 매일 쓰이는 살아 있는 모바일 서비스로.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "007",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "전문 용어와 복잡한 입력 화면 탓에 현장 사용률이 바닥을 치는 순간.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "020",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "실무 기록을 대화형 공공앱 서비스로 정제해 내는 서비스 기획 방법론.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "대화형 서비스로 전환해야 할 정책적·실무적 필요가 급증했기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "018",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "5단계 서비스 설계안과 실제 현장 설문 UI 대조군을 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "038",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "협소하게 흘러가 IT 일반 기획자 독자들이 외면할 위험이 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "046",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-5fafc407"
+          }
         },
         {
           "type": "공공홍보",
@@ -591,9 +801,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-26T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "조회수에 홀리지 않고 공공의 말을 전하는 법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "중요한 것은 내 영상 덕분에 정책 혜택을 찾아간 주민 한 사람이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "010",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "했다가 행정 정보는 묻히고 세금 낭비라는 내외부 비판에 직면하는 순간.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "011",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "혜택을 명확히 전달하고 정책 참여를 끌어내는 공공 영상 기획 설계법.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "030",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "낭비 논란을 빚고 있어 실효성 있는 제작 기준이 시급하기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "공공 전달 점검표와 감사 대비용 성과 측정 매트릭스를 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "037",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "공문서 요약집으로 비쳐 실무자의 선택을 받지 못할 위험이 있다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "041",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-5fafc407"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261226-0b89a848",
+        "file": "cardnews/2026-12-26.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-23",
