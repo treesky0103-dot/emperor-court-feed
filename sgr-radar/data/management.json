@@ -2,12 +2,12 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 26. 오후 04:26:39",
+  "updatedAt": "2026. 12. 26. 오후 11:23:10",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 211,
+    "raw": 207,
     "passed": 3,
     "deduped": 3,
     "eventDeduped": 3,
@@ -17,18 +17,6 @@
     "targetMet": false
   },
   "items": [
-    {
-      "id": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
-      "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra | Mint",
-      "source": "livemint.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-25",
-      "dateRaw": "2026-12-25T08:31:00Z",
-      "publishedAt": "2026-12-25T08:31:00Z",
-      "summary": "",
-      "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
-    },
     {
       "id": "https://www.fnnews.com/news/202612261251069309",
       "title": "'한은 세종, 금감원 서울'…국힘 \"자해적 정책\" 민주 \"방치가 자해적\"",
@@ -40,6 +28,18 @@
       "publishedAt": "2026-12-26T07:16:00Z",
       "summary": "",
       "url": "https://www.fnnews.com/news/202612261251069309"
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-3/",
+      "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures – Ghanamma.com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-26",
+      "dateRaw": "2026-12-26T14:16:00Z",
+      "publishedAt": "2026-12-26T14:16:00Z",
+      "summary": "",
+      "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-3/"
     },
     {
       "id": "https://memeburn.com/how-to-use-ai-for-coding/",
@@ -56,18 +56,6 @@
   ],
   "trendItems": [
     {
-      "id": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html",
-      "title": "AI to change IT services business models, create bigger opportunities for India: Anand Mahindra | Mint",
-      "source": "livemint.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-25",
-      "dateRaw": "2026-12-25T08:31:00Z",
-      "publishedAt": "2026-12-25T08:31:00Z",
-      "summary": "",
-      "url": "https://www.livemint.com/technology/ai-to-change-it-services-business-models-create-bigger-opportunities-for-india-anand-mahindra-11798185856091.html"
-    },
-    {
       "id": "https://www.fnnews.com/news/202612261251069309",
       "title": "'한은 세종, 금감원 서울'…국힘 \"자해적 정책\" 민주 \"방치가 자해적\"",
       "source": "fnnews.com",
@@ -78,6 +66,18 @@
       "publishedAt": "2026-12-26T07:16:00Z",
       "summary": "",
       "url": "https://www.fnnews.com/news/202612261251069309"
+    },
+    {
+      "id": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-3/",
+      "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures – Ghanamma.com",
+      "source": "ghanamma.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-26",
+      "dateRaw": "2026-12-26T14:16:00Z",
+      "publishedAt": "2026-12-26T14:16:00Z",
+      "summary": "",
+      "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-3/"
     },
     {
       "id": "https://memeburn.com/how-to-use-ai-for-coding/",
@@ -95,10 +95,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 211,
-    "fetchedItems": 3107,
-    "relevantItems": 67,
-    "feedBytes": 847107,
+    "poolSize": 207,
+    "fetchedItems": 4101,
+    "relevantItems": 68,
+    "feedBytes": 1166541,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }

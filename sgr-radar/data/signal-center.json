@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 26. 오후 04:26:41",
+  "updatedAt": "2026. 12. 26. 오후 11:23:13",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -98,6 +98,20 @@
           "url": "https://www.newspim.com/news/view/20261222000223"
         },
         {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238410",
+          "title": "체중 감량해 좋아했는데 근육 손실…건강하게 살 빼려면",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-26",
+          "dateRaw": "2026-12-26T09:22:00Z",
+          "publishedAt": "2026-12-26T09:22:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238410",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
+        },
+        {
           "id": "https://womannews.net/detail.php?number=462059&thread=22r12r01%20style=",
           "title": "경기도교육청, 봉선사 호산 스님에 감사패…동계스포츠 인재 육성 공로",
           "source": "womannews.net",
@@ -120,24 +134,12 @@
           "publishedAt": "2026-12-26T07:16:00Z",
           "summary": "",
           "url": "https://www.fnnews.com/news/202612261331062837"
-        },
-        {
-          "id": "https://www.wikitree.co.kr/articles/1186502",
-          "title": "광장·거리 행동 마친 대학생들, 온라인서 다시 결집…관련 에타 게시글 봇물, 토론·규탄 이어가",
-          "source": "wikitree.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T01:16:00Z",
-          "publishedAt": "2026-12-26T01:16:00Z",
-          "summary": "",
-          "url": "https://www.wikitree.co.kr/articles/1186502"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 7
+          "count": 6
         },
         {
           "word": "청년",
@@ -159,16 +161,16 @@
     "economy": {
       "items": [
         {
-          "id": "https://www.mk.co.kr/news/business/12241055",
-          "title": "새 軍 수송기 덕에 부품 수출길도…국내 기업들, 글로벌 공급망 진입",
+          "id": "https://www.mk.co.kr/news/economy/12243189",
+          "title": "AI 확산 땐 2035년 GDP 최대 6.94% ‘쑥’…금융업 고용은 감소",
           "source": "mk.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-23",
-          "dateRaw": "2026-12-23T10:40:18Z",
-          "publishedAt": "2026-12-23T10:40:18Z",
+          "date": "2026-12-26",
+          "dateRaw": "2026-12-26T15:19:02Z",
+          "publishedAt": "2026-12-26T15:19:02Z",
           "summary": "",
-          "url": "https://www.mk.co.kr/news/business/12241055",
+          "url": "https://www.mk.co.kr/news/economy/12243189",
           "signalScopeHint": "domestic",
           "signalFieldHint": "economy"
         },
@@ -291,15 +293,11 @@
           "count": 5
         },
         {
-          "word": "기업",
-          "count": 2
-        },
-        {
-          "word": "공급망",
+          "word": "고용",
           "count": 1
         },
         {
-          "word": "수출",
+          "word": "기업",
           "count": 1
         }
       ],
@@ -338,16 +336,16 @@
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://www.etnews.com/20261223000427",
-          "title": "메가존클라우드, AI OS '에어 스튜디오 v3' GS 1등급 인증 획득",
+          "id": "https://www.etnews.com/20261224000164",
+          "title": "신성씨앤에스, 기업 AX 인프라 전략 제시…AI PC부터 서버·보안까지 총망라",
           "source": "etnews.com",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-23",
-          "dateRaw": "2026-12-23T07:38:40Z",
-          "publishedAt": "2026-12-23T07:38:40Z",
+          "date": "2026-12-24",
+          "dateRaw": "2026-12-24T06:09:34Z",
+          "publishedAt": "2026-12-24T06:09:34Z",
           "summary": "",
-          "url": "https://www.etnews.com/20261223000427",
+          "url": "https://www.etnews.com/20261224000164",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -458,10 +456,6 @@
         {
           "word": "전력",
           "count": 1
-        },
-        {
-          "word": "클라우드",
-          "count": 1
         }
       ],
       "displayed": 10,
@@ -473,6 +467,18 @@
     "humanities": {
       "items": [
         {
+          "id": "https://www.thehindu.com/news/national/tamil-nadu/kauvery-hospital-and-the-hindu-to-hold-webinar-on-prostate-health-in-ageing-men/article71859471.ece",
+          "title": "Kauvery Hospital and The Hindu to hold webinar on prostate health in ageing men",
+          "source": "thehindu.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-26",
+          "dateRaw": "2026-12-26T14:16:00Z",
+          "publishedAt": "2026-12-26T14:16:00Z",
+          "summary": "",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/kauvery-hospital-and-the-hindu-to-hold-webinar-on-prostate-health-in-ageing-men/article71859471.ece"
+        },
+        {
           "id": "https://www.africa-newsroom.com/press/democratic-republic-of-the-congo-drc-violence-in-south-kivu-forces-patients-and-healthcare-workers-to-flee-and-jeopardises-access-to-care-for-thousands",
           "title": "Democratic Republic of the Congo (DRC): Violence in South Kivu forces patients and healthcare workers to flee and jeopardises access to care for thousands",
           "source": "africa-newsroom.com",
@@ -483,18 +489,6 @@
           "publishedAt": "2026-12-24T09:17:00Z",
           "summary": "",
           "url": "https://www.africa-newsroom.com/press/democratic-republic-of-the-congo-drc-violence-in-south-kivu-forces-patients-and-healthcare-workers-to-flee-and-jeopardises-access-to-care-for-thousands"
-        },
-        {
-          "id": "https://wiznation.com/4177250/monica-shannon-brown-schizophrenia-social-media-posts/",
-          "title": "‘Pray For SB’ Monica Reveals Shannon Brown’s Mental Health Struggles Following Social Media Outburst, Says His Family Is Desperately Trying To Find Him",
-          "source": "wiznation.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-23",
-          "dateRaw": "2026-12-23T10:47:00Z",
-          "publishedAt": "2026-12-23T10:47:00Z",
-          "summary": "",
-          "url": "https://wiznation.com/4177250/monica-shannon-brown-schizophrenia-social-media-posts/"
         },
         {
           "id": "https://columbustelegram.com/news/state-regional/government-politics/article_e936ec4c-de30-564b-859e-cd66a2c4c54c.html",
@@ -581,29 +575,29 @@
           "url": "https://www.pentictonherald.ca/spare_news/article_7008f047-4f40-541b-9550-83b4acbe9c79.html"
         },
         {
-          "id": "https://www.blufftonicon.com/feature/202312/pirates-month-bluffton-middle-school-november-2023",
-          "title": "Pirates of the Month at Bluffton Middle School for November 2023",
-          "source": "blufftonicon.com",
+          "id": "https://www.news8000.com/news/politics/national-politics/minnesota-prosecutors-have-charged-3-immigration-agents-with-crimes-what-happens-now/article_ca315d40-9635-5ef4-b367-141771962eff.html",
+          "title": "Minnesota prosecutors have charged 3 immigration agents with crimes. What happens now?",
+          "source": "news8000.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
+          "dateRaw": "2026-12-26T14:16:00Z",
+          "publishedAt": "2026-12-26T14:16:00Z",
           "summary": "",
-          "url": "https://www.blufftonicon.com/feature/202312/pirates-month-bluffton-middle-school-november-2023"
+          "url": "https://www.news8000.com/news/politics/national-politics/minnesota-prosecutors-have-charged-3-immigration-agents-with-crimes-what-happens-now/article_ca315d40-9635-5ef4-b367-141771962eff.html"
         }
       ],
       "keywords": [
         {
           "word": "교육",
-          "count": 7
+          "count": 6
         },
         {
           "word": "고령화",
-          "count": 1
+          "count": 2
         },
         {
-          "word": "정신건강",
+          "word": "이민",
           "count": 1
         },
         {
@@ -652,18 +646,6 @@
           "publishedAt": "2026-12-24T09:17:00Z",
           "summary": "",
           "url": "https://astanatimes.com/2026/12/kazakhstan-reports-growth-in-foreign-investment-across-manufacturing-and-regional-projects/"
-        },
-        {
-          "id": "https://www.freepressjournal.in/business/indias-lng-imports-eye-10-growth-in-2027-rising-demand-fuels-expansion-amid-geopolitical-uncertainty",
-          "title": "India's LNG Imports Eye 10% Growth In 2027, Rising Demand Fuels Expansion Amid Geopolitical Uncertainty",
-          "source": "freepressjournal.in",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-23",
-          "dateRaw": "2026-12-23T10:46:00Z",
-          "publishedAt": "2026-12-23T10:46:00Z",
-          "summary": "",
-          "url": "https://www.freepressjournal.in/business/indias-lng-imports-eye-10-growth-in-2027-rising-demand-fuels-expansion-amid-geopolitical-uncertainty"
         },
         {
           "id": "https://ianslive.in/indias-3-back-to-back-trade-pacts-reflect-pm-modis-economic-diplomacy--20261225132703",
@@ -736,15 +718,27 @@
           "publishedAt": "2026-12-23T17:32:00Z",
           "summary": "",
           "url": "http://www.asiabulletin.com/news/279520780/tata-aia-life-launches-global-leaders-fund-to-help-consumers-participate-in-global-growth-while-protecting-their-families"
+        },
+        {
+          "id": "http://www.irishsun.com/news/279523470/us-markets-rise-on-hopes-of-santa-claus-rally-optimism-over-us-china-trade-truce-extension",
+          "title": "US markets rise on hopes of Santa Claus rally, optimism over US-China trade truce extension",
+          "source": "irishsun.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-24",
+          "dateRaw": "2026-12-24T21:31:00Z",
+          "publishedAt": "2026-12-24T21:31:00Z",
+          "summary": "",
+          "url": "http://www.irishsun.com/news/279523470/us-markets-rise-on-hopes-of-santa-claus-rally-optimism-over-us-china-trade-truce-extension"
         }
       ],
       "keywords": [
         {
-          "word": "성장",
+          "word": "무역",
           "count": 4
         },
         {
-          "word": "무역",
+          "word": "성장",
           "count": 3
         },
         {
@@ -924,9 +918,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 1134,
-    "fetchedItems": 3107,
-    "feedBytes": 847107,
+    "poolSize": 1041,
+    "fetchedItems": 4101,
+    "feedBytes": 1166541,
     "rollingWindowHours": 72
   }
 }
