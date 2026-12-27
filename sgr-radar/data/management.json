@@ -7,7 +7,7 @@
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 205,
+    "raw": 195,
     "passed": 3,
     "deduped": 3,
     "eventDeduped": 3,
@@ -95,10 +95,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 205,
-    "fetchedItems": 2364,
-    "relevantItems": 31,
-    "feedBytes": 668139,
+    "poolSize": 195,
+    "fetchedItems": 2155,
+    "relevantItems": 28,
+    "feedBytes": 554565,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
