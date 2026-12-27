@@ -1,0 +1,331 @@
+{
+  "day": "2026-12-27",
+  "planSetId": "zps-20261227-40264c1e",
+  "sourceRevision": "zcr-1843fdfa",
+  "version": "v2.15.24-cardnews-3styles",
+  "signature": "4831fb4214",
+  "planTitles": [
+    "세계 1위 도전자를 위한 경기 전략 가이드",
+    "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
+    "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드"
+  ],
+  "provider": "deterministic-local",
+  "generatedAt": "2026-12-27T00:18:00.044Z",
+  "sets": [
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "film",
+        "label": "필름형",
+        "tone": "감성 매거진형",
+        "flow": [
+          "감성 문장",
+          "장면",
+          "감정",
+          "관점 전환",
+          "수용",
+          "여운"
+        ]
+      },
+      "bookTitle": "세계 1위 도전자를 위한 경기 전략 가이드",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "감성 문장",
+          "headline": "승부 압박, 감각으로 이겨라",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "007",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "장면",
+          "headline": "직전 전략 선택과 압박감 극복을 위한 구체적 실행 방안이 필요하다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "018",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "감정",
+          "headline": "감각을 믿는 훈련법과 멘탈 관리법을 제시해 실전 승부에 바로 적용한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "025",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "관점 전환",
+          "headline": "감각 신뢰가 핵심 문제임을 보여주어 즉각적인 전략 필요성을 강조한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "016",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "수용",
+          "headline": "멘탈 체크리스트를 제공해 바로 현장에 적용할 수 있도록 설계하였다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "038",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "여운",
+          "headline": "감각 훈련이 추상적으로 느껴질 위험이 있다",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "050",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-1843fdfa"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "heist",
+        "label": "하이스트형",
+        "tone": "직설·후킹형",
+        "flow": [
+          "강한 선언",
+          "공감",
+          "구체적 증상",
+          "판단 기준",
+          "해결",
+          "강한 결론"
+        ]
+      },
+      "bookTitle": "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "강한 선언",
+          "headline": "폭우 앞에 멈추지 말고 대비하라",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "005",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "warning",
+          "beat": "공감",
+          "headline": "발생 시 신속한 구조와 복구 계획을 수립할 구체적 지침이 필요하다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "030",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "warning",
+          "beat": "구체적 증상",
+          "headline": "현장 대응 프로세스를 결합해 실천 가능한 로드맵을 제공한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "023",
+          "sceneCategory": "warning",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "판단 기준",
+          "headline": "인한 남미 폭우 피해 급증을 보도해 재난 대비의 시급성을 강조한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "020",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "해결",
+          "headline": "커뮤니티 기반 대응 체계를 결합해 실천 가능한 로드맵을 제공한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "034",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "강한 결론",
+          "headline": "지역 특성 반영이 부족하면 실효성이 떨어질 위험이 있다",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "046",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-1843fdfa"
+    },
+    {
+      "version": "v2.15.24-cardnews-3styles",
+      "status": "ready",
+      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "character": "id-master-library",
+      "characterAsset": "",
+      "palette": [
+        "black",
+        "ivory",
+        "vermilion-red",
+        "mustard-yellow",
+        "white"
+      ],
+      "cardCount": 6,
+      "style": {
+        "key": "forest",
+        "label": "포레스트형",
+        "tone": "지식·통찰 교양형",
+        "flow": [
+          "궁금증",
+          "현상",
+          "원리",
+          "설명",
+          "통찰",
+          "핵심 메시지"
+        ]
+      },
+      "bookTitle": "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드",
+      "provider": "deterministic-local",
+      "aiCards": 0,
+      "fallback": true,
+      "fallbackReason": "deadline-guarantee-no-ai",
+      "cards": [
+        {
+          "index": 1,
+          "role": "cover",
+          "beat": "궁금증",
+          "headline": "AI 콘텐츠, 출처부터 신뢰까지",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "010",
+          "sceneCategory": "cover",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 2,
+          "role": "analysis",
+          "beat": "현상",
+          "headline": "명확히 하고 신뢰를 유지해야 하는 순간에 즉각적 도구가 필요하다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "018",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 3,
+          "role": "analysis",
+          "beat": "원리",
+          "headline": "향상을 위한 커뮤니케이션 전략을 구체적 템플릿과 체크리스트로 제공한다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "017",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 4,
+          "role": "analysis",
+          "beat": "설명",
+          "headline": "콘텐츠 출처 표준 추진을 강조하며 출처 명확화가 급선무임을 보여준다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "016",
+          "sceneCategory": "analysis",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 5,
+          "role": "fix",
+          "beat": "통찰",
+          "headline": "표기 템플릿과 검증 체크리스트를 제공해 바로 적용 가능하도록 설계했다.",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "040",
+          "sceneCategory": "fix",
+          "source": "rule-fallback"
+        },
+        {
+          "index": 6,
+          "role": "final",
+          "beat": "핵심 메시지",
+          "headline": "표준 변화에 따라 내용이 빠르게 구식될 위험이 있다",
+          "body": "",
+          "accent": "yellow",
+          "sceneId": "044",
+          "sceneCategory": "final",
+          "source": "rule-fallback"
+        }
+      ],
+      "deadlineGuaranteed": true,
+      "qualityTier": "continuity",
+      "upgradePending": true,
+      "sourceRevision": "zcr-1843fdfa"
+    }
+  ]
+}
