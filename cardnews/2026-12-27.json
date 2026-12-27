@@ -9,13 +9,13 @@
     "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
     "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-27T00:18:00.044Z",
+  "provider": "mixed:gemini",
+  "generatedAt": "2026-12-27T00:18:55.285Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "generatedAt": "2026-12-27T00:18:55.285Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,87 +40,84 @@
         ]
       },
       "bookTitle": "세계 1위 도전자를 위한 경기 전략 가이드",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "승부 압박, 감각으로 이겨라",
+          "headline": "마지막 한 점 앞에서\n생각은 언제나 적이 된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "007",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "직전 전략 선택과 압박감 극복을 위한 구체적 실행 방안이 필요하다.",
-          "body": "",
+          "headline": "결승점 바로 앞에서\n호흡이 턱 끝까지 찰 때",
+          "body": "머릿속은 수백 가지 계산으로 시끄럽다",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "감각을 믿는 훈련법과 멘탈 관리법을 제시해 실전 승부에 바로 적용한다.",
-          "body": "",
+          "headline": "상대의 빈틈을 알면서도\n몸이 굳어버리는 순간",
+          "body": "패배보다 두려운 것은 망설임이다",
           "accent": "yellow",
           "sceneId": "025",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "감각 신뢰가 핵심 문제임을 보여주어 즉각적인 전략 필요성을 강조한다.",
-          "body": "",
+          "headline": "하지만 결정적 순간을\n가르는 것은 분석이 아니다",
+          "body": "오랜 시간 몸에 새겨둔 순수한 감각이다",
           "accent": "yellow",
           "sceneId": "016",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "멘탈 체크리스트를 제공해 바로 현장에 적용할 수 있도록 설계하였다.",
-          "body": "",
+          "headline": "복잡한 수를 모두 지우고\n내 손끝을 온전히 믿자",
+          "body": "의심을 거둘 때 비로소 몸이 먼저 움직인다",
           "accent": "yellow",
           "sceneId": "038",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "감각 훈련이 추상적으로 느껴질 위험이 있다",
+          "headline": "최고의 승부는 머리가 아닌\n감각을 신뢰할 때 완성된다",
           "body": "",
           "accent": "yellow",
           "sceneId": "050",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-1843fdfa"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "generatedAt": "2026-12-27T00:18:55.285Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "폭우 앞에 멈추지 말고 대비하라",
+          "headline": "물이 차오른 뒤에는\n어떤 매뉴얼도 통하지 않는다",
           "body": "",
           "accent": "yellow",
           "sceneId": "005",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "발생 시 신속한 구조와 복구 계획을 수립할 구체적 지침이 필요하다.",
-          "body": "",
+          "headline": "폭우 경보가 울려도\n설마 하며 시간을 보낸다",
+          "body": "매번 같은 방심이 가장 큰 피해를 부른다",
           "accent": "yellow",
           "sceneId": "030",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "현장 대응 프로세스를 결합해 실천 가능한 로드맵을 제공한다.",
-          "body": "",
+          "headline": "대피로 침수 여부도 모르고\n구호 물품 위치도 헷갈린다면",
+          "body": "이미 위기 대응에 실패한 상태다",
           "accent": "yellow",
           "sceneId": "023",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "인한 남미 폭우 피해 급증을 보도해 재난 대비의 시급성을 강조한다.",
-          "body": "",
+          "headline": "재난 현장에서 망설임은\n곧 인명 피해로 직결된다",
+          "body": "기록된 절차만이 혼란을 멈춘다",
           "accent": "yellow",
           "sceneId": "020",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "커뮤니티 기반 대응 체계를 결합해 실천 가능한 로드맵을 제공한다.",
-          "body": "",
+          "headline": "비가 쏟아지기 전에\n대피 동선부터 다시 확정하라",
+          "body": "담당자 연락망과 현장 체크를 즉시 끝내라",
           "accent": "yellow",
           "sceneId": "034",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "지역 특성 반영이 부족하면 실효성이 떨어질 위험이 있다",
+          "headline": "현장 재난 대응은\n물이 닿기 전에 끝내야 한다",
           "body": "",
           "accent": "yellow",
           "sceneId": "046",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-1843fdfa"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-27T00:18:00.044Z",
+      "generatedAt": "2026-12-27T00:18:55.285Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "gemini",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "궁금증",
-          "headline": "AI 콘텐츠, 출처부터 신뢰까지",
+          "headline": "잘 만든 AI 콘텐츠가\n의외로 외면받는 진짜 이유",
           "body": "",
           "accent": "yellow",
           "sceneId": "010",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "현상",
-          "headline": "명확히 하고 신뢰를 유지해야 하는 순간에 즉각적 도구가 필요하다.",
-          "body": "",
+          "headline": "완성도 높은 글과 이미지에\n독자가 갑자기 등을 돌린다",
+          "body": "기술의 수준 문제가 아니다",
           "accent": "yellow",
           "sceneId": "018",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "analysis",
           "beat": "원리",
-          "headline": "향상을 위한 커뮤니케이션 전략을 구체적 템플릿과 체크리스트로 제공한다.",
-          "body": "",
+          "headline": "사람들은 완성도보다\n출처의 투명성을 먼저 본다",
+          "body": "만든 과정이 숨겨질 때 신뢰는 깨진다",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "설명",
-          "headline": "콘텐츠 출처 표준 추진을 강조하며 출처 명확화가 급선무임을 보여준다.",
-          "body": "",
+          "headline": "어떤 도구로 생성했는지\n기준을 밝히면 불안이 사라진다",
+          "body": "명확한 검증 절차가 진정성을 증명한다",
           "accent": "yellow",
           "sceneId": "016",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "통찰",
-          "headline": "표기 템플릿과 검증 체크리스트를 제공해 바로 적용 가능하도록 설계했다.",
-          "body": "",
+          "headline": "콘텐츠의 경쟁력은 기술력이 아니라\n투명한 출처 표기에서 나온다",
+          "body": "표기가 분명할 때 가치가 인정받는다",
           "accent": "yellow",
           "sceneId": "040",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "핵심 메시지",
-          "headline": "표준 변화에 따라 내용이 빠르게 구식될 위험이 있다",
+          "headline": "당당하게 밝힌 제작 과정이\n가장 확실한 신뢰를 만든다",
           "body": "",
           "accent": "yellow",
           "sceneId": "044",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-1843fdfa"
     }
   ]
