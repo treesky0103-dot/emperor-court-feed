@@ -2,12 +2,12 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 27. 오전 07:42:46",
+  "updatedAt": "2026. 12. 27. 오후 05:36:48",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 195,
+    "raw": 173,
     "passed": 3,
     "deduped": 3,
     "eventDeduped": 3,
@@ -17,18 +17,6 @@
     "targetMet": false
   },
   "items": [
-    {
-      "id": "https://www.fnnews.com/news/202612261251069309",
-      "title": "'한은 세종, 금감원 서울'…국힘 \"자해적 정책\" 민주 \"방치가 자해적\"",
-      "source": "fnnews.com",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-26",
-      "dateRaw": "2026-12-26T07:16:00Z",
-      "publishedAt": "2026-12-26T07:16:00Z",
-      "summary": "",
-      "url": "https://www.fnnews.com/news/202612261251069309"
-    },
     {
       "id": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/",
       "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures – Ghanamma.com",
@@ -40,6 +28,18 @@
       "publishedAt": "2026-12-26T18:47:00Z",
       "summary": "",
       "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/"
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261227000138",
+      "title": "한컴유디엠, AI 광고 제작 자동화 컨설팅 확대",
+      "source": "newspim.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-27",
+      "dateRaw": "2026-12-27T08:31:00Z",
+      "publishedAt": "2026-12-27T08:31:00Z",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261227000138"
     },
     {
       "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
@@ -56,18 +56,6 @@
   ],
   "trendItems": [
     {
-      "id": "https://www.fnnews.com/news/202612261251069309",
-      "title": "'한은 세종, 금감원 서울'…국힘 \"자해적 정책\" 민주 \"방치가 자해적\"",
-      "source": "fnnews.com",
-      "language": "Korean",
-      "sourceCountry": "",
-      "date": "2026-12-26",
-      "dateRaw": "2026-12-26T07:16:00Z",
-      "publishedAt": "2026-12-26T07:16:00Z",
-      "summary": "",
-      "url": "https://www.fnnews.com/news/202612261251069309"
-    },
-    {
       "id": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/",
       "title": "How Artificial Intelligence Is Exposing The NPP's Political Falsehoods & Governance Failures – Ghanamma.com",
       "source": "ghanamma.com",
@@ -78,6 +66,18 @@
       "publishedAt": "2026-12-26T18:47:00Z",
       "summary": "",
       "url": "https://www.ghanamma.com/2026/12/26/how-artificial-intelligence-is-exposing-the-npps-political-falsehoods-governance-failures-19/"
+    },
+    {
+      "id": "https://www.newspim.com/news/view/20261227000138",
+      "title": "한컴유디엠, AI 광고 제작 자동화 컨설팅 확대",
+      "source": "newspim.com",
+      "language": "Korean",
+      "sourceCountry": "",
+      "date": "2026-12-27",
+      "dateRaw": "2026-12-27T08:31:00Z",
+      "publishedAt": "2026-12-27T08:31:00Z",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261227000138"
     },
     {
       "id": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
@@ -95,10 +95,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 195,
-    "fetchedItems": 2155,
-    "relevantItems": 28,
-    "feedBytes": 554565,
+    "poolSize": 173,
+    "fetchedItems": 2868,
+    "relevantItems": 42,
+    "feedBytes": 800313,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
