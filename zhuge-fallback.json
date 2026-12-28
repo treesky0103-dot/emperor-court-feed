@@ -3,7 +3,7 @@
   "planDay": "2026-12-28",
   "planSetId": "zps-20261228-f136ee1f",
   "generatedAt": "2026-12-27T23:43:22.184Z",
-  "publishedAt": "2026-12-28T04:01:36.921Z",
+  "publishedAt": "2026-12-28T05:01:17.623Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-28T04:00:58.874Z",
+        "generatedAt": "2026-12-28T05:01:00.132Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -545,7 +545,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-7094a2ed",
         "status": "ready",
-        "generatedAt": "2026-12-28T04:01:00.568Z",
+        "generatedAt": "2026-12-28T05:01:03.252Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -985,7 +985,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-7094a2ed",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-28T04:01:03.129Z",
+        "generatedAt": "2026-12-28T05:01:08.722Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -1440,7 +1440,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-7094a2ed",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-28T04:01:19.082Z",
+        "generatedAt": "2026-12-28T05:01:12.869Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
@@ -1449,101 +1449,12 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 0,
-          "preShortlistCount": 0,
-          "eligibleCount": 0,
-          "scannedCount": 0,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 8,
-          "shortlistCount": 0,
-          "assessedCount": 0,
-          "selectedCount": 1,
-          "metadataHqRecovery": 1,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 12,
-            "checked": 12,
-            "validated": 8,
-            "selected": 1,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:2027 revised welfare policy / practical guide to welfare benefits / step by step welfare application",
-              "googlebooks": [
-                "specific:decluttering=0(cooldown)",
-                "ai:2027 revised welfare policy=0(cooldown)",
-                "ai:practical guide to welfare benefits=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:decluttering=25",
-                "ai:practical guide to welfare benefits=17",
-                "ai:2027 revised welfare policy=0"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "offTopic": 322,
-                "low-quality": 8,
-                "style-block": 1
-              },
-              "rawCounts": {
-                "specific": 25,
-                "nyt": 208,
-                "ai": 17,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 0,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [],
-          "finalSlotRepair105": true,
-          "queries": [
-            "decluttering",
-            "writing publishing reading books nonfiction",
-            "정책 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books",
-            "writing creativity nonfiction"
-          ],
-          "google": [
-            "decluttering:0(cooldown)",
-            "writing publishing reading books nonfiction:0(cooldown)",
-            "정책 nonfiction books:0(cooldown)",
-            "practical nonfiction:0(cooldown)"
-          ],
-          "openlibrary": [
-            "decluttering:20",
-            "writing publishing reading books nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "정책 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "practical nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 9,
-            "other": 0
-          }
+          "candidateBank": true,
+          "reusableCandidates": 8,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     }
