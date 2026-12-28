@@ -6,7 +6,7 @@
       "planDay": "2026-12-28",
       "planSetId": "zps-20261228-f136ee1f",
       "generatedAt": "2026-12-27T23:43:22.184Z",
-      "publishedAt": "2026-12-28T01:01:03.358Z",
+      "publishedAt": "2026-12-28T01:01:25.210Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -237,7 +237,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-28T00:25:55.192Z",
+            "generatedAt": "2026-12-28T01:00:58.969Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -988,8 +988,8 @@
             "version": "v2.15.58-gemma4-vision-state-safe",
             "sourceRevision": "zcr-7094a2ed",
             "status": "continuity-ready-hq-pending",
-            "generatedAt": "2026-12-28T00:19:07.591Z",
-            "model": "deterministic-approved-local",
+            "generatedAt": "2026-12-28T01:01:20.335Z",
+            "model": "@cf/google/gemma-4-26b-a4b-it",
             "displayGuaranteed": true,
             "hqReady": false,
             "upgradePending": true,
@@ -1028,7 +1028,7 @@
                 "selected": 1,
                 "diag": {
                   "nyt": "auth-401:208",
-                  "ai": "ok:AI training data guide / Artificial intelligence data validation process / Machine learning data usage manual",
+                  "ai": "cache:AI training data guide / Artificial intelligence data validation process / Machine learning data usage manual",
                   "googlebooks": [
                     "specific:artificial intelligence learning education=0(cooldown)",
                     "specific:artificial intelligence=0(cooldown)",
@@ -1039,8 +1039,8 @@
                   "openlibrary": [
                     "specific:artificial intelligence learning education=13",
                     "specific:artificial intelligence=28",
-                    "ai:Artificial intelligence data validation process=19",
                     "ai:AI training data guide=4",
+                    "ai:Artificial intelligence data validation process=19",
                     "specific:learning education data numbers=21"
                   ],
                   "design": "spine:30 arena:40 reedsy:24",
@@ -1081,40 +1081,7 @@
                   "error": "",
                   "rawPreview": ""
                 }
-              ],
-              "finalSlotRepair105": true,
-              "queries": [
-                "artificial intelligence learning education",
-                "artificial intelligence",
-                "parenting education child development learning books",
-                "법률 nonfiction books",
-                "practical nonfiction",
-                "popular nonfiction books"
-              ],
-              "google": [
-                "artificial intelligence learning education:0(cooldown)",
-                "artificial intelligence:0(cooldown)",
-                "parenting education child development learning books:0(cooldown)",
-                "법률 nonfiction books:0(cooldown)"
-              ],
-              "openlibrary": [
-                "artificial intelligence learning education:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "artificial intelligence:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "parenting education child development learning books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-                "법률 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-              ],
-              "design": "spine:30 arena:0 reedsy:24",
-              "validated": 0,
-              "gemma": 0,
-              "rejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "deadlineApprovedFallback": 2,
-              "noExternalCalls": true
+              ]
             }
           }
         },
