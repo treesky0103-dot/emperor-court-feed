@@ -3,7 +3,7 @@
   "planDay": "2026-12-28",
   "planSetId": "zps-20261228-f136ee1f",
   "generatedAt": "2026-12-27T23:43:22.184Z",
-  "publishedAt": "2026-12-28T00:25:02.946Z",
+  "publishedAt": "2026-12-28T01:01:00.996Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-28T00:18:41.982Z",
+        "generatedAt": "2026-12-28T00:25:55.192Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -545,7 +545,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-7094a2ed",
         "status": "ready",
-        "generatedAt": "2026-12-28T00:18:50.774Z",
+        "generatedAt": "2026-12-28T01:01:00.399Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,100 +553,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 4,
-          "preShortlistCount": 4,
-          "eligibleCount": 4,
-          "scannedCount": 4,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 4,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "north carolina stray dog in the milky way",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 127874,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "penn state the human remains",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 115298,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "princeton the grassland queen",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 60040,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "wilfrid laurier this is not a hoax",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 53860,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     },
     {
