@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 28. 오후 09:08:39",
+  "updatedAt": "2026. 12. 29. 오전 07:23:53",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 247,
-    "passed": 9,
-    "deduped": 9,
-    "eventDeduped": 9,
-    "displayed": 9,
+    "raw": 258,
+    "passed": 8,
+    "deduped": 8,
+    "eventDeduped": 8,
+    "displayed": 8,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -64,18 +64,6 @@
       "publishedAt": "2026-12-28T12:02:00Z",
       "summary": "",
       "url": "https://www.fnnews.com/news/202612271511072013"
-    },
-    {
-      "id": "https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/how-africa-future-of-work-will-be-decided-11262364",
-      "title": "How Africa’s future of work will be decided",
-      "source": "businessdailyafrica.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-27",
-      "dateRaw": "2026-12-27T19:46:00Z",
-      "publishedAt": "2026-12-27T19:46:00Z",
-      "summary": "",
-      "url": "https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/how-africa-future-of-work-will-be-decided-11262364"
     },
     {
       "id": "https://www.newspim.com/news/view/20261228000461",
@@ -200,18 +188,6 @@
       "url": "https://www.newspim.com/news/view/20261228000436"
     },
     {
-      "id": "https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/how-africa-future-of-work-will-be-decided-11262364",
-      "title": "How Africa’s future of work will be decided",
-      "source": "businessdailyafrica.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-27",
-      "dateRaw": "2026-12-27T19:46:00Z",
-      "publishedAt": "2026-12-27T19:46:00Z",
-      "summary": "",
-      "url": "https://www.businessdailyafrica.com/bd/opinion-analysis/columnists/how-africa-future-of-work-will-be-decided-11262364"
-    },
-    {
       "id": "https://www.newspim.com/news/view/20261228000461",
       "title": "금융보안원, AI 보안위협 대응 조직 확대…침해사고 조사 역량 강화",
       "source": "newspim.com",
@@ -239,10 +215,10 @@
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 247,
-    "fetchedItems": 5603,
-    "relevantItems": 90,
-    "feedBytes": 1588493,
+    "poolSize": 258,
+    "fetchedItems": 3715,
+    "relevantItems": 81,
+    "feedBytes": 1034235,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
