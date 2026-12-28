@@ -1,6 +1,592 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "planDay": "2026-12-28",
+      "planSetId": "zps-20261228-f136ee1f",
+      "generatedAt": "2026-12-27T23:43:22.184Z",
+      "publishedAt": "2026-12-28T00:00:05.644Z",
+      "publisher": "emperor-court-worker",
+      "publisherVersion": "v2.15.119",
+      "morningEdition": {
+        "day": "2026-12-28",
+        "planSetId": "zps-20261228-f136ee1f",
+        "titles": [
+          "우울증 55세 이상 뇌노화 관리 실천법",
+          "AI 저작물 학습 공정이용 가이드북",
+          "경기도 2027 생활정책 개편 실전 적용 매뉴얼"
+        ],
+        "generationMode": "historical-high-quality-atomic",
+        "model": "openai/gpt-oss-120b",
+        "hqReady": true,
+        "contentRevision": "zcr-7094a2ed",
+        "hqVerifiedBy": "v2.15.99",
+        "sealedAt": "2026-12-28T00:00:00.049Z",
+        "build": "v2.15.119"
+      },
+      "title": "제갈량의 출판 기획 3선",
+      "intro": [
+        "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 건강 · 법률 · 정책을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+      ],
+      "model": "openai/gpt-oss-120b",
+      "pipeline": "v2.15.71-historical-high-quality-preserve",
+      "generationMode": "historical-high-quality-atomic",
+      "generationLabel": "",
+      "sourceSnapshotAt": "2026-12-27T23:43:21.790Z",
+      "inputFreshness": {
+        "fresh": false,
+        "newsFresh": false,
+        "bestsellerFresh": true,
+        "newsUpdatedAt": "2026-12-27T22:38:55.237Z",
+        "staleAdvisors": [
+          "sima",
+          "zhou",
+          "pang",
+          "cheng",
+          "xunyu",
+          "xunyou"
+        ],
+        "bestsellerUpdatedAt": "2026-12-27T23:25:02.941Z",
+        "bestsellerDataDate": "2026-12-27",
+        "stale": true,
+        "checkedAt": "2026-12-27T23:43:22.184Z",
+        "policy": "confirm-and-mark",
+        "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
+      },
+      "plans": [
+        {
+          "type": "건강",
+          "field": "건강",
+          "title": "우울증 55세 이상 뇌노화 관리 실천법",
+          "concept": "뇌노화 지표를 이해하고 생활 습관·식이 요법을 단계별 적용해 인지 기능 유지 방안을 제시한다",
+          "why": "N11 뉴스가 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도해 중년 여성의 뇌노화 관리 필요성을 강조했기 때문이다",
+          "competition": "기존 건강 서적은 일반적인 노화 관리만 다루어 뇌노화에 대한 구체적 데이터와 맞춤형 실천법이 부족하다",
+          "reader": "55세 이상 우울증 진단을 받은 중년 여성",
+          "readerNeed": "뇌노화 속도를 인지하고 일상에서 적용 가능한 관리법을 찾고자 한다",
+          "marketGap": "우울증 환자 뇌노화 속도와 맞춤형 관리법이 체계적으로 정리된 자료가 아직 존재하지 않는다",
+          "differentiation": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
+          "diff": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
+          "toc": [
+            "뇌노화 현상과 원인 분석",
+            "우울증과 뇌노화 연관성 탐구",
+            "생활 습관 점검표 작성법",
+            "맞춤형 식단 설계와 실천법",
+            "인지 기능 유지 운동 프로그램"
+          ],
+          "searchQueries": [
+            "우울증 관리",
+            "뇌노화 예방"
+          ],
+          "bookworthiness": {
+            "durability": "뇌노화는 장기적인 건강 위협으로 6개월 뒤에도 지속적인 관리가 필요하다",
+            "repeatNeed": "우울증 재발 시 뇌노화 관리와 재점검이 꾸준히 요구된다",
+            "expansionPotential": "뇌노화와 우울증 전반을 다루는 200쪽 규모의 확장판이 가능하다",
+            "productDependency": "보통"
+          },
+          "authors": [
+            {
+              "name": "질병관리본부",
+              "career": "《한국여성의 우울증과 만성통증에 대한 심층분석》 저자 · 휴먼컬처아리랑",
+              "why": "YES24에서 이 기획과 인접한 주제의 《한국여성의 우울증과 만성통증에 대한 심층분석》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/18817954",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "류초롱 역",
+              "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
+              "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/110269207",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "양용준 감수",
+              "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
+              "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/110269207",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "질병관리본부",
+          "bestAuthor": "질병관리본부",
+          "authorBrief": "",
+          "headlineCopy": "뇌노화, 지금 바로 멈추세요",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "실수 없이 판단하고 싶다",
+              "바로 적용할 기준이 필요하다"
+            ],
+            "quadrant": {
+              "audience": "대중형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "“뇌노화 속도 인지와 일상 관리법 찾는 데 정보 부족”이라는 상황을 첫 문장에 제시해 독자의 공감을 이끌어낸다",
+            "trust": "뇌노화와 우울증 특성을 결합한 체크리스트와 실제 사례·비교표를 통해 신뢰를 구축한다",
+            "conversion": "무료 정보 나열이 아니라 실천 체크리스트와 식단·운동 가이드를 제공해 구매를 유도한다",
+            "maxDropoff": {
+              "stage": "의심",
+              "problem": "N11 뉴스는 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도했다",
+              "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+              "solution": "목차와 상세페이지에서 뇌노화 지표와 실천 방법을 구체적으로 설명한다"
+            },
+            "positioning": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 필수적인 실전 가이드"
+          },
+          "devilsEditor": {
+            "failureReason": "전문 용어 과다 사용으로 독자 이탈 위험이 있다",
+            "fix": "용어 해설과 쉬운 예시를 추가해 진입 장벽을 낮춘다"
+          },
+          "scores": {
+            "market": 89,
+            "timing": 92,
+            "difference": 95,
+            "author": 86,
+            "marketing": 96,
+            "longtail": 99
+          },
+          "score": 93,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "독자들이 과학 용어에 겁을 낼 수 있다",
+          "riskResponse": "쉽게 이해되는 그래프와 사례 중심 설명으로 진입 장벽을 낮춘다",
+          "judgment": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 반드시 필요한 실전 가이드이다",
+          "evidence": [
+            {
+              "text": "한국여성의 우울증과 만성통증에 대한 심층분석 — 질병관리본부 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/18817954"
+            },
+            {
+              "text": "우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다 - 약사공론",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5"
+            },
+            {
+              "text": "기분을 관리하면 당신도 잘 살 수 있습니다 — 수전 J. 누난 저/류초롱 역/양용준 감수",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/110269207"
+            },
+            {
+              "text": "3분만 바라보면 뇌가 젊어진다 — 히라마쓰 루이 저/김윤희 역",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/136274602"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 90,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "한국여성의 우울증과 만성통증에 대한 심층분석",
+              "author": "질병관리본부 저",
+              "publisher": "휴먼컬처아리랑",
+              "publicationDate": "20150605",
+              "url": "https://www.yes24.com/product/goods/18817954",
+              "matchedQuery": "우울증 관리",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "기분을 관리하면 당신도 잘 살 수 있습니다",
+              "author": "수전 J. 누난 저/류초롱 역/양용준 감수",
+              "publisher": "아날로그(글담)",
+              "publicationDate": "20220710",
+              "url": "https://www.yes24.com/product/goods/110269207",
+              "matchedQuery": "우울증 관리",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "3분만 바라보면 뇌가 젊어진다",
+              "author": "히라마쓰 루이 저/김윤희 역",
+              "publisher": "쌤앤파커스",
+              "publicationDate": "20241113",
+              "url": "https://www.yes24.com/product/goods/136274602",
+              "matchedQuery": "뇌노화 예방",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-27T23:43:15.634Z",
+            "queries": [
+              "우울증 관리",
+              "뇌노화 예방"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 1
+        },
+        {
+          "type": "법률",
+          "field": "법률",
+          "title": "AI 저작물 학습 공정이용 가이드북",
+          "concept": "AI 학습용 데이터 선정·검증·공정이용 절차를 단계별 매뉴얼로 제공하고 사례 기반 위험 회피 전략을 제시한다",
+          "why": "N13 뉴스가 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 제시해 신입 직원이 법적 기준을 파악해야 함을 보여주었기 때문이다",
+          "competition": "기존 저작권 서적은 일반 원칙만 다루어 AI 특수 상황에 대한 적용 방법이 부족하다",
+          "reader": "AI 스타트업에서 저작권 담당을 맡은 신입 직원",
+          "readerNeed": "AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해하고 싶다",
+          "marketGap": "AI 학습 데이터에 대한 구체적 공정이용 가이드가 현시점에 부재하다",
+          "differentiation": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
+          "diff": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
+          "toc": [
+            "AI와 저작권 기본 개념 정리",
+            "공정이용 요건 상세 분석",
+            "데이터 유형별 적용 가이드라인",
+            "사례별 위험 평가와 대응 전략",
+            "법적 분쟁 시 대응 매뉴얼"
+          ],
+          "searchQueries": [
+            "AI 저작권",
+            "공정이용 가이드"
+          ],
+          "bookworthiness": {
+            "durability": "AI 저작권 이슈는 지속적으로 변동해 장기적인 관리와 업데이트가 필요하다",
+            "repeatNeed": "새로운 데이터마다 공정이용 검토가 반복적으로 요구된다",
+            "expansionPotential": "AI 법제 전반을 다루는 200쪽 규모의 확장판이 가능하다",
+            "productDependency": "낮음"
+          },
+          "authors": [
+            {
+              "name": "정지우",
+              "career": "《AI, 글쓰기, 저작권》 저자 · 마름모",
+              "why": "YES24에서 이 기획과 인접한 주제의 《AI, 글쓰기, 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/189007418",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "김경숙",
+              "career": "《AI 학습·생성과 저작권》 저자 · 커뮤니케이션북스",
+              "why": "YES24에서 이 기획과 인접한 주제의 《AI 학습·생성과 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/189430122",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "정지우",
+          "bestAuthor": "정지우",
+          "authorBrief": "",
+          "headlineCopy": "AI 저작권, 이제 걱정 없이",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "실수 없이 판단하고 싶다",
+              "바로 적용할 기준이 필요하다"
+            ],
+            "quadrant": {
+              "audience": "대중형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "“AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해해야 한다”는 상황을 첫 문장에 제시한다",
+            "trust": "전문 변호사 의견과 최신 판례 요약을 통해 신뢰성을 확보한다",
+            "conversion": "무료 정보 나열이 아니라 데이터 유형별 체크리스트와 실제 사례 분석을 제공해 구매를 유도한다",
+            "maxDropoff": {
+              "stage": "의심",
+              "problem": "N13 뉴스는 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 보도했다",
+              "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+              "solution": "목차와 상세페이지에서 AI 데이터 선정·검증·공정이용 절차를 구체적으로 설명한다"
+            },
+            "positioning": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 필수적인 실전 매뉴얼이다"
+          },
+          "devilsEditor": {
+            "failureReason": "법률 내용이 지나치게 추상적이라 독자 이해가 어렵다",
+            "fix": "구체 사례와 체크리스트를 강화해 실무 적용성을 높인다"
+          },
+          "scores": {
+            "market": 89,
+            "timing": 96,
+            "difference": 91,
+            "author": 82,
+            "marketing": 96,
+            "longtail": 96
+          },
+          "score": 92,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "법적 해석 차이로 독자가 혼란을 느낄 수 있다",
+          "riskResponse": "전문 변호사 의견과 최신 판례 요약을 제공해 혼란을 최소화한다",
+          "judgment": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 반드시 필요한 실전 매뉴얼이다",
+          "evidence": [
+            {
+              "text": "AI, 글쓰기, 저작권 — 정지우 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/189007418"
+            },
+            {
+              "text": "[2027년 AI와 저작권] “AI 저작물 학습, ‘공정이용’과 ‘유도침해’ 결론 나온다” - IPDaily",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOUElJRm9qS1k0X0dfc25tNjMxSTlvMnNHYzAtYnZFcHYzaGRuMUxoQ3QxMUJhdjBSQ3A4cjZkakM4M2txeEV4d0d6cnRUbDYzc3pvTlAzUm9Oc3U4WWRTYzNKYU1SaHY2alVybF8xRDJXU2tHeHpXS1MxMHNKN1VOQ1dYdV9IRDhUbGh5Qm1EN3F4Z2VEdlRXaWpReDdQOTM2MHhCcUNPLXRXcmJBd1MxOTNJU0JaT3JRbEJIVXdoSk5TUEJWSjcyRGpHLTlUY0FZeGYwUkRjMUJfVmljZHFxQVlKMVZ4S3FpQ1pwQnFBVzBmRjRWT0EwdkdMdE40d3RfZm56dUJUSzNDU3dKRFJxUE1VZFpUOVJ6SE9vQUVrb0pRSUczc3E1X3NabjlOQzRnTjN6d3k1TjZaLXZCR2VsZEJFT0NjcmIxaWRsaUQ5NUdCLXpCb2w1OGxZRQ?oc=5"
+            },
+            {
+              "text": "AI 학습·생성과 저작권 — 김경숙 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/189430122"
+            },
+            {
+              "text": "AI 광고 마케팅 시대의 저작권 — 조광익 저(AI활용)",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/192498910"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 100,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "AI, 글쓰기, 저작권",
+              "author": "정지우 저",
+              "publisher": "마름모",
+              "publicationDate": "20260518",
+              "url": "https://www.yes24.com/product/goods/189007418",
+              "matchedQuery": "AI 저작권",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "AI 학습·생성과 저작권",
+              "author": "김경숙 저",
+              "publisher": "커뮤니케이션북스",
+              "publicationDate": "20260515",
+              "url": "https://www.yes24.com/product/goods/189430122",
+              "matchedQuery": "AI 저작권",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "AI 광고 마케팅 시대의 저작권",
+              "author": "조광익 저(AI활용)",
+              "publisher": "BOOKK(부크크)",
+              "publicationDate": "20260615",
+              "url": "https://www.yes24.com/product/goods/192498910",
+              "matchedQuery": "AI 저작권",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-27T23:43:16.187Z",
+            "queries": [
+              "AI 저작권",
+              "공정이용 가이드"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 2
+        },
+        {
+          "type": "정책",
+          "field": "정책",
+          "title": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
+          "concept": "2027년 개편된 생활정책 내용과 대상, 신청 방법을 단계별로 정리하고 서식 예시와 현장 인터뷰 사례를 제공해 빠른 혜택 확보 방안을 제시한다",
+          "why": "N14 뉴스가 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 전해 중소기업 운영자가 정책 활용에 어려움을 겪을 가능성을 보여주었기 때문이다",
+          "competition": "기존 정책 안내서는 일반적인 정책 설명에 머물러 구체적인 신청 절차와 서류 준비 방법이 부족하다",
+          "reader": "경기도 내 중소기업 운영자·프리랜서",
+          "readerNeed": "새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다",
+          "marketGap": "경기도 정책을 실제 사업에 적용하는 실무 가이드가 현재 부족하다",
+          "differentiation": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
+          "diff": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
+          "toc": [
+            "생활정책 개편 개요와 핵심 변화",
+            "지원 대상 기업 및 지원 내용 상세",
+            "신청 절차와 필요한 서류 준비 방법",
+            "성공 사례 인터뷰와 실전 팁",
+            "FAQ와 최신 업데이트 안내"
+          ],
+          "searchQueries": [
+            "경기도 정책",
+            "생활지원 신청"
+          ],
+          "bookworthiness": {
+            "durability": "정책 변화는 지속적으로 발생해 장기적인 활용과 업데이트가 필요하다",
+            "repeatNeed": "새 정책마다 최신 정보를 반영한 업데이트가 요구된다",
+            "expansionPotential": "다른 지방자치단체 정책까지 확대해 200쪽 규모의 종합 가이드가 가능하다",
+            "productDependency": "보통"
+          },
+          "authors": [
+            {
+              "name": "김준경 등저",
+              "career": "《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자 · 경기개발연구원",
+              "why": "YES24에서 이 기획과 인접한 주제의 《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/24447352",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "편집부",
+              "career": "《경기도 재개발 재건축 정책수립 방안연구》 저자 · 경기개발연구원",
+              "why": "YES24에서 이 기획과 인접한 주제의 《경기도 재개발 재건축 정책수립 방안연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/80979280",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            },
+            {
+              "name": "이외희 등저",
+              "career": "《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자 · 경기개발연구원",
+              "why": "YES24에서 이 기획과 인접한 주제의 《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+              "url": "https://www.yes24.com/product/goods/24419233",
+              "verification": "YES24 검색 결과의 실제 저자명"
+            }
+          ],
+          "author": "김준경 등저",
+          "bestAuthor": "김준경 등저",
+          "authorBrief": "",
+          "headlineCopy": "경기도 정책, 바로 활용하라",
+          "marketingStrategy": {
+            "sampleBreadth": "보통",
+            "coreDesires": [
+              "실수 없이 판단하고 싶다",
+              "바로 적용할 기준이 필요하다"
+            ],
+            "quadrant": {
+              "audience": "대중형",
+              "mode": "정보·신뢰형"
+            },
+            "acquisition": "“새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다”는 상황을 첫 문장에 제시한다",
+            "trust": "현장 인터뷰와 실제 서식 템플릿을 통해 신뢰성을 확보한다",
+            "conversion": "무료 정보 나열이 아니라 신청 서식 템플릿과 성공 사례를 제공해 구매를 유도한다",
+            "maxDropoff": {
+              "stage": "의심",
+              "problem": "N14 뉴스는 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 보도했다",
+              "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+              "solution": "목차와 상세페이지에서 정책 개요와 신청 절차를 구체적으로 설명한다"
+            },
+            "positioning": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 실전 적용이 가능한 필수 도서이다"
+          },
+          "devilsEditor": {
+            "failureReason": "정책 업데이트가 반영되지 않아 정보가 오래될 위험이 있다",
+            "fix": "온라인 업데이트 링크와 정기 개정 알림 시스템을 구축한다"
+          },
+          "scores": {
+            "market": 89,
+            "timing": 96,
+            "difference": 91,
+            "author": 86,
+            "marketing": 96,
+            "longtail": 96
+          },
+          "score": 92,
+          "stars": "★★★★★",
+          "verdict": "",
+          "risk": "정책 변경 시 최신 정보를 유지하기 어려울 수 있다",
+          "riskResponse": "온라인 업데이트 링크와 정기 개정 알림을 제공해 최신성을 보장한다",
+          "judgment": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 반드시 필요한 실전 적용 매뉴얼이다",
+          "evidence": [
+            {
+              "text": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구 — 김준경 등저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/24447352"
+            },
+            {
+              "text": "집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활정책' 개편 - 전자신문",
+              "kind": "뉴스 자료",
+              "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQMVZQZHZnMHRIM2pRLUJQRHFkYlVra0ZacnVVWlFRRFB1cUI1cGhsVkVJS3ZDdWtHWERtVktuS3ZXQ0tlOGUySHFRWnRJZw?oc=5"
+            },
+            {
+              "text": "경기도 재개발 재건축 정책수립 방안연구 — 편집부 저",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/80979280"
+            },
+            {
+              "text": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구 — 편집부",
+              "kind": "YES24 경쟁서 검증",
+              "url": "https://www.yes24.com/product/goods/4420329"
+            }
+          ],
+          "sourceChannels": [
+            "yes24",
+            "google-news"
+          ],
+          "crossSourceCount": 2,
+          "fallbackCardComplete": true,
+          "historicalQualityScore": 100,
+          "titleAudit": {
+            "status": "checked",
+            "checked": 0,
+            "collision": false,
+            "kind": "",
+            "similarity": 0,
+            "match": "",
+            "matchAuthor": ""
+          },
+          "similarBooks": [
+            {
+              "title": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구",
+              "author": "김준경 등저",
+              "publisher": "경기개발연구원",
+              "publicationDate": "20111201",
+              "url": "https://www.yes24.com/product/goods/24447352",
+              "matchedQuery": "경기도 정책",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "경기도 재개발 재건축 정책수립 방안연구",
+              "author": "편집부 저",
+              "publisher": "경기개발연구원",
+              "publicationDate": "20021101",
+              "url": "https://www.yes24.com/product/goods/80979280",
+              "matchedQuery": "경기도 정책",
+              "verification": "YES24 검색 결과"
+            },
+            {
+              "title": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구",
+              "author": "편집부",
+              "publisher": "경기개발연구원",
+              "publicationDate": "20100601",
+              "url": "https://www.yes24.com/product/goods/4420329",
+              "matchedQuery": "경기도 정책",
+              "verification": "YES24 검색 결과"
+            }
+          ],
+          "marketAuthorEnrichment": {
+            "status": "ready",
+            "version": "v2.15.71-yes24-verified",
+            "updatedAt": "2026-12-27T23:43:16.545Z",
+            "queries": [
+              "경기도 정책",
+              "생활지원 신청"
+            ],
+            "resultCount": 3,
+            "errors": []
+          },
+          "realEditorialGate": {
+            "ok": true,
+            "policy": "v2.15.118-grounded-producer-consumer-parity"
+          },
+          "rank": 3
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "planDay": "2026-12-27",
@@ -46444,1856 +47030,9 @@
         "file": "cardnews/2026-10-22.json",
         "cardCount": 6
       }
-    },
-    {
-      "date": "2026-10-21",
-      "planDay": "2026-10-21",
-      "planSetId": "zps-20261021-9e255cb1",
-      "generatedAt": "2026-10-21T10:34:29.376Z",
-      "publishedAt": "2026-10-21T10:35:13.317Z",
-      "publisher": "emperor-court-worker",
-      "publisherVersion": "v2.15.119",
-      "morningEdition": {
-        "day": "2026-10-21",
-        "planSetId": "zps-20261021-9e255cb1",
-        "titles": [
-          "독서 후 행동 계획",
-          "영상 공개 전 확인하기",
-          "서버비 예산하기"
-        ],
-        "generationMode": "historical-high-quality-atomic",
-        "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-        "hqReady": true,
-        "contentRevision": "zcr-b916c241",
-        "hqVerifiedBy": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-        "sealedAt": "2026-10-21T10:34:56.450Z",
-        "build": "v2.15.119",
-        "hqUpgradedAt": "2026-10-21T10:34:56.676Z",
-        "hqVerificationError": ""
-      },
-      "title": "제갈량의 출판 기획 3선",
-      "intro": [
-        "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 독서·자기계발 · 미디어·생활윤리 · 기술·서비스 운영을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
-      ],
-      "model": "@cf/meta/llama-3.3-70b-instruct-fp8-fast",
-      "pipeline": "v2.15.71-historical-high-quality-preserve",
-      "generationMode": "historical-high-quality-atomic",
-      "generationLabel": "",
-      "sourceSnapshotAt": "2026-10-21T10:34:25.144Z",
-      "inputFreshness": {
-        "fresh": false,
-        "newsFresh": false,
-        "bestsellerFresh": true,
-        "newsUpdatedAt": "2026-10-21T09:39:44.513Z",
-        "staleAdvisors": [
-          "sima",
-          "zhou",
-          "pang",
-          "cheng",
-          "xunyu",
-          "xunyou"
-        ],
-        "bestsellerUpdatedAt": "2026-10-21T00:05:31.886Z",
-        "bestsellerDataDate": "2026-10-20",
-        "stale": true,
-        "checkedAt": "2026-10-21T10:34:29.376Z",
-        "policy": "confirm-and-mark",
-        "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
-      },
-      "plans": [
-        {
-          "type": "독서·자기계발",
-          "field": "독서·자기계발",
-          "title": "독서 후 행동 계획",
-          "concept": "독서량 대신 달라진 행동을 기록하는 실행 독서법",
-          "why": "평범한 행동과 매일 반복하는 태도를 강조한 강연 기사가 독서를 실행으로 이어 보는 계기가 된다.",
-          "competition": "독서법과 습관 형성 도서 사이에서, 읽은 내용을 업무에 적용하고 그 결과까지 검토하는 흐름으로 구별한다.",
-          "reader": "퇴근 후 책을 읽지만 배운 내용을 업무에 옮기지 못하는 직장인",
-          "readerNeed": "좋은 문장에 밑줄을 친 다음 날, 회의와 보고서에서 무엇을 바꿀지 정하지 못해 같은 독서를 되풀이한다.",
-          "marketGap": "문장 수집과 완독 기록만으로는 업무에서 바꿀 행동을 고르기 어렵다. 읽기와 실행 사이의 결정을 다룰 안내가 필요하다.",
-          "differentiation": "문장을 업무 질문으로 번역하는 기록지, 다음 회의에서 할 작은 실험, 실행 후 비교표를 차례로 연결해 독서의 흔적을 실제 산출물에 남긴다.",
-          "diff": "문장을 업무 질문으로 번역하는 기록지, 다음 회의에서 할 작은 실험, 실행 후 비교표를 차례로 연결해 독서의 흔적을 실제 산출물에 남긴다.",
-          "toc": [
-            "좋았던 문장 옆에 내 문제를 적기",
-            "내일 바꿀 행동 하나만 고르기",
-            "회의와 보고서에서 작게 시험하기",
-            "실행 전후의 차이를 기록하기",
-            "남은 질문으로 다음 책 고르기"
-          ],
-          "searchQueries": [
-            "독서 실천",
-            "업무 습관"
-          ],
-          "bookworthiness": {
-            "durability": "읽은 것을 업무에 적용하지 못하는 문제는 유행하는 책이나 도구가 바뀌어도 남는다. 읽은 뒤의 판단에 집중한다.",
-            "repeatNeed": "새 책을 읽거나 업무를 맡을 때 적용할 행동을 골라야 하므로 같은 기록 구조를 반복해서 쓴다.",
-            "expansionPotential": "독서 전 질문부터 문장 선택, 업무 실험, 결과 검토, 다음 책 선택까지 사례와 기록지를 묶어 실용서로 확장한다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "유성훈",
-              "career": "《독서 국가 시대 우리 아이 독서 고민 상담소》 저자 · 교육과실천",
-              "why": "YES24에서 이 기획과 인접한 주제의 《독서 국가 시대 우리 아이 독서 고민 상담소》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/197676364",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "정유진",
-              "career": "《독서 국가 시대 우리 아이 독서 고민 상담소》 저자 · 교육과실천",
-              "why": "YES24에서 이 기획과 인접한 주제의 《독서 국가 시대 우리 아이 독서 고민 상담소》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/197676364",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "이진영",
-              "career": "《독서 국가 시대 우리 아이 독서 고민 상담소》 저자 · 교육과실천",
-              "why": "YES24에서 이 기획과 인접한 주제의 《독서 국가 시대 우리 아이 독서 고민 상담소》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/197676364",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "유성훈",
-          "bestAuthor": "유성훈",
-          "authorBrief": "",
-          "headlineCopy": "완독 기록 다음에 달라진 행동을 남기세요",
-          "marketingStrategy": {
-            "sampleBreadth": "보통",
-            "coreDesires": [
-              "읽은 것을 내 일에서 써먹고 싶다",
-              "독서가 쌓인 만큼 달라진 나를 확인하고 싶다"
-            ],
-            "quadrant": {
-              "audience": "대중형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "직장인 독서 모임과 업무 기록 커뮤니티에 한 문장을 실제 회의의 질문으로 바꾼 사례를 연재해 독자를 만난다.",
-            "trust": "참여 독자의 동의를 받아 적용 전후 기록을 대조하고, 실행에 실패한 사례와 수정 과정도 함께 공개한다.",
-            "conversion": "한 문장을 내일의 행동으로 바꾸는 기록지와 회의 적용 예시를 미리 제공해 독자가 자신의 책으로 시험하게 한다.",
-            "maxDropoff": {
-              "stage": "탐색",
-              "problem": "또 하나의 독서 의욕 자극서라고 느끼면 이미 책이 많은 독자가 구매를 미룬다.",
-              "objection": "독서 기록장을 더 채우는 일만 늘고 바쁜 일상은 달라지지 않을 것이라고 생각한다.",
-              "solution": "독서 시간을 늘리지 않고 다음 회의의 질문 하나를 바꾼 전후 기록을 견본 원고에서 보여준다."
-            },
-            "positioning": "독서량을 관리하는 기록장이 아니라 읽은 문장을 자기 일의 작은 변화로 연결하는 실행 독서 실습서다."
-          },
-          "devilsEditor": {
-            "failureReason": "유명인의 독서 성공담을 되풀이하면 평범한 직장인에게 실질적인 적용 경로가 보이지 않는다.",
-            "fix": "유명인의 경력 소개는 덜고 직무별 작은 실험과 실패 기록을 중심으로 장마다 실제 사용 장면을 구성한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 92,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 93,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "독서 효과를 성과 수치로만 재단하는 책으로 보일 수 있다.",
-          "riskResponse": "업무 개선 사례와 함께 생각이 바뀐 과정도 기록하고, 실패한 실험의 배움까지 같은 비중으로 싣는다.",
-          "judgment": "책을 꾸준히 읽어도 제자리라고 느끼는 직장인이 바로 시험할 도구가 있다. 완독을 독려하는 책보다 읽기와 행동 사이를 연결하는 실천서로 편집한다.",
-          "evidence": [
-            {
-              "text": "독서 국가 시대 우리 아이 독서 고민 상담소 — 유성훈,정유진,이진영,김지미,이승주 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/197676364"
-            },
-            {
-              "text": "[공연장에서 만난 사람] 개그맨 출신 작가 고명환 “평범한 행동도 매일 반복하면 비범함이 된다” - 영남일보",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9UdjVJMHpKVXRORXpqdmtBTFdDWTN2UXVxMU51emFXbHFZYm9jbnh4cnRWeDhYTEI3djI1aVdtZi1iOFAwQ2FUYVVuQW4tYTVGcW9GREkzbnh0Q1FvV2V5djh4UQ?oc=5"
-            },
-            {
-              "text": "독서교육의 이론과 실천 — 한국독서교육학회 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/103397797"
-            },
-            {
-              "text": "16년 차 월급쟁이, 2년 만에 경제적 자유를 얻은 실천 독서법 — 독서부자 낙숫물 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/102700784"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 92,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 1,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "독서 국가 시대 우리 아이 독서 고민 상담소",
-              "author": "유성훈,정유진,이진영,김지미,이승주 저",
-              "publisher": "교육과실천",
-              "publicationDate": "20261016",
-              "url": "https://www.yes24.com/product/goods/197676364",
-              "matchedQuery": "독서 실천",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "독서교육의 이론과 실천",
-              "author": "한국독서교육학회 저",
-              "publisher": "박이정출판사",
-              "publicationDate": "20210827",
-              "url": "https://www.yes24.com/product/goods/103397797",
-              "matchedQuery": "독서 실천",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "16년 차 월급쟁이, 2년 만에 경제적 자유를 얻은 실천 독서법",
-              "author": "독서부자 낙숫물 저",
-              "publisher": "청림출판",
-              "publicationDate": "20210729",
-              "url": "https://www.yes24.com/product/goods/102700784",
-              "matchedQuery": "독서 실천",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-21T10:32:49.836Z",
-            "queries": [
-              "독서 실천",
-              "업무 습관"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 1,
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f4e74b5f-c309-4205-868e-9365723d3363/pitt_abider_sep26_melissa-dias-mandoly_art-sarah-jerrett.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "pitt abider",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽이 '읽기에서 실행으로의 전환'이라는 역동적 과정을 시각화하기에 유용함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1750701559145-E1ZEJPHR0VI62VVLM2UX/header_jun25.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, June 2025",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "텍스트 중심의 레이아웃과 여백 활용은 실행과 기록을 강조하는 실용서의 정갈한 느낌을 전달하기에 유효한 시각 원리임",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 2,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1719068039122-O1QAO3G32S2IA5TMKCFD/9781950539970_FC.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "The Avian Hourglass - An Interview with Author Lindsey Drager and Designer Steven Seighman",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 타이포의 결합이 '읽기에서 실행으로의 전환'이라는 역동적 과정을 시각화하기에 유용함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 2,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f4e74b5f-c309-4205-868e-9365723d3363/pitt_abider_sep26_melissa-dias-mandoly_art-sarah-jerrett.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "pitt abider",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽이 '읽기에서 실행으로의 전환'이라는 역동적 과정을 시각화하기에 유용함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1750701559145-E1ZEJPHR0VI62VVLM2UX/header_jun25.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "University Press Coverage, June 2025",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "텍스트 중심의 레이아웃과 여백 활용은 실행과 기록을 강조하는 실용서의 정갈한 느낌을 전달하기에 유효한 시각 원리임",
-              "gemmaScore": 69,
-              "gemmaTopicFit": 30,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 2,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1719068039122-O1QAO3G32S2IA5TMKCFD/9781950539970_FC.jpg",
-              "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-              "title": "The Avian Hourglass - An Interview with Author Lindsey Drager and Designer Steven Seighman",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 타이포의 결합이 '읽기에서 실행으로의 전환'이라는 역동적 과정을 시각화하기에 유용함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 50,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 2,
-              "styleScore": 60,
-              "query": "reading writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-b916c241",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:34:48.973Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 14,
-              "preShortlistCount": 8,
-              "eligibleCount": 8,
-              "scannedCount": 8,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 4,
-              "assessedCount": 4,
-              "selectedCount": 3,
-              "metadataHqRecovery": 0,
-              "expandedRecovery": null,
-              "assessmentSummary": [
-                {
-                  "title": "University Press Coverage, June 2025",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "genre",
-                  "topic": 30,
-                  "genre": 50,
-                  "design": 85,
-                  "score": 69,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 199328,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "The Avian Hourglass - An Interview with Author Lindsey Drager and Designer Steven Seighman",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "design",
-                  "topic": 35,
-                  "genre": 50,
-                  "design": 85,
-                  "score": 71,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 357770,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "northwestern blow yourself up",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "",
-                  "topic": 20,
-                  "genre": 40,
-                  "design": 85,
-                  "score": 65,
-                  "selected": false,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 59088,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "pitt abider",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "topic",
-                  "topic": 35,
-                  "genre": 50,
-                  "design": 85,
-                  "score": 71,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 99740,
-                  "error": "",
-                  "rawPreview": ""
-                }
-              ]
-            }
-          },
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:34:50.467Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "heist",
-              "label": "하이스트형",
-              "tone": "직설·후킹형",
-              "flow": [
-                "강한 선언",
-                "공감",
-                "구체적 증상",
-                "판단 기준",
-                "해결",
-                "강한 결론"
-              ]
-            },
-            "bookTitle": "독서 후 행동 계획",
-            "provider": "gemini",
-            "aiCards": 6,
-            "fallback": false,
-            "fallbackReason": "",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "강한 선언",
-                "headline": "밑줄만 긋는 독서는\n시간 낭비다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "009",
-                "sceneCategory": "cover",
-                "source": "ai"
-              },
-              {
-                "index": 2,
-                "role": "warning",
-                "beat": "공감",
-                "headline": "퇴근 후 매일 읽어도\n내일은 변하지 않는다",
-                "body": "어제 읽은 문장은 출근길에 잊힌다.",
-                "accent": "yellow",
-                "sceneId": "021",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 3,
-                "role": "warning",
-                "beat": "구체적 증상",
-                "headline": "좋은 구절을 옮겨 적고,\n고개를 끄덕이고,\n책장을 덮고 끝낸다면",
-                "body": "그것은 공부가 아니라 구경이다.",
-                "accent": "yellow",
-                "sceneId": "022",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "판단 기준",
-                "headline": "독서의 결과는\n권수가 아니라\n내일의 행동이다",
-                "body": "바뀐 행동이 없다면 읽지 않은 것과 같다.",
-                "accent": "yellow",
-                "sceneId": "019",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "해결",
-                "headline": "내일 회의에서 쓸\n질문 하나로 바꿔라",
-                "body": "문장을 적지 말고 할 일을 적어라.",
-                "accent": "yellow",
-                "sceneId": "039",
-                "sceneCategory": "fix",
-                "source": "ai"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "강한 결론",
-                "headline": "책장을 덮은 뒤\n움직이지 않으면\n아무것도 남지 않는다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "049",
-                "sceneCategory": "final",
-                "source": "ai"
-              }
-            ],
-            "sourceRevision": "zcr-b916c241"
-          }
-        },
-        {
-          "type": "미디어·생활윤리",
-          "field": "미디어·생활윤리",
-          "title": "영상 공개 전 확인하기",
-          "concept": "일상 영상에 등장하는 사람의 관점으로 촬영과 편집을 다시 살피고, 공개 범위를 협의하며 원치 않는 노출 요청에 대응하는 판단 순서를 익힌다.",
-          "why": "영상 공개 논란 뒤 유튜브 영상이 삭제됐다는 보도는 공개 전 판단을 돌아보게 한다. 개별 인물의 책임을 단정하지 않고 일상 창작자가 타인의 노출을 결정하는 순간을 다룬다.",
-          "competition": "영상 제작 기술과 채널 성장법을 다룬 책과 구별해, 함께 담긴 사람의 입장에서 공개 여부를 판단하는 데 집중한다.",
-          "reader": "가족과 이웃의 일상을 영상으로 공개하는 초보 창작자",
-          "readerNeed": "편집을 마치고 업로드를 누르려는 순간, 누가 불편해질지와 어떤 장면을 덜어낼지 판단하기 어렵다.",
-          "marketGap": "화질과 편집을 잘해도 타인의 노출을 어디까지 줄일지는 별도 문제다. 게시 전 대화와 편집 결정을 연결할 안내가 필요하다.",
-          "differentiation": "등장인물별 노출 지도, 촬영 전 확인할 대화 문장, 장면 점검표와 공개 뒤 요청 대응 기록을 한 편의 영상 제작 흐름에 맞춰 제공한다.",
-          "diff": "등장인물별 노출 지도, 촬영 전 확인할 대화 문장, 장면 점검표와 공개 뒤 요청 대응 기록을 한 편의 영상 제작 흐름에 맞춰 제공한다.",
-          "toc": [
-            "카메라 밖 사람의 입장을 적기",
-            "찍기 전에 공개 범위를 상의하기",
-            "얼굴 밖에도 남는 단서 지우기",
-            "업로드 전 장면별로 다시 고르기",
-            "불편하다는 연락을 받은 뒤 대응하기"
-          ],
-          "searchQueries": [
-            "유튜브 윤리",
-            "디지털 시민"
-          ],
-          "bookworthiness": {
-            "durability": "플랫폼이 바뀌어도 타인의 일상을 어디까지 공개할지 결정하는 문제는 계속된다. 관계와 판단의 원칙을 다룬다.",
-            "repeatNeed": "새로운 사람이 등장할 때마다 촬영과 공개 범위를 정해야 하므로 영상 제작 과정에서 반복해 참고한다.",
-            "expansionPotential": "가족 행사와 여행, 가게 방문 등 상황별 대화와 편집 사례를 비교하고 요청 대응 연습을 더해 실용서로 구성한다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "김민수 편저",
-              "career": "《2020 좀 많이 알찬 생활과 윤리》 저자 · 가치산책",
-              "why": "YES24에서 이 기획과 인접한 주제의 《2020 좀 많이 알찬 생활과 윤리》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/89937265",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "하영희",
-              "career": "《생각하는 어린이 시리즈(사회편) 7-9권 세트 (전 3권) : 불평등, 디지털 시민, 세계 지리》 저자 · 리틀씨앤톡(전집)",
-              "why": "YES24에서 이 기획과 인접한 주제의 《생각하는 어린이 시리즈(사회편) 7-9권 세트 (전 3권) : 불평등, 디지털 시민, 세계 지리》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/134781281",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "황다솜",
-              "career": "《스마트폰에서 찾은 디지털 시민 이야기》 저자 · 리틀씨앤톡",
-              "why": "YES24에서 이 기획과 인접한 주제의 《스마트폰에서 찾은 디지털 시민 이야기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/118499920",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "김민수 편저",
-          "bestAuthor": "김민수 편저",
-          "authorBrief": "",
-          "headlineCopy": "내 기록에 함께 담긴 사람을 먼저 생각하세요",
-          "marketingStrategy": {
-            "sampleBreadth": "보통",
-            "coreDesires": [
-              "기록 때문에 가까운 사람과 다투고 싶지 않다",
-              "영상을 공개한 뒤 후회할 장면을 미리 줄이고 싶다"
-            ],
-            "quadrant": {
-              "audience": "니치형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "영상 제작 동호회와 가족 기록 모임에 얼굴을 가려도 알아볼 가상 장면을 제시하고 공개 판단을 묻는다.",
-            "trust": "창작자와 등장인물의 관점을 나란히 검토하고, 대응 문장이 상대의 요청을 왜곡하지 않는지 점검한다.",
-            "conversion": "업로드 전 장면 점검표와 촬영 범위를 상의하는 대화 견본을 제공해 독자가 자신의 영상 한 편을 실제로 검토하게 한다.",
-            "maxDropoff": {
-              "stage": "탐색",
-              "problem": "규칙과 금지 사항만 잔뜩 나열해 창작 의욕을 꺾는 책으로 보이면 독자가 떠난다.",
-              "objection": "얼굴만 가리면 되는 문제를 지나치게 어렵게 설명한다고 여길 수 있다.",
-              "solution": "목소리와 장소 단서가 남은 가상 영상을 전후로 비교하고 공개 범위를 합의한 대화 예시를 보여준다."
-            },
-            "positioning": "채널 성장의 요령보다 촬영과 공개의 결정 순간에 함께 담긴 사람과 관계를 지키는 생활 미디어 안내서다."
-          },
-          "devilsEditor": {
-            "failureReason": "사건을 자극적으로 재현하거나 법적 책임을 단정하면 관계를 살피는 책의 목적이 흐려진다.",
-            "fix": "사건 해설을 줄이고 창작자와 등장인물의 요구를 비교하는 가상 장면과 대화 연습으로 원고를 구성한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 96,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 94,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "법률 상식을 나열하거나 논란이 된 개인을 비판하는 책으로 흐를 위험이 있다.",
-          "riskResponse": "특정 사건의 책임 판단을 피하고 가상 상황과 대화를 중심에 둔다. 법률 해설은 필요한 범위만 별도 검토한다.",
-          "judgment": "촬영과 공개가 쉬워진 환경에서 관계를 지키며 기록하고 싶은 독자를 위한 책이다. 처벌의 공포보다 공개 전 대화와 편집의 선택을 구체적으로 안내해야 한다.",
-          "evidence": [
-            {
-              "text": "2020 좀 많이 알찬 생활과 윤리 — 김민수 편저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/89937265"
-            },
-            {
-              "text": "박위, KTX 영상 공개 논란 후 또다시 유튜브 영상 삭제했다…구독자 93만 명대로 추락 - 톱스타뉴스",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tdWRvd216aC1ORVhsSHVRLXlhTWZNZW01Z29JWGxiU0kyZDV1ZkRHQVlQelB1ckY1ZDZsbDljVnhMVXduRlZ4bm0wMmx2X3VRZXFuTnZ5UmFXV0o4QmtXZnFTNHFrX0tJZGdOR0tZakVkZw?oc=5"
-            },
-            {
-              "text": "생각하는 어린이 시리즈(사회편) 7-9권 세트 (전 3권) : 불평등, 디지털 시민, 세계 지리 — 하영희 외",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/134781281"
-            },
-            {
-              "text": "스마트폰에서 찾은 디지털 시민 이야기 — 황다솜 글/이진아 그림",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/118499920"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 100,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 0,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "2020 좀 많이 알찬 생활과 윤리",
-              "author": "김민수 편저",
-              "publisher": "가치산책",
-              "publicationDate": "20200413",
-              "url": "https://www.yes24.com/product/goods/89937265",
-              "matchedQuery": "유튜브 윤리",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "생각하는 어린이 시리즈(사회편) 7-9권 세트 (전 3권) : 불평등, 디지털 시민, 세계 지리",
-              "author": "하영희 외",
-              "publisher": "리틀씨앤톡(전집)",
-              "publicationDate": "20240430",
-              "url": "https://www.yes24.com/product/goods/134781281",
-              "matchedQuery": "디지털 시민",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "스마트폰에서 찾은 디지털 시민 이야기",
-              "author": "황다솜 글/이진아 그림",
-              "publisher": "리틀씨앤톡",
-              "publicationDate": "20230425",
-              "url": "https://www.yes24.com/product/goods/118499920",
-              "matchedQuery": "디지털 시민",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-21T10:32:51.309Z",
-            "queries": [
-              "유튜브 윤리",
-              "디지털 시민"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 2,
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:34:50.467Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "film",
-              "label": "필름형",
-              "tone": "감성 매거진형",
-              "flow": [
-                "감성 문장",
-                "장면",
-                "감정",
-                "관점 전환",
-                "수용",
-                "여운"
-              ]
-            },
-            "bookTitle": "영상 공개 전 확인하기",
-            "provider": "gemini",
-            "aiCards": 6,
-            "fallback": false,
-            "fallbackReason": "",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "감성 문장",
-                "headline": "모두가 웃고 있어도\n올리지 못했다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "006",
-                "sceneCategory": "cover",
-                "source": "ai"
-              },
-              {
-                "index": 2,
-                "role": "analysis",
-                "beat": "장면",
-                "headline": "편집창 불빛 아래\n지인의 웃는 얼굴을\n한참 동안 멈춰 둔다",
-                "body": "화면 속 표정이 문득 낯설게 보인다.",
-                "accent": "yellow",
-                "sceneId": "019",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 3,
-                "role": "warning",
-                "beat": "감정",
-                "headline": "재미있게 찍었지만\n올려도 괜찮을지\n손가락이 머뭇거린다",
-                "body": "사소한 일상이 누군가에겐 짐이 된다.",
-                "accent": "yellow",
-                "sceneId": "024",
-                "sceneCategory": "warning",
-                "source": "ai"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "관점 전환",
-                "headline": "기록하고 싶은 마음과\n지켜주고 싶은 마음은\n늘 부딪히기 마련이다",
-                "body": "화면 밖 사람의 하루를 먼저 생각한다.",
-                "accent": "yellow",
-                "sceneId": "011",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "수용",
-                "headline": "업로드 버튼 대신\n그 장면을 지워낸다",
-                "body": "남기지 않는 배려가 관계를 지킨다.",
-                "accent": "yellow",
-                "sceneId": "039",
-                "sceneCategory": "fix",
-                "source": "ai"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "여운",
-                "headline": "아끼는 마음은 때로\n보여주지 않는 것으로\n증명된다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "043",
-                "sceneCategory": "final",
-                "source": "ai"
-              }
-            ],
-            "sourceRevision": "zcr-b916c241"
-          },
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f4ccca15-688c-40c7-a1ac-7d470c9f0f16/yale_darwin-and-the-queer-origins-of-life_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "yale darwin and the queer origins of life",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치를 통해 영상의 프레임과 편집의 경계를 시각화하는 레이아웃 원리로 활용 가능함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/e45d5b66-7f1c-4a56-8e8b-d057018f70d1/northwestern_blow-yourself-up_sept26_matt-avery.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "northwestern blow yourself up",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "강렬한 타이포그래피와 대비되는 그래픽 배치는 영상 편집의 긴장감과 경계 설정을 시각화하는 레이아웃 원리로 활용 가능하다.",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 40,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/70e98857-ee63-4610-a9a5-2c2cdb469ba3/west-virginia_what-kind-of-mother_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "west virginia what kind of mother",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "인물의 시선과 프레임을 활용한 구도가 영상 속 타인의 관점을 다루는 기획의 시각적 은유로 활용 가능함",
-              "gemmaScore": 74,
-              "gemmaTopicFit": 45,
-              "gemmaGenreFit": 55,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/f4ccca15-688c-40c7-a1ac-7d470c9f0f16/yale_darwin-and-the-queer-origins-of-life_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "yale darwin and the queer origins of life",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치를 통해 영상의 프레임과 편집의 경계를 시각화하는 레이아웃 원리로 활용 가능함",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 45,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/e45d5b66-7f1c-4a56-8e8b-d057018f70d1/northwestern_blow-yourself-up_sept26_matt-avery.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "northwestern blow yourself up",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "강렬한 타이포그래피와 대비되는 그래픽 배치는 영상 편집의 긴장감과 경계 설정을 시각화하는 레이아웃 원리로 활용 가능하다.",
-              "gemmaScore": 71,
-              "gemmaTopicFit": 35,
-              "gemmaGenreFit": 40,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/70e98857-ee63-4610-a9a5-2c2cdb469ba3/west-virginia_what-kind-of-mother_sept26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-september-2026",
-              "title": "west virginia what kind of mother",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "인물의 시선과 프레임을 활용한 구도가 영상 속 타인의 관점을 다루는 기획의 시각적 은유로 활용 가능함",
-              "gemmaScore": 74,
-              "gemmaTopicFit": 45,
-              "gemmaGenreFit": 55,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "relationships communication writing",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-b916c241",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:34:56.435Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 12,
-              "preShortlistCount": 8,
-              "eligibleCount": 8,
-              "scannedCount": 8,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 4,
-              "assessedCount": 4,
-              "selectedCount": 3,
-              "metadataHqRecovery": 0,
-              "expandedRecovery": null,
-              "assessmentSummary": [
-                {
-                  "title": "northwestern blow yourself up",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "genre",
-                  "topic": 35,
-                  "genre": 40,
-                  "design": 85,
-                  "score": 71,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 59088,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "west virginia what kind of mother",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "design",
-                  "topic": 45,
-                  "genre": 55,
-                  "design": 85,
-                  "score": 74,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 61696,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "yale darwin and the queer origins of life",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "topic",
-                  "topic": 35,
-                  "genre": 45,
-                  "design": 85,
-                  "score": 71,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 79992,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "mcgill queens inco in paradise",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "",
-                  "topic": 35,
-                  "genre": 40,
-                  "design": 85,
-                  "score": 71,
-                  "selected": false,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 340854,
-                  "error": "",
-                  "rawPreview": ""
-                }
-              ]
-            }
-          }
-        },
-        {
-          "type": "기술·서비스 운영",
-          "field": "기술·서비스 운영",
-          "title": "서버비 예산하기",
-          "concept": "작은 서비스 팀이 기능별 처리량과 응답 시간을 먼저 정하고, 자원 선택과 사용량 점검, 중단 기준을 연결해 운영 비용을 판단하는 실무 흐름을 제시한다.",
-          "why": "AI 인프라 확장과 GPU 가동 소식은 연산 시설의 규모 확대를 보여준다. 작은 서비스 팀에는 규모를 따라가기보다 필요한 처리량과 감당할 비용을 먼저 정하는 안내가 필요하다.",
-          "competition": "클라우드 구축과 성능을 설명하는 책과 구별해, 기획자와 개발자가 출시 전에 운영 조건과 비용 한계를 합의하게 돕는다.",
-          "reader": "작은 온라인 서비스를 운영하며 연산 자원 도입까지 맡은 기획자",
-          "readerNeed": "새 기능을 출시하기 전, 이용량을 얼마나 예상하고 어떤 비용과 응답 속도를 감당할지 팀에서 합의하기 어렵다.",
-          "marketGap": "기술을 이해해도 서비스의 대기 시간과 사용량 상한을 정하는 일은 남는다. 기능의 가치와 운영 조건을 연결할 문서가 필요하다.",
-          "differentiation": "기능별 요청 흐름도와 사용량 가정표를 만들고, 응답 시간 비교와 비용 점검, 사용 제한 및 중단 결정을 출시 검토서 한 장으로 연결한다.",
-          "diff": "기능별 요청 흐름도와 사용량 가정표를 만들고, 응답 시간 비교와 비용 점검, 사용 제한 및 중단 결정을 출시 검토서 한 장으로 연결한다.",
-          "toc": [
-            "새 기능의 요청 흐름부터 그리기",
-            "얼마나 기다려도 되는지 합의하기",
-            "작은 시험으로 사용량 가정 고치기",
-            "비용이 달라진 구간을 찾아내기",
-            "늘리거나 멈출 기준을 함께 정하기"
-          ],
-          "searchQueries": [
-            "클라우드 비용",
-            "서비스 운영"
-          ],
-          "bookworthiness": {
-            "durability": "공급자가 바뀌어도 서비스 가치에 맞춰 처리량과 비용을 조정하는 판단은 남는다. 특정 요금표에 의존하지 않는다.",
-            "repeatNeed": "기능 출시와 이용량 변화 때 가정을 검토하고 자원을 조정하므로 정기 운영 회의에 반복해 활용한다.",
-            "expansionPotential": "요청 흐름과 사용량 시험, 비용 변화 분석, 확장과 중단 결정까지 작은 팀의 회의 사례와 계산 연습을 묶어 확장한다.",
-            "productDependency": "낮음"
-          },
-          "authors": [
-            {
-              "name": "최우영",
-              "career": "《AWS는 알려주지 않는 클라우드 비용 절감》 저자 · 에이콘온",
-              "why": "YES24에서 이 기획과 인접한 주제의 《AWS는 알려주지 않는 클라우드 비용 절감》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/196557581",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "알폰소 산 미겔 산체스",
-              "career": "《핀옵스 전략》 저자 · 에이콘온",
-              "why": "YES24에서 이 기획과 인접한 주제의 《핀옵스 전략》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/143759917",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            },
-            {
-              "name": "대니 오반도 가르시아",
-              "career": "《핀옵스 전략》 저자 · 에이콘온",
-              "why": "YES24에서 이 기획과 인접한 주제의 《핀옵스 전략》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-              "url": "https://www.yes24.com/product/goods/143759917",
-              "verification": "YES24 검색 결과의 실제 저자명"
-            }
-          ],
-          "author": "최우영",
-          "bestAuthor": "최우영",
-          "authorBrief": "",
-          "headlineCopy": "자원을 늘리기 전 우리 서비스의 기준부터",
-          "marketingStrategy": {
-            "sampleBreadth": "보통",
-            "coreDesires": [
-              "기술을 다 몰라도 운영 비용을 함께 판단하고 싶다",
-              "출시 뒤 예상하지 못한 사용량에 당황하고 싶지 않다"
-            ],
-            "quadrant": {
-              "audience": "니치형",
-              "mode": "정보·신뢰형"
-            },
-            "acquisition": "소규모 서비스 운영자와 기획자 모임에서 기능의 요청 흐름과 사용량 가정을 같이 그려 보는 사례를 공유한다.",
-            "trust": "가상 서비스의 가정값과 측정 결과를 구분하고 개발자와 기획자가 각각 검토한 의사결정 과정을 제시한다.",
-            "conversion": "출시 검토서 한 장과 사용량 가정표를 견본으로 제공해 독자가 자기 팀의 다음 기능을 바로 대입해 보게 한다.",
-            "maxDropoff": {
-              "stage": "탐색",
-              "problem": "서버와 연산이라는 말만으로 비개발자 기획자가 자기 역할이 없는 책이라고 느낄 수 있다.",
-              "objection": "업체별 설정 화면을 모르면 내용을 이해하거나 팀에서 활용하기 어렵다고 생각한다.",
-              "solution": "고객이 기다릴 시간과 비용 한계를 정하는 회의 장면을 먼저 배치하고 용어를 실제 결정과 연결한다."
-            },
-            "positioning": "기술 구축 매뉴얼보다 작은 팀이 서비스 가치와 운영 자원의 한계를 함께 정하도록 돕는 실무 운영서다."
-          },
-          "devilsEditor": {
-            "failureReason": "기술 용어와 비용 수식이 앞서면 함께 결정해야 할 기획자와 운영자가 초반부터 빠져나간다.",
-            "fix": "모든 장을 출시 회의의 질문으로 시작하고 필요한 수식과 용어는 해당 판단을 설명하는 만큼만 도입한다."
-          },
-          "scores": {
-            "market": 92,
-            "timing": 96,
-            "difference": 95,
-            "author": 86,
-            "marketing": 96,
-            "longtail": 99
-          },
-          "score": 94,
-          "stars": "★★★★★",
-          "verdict": "",
-          "risk": "특정 업체 요금표나 단기적인 절감 요령 모음으로 보이면 출간 뒤 빠르게 낡는다.",
-          "riskResponse": "업체별 가격을 고정하지 않고 가정과 측정값을 비교하는 방법에 집중한다. 예시 비용은 가상의 계산임을 밝힌다.",
-          "judgment": "서비스의 운영 조건을 먼저 정해야 하는 작은 팀을 위한 실무서다. 할인 요령보다 기획자와 개발자가 함께 판단할 문서와 회의 과정을 중심으로 편집한다.",
-          "evidence": [
-            {
-              "text": "AWS는 알려주지 않는 클라우드 비용 절감 — 최우영 저",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/196557581"
-            },
-            {
-              "text": "AI 인프라 판 커진다···美 수십만 GPU 가동, 中 딥시크·화웨이 '칩 협력' - 헬로디디",
-              "kind": "뉴스 자료",
-              "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0RkczcUUycTBjTTg5clB1Z2lONnNLdUlURW13WFZkVkhnb3BKekN2LXBYOGt1SFB2SENGY3lyXzRFbEZWUm5GcVR4Q2NBVW1FdHNOX1R5ZTNlU1ZuUzM0dlJ6UXNubHdIYUE?oc=5"
-            },
-            {
-              "text": "핀옵스 전략 — 알폰소 산 미겔 산체스,대니 오반도 가르시아 공저/이병욱 역",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/143759917"
-            },
-            {
-              "text": "클라우드 핀옵스 — J. R. 스토먼트,마이크 풀러 공저/오성근 역",
-              "kind": "YES24 경쟁서 검증",
-              "url": "https://www.yes24.com/product/goods/95560145"
-            }
-          ],
-          "sourceChannels": [
-            "yes24",
-            "google-news"
-          ],
-          "crossSourceCount": 2,
-          "fallbackCardComplete": true,
-          "historicalQualityScore": 100,
-          "titleAudit": {
-            "status": "checked",
-            "checked": 0,
-            "collision": false,
-            "kind": "",
-            "similarity": 0,
-            "match": "",
-            "matchAuthor": ""
-          },
-          "similarBooks": [
-            {
-              "title": "AWS는 알려주지 않는 클라우드 비용 절감",
-              "author": "최우영 저",
-              "publisher": "에이콘온",
-              "publicationDate": "20260923",
-              "url": "https://www.yes24.com/product/goods/196557581",
-              "matchedQuery": "클라우드 비용",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "핀옵스 전략",
-              "author": "알폰소 산 미겔 산체스,대니 오반도 가르시아 공저/이병욱 역",
-              "publisher": "에이콘온",
-              "publicationDate": "20250328",
-              "url": "https://www.yes24.com/product/goods/143759917",
-              "matchedQuery": "클라우드 비용",
-              "verification": "YES24 검색 결과"
-            },
-            {
-              "title": "클라우드 핀옵스",
-              "author": "J. R. 스토먼트,마이크 풀러 공저/오성근 역",
-              "publisher": "한빛미디어",
-              "publicationDate": "20201201",
-              "url": "https://www.yes24.com/product/goods/95560145",
-              "matchedQuery": "클라우드 비용",
-              "verification": "YES24 검색 결과"
-            }
-          ],
-          "marketAuthorEnrichment": {
-            "status": "ready",
-            "version": "v2.15.71-yes24-verified",
-            "updatedAt": "2026-10-21T10:32:51.904Z",
-            "queries": [
-              "클라우드 비용",
-              "서비스 운영"
-            ],
-            "resultCount": 3,
-            "errors": []
-          },
-          "realEditorialGate": {
-            "ok": true,
-            "policy": "v2.15.118-grounded-producer-consumer-parity"
-          },
-          "rank": 3,
-          "cardnews": {
-            "version": "v2.15.24-cardnews-3styles",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:34:50.467Z",
-            "character": "id-master-library",
-            "characterAsset": "",
-            "palette": [
-              "black",
-              "ivory",
-              "vermilion-red",
-              "mustard-yellow",
-              "white"
-            ],
-            "cardCount": 6,
-            "style": {
-              "key": "forest",
-              "label": "포레스트형",
-              "tone": "지식·통찰 교양형",
-              "flow": [
-                "궁금증",
-                "현상",
-                "원리",
-                "설명",
-                "통찰",
-                "핵심 메시지"
-              ]
-            },
-            "bookTitle": "서버비 예산하기",
-            "provider": "gemini",
-            "aiCards": 6,
-            "fallback": false,
-            "fallbackReason": "",
-            "cards": [
-              {
-                "index": 1,
-                "role": "cover",
-                "beat": "궁금증",
-                "headline": "작은 서비스의 서버비가\n폭탄이 되는 진짜 이유",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "002",
-                "sceneCategory": "cover",
-                "source": "ai"
-              },
-              {
-                "index": 2,
-                "role": "analysis",
-                "beat": "현상",
-                "headline": "새 기능을 배포한 뒤\n예상보다 큰 청구서를\n마주하는 팀이 많다",
-                "body": "트래픽 증가만으로는 설명되지 않는다.",
-                "accent": "yellow",
-                "sceneId": "015",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 3,
-                "role": "analysis",
-                "beat": "원리",
-                "headline": "감당할 처리량과\n응답 시간 기준을\n정하지 않고 시작했다",
-                "body": "인프라 규모만 따라가다 비용이 샌다.",
-                "accent": "yellow",
-                "sceneId": "016",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 4,
-                "role": "analysis",
-                "beat": "설명",
-                "headline": "기능별 요청 흐름과\n사용량 가정을 세워야\n중단 기준이 보인다",
-                "body": "속도와 자원 사이의 한계를 합의하라.",
-                "accent": "yellow",
-                "sceneId": "017",
-                "sceneCategory": "analysis",
-                "source": "ai"
-              },
-              {
-                "index": 5,
-                "role": "fix",
-                "beat": "통찰",
-                "headline": "서버비 관리는\n기술의 문제가 아니라\n합의의 기준이다",
-                "body": "얼마나 감당할지 정하는 것이 먼저다.",
-                "accent": "yellow",
-                "sceneId": "037",
-                "sceneCategory": "fix",
-                "source": "ai"
-              },
-              {
-                "index": 6,
-                "role": "final",
-                "beat": "핵심 메시지",
-                "headline": "멈출 기준을 아는 팀만이\n비용을 통제한다",
-                "body": "",
-                "accent": "yellow",
-                "sceneId": "045",
-                "sceneCategory": "final",
-                "source": "ai"
-              }
-            ],
-            "sourceRevision": "zcr-b916c241"
-          },
-          "coverRefs": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cccce9bd-66ca-4cbf-9531-53b2bd296cc4/mississippi_andre-dubus_aug26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mississippi andre dubus",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 타이포그래피의 배치와 리듬감이 기술 실무서의 정갈한 레이아웃 설계에 영감을 줌",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/5eee1056-73d4-49dd-abc5-3fc6ce5b2951/mcgill-queens_inco-in-paradise_aug26_heng-wee-tan.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mcgill queens inco in paradise",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 레이아웃은 기술적 흐름을 시각화하는 실험적 레이아웃 레퍼런스로 가치가 높음",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/68b14a15-d539-4327-9c1f-e0e05dc63412/mercer_a-priest-walks-into-a-waffle-house_aug26_burt-n-burt.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mercer a priest walks into a waffle house",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치는 기술 실무서의 딱딱함을 탈피한 세련된 인상을 줄 수 있음",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferences": [
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/cccce9bd-66ca-4cbf-9531-53b2bd296cc4/mississippi_andre-dubus_aug26_unknown.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mississippi andre dubus",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "topic",
-              "selectionTier": "fallback-topic",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "typography",
-              "reason": "여백을 활용한 타이포그래피의 배치와 리듬감이 기술 실무서의 정갈한 레이아웃 설계에 영감을 줌",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/5eee1056-73d4-49dd-abc5-3fc6ce5b2951/mcgill-queens_inco-in-paradise_aug26_heng-wee-tan.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mcgill queens inco in paradise",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "genre",
-              "selectionTier": "fallback-genre",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 레이아웃은 기술적 흐름을 시각화하는 실험적 레이아웃 레퍼런스로 가치가 높음",
-              "gemmaScore": 64,
-              "gemmaTopicFit": 15,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            },
-            {
-              "ok": true,
-              "curated": true,
-              "validated": true,
-              "validationStatus": "image-http-ok",
-              "source": "spine",
-              "sourceName": "SPINE Magazine",
-              "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/68b14a15-d539-4327-9c1f-e0e05dc63412/mercer_a-priest-walks-into-a-waffle-house_aug26_burt-n-burt.jpg?format=2500w",
-              "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-august-2026",
-              "title": "mercer a priest walks into a waffle house",
-              "subtitle": "",
-              "authors": [],
-              "publisher": "",
-              "year": 0,
-              "slot": "design",
-              "selectionTier": "fixed-design",
-              "curationBasis": "",
-              "metadataHqRecovery": false,
-              "role": "graphic",
-              "reason": "추상적 그래픽과 과감한 타이포 배치는 기술 실무서의 딱딱함을 탈피한 세련된 인상을 줄 수 있음",
-              "gemmaScore": 65,
-              "gemmaTopicFit": 20,
-              "gemmaGenreFit": 30,
-              "gemmaDesignValue": 85,
-              "gemmaStatus": "ok",
-              "gemmaParseStatus": "parsed",
-              "topicScore": 0,
-              "styleScore": 60,
-              "query": "technology future",
-              "sourceRevision": "zcr-b916c241",
-              "deadlineGuaranteed": false,
-              "qualityTier": "hq",
-              "upgradePending": false
-            }
-          ],
-          "coverReferenceMeta": {
-            "version": "v2.15.58-gemma4-vision-state-safe",
-            "sourceRevision": "zcr-b916c241",
-            "status": "ready",
-            "generatedAt": "2026-10-21T10:35:08.608Z",
-            "model": "@cf/google/gemma-4-26b-a4b-it",
-            "displayGuaranteed": true,
-            "hqReady": true,
-            "upgradePending": false,
-            "deadlineGuaranteed": false,
-            "deadlineAtKst": "09:25",
-            "qualityTier": "hq",
-            "diagnostics": {
-              "rawFound": 30,
-              "sourceCounts": {
-                "bookcoverarchive": 0,
-                "spine": 30,
-                "googlebooks": 0,
-                "metmuseum": 0
-              },
-              "poolCount": 11,
-              "preShortlistCount": 8,
-              "eligibleCount": 8,
-              "scannedCount": 8,
-              "validationRejected": {
-                "badTitle": 0,
-                "proxyHost": 0,
-                "http": 0,
-                "fetch": 0,
-                "other": 0
-              },
-              "validatedCount": 6,
-              "shortlistCount": 4,
-              "assessedCount": 4,
-              "selectedCount": 3,
-              "metadataHqRecovery": 0,
-              "expandedRecovery": null,
-              "assessmentSummary": [
-                {
-                  "title": "mcgill queens inco in paradise",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "genre",
-                  "topic": 15,
-                  "genre": 30,
-                  "design": 85,
-                  "score": 64,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 340854,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "mercer a priest walks into a waffle house",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "design",
-                  "topic": 20,
-                  "genre": 30,
-                  "design": 85,
-                  "score": 65,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 96930,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "mississippi andre dubus",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "topic",
-                  "topic": 20,
-                  "genre": 30,
-                  "design": 85,
-                  "score": 65,
-                  "selected": true,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 70402,
-                  "error": "",
-                  "rawPreview": ""
-                },
-                {
-                  "title": "nyu families we lose",
-                  "source": "spine",
-                  "status": "ok",
-                  "parseStatus": "parsed",
-                  "slot": "",
-                  "topic": 15,
-                  "genre": 20,
-                  "design": 85,
-                  "score": 64,
-                  "selected": false,
-                  "inputMode": "base64-image+messages",
-                  "imageBytes": 337804,
-                  "error": "",
-                  "rawPreview": ""
-                }
-              ]
-            }
-          }
-        }
-      ],
-      "cardnewsAutomation": {
-        "status": "ok",
-        "version": "v2.15.24-cardnews-3styles",
-        "planSetId": "zps-20261021-9e255cb1",
-        "file": "cardnews/2026-10-21.json",
-        "cardCount": 6
-      }
     }
   ],
-  "activePlanSetId": "zps-20261227-40264c1e",
+  "activePlanSetId": "zps-20261228-f136ee1f",
   "discardedDays": [
     {
       "date": "2026-09-29",
