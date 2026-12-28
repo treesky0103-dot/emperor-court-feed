@@ -6,7 +6,7 @@
       "planDay": "2026-12-28",
       "planSetId": "zps-20261228-f136ee1f",
       "generatedAt": "2026-12-27T23:43:22.184Z",
-      "publishedAt": "2026-12-28T00:10:05.828Z",
+      "publishedAt": "2026-12-28T00:18:06.796Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -233,7 +233,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 1
+          "rank": 1,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-28T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "forest",
+              "label": "포레스트형",
+              "tone": "지식·통찰 교양형",
+              "flow": [
+                "궁금증",
+                "현상",
+                "원리",
+                "설명",
+                "통찰",
+                "핵심 메시지"
+              ]
+            },
+            "bookTitle": "우울증 55세 이상 뇌노화 관리 실천법",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "궁금증",
+                "headline": "뇌노화, 지금 바로 멈추라.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "003",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "현상",
+                "headline": "뇌노화 속도를 인지하고 일상에서 적용 가능한 관리법을 찾고자 한다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "analysis",
+                "beat": "원리",
+                "headline": "생활 습관·식이 요법을 단계별 적용해 인지 기능 유지 방안을 제시한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "018",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "설명",
+                "headline": "현상을 보도해 중년 여성의 뇌노화 관리 필요성을 강조했기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "019",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "통찰",
+                "headline": "결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "039",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "핵심 메시지",
+                "headline": "전문 용어 과다 사용으로 독자 이탈 위험이 있다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "043",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7094a2ed"
+          }
         },
         {
           "type": "법률",
@@ -405,7 +510,112 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 2
+          "rank": 2,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-28T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "film",
+              "label": "필름형",
+              "tone": "감성 매거진형",
+              "flow": [
+                "감성 문장",
+                "장면",
+                "감정",
+                "관점 전환",
+                "수용",
+                "여운"
+              ]
+            },
+            "bookTitle": "AI 저작물 학습 공정이용 가이드북",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "감성 문장",
+                "headline": "AI 저작권, 이제 걱정 없이",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "003",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "analysis",
+                "beat": "장면",
+                "headline": "데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해하고 싶다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "015",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "감정",
+                "headline": "절차를 단계별 매뉴얼로 제공하고 사례 기반 위험 회피 전략을 제시한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "024",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "관점 전환",
+                "headline": "제시해 신입 직원이 법적 기준을 파악해야 함을 보여주었기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "수용",
+                "headline": "체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "039",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "여운",
+                "headline": "법률 내용이 지나치게 추상적이라 독자 이해가 어렵다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "041",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7094a2ed"
+          }
         },
         {
           "type": "정책",
@@ -584,9 +794,121 @@
             "ok": true,
             "policy": "v2.15.118-grounded-producer-consumer-parity"
           },
-          "rank": 3
+          "rank": 3,
+          "cardnews": {
+            "version": "v2.15.24-cardnews-3styles",
+            "status": "ready",
+            "generatedAt": "2026-12-28T00:18:00.001Z",
+            "character": "id-master-library",
+            "characterAsset": "",
+            "palette": [
+              "black",
+              "ivory",
+              "vermilion-red",
+              "mustard-yellow",
+              "white"
+            ],
+            "cardCount": 6,
+            "style": {
+              "key": "heist",
+              "label": "하이스트형",
+              "tone": "직설·후킹형",
+              "flow": [
+                "강한 선언",
+                "공감",
+                "구체적 증상",
+                "판단 기준",
+                "해결",
+                "강한 결론"
+              ]
+            },
+            "bookTitle": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
+            "provider": "deterministic-local",
+            "aiCards": 0,
+            "fallback": true,
+            "fallbackReason": "deadline-guarantee-no-ai",
+            "cards": [
+              {
+                "index": 1,
+                "role": "cover",
+                "beat": "강한 선언",
+                "headline": "경기도 정책, 바로 활용하라",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "005",
+                "sceneCategory": "cover",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 2,
+                "role": "warning",
+                "beat": "공감",
+                "headline": "지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "023",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 3,
+                "role": "warning",
+                "beat": "구체적 증상",
+                "headline": "예시와 현장 인터뷰 사례를 제공해 빠른 혜택 확보 방안을 제시한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "024",
+                "sceneCategory": "warning",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 4,
+                "role": "analysis",
+                "beat": "판단 기준",
+                "headline": "운영자가 정책 활용에 어려움을 겪을 가능성을 보여주었기 때문이다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "017",
+                "sceneCategory": "analysis",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 5,
+                "role": "fix",
+                "beat": "해결",
+                "headline": "인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다.",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "039",
+                "sceneCategory": "fix",
+                "source": "rule-fallback"
+              },
+              {
+                "index": 6,
+                "role": "final",
+                "beat": "강한 결론",
+                "headline": "정책 업데이트가 반영되지 않아 정보가 오래될 위험이 있다",
+                "body": "",
+                "accent": "yellow",
+                "sceneId": "043",
+                "sceneCategory": "final",
+                "source": "rule-fallback"
+              }
+            ],
+            "deadlineGuaranteed": true,
+            "qualityTier": "continuity",
+            "upgradePending": true,
+            "sourceRevision": "zcr-7094a2ed"
+          }
         }
-      ]
+      ],
+      "cardnewsAutomation": {
+        "status": "ok",
+        "version": "v2.15.24-cardnews-3styles",
+        "planSetId": "zps-20261228-f136ee1f",
+        "file": "cardnews/2026-12-28.json",
+        "cardCount": 6
+      }
     },
     {
       "date": "2026-12-27",
