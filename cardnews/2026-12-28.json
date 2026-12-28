@@ -9,13 +9,13 @@
     "AI 저작물 학습 공정이용 가이드북",
     "경기도 2027 생활정책 개편 실전 적용 매뉴얼"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-28T00:18:00.001Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-28T00:20:28.433Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-28T00:18:00.001Z",
+      "generatedAt": "2026-12-28T00:18:41.982Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,10 +40,10 @@
         ]
       },
       "bookTitle": "우울증 55세 이상 뇌노화 관리 실천법",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -112,15 +112,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7094a2ed"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-28T00:18:00.001Z",
+      "generatedAt": "2026-12-28T00:20:20.096Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,87 +142,84 @@
         ]
       },
       "bookTitle": "AI 저작물 학습 공정이용 가이드북",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "AI 저작권, 이제 걱정 없이",
+          "headline": "AI 데이터, 법의 경계는 어디인가",
           "body": "",
           "accent": "yellow",
           "sceneId": "003",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해하고 싶다.",
+          "headline": "새 프로젝트 회의에서 팀원이 수집한 이미지가 저작권 논란을 일으킨다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "015",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "절차를 단계별 매뉴얼로 제공하고 사례 기반 위험 회피 전략을 제시한다.",
+          "headline": "그 순간 불안과 혼란이 사무실을 가득 메운다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "024",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "제시해 신입 직원이 법적 기준을 파악해야 함을 보여주었기 때문이다.",
+          "headline": "하지만 위험은 무작정 차단이 아니라 정확한 판단에 있다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다.",
+          "headline": "법적 기준을 숙지하고 체크리스트를 따르면 안심할 수 있다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "법률 내용이 지나치게 추상적이라 독자 이해가 어렵다",
+          "headline": "지식은 보호, 창조는 자유를 만든다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7094a2ed"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-28T00:18:00.001Z",
+      "generatedAt": "2026-12-28T00:20:20.096Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "경기도 정책, 바로 활용하라",
+          "headline": "경기도 정책, 놓치면 손해다",
           "body": "",
           "accent": "yellow",
           "sceneId": "005",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다.",
+          "headline": "신규 교통비 환급 신청을 몰라 비용을 그대로 내고 있다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "023",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "예시와 현장 인터뷰 사례를 제공해 빠른 혜택 확보 방안을 제시한다.",
+          "headline": "서류를 찾고, 절차를 물어보고, 다시 돌아와도 답이 없다면.",
           "body": "",
           "accent": "yellow",
           "sceneId": "024",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "운영자가 정책 활용에 어려움을 겪을 가능성을 보여주었기 때문이다.",
+          "headline": "이는 정책 정보를 놓친 것이 곧 비용 손실을 의미한다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다.",
+          "headline": "지금 바로 공식 사이트에서 신청 양식을 다운로드하라.",
           "body": "",
           "accent": "yellow",
           "sceneId": "039",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "정책 업데이트가 반영되지 않아 정보가 오래될 위험이 있다",
+          "headline": "혜택은 행동하는 자에게만 온다.",
           "body": "",
           "accent": "yellow",
           "sceneId": "043",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-7094a2ed"
     }
   ]
