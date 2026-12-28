@@ -1,43 +1,41 @@
 {
-  "date": "2026-12-27",
-  "planDay": "2026-12-27",
-  "planSetId": "zps-20261227-40264c1e",
-  "generatedAt": "2026-12-26T23:47:34.573Z",
-  "publishedAt": "2026-12-27T07:01:08.105Z",
+  "date": "2026-12-28",
+  "planDay": "2026-12-28",
+  "planSetId": "zps-20261228-f136ee1f",
+  "generatedAt": "2026-12-27T23:43:22.184Z",
+  "publishedAt": "2026-12-28T00:00:05.644Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-27",
-    "planSetId": "zps-20261227-40264c1e",
+    "day": "2026-12-28",
+    "planSetId": "zps-20261228-f136ee1f",
     "titles": [
-      "세계 1위 도전자를 위한 경기 전략 가이드",
-      "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
-      "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드"
+      "우울증 55세 이상 뇌노화 관리 실천법",
+      "AI 저작물 학습 공정이용 가이드북",
+      "경기도 2027 생활정책 개편 실전 적용 매뉴얼"
     ],
     "generationMode": "historical-high-quality-atomic",
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-1843fdfa",
-    "hqVerifiedBy": "openai/gpt-oss-120b",
-    "sealedAt": "2026-12-27T00:00:00.055Z",
-    "build": "v2.15.119",
-    "hqVerificationError": "",
-    "hqUpgradedAt": "2026-12-27T05:17:59.799Z"
+    "contentRevision": "zcr-7094a2ed",
+    "hqVerifiedBy": "v2.15.99",
+    "sealedAt": "2026-12-28T00:00:00.049Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 스포츠전략 · 재난관리 · 디지털미디어을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 건강 · 법률 · 정책을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
   "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-26T23:47:34.284Z",
+  "sourceSnapshotAt": "2026-12-27T23:43:21.790Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-26T23:39:27.078Z",
+    "newsUpdatedAt": "2026-12-27T22:38:55.237Z",
     "staleAdvisors": [
       "sima",
       "zhou",
@@ -46,70 +44,70 @@
       "xunyu",
       "xunyou"
     ],
-    "bestsellerUpdatedAt": "2026-12-26T23:25:02.871Z",
-    "bestsellerDataDate": "2026-12-26",
+    "bestsellerUpdatedAt": "2026-12-27T23:25:02.941Z",
+    "bestsellerDataDate": "2026-12-27",
     "stale": true,
-    "checkedAt": "2026-12-26T23:47:34.573Z",
+    "checkedAt": "2026-12-27T23:43:22.184Z",
     "policy": "confirm-and-mark",
     "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "스포츠전략",
-      "field": "스포츠전략",
-      "title": "세계 1위 도전자를 위한 경기 전략 가이드",
-      "concept": "상대 약점을 분석하고 감각을 믿는 훈련법과 멘탈 관리법을 제시해 실전 승부에 바로 적용한다",
-      "why": "N11 뉴스가 세계 1위가 꺾인 사례를 통해 승부 압박과 감각 신뢰가 핵심 문제임을 보여주어 즉각적인 전략 필요성을 강조한다",
-      "competition": "기존 전략서는 전술만 다루고 멘탈 관리가 부족해 실제 경기 상황에 적용하기 어렵다",
-      "reader": "프로 스포츠 선수와 코치, 경기 승부를 앞둔 모든 경쟁자",
-      "readerNeed": "결승전 직전 전략 선택과 압박감 극복을 위한 구체적 실행 방안이 필요하다",
-      "marketGap": "선수들이 경기 중 감각을 신뢰하고 적용하는 구체적 방법이 기존 서적에 거의 없으며 실전 체크리스트가 부재한다",
-      "differentiation": "감각 기반 훈련과 실전 멘탈 체크리스트를 제공해 바로 현장에 적용할 수 있도록 설계하였다",
-      "diff": "감각 기반 훈련과 실전 멘탈 체크리스트를 제공해 바로 현장에 적용할 수 있도록 설계하였다",
+      "type": "건강",
+      "field": "건강",
+      "title": "우울증 55세 이상 뇌노화 관리 실천법",
+      "concept": "뇌노화 지표를 이해하고 생활 습관·식이 요법을 단계별 적용해 인지 기능 유지 방안을 제시한다",
+      "why": "N11 뉴스가 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도해 중년 여성의 뇌노화 관리 필요성을 강조했기 때문이다",
+      "competition": "기존 건강 서적은 일반적인 노화 관리만 다루어 뇌노화에 대한 구체적 데이터와 맞춤형 실천법이 부족하다",
+      "reader": "55세 이상 우울증 진단을 받은 중년 여성",
+      "readerNeed": "뇌노화 속도를 인지하고 일상에서 적용 가능한 관리법을 찾고자 한다",
+      "marketGap": "우울증 환자 뇌노화 속도와 맞춤형 관리법이 체계적으로 정리된 자료가 아직 존재하지 않는다",
+      "differentiation": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
+      "diff": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
       "toc": [
-        "경기 전 감각 점검과 준비 단계",
-        "상대 약점 분석과 전략 설계",
-        "감각 훈련 프로그램 설계와 실행",
-        "멘탈 관리 실전 도구와 적용법",
-        "경기 후 피드백과 지속 개선 방법"
+        "뇌노화 현상과 원인 분석",
+        "우울증과 뇌노화 연관성 탐구",
+        "생활 습관 점검표 작성법",
+        "맞춤형 식단 설계와 실천법",
+        "인지 기능 유지 운동 프로그램"
       ],
       "searchQueries": [
-        "스포츠 전략",
-        "경기 멘탈"
+        "우울증 관리",
+        "뇌노화 예방"
       ],
       "bookworthiness": {
-        "durability": "경기 압박과 감각 신뢰는 시즌 내내 지속되는 핵심 문제이다",
-        "repeatNeed": "선수와 코치는 매 경기마다 전략과 멘탈을 재점검해야 한다",
-        "expansionPotential": "200쪽으로 확장해 다양한 종목 사례와 훈련 프로그램을 추가할 수 있다",
-        "productDependency": "낮음"
+        "durability": "뇌노화는 장기적인 건강 위협으로 6개월 뒤에도 지속적인 관리가 필요하다",
+        "repeatNeed": "우울증 재발 시 뇌노화 관리와 재점검이 꾸준히 요구된다",
+        "expansionPotential": "뇌노화와 우울증 전반을 다루는 200쪽 규모의 확장판이 가능하다",
+        "productDependency": "보통"
       },
       "authors": [
         {
-          "name": "국창민",
-          "career": "《AI와 스포츠 전략》 저자 · 커뮤니케이션북스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI와 스포츠 전략》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/180135719",
+          "name": "질병관리본부",
+          "career": "《한국여성의 우울증과 만성통증에 대한 심층분석》 저자 · 휴먼컬처아리랑",
+          "why": "YES24에서 이 기획과 인접한 주제의 《한국여성의 우울증과 만성통증에 대한 심층분석》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/18817954",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "김필수",
-          "career": "《AI와 스포츠 경영 전략》 저자 · 커뮤니케이션북스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI와 스포츠 경영 전략》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/191547366",
+          "name": "류초롱 역",
+          "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/110269207",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "송애정",
-          "career": "《대규모 공공 스포츠 시설의 정비·운영 전략 모색을 위한 일본 사례 연구》 저자 · 한국스포츠정책과학원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《대규모 공공 스포츠 시설의 정비·운영 전략 모색을 위한 일본 사례 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/133204218",
+          "name": "양용준 감수",
+          "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/110269207",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "국창민",
-      "bestAuthor": "국창민",
+      "author": "질병관리본부",
+      "bestAuthor": "질병관리본부",
       "authorBrief": "",
-      "headlineCopy": "승부 압박, 감각으로 이겨라",
+      "headlineCopy": "뇌노화, 지금 바로 멈추세요",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
@@ -120,23 +118,23 @@
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“결승전 직전 전략 선택과 압박감 극복이 필요함”이라는 상황을 첫 문장에 제시해 독자의 즉각적 관심을 끈다",
-        "trust": "세계 1위 도전자를 위한 경기 전략 가이드가 실제 사례·비교표·체크리스트로 신뢰성을 입증한다",
-        "conversion": "감각 기반 훈련과 실전 멘탈 체크리스트를 제공해 독자가 바로 적용할 수 있게 함으로써 구매를 유도한다",
+        "acquisition": "“뇌노화 속도 인지와 일상 관리법 찾는 데 정보 부족”이라는 상황을 첫 문장에 제시해 독자의 공감을 이끌어낸다",
+        "trust": "뇌노화와 우울증 특성을 결합한 체크리스트와 실제 사례·비교표를 통해 신뢰를 구축한다",
+        "conversion": "무료 정보 나열이 아니라 실천 체크리스트와 식단·운동 가이드를 제공해 구매를 유도한다",
         "maxDropoff": {
           "stage": "의심",
-          "problem": "N11 뉴스는 세계 1위가 꺾인 사례를 통해 승부 압박과 감각 신뢰가 핵심임을 보여준다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심이 존재한다",
-          "solution": "목차와 상세페이지에서 감각 훈련 단계와 멘탈 관리 도구를 구체적으로 제시한다"
+          "problem": "N11 뉴스는 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도했다",
+          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+          "solution": "목차와 상세페이지에서 뇌노화 지표와 실천 방법을 구체적으로 설명한다"
         },
-        "positioning": "실전 감각과 멘탈을 동시에 강화해 승부를 바꾸는 실용서로 차별화한다"
+        "positioning": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 필수적인 실전 가이드"
       },
       "devilsEditor": {
-        "failureReason": "감각 훈련이 추상적으로 느껴질 위험이 있다",
-        "fix": "구체 사례와 단계별 실습을 추가해 실천성을 높인다"
+        "failureReason": "전문 용어 과다 사용으로 독자 이탈 위험이 있다",
+        "fix": "용어 해설과 쉬운 예시를 추가해 진입 장벽을 낮춘다"
       },
       "scores": {
-        "market": 92,
+        "market": 89,
         "timing": 92,
         "difference": 95,
         "author": 86,
@@ -146,532 +144,29 @@
       "score": 93,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "감각 훈련이 과학적 근거가 부족할 수 있다",
-      "riskResponse": "전문 심리학 연구와 실제 사례 분석으로 근거를 보강한다",
-      "judgment": "독자는 실전 감각과 멘탈을 동시에 강화해 승부를 바꾸는 실용서라 판단한다",
+      "risk": "독자들이 과학 용어에 겁을 낼 수 있다",
+      "riskResponse": "쉽게 이해되는 그래프와 사례 중심 설명으로 진입 장벽을 낮춘다",
+      "judgment": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 반드시 필요한 실전 가이드이다",
       "evidence": [
         {
-          "text": "AI와 스포츠 전략 — 국창민 저",
+          "text": "한국여성의 우울증과 만성통증에 대한 심층분석 — 질병관리본부 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/180135719"
+          "url": "https://www.yes24.com/product/goods/18817954"
         },
         {
-          "text": "세계 1위 꺾은 사발렌카 vs '전 세계 1위 격파' 안드레예바... 우승 상금 7억 걸린 결승 맞대결, 19세 천재 \"내 감각 믿겠다\" [인천 현장] - 머니투",
+          "text": "우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다 - 약사공론",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaQ0hLbzJvYUlFeGl3Qm1zeGs5cU1ybmRRbEtHWHRadEJKSEtaTVlxQTIzTWpuUUs2MUE3SjhweXFuNTY2MlJ6UV9kd3AxenRQVDhYRDA3XzVLWmNvZ3I3YkxrS0NsNXRsckHSAW9BVV95cUxQNXpjTExOY2R0OXh4bGFVaDZFOV9qYVRFRWVFaXNYQng3VkN0VmJqRkI4NHVBVVNlcEtCcld4Z2wwQV9CRjkwTnNOdDZ3V04zbnNLVkFfMW51Ml80QXNkV2RobnBaaDFiTTlLYlFXdEU?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5"
         },
         {
-          "text": "AI와 스포츠 전략 (큰글자책) — 국창민 저",
+          "text": "기분을 관리하면 당신도 잘 살 수 있습니다 — 수전 J. 누난 저/류초롱 역/양용준 감수",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/180135714"
+          "url": "https://www.yes24.com/product/goods/110269207"
         },
         {
-          "text": "AI와 스포츠 경영 전략 — 김필수 저",
+          "text": "3분만 바라보면 뇌가 젊어진다 — 히라마쓰 루이 저/김윤희 역",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/191547366"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "AI와 스포츠 전략",
-          "author": "국창민 저",
-          "publisher": "커뮤니케이션북스",
-          "publicationDate": "20260225",
-          "url": "https://www.yes24.com/product/goods/180135719",
-          "matchedQuery": "스포츠 전략",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "AI와 스포츠 전략 (큰글자책)",
-          "author": "국창민 저",
-          "publisher": "커뮤니케이션북스",
-          "publicationDate": "20260225",
-          "url": "https://www.yes24.com/product/goods/180135714",
-          "matchedQuery": "스포츠 전략",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "AI와 스포츠 경영 전략",
-          "author": "김필수 저",
-          "publisher": "커뮤니케이션북스",
-          "publicationDate": "20260615",
-          "url": "https://www.yes24.com/product/goods/191547366",
-          "matchedQuery": "스포츠 전략",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-26T23:43:28.784Z",
-        "queries": [
-          "스포츠 전략",
-          "경기 멘탈"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-27T00:18:55.285Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "세계 1위 도전자를 위한 경기 전략 가이드",
-        "provider": "gemini",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "마지막 한 점 앞에서\n생각은 언제나 적이 된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "007",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "결승점 바로 앞에서\n호흡이 턱 끝까지 찰 때",
-            "body": "머릿속은 수백 가지 계산으로 시끄럽다",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "상대의 빈틈을 알면서도\n몸이 굳어버리는 순간",
-            "body": "패배보다 두려운 것은 망설임이다",
-            "accent": "yellow",
-            "sceneId": "025",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 결정적 순간을\n가르는 것은 분석이 아니다",
-            "body": "오랜 시간 몸에 새겨둔 순수한 감각이다",
-            "accent": "yellow",
-            "sceneId": "016",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "복잡한 수를 모두 지우고\n내 손끝을 온전히 믿자",
-            "body": "의심을 거둘 때 비로소 몸이 먼저 움직인다",
-            "accent": "yellow",
-            "sceneId": "038",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "최고의 승부는 머리가 아닌\n감각을 신뢰할 때 완성된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "050",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-1843fdfa"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/d95a628f-97f4-4439-9e1e-567d1b31f6e9/mit_queens-of-code_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "mit queens of code",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 승부사의 긴장감과 압박감을 시각화하기에 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/b86d1656-e3f8-40c4-a11f-86c33625c498/nebraska_coiled_nov26_ashley-muehlbauer.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "nebraska coiled",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 승부의 긴장감을 시각화하기 위한 상징적 구도로 활용 가치가 높음",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/5b604776-e935-4995-9ea3-67effb3d0a32/minn_living-in-fire_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "minn living in fire",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강렬한 색 대비와 역동적인 그래픽 배치는 승부의 긴박함과 압박감을 시각화하는 데 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/d95a628f-97f4-4439-9e1e-567d1b31f6e9/mit_queens-of-code_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "mit queens of code",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 대비되는 색감은 승부사의 긴장감과 압박감을 시각화하기에 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/b86d1656-e3f8-40c4-a11f-86c33625c498/nebraska_coiled_nov26_ashley-muehlbauer.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "nebraska coiled",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "추상적 그래픽과 과감한 레이아웃은 승부의 긴장감을 시각화하기 위한 상징적 구도로 활용 가치가 높음",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/5b604776-e935-4995-9ea3-67effb3d0a32/minn_living-in-fire_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "minn living in fire",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강렬한 색 대비와 역동적인 그래픽 배치는 승부의 긴박함과 압박감을 시각화하는 데 탁월한 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-1843fdfa",
-        "status": "ready",
-        "generatedAt": "2026-12-27T07:01:00.187Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
-    },
-    {
-      "type": "재난관리",
-      "field": "재난관리",
-      "title": "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
-      "concept": "슈퍼 엘니뇨 위험 예측과 지역 특화 체크리스트, 현장 대응 프로세스를 결합해 실천 가능한 로드맵을 제공한다",
-      "why": "N12 뉴스가 슈퍼 엘니뇨로 인한 남미 폭우 피해 급증을 보도해 재난 대비의 시급성을 강조한다",
-      "competition": "기존 매뉴얼은 일반 가이드에 머물러 지역별 기후 특성을 반영하지 못한다",
-      "reader": "지방 자치단체 담당자와 지역 커뮤니티 리더, 재난 관리 실무자",
-      "readerNeed": "대규모 폭우 발생 시 신속한 구조와 복구 계획을 수립할 구체적 지침이 필요하다",
-      "marketGap": "지역별 기후 데이터와 구체적 행동 지침이 부족해 현장 적용이 어려운 상황이다",
-      "differentiation": "현지 기후 모델과 커뮤니티 기반 대응 체계를 결합해 실천 가능한 로드맵을 제공한다",
-      "diff": "현지 기후 모델과 커뮤니티 기반 대응 체계를 결합해 실천 가능한 로드맵을 제공한다",
-      "toc": [
-        "엘니뇨 위험 예측과 사전 준비 방법",
-        "지역 기후 데이터 수집과 분석 절차",
-        "사전 대비 체크리스트와 실행 순서",
-        "현장 구조 단계별 매뉴얼과 역할 분담",
-        "복구와 재건 계획 수립 및 지속 관리"
-      ],
-      "searchQueries": [
-        "재난 대비",
-        "폭우 대응"
-      ],
-      "bookworthiness": {
-        "durability": "기후 변화로 폭우 위험은 장기적이며 지속적인 대비가 필요하다",
-        "repeatNeed": "매년 폭우 시즌마다 재점검과 업데이트가 요구된다",
-        "expansionPotential": "200쪽으로 확대해 홍수, 산사태 등 다른 재난 유형도 포함 가능하다",
-        "productDependency": "낮음"
-      },
-      "authors": [
-        {
-          "name": "오영환",
-          "career": "《실전! 안전징비록365 1》 저자 · 징비와찰금",
-          "why": "YES24에서 이 기획과 인접한 주제의 《실전! 안전징비록365 1》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/205097739",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "아베 나오미",
-          "career": "《절대 생존을 위한 재난 대비 40》 저자 · 넥서스BOOKS",
-          "why": "YES24에서 이 기획과 인접한 주제의 《절대 생존을 위한 재난 대비 40》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/59414183",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "조미량 역",
-          "career": "《절대 생존을 위한 재난 대비 40》 저자 · 넥서스BOOKS",
-          "why": "YES24에서 이 기획과 인접한 주제의 《절대 생존을 위한 재난 대비 40》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/59414183",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "오영환",
-      "bestAuthor": "오영환",
-      "authorBrief": "",
-      "headlineCopy": "폭우 앞에 멈추지 말고 대비하라",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "“대규모 폭우 발생 시 신속한 구조와 복구 계획이 필요함”이라는 상황을 첫 문장에 제시한다",
-        "trust": "남미 폭우 대비 매뉴얼이 실제 사례·비교표·체크리스트로 신뢰성을 확보한다",
-        "conversion": "현지 기후 모델과 커뮤니티 기반 대응 체계를 결합한 로드맵을 제공해 구매를 촉진한다",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "N12 뉴스는 슈퍼 엘니뇨로 인한 남미 폭우 피해가 급증하고 있음을 강조한다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심이 있다",
-          "solution": "목차와 상세페이지에서 구체적 행동 지침과 현장 매뉴얼을 명확히 제시한다"
-        },
-        "positioning": "실제 재난 상황에서 바로 적용 가능한 구체적 지침을 제공해 차별화한다"
-      },
-      "devilsEditor": {
-        "failureReason": "지역 특성 반영이 부족하면 실효성이 떨어질 위험이 있다",
-        "fix": "각 지역 사례와 현지 전문가 인터뷰를 추가해 실효성을 높인다"
-      },
-      "scores": {
-        "market": 92,
-        "timing": 92,
-        "difference": 91,
-        "author": 86,
-        "marketing": 96,
-        "longtail": 96
-      },
-      "score": 92,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "지역별 데이터 확보가 어려울 수 있다",
-      "riskResponse": "공공 데이터와 현지 전문가 협업으로 데이터 부족 문제를 보완한다",
-      "judgment": "독자는 실제 재난 상황에서 바로 적용 가능한 구체적 지침을 원하기에 높은 구매 의향을 보인다",
-      "evidence": [
-        {
-          "text": "실전! 안전징비록365 1 — 오영환",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/205097739"
-        },
-        {
-          "text": "슈퍼 엘니뇨에 남미 폭우 피해 속출…에콰도르서 17명 사망 - 동아일보",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15bEVuTnJITXFCZkExREg2dDBobExzc0x3M3NXWlViVlYxY3lHVXppclJTY1lZR21KVTNuTWlhSU5tVFhjS1BPS0FzcFdfOWRNN1BfYy1GandYekFidDA2MkJha3hHc3RyRlhjd2w0SVhDYUnSAWZBVV95cUxNQnVjYk1oTFRSMWZ6bzd2bDNta2hVMnFEejF1X0p0YTFfcWk2NGkzVDNWZjdZSlBMMEo4SzVNeURQYzRKVVR5S0x4Zmk5S2FsNlRxZGxNTGkyZGw1WmxldnlkZW5aa1E?oc=5"
-        },
-        {
-          "text": "실전! 안전징비록365 2 — 오영환",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/205098125"
-        },
-        {
-          "text": "실전! 안전징비록365 3 — 오영환",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/205098080"
+          "url": "https://www.yes24.com/product/goods/136274602"
         }
       ],
       "sourceChannels": [
@@ -692,40 +187,40 @@
       },
       "similarBooks": [
         {
-          "title": "실전! 안전징비록365 1",
-          "author": "오영환",
-          "publisher": "징비와찰금",
-          "publicationDate": "20261130",
-          "url": "https://www.yes24.com/product/goods/205097739",
-          "matchedQuery": "재난 대비",
+          "title": "한국여성의 우울증과 만성통증에 대한 심층분석",
+          "author": "질병관리본부 저",
+          "publisher": "휴먼컬처아리랑",
+          "publicationDate": "20150605",
+          "url": "https://www.yes24.com/product/goods/18817954",
+          "matchedQuery": "우울증 관리",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "실전! 안전징비록365 2",
-          "author": "오영환",
-          "publisher": "징비와찰금",
-          "publicationDate": "20261130",
-          "url": "https://www.yes24.com/product/goods/205098125",
-          "matchedQuery": "재난 대비",
+          "title": "기분을 관리하면 당신도 잘 살 수 있습니다",
+          "author": "수전 J. 누난 저/류초롱 역/양용준 감수",
+          "publisher": "아날로그(글담)",
+          "publicationDate": "20220710",
+          "url": "https://www.yes24.com/product/goods/110269207",
+          "matchedQuery": "우울증 관리",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "실전! 안전징비록365 3",
-          "author": "오영환",
-          "publisher": "징비와찰금",
-          "publicationDate": "20261130",
-          "url": "https://www.yes24.com/product/goods/205098080",
-          "matchedQuery": "재난 대비",
+          "title": "3분만 바라보면 뇌가 젊어진다",
+          "author": "히라마쓰 루이 저/김윤희 역",
+          "publisher": "쌤앤파커스",
+          "publicationDate": "20241113",
+          "url": "https://www.yes24.com/product/goods/136274602",
+          "matchedQuery": "뇌노화 예방",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-26T23:43:29.114Z",
+        "updatedAt": "2026-12-27T23:43:15.634Z",
         "queries": [
-          "재난 대비",
-          "폭우 대응"
+          "우울증 관리",
+          "뇌노화 예방"
         ],
         "resultCount": 3,
         "errors": []
@@ -734,388 +229,57 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-27T00:18:55.285Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "남미 폭우 대비 지역사회 재난 대응 매뉴얼",
-        "provider": "gemini",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "물이 차오른 뒤에는\n어떤 매뉴얼도 통하지 않는다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "005",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "폭우 경보가 울려도\n설마 하며 시간을 보낸다",
-            "body": "매번 같은 방심이 가장 큰 피해를 부른다",
-            "accent": "yellow",
-            "sceneId": "030",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "대피로 침수 여부도 모르고\n구호 물품 위치도 헷갈린다면",
-            "body": "이미 위기 대응에 실패한 상태다",
-            "accent": "yellow",
-            "sceneId": "023",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "재난 현장에서 망설임은\n곧 인명 피해로 직결된다",
-            "body": "기록된 절차만이 혼란을 멈춘다",
-            "accent": "yellow",
-            "sceneId": "020",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "비가 쏟아지기 전에\n대피 동선부터 다시 확정하라",
-            "body": "담당자 연락망과 현장 체크를 즉시 끝내라",
-            "accent": "yellow",
-            "sceneId": "034",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "현장 재난 대응은\n물이 닿기 전에 끝내야 한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "046",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-1843fdfa"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12396cd6-e247-4108-92e8-b3f4118bd532/newsouth_rooted_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "newsouth rooted",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "유기적인 그래픽 패턴과 강렬한 색 대비를 활용해 기후 위기의 역동성과 지역적 특수성을 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6595b344-f9bc-4960-aa91-4a49281acc61/nebraska_recenses-recencies_nov26_nathan-putens.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "nebraska recenses recencies",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 타이포그래피 배치는 매뉴얼의 딱딱함을 탈피해 현대적 전문성을 부여할 수 있는 시각적 레퍼런스로 가치가 높음",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6ad2d6c3-0ed6-4548-b41e-04597ceb6519/mississippi_origin-stories_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "mississippi origin stories",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강의 흐름을 형상화한 그래픽은 폭우와 물의 흐름을 상징적으로 표현하기에 탁월한 시각적 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/12396cd6-e247-4108-92e8-b3f4118bd532/newsouth_rooted_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "newsouth rooted",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "유기적인 그래픽 패턴과 강렬한 색 대비를 활용해 기후 위기의 역동성과 지역적 특수성을 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6595b344-f9bc-4960-aa91-4a49281acc61/nebraska_recenses-recencies_nov26_nathan-putens.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "nebraska recenses recencies",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "추상적 타이포그래피 배치는 매뉴얼의 딱딱함을 탈피해 현대적 전문성을 부여할 수 있는 시각적 레퍼런스로 가치가 높음",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/6ad2d6c3-0ed6-4548-b41e-04597ceb6519/mississippi_origin-stories_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "mississippi origin stories",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "강의 흐름을 형상화한 그래픽은 폭우와 물의 흐름을 상징적으로 표현하기에 탁월한 시각적 레퍼런스임",
-          "gemmaScore": 71,
-          "gemmaTopicFit": 35,
-          "gemmaGenreFit": 40,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "climate change data numbers",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-1843fdfa",
-        "status": "ready",
-        "generatedAt": "2026-12-27T07:01:02.268Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
+      "rank": 1
     },
     {
-      "type": "디지털미디어",
-      "field": "디지털미디어",
-      "title": "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드",
-      "concept": "AI 생성물 표기 기준, 출처 검증 절차와 신뢰도 향상을 위한 커뮤니케이션 전략을 구체적 템플릿과 체크리스트로 제공한다",
-      "why": "N16 뉴스가 AI 콘텐츠 출처 표준 추진을 강조하며 출처 명확화가 급선무임을 보여준다",
-      "competition": "기존 가이드는 법적 요구만 다루고 실무 적용이 어려워 현장에 바로 쓰기 힘들다",
-      "reader": "콘텐츠 제작자, 플랫폼 운영자, AI 활용 기업의 담당자",
-      "readerNeed": "AI가 만든 콘텐츠의 출처를 명확히 하고 신뢰를 유지해야 하는 순간에 즉각적 도구가 필요하다",
-      "marketGap": "현장 적용 가능한 표기 예시와 검증 툴이 부족해 실무자가 혼란을 겪는다",
-      "differentiation": "구체적인 표기 템플릿과 검증 체크리스트를 제공해 바로 적용 가능하도록 설계했다",
-      "diff": "구체적인 표기 템플릿과 검증 체크리스트를 제공해 바로 적용 가능하도록 설계했다",
+      "type": "법률",
+      "field": "법률",
+      "title": "AI 저작물 학습 공정이용 가이드북",
+      "concept": "AI 학습용 데이터 선정·검증·공정이용 절차를 단계별 매뉴얼로 제공하고 사례 기반 위험 회피 전략을 제시한다",
+      "why": "N13 뉴스가 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 제시해 신입 직원이 법적 기준을 파악해야 함을 보여주었기 때문이다",
+      "competition": "기존 저작권 서적은 일반 원칙만 다루어 AI 특수 상황에 대한 적용 방법이 부족하다",
+      "reader": "AI 스타트업에서 저작권 담당을 맡은 신입 직원",
+      "readerNeed": "AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해하고 싶다",
+      "marketGap": "AI 학습 데이터에 대한 구체적 공정이용 가이드가 현시점에 부재하다",
+      "differentiation": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
+      "diff": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
       "toc": [
-        "AI 콘텐츠 정의와 현황 파악",
-        "출처 표기 기본 원칙과 가이드라인",
-        "표기 템플릿 예시와 적용 사례",
-        "검증 절차와 활용 가능한 도구",
-        "신뢰 구축을 위한 커뮤니케이션 전략"
+        "AI와 저작권 기본 개념 정리",
+        "공정이용 요건 상세 분석",
+        "데이터 유형별 적용 가이드라인",
+        "사례별 위험 평가와 대응 전략",
+        "법적 분쟁 시 대응 매뉴얼"
       ],
       "searchQueries": [
-        "AI 콘텐츠",
-        "출처 표기"
+        "AI 저작권",
+        "공정이용 가이드"
       ],
       "bookworthiness": {
-        "durability": "AI 콘텐츠 출처 문제는 기술 발전과 함께 지속될 핵심 이슈이다",
-        "repeatNeed": "새로운 AI 모델이 등장할 때마다 출처 검증이 반복적으로 필요하다",
-        "expansionPotential": "200쪽으로 확대해 법적 사례와 국제 표준을 추가해 깊이를 더할 수 있다",
+        "durability": "AI 저작권 이슈는 지속적으로 변동해 장기적인 관리와 업데이트가 필요하다",
+        "repeatNeed": "새로운 데이터마다 공정이용 검토가 반복적으로 요구된다",
+        "expansionPotential": "AI 법제 전반을 다루는 200쪽 규모의 확장판이 가능하다",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "콘텐츠 연구소 역",
-          "career": "《챗GPT 120% 활용 기술》 저자 · 정보문화사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《챗GPT 120% 활용 기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/205117223",
+          "name": "정지우",
+          "career": "《AI, 글쓰기, 저작권》 저자 · 마름모",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI, 글쓰기, 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/189007418",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "이종구",
-          "career": "《현장 리더의 AI 스마트워크》 저자 · 디지털콘텐츠그룹",
-          "why": "YES24에서 이 기획과 인접한 주제의 《현장 리더의 AI 스마트워크》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/206578138",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "박인완",
-          "career": "《현장 리더의 AI 스마트워크》 저자 · 디지털콘텐츠그룹",
-          "why": "YES24에서 이 기획과 인접한 주제의 《현장 리더의 AI 스마트워크》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/206578138",
+          "name": "김경숙",
+          "career": "《AI 학습·생성과 저작권》 저자 · 커뮤니케이션북스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI 학습·생성과 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/189430122",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "콘텐츠 연구소 역",
-      "bestAuthor": "콘텐츠 연구소 역",
+      "author": "정지우",
+      "bestAuthor": "정지우",
       "authorBrief": "",
-      "headlineCopy": "AI 콘텐츠, 출처부터 신뢰까지",
+      "headlineCopy": "AI 저작권, 이제 걱정 없이",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
@@ -1126,55 +290,55 @@
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“AI가 만든 콘텐츠의 출처를 명확히 하고 신뢰를 유지해야 하는 순간”이라는 상황을 첫 문장에 제시한다",
-        "trust": "AI 콘텐츠 출처 가이드가 실제 사례·비교표·체크리스트로 신뢰성을 확보한다",
-        "conversion": "구체적인 표기 템플릿과 검증 체크리스트를 제공해 독자가 바로 적용하도록 유도한다",
+        "acquisition": "“AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해해야 한다”는 상황을 첫 문장에 제시한다",
+        "trust": "전문 변호사 의견과 최신 판례 요약을 통해 신뢰성을 확보한다",
+        "conversion": "무료 정보 나열이 아니라 데이터 유형별 체크리스트와 실제 사례 분석을 제공해 구매를 유도한다",
         "maxDropoff": {
           "stage": "의심",
-          "problem": "N16 뉴스는 AI 콘텐츠 출처 표준 추진을 강조하며 출처 명확화가 필요함을 알린다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”라는 의구심이 존재한다",
-          "solution": "목차와 상세페이지에서 표기 기준과 검증 절차를 구체적으로 제시한다"
+          "problem": "N13 뉴스는 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 보도했다",
+          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+          "solution": "목차와 상세페이지에서 AI 데이터 선정·검증·공정이용 절차를 구체적으로 설명한다"
         },
-        "positioning": "법적 위험을 줄이고 신뢰를 높이는 실용 도구를 제공해 차별화한다"
+        "positioning": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 필수적인 실전 매뉴얼이다"
       },
       "devilsEditor": {
-        "failureReason": "표준 변화에 따라 내용이 빠르게 구식될 위험이 있다",
-        "fix": "정기 업데이트와 온라인 부록 제공으로 최신성을 유지한다"
+        "failureReason": "법률 내용이 지나치게 추상적이라 독자 이해가 어렵다",
+        "fix": "구체 사례와 체크리스트를 강화해 실무 적용성을 높인다"
       },
       "scores": {
-        "market": 92,
-        "timing": 92,
-        "difference": 87,
-        "author": 86,
+        "market": 89,
+        "timing": 96,
+        "difference": 91,
+        "author": 82,
         "marketing": 96,
         "longtail": 96
       },
       "score": 92,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "표준이 아직 국제적으로 통일되지 않아 적용에 혼란이 있을 수 있다",
-      "riskResponse": "주요 국가 표준과 사례를 비교 분석해 포괄적인 가이드를 제공한다",
-      "judgment": "독자는 법적 위험을 줄이고 신뢰를 높이는 실용 도구를 원해 높은 구매 의사를 보인다",
+      "risk": "법적 해석 차이로 독자가 혼란을 느낄 수 있다",
+      "riskResponse": "전문 변호사 의견과 최신 판례 요약을 제공해 혼란을 최소화한다",
+      "judgment": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 반드시 필요한 실전 매뉴얼이다",
       "evidence": [
         {
-          "text": "챗GPT 120% 활용 기술 — ChatGPT 비즈니스 연구회 저/콘텐츠 연구소 역",
+          "text": "AI, 글쓰기, 저작권 — 정지우 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/205117223"
+          "url": "https://www.yes24.com/product/goods/189007418"
         },
         {
-          "text": "AI가 만든 콘텐츠, 출처부터 명확하게…中, 챗봇·업무용 AI 콘텐츠 표시 표준 추진 - 인공지능신문",
+          "text": "[2027년 AI와 저작권] “AI 저작물 학습, ‘공정이용’과 ‘유도침해’ 결론 나온다” - IPDaily",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zcldURnhFTXFrTy1Eamd0UzA2UlZob3UwUGhLVkhrSHB6LVYtQllzNmJGRlppS2RLR1VqMDBIVkpzMWtGdEtudTdGdko0TzA1RU9FQl9NVDVtSTFxTm5EWnNRcGNKN2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOUElJRm9qS1k0X0dfc25tNjMxSTlvMnNHYzAtYnZFcHYzaGRuMUxoQ3QxMUJhdjBSQ3A4cjZkakM4M2txeEV4d0d6cnRUbDYzc3pvTlAzUm9Oc3U4WWRTYzNKYU1SaHY2alVybF8xRDJXU2tHeHpXS1MxMHNKN1VOQ1dYdV9IRDhUbGh5Qm1EN3F4Z2VEdlRXaWpReDdQOTM2MHhCcUNPLXRXcmJBd1MxOTNJU0JaT3JRbEJIVXdoSk5TUEJWSjcyRGpHLTlUY0FZeGYwUkRjMUJfVmljZHFxQVlKMVZ4S3FpQ1pwQnFBVzBmRjRWT0EwdkdMdE40d3RfZm56dUJUSzNDU3dKRFJxUE1VZFpUOVJ6SE9vQUVrb0pRSUczc3E1X3NabjlOQzRnTjN6d3k1TjZaLXZCR2VsZEJFT0NjcmIxaWRsaUQ5NUdCLXpCb2w1OGxZRQ?oc=5"
         },
         {
-          "text": "현장 리더의 AI 스마트워크 — 이종구,박인완,이미영,양미선 공저",
+          "text": "AI 학습·생성과 저작권 — 김경숙 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/206578138"
+          "url": "https://www.yes24.com/product/goods/189430122"
         },
         {
-          "text": "별안간 해낸다 AI 마케팅 콘텐츠 — 케로 저",
+          "text": "AI 광고 마케팅 시대의 저작권 — 조광익 저(AI활용)",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/202801417"
+          "url": "https://www.yes24.com/product/goods/192498910"
         }
       ],
       "sourceChannels": [
@@ -1195,40 +359,40 @@
       },
       "similarBooks": [
         {
-          "title": "챗GPT 120% 활용 기술",
-          "author": "ChatGPT 비즈니스 연구회 저/콘텐츠 연구소 역",
-          "publisher": "정보문화사",
-          "publicationDate": "20261230",
-          "url": "https://www.yes24.com/product/goods/205117223",
-          "matchedQuery": "AI 콘텐츠",
+          "title": "AI, 글쓰기, 저작권",
+          "author": "정지우 저",
+          "publisher": "마름모",
+          "publicationDate": "20260518",
+          "url": "https://www.yes24.com/product/goods/189007418",
+          "matchedQuery": "AI 저작권",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "현장 리더의 AI 스마트워크",
-          "author": "이종구,박인완,이미영,양미선 공저",
-          "publisher": "디지털콘텐츠그룹",
-          "publicationDate": "20261224",
-          "url": "https://www.yes24.com/product/goods/206578138",
-          "matchedQuery": "AI 콘텐츠",
+          "title": "AI 학습·생성과 저작권",
+          "author": "김경숙 저",
+          "publisher": "커뮤니케이션북스",
+          "publicationDate": "20260515",
+          "url": "https://www.yes24.com/product/goods/189430122",
+          "matchedQuery": "AI 저작권",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "별안간 해낸다 AI 마케팅 콘텐츠",
-          "author": "케로 저",
-          "publisher": "리코멘드",
-          "publicationDate": "20261205",
-          "url": "https://www.yes24.com/product/goods/202801417",
-          "matchedQuery": "AI 콘텐츠",
+          "title": "AI 광고 마케팅 시대의 저작권",
+          "author": "조광익 저(AI활용)",
+          "publisher": "BOOKK(부크크)",
+          "publicationDate": "20260615",
+          "url": "https://www.yes24.com/product/goods/192498910",
+          "matchedQuery": "AI 저작권",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-26T23:43:30.052Z",
+        "updatedAt": "2026-12-27T23:43:16.187Z",
         "queries": [
-          "AI 콘텐츠",
-          "출처 표기"
+          "AI 저작권",
+          "공정이용 가이드"
         ],
         "resultCount": 3,
         "errors": []
@@ -1237,338 +401,186 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-27T00:18:55.285Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "AI 콘텐츠 출처 명확화와 신뢰 구축 실전 가이드",
-        "provider": "gemini",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "잘 만든 AI 콘텐츠가\n의외로 외면받는 진짜 이유",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "010",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "완성도 높은 글과 이미지에\n독자가 갑자기 등을 돌린다",
-            "body": "기술의 수준 문제가 아니다",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "사람들은 완성도보다\n출처의 투명성을 먼저 본다",
-            "body": "만든 과정이 숨겨질 때 신뢰는 깨진다",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "어떤 도구로 생성했는지\n기준을 밝히면 불안이 사라진다",
-            "body": "명확한 검증 절차가 진정성을 증명한다",
-            "accent": "yellow",
-            "sceneId": "016",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "콘텐츠의 경쟁력은 기술력이 아니라\n투명한 출처 표기에서 나온다",
-            "body": "표기가 분명할 때 가치가 인정받는다",
-            "accent": "yellow",
-            "sceneId": "040",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "당당하게 밝힌 제작 과정이\n가장 확실한 신뢰를 만든다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "044",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-1843fdfa"
+      "rank": 2
+    },
+    {
+      "type": "정책",
+      "field": "정책",
+      "title": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
+      "concept": "2027년 개편된 생활정책 내용과 대상, 신청 방법을 단계별로 정리하고 서식 예시와 현장 인터뷰 사례를 제공해 빠른 혜택 확보 방안을 제시한다",
+      "why": "N14 뉴스가 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 전해 중소기업 운영자가 정책 활용에 어려움을 겪을 가능성을 보여주었기 때문이다",
+      "competition": "기존 정책 안내서는 일반적인 정책 설명에 머물러 구체적인 신청 절차와 서류 준비 방법이 부족하다",
+      "reader": "경기도 내 중소기업 운영자·프리랜서",
+      "readerNeed": "새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다",
+      "marketGap": "경기도 정책을 실제 사업에 적용하는 실무 가이드가 현재 부족하다",
+      "differentiation": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
+      "diff": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
+      "toc": [
+        "생활정책 개편 개요와 핵심 변화",
+        "지원 대상 기업 및 지원 내용 상세",
+        "신청 절차와 필요한 서류 준비 방법",
+        "성공 사례 인터뷰와 실전 팁",
+        "FAQ와 최신 업데이트 안내"
+      ],
+      "searchQueries": [
+        "경기도 정책",
+        "생활지원 신청"
+      ],
+      "bookworthiness": {
+        "durability": "정책 변화는 지속적으로 발생해 장기적인 활용과 업데이트가 필요하다",
+        "repeatNeed": "새 정책마다 최신 정보를 반영한 업데이트가 요구된다",
+        "expansionPotential": "다른 지방자치단체 정책까지 확대해 200쪽 규모의 종합 가이드가 가능하다",
+        "productDependency": "보통"
       },
-      "coverRefs": [
+      "authors": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/21d00b91-76b6-48f0-a852-527c6914ed03/wisconsin_losers_nov26_jeremy-john-parker.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wisconsin losers",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "실무 가이드의 신뢰감을 위해 과감한 타이포그래피 배치와 여백의 미를 참고할 가치가 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "김준경 등저",
+          "career": "《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자 · 경기개발연구원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/24447352",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1795120117342-PYH3D4SYN1LH0A0PYOF4/upc-hdr_nov26.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, November 2026",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fixed-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "정보의 위계가 명확한 타이포그래피 중심 구도는 실무 가이드북의 신뢰감을 전달하기에 탁월한 레퍼런스임",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "편집부",
+          "career": "《경기도 재개발 재건축 정책수립 방안연구》 저자 · 경기개발연구원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《경기도 재개발 재건축 정책수립 방안연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/80979280",
+          "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1797620122998-3MJQL4HH0AZND25UCI1B/upc-hdr_dec26.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, December 2026",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "정보의 위계가 명확한 타이포그래피 중심 구도는 실무 가이드북의 신뢰감을 높이는 시각적 원리로 활용 가치가 높음",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "name": "이외희 등저",
+          "career": "《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자 · 경기개발연구원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/24419233",
+          "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "coverReferences": [
+      "author": "김준경 등저",
+      "bestAuthor": "김준경 등저",
+      "authorBrief": "",
+      "headlineCopy": "경기도 정책, 바로 활용하라",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "실수 없이 판단하고 싶다",
+          "바로 적용할 기준이 필요하다"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "“새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다”는 상황을 첫 문장에 제시한다",
+        "trust": "현장 인터뷰와 실제 서식 템플릿을 통해 신뢰성을 확보한다",
+        "conversion": "무료 정보 나열이 아니라 신청 서식 템플릿과 성공 사례를 제공해 구매를 유도한다",
+        "maxDropoff": {
+          "stage": "의심",
+          "problem": "N14 뉴스는 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 보도했다",
+          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
+          "solution": "목차와 상세페이지에서 정책 개요와 신청 절차를 구체적으로 설명한다"
+        },
+        "positioning": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 실전 적용이 가능한 필수 도서이다"
+      },
+      "devilsEditor": {
+        "failureReason": "정책 업데이트가 반영되지 않아 정보가 오래될 위험이 있다",
+        "fix": "온라인 업데이트 링크와 정기 개정 알림 시스템을 구축한다"
+      },
+      "scores": {
+        "market": 89,
+        "timing": 96,
+        "difference": 91,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 96
+      },
+      "score": 92,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "정책 변경 시 최신 정보를 유지하기 어려울 수 있다",
+      "riskResponse": "온라인 업데이트 링크와 정기 개정 알림을 제공해 최신성을 보장한다",
+      "judgment": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 반드시 필요한 실전 적용 매뉴얼이다",
+      "evidence": [
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/21d00b91-76b6-48f0-a852-527c6914ed03/wisconsin_losers_nov26_jeremy-john-parker.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wisconsin losers",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "실무 가이드의 신뢰감을 위해 과감한 타이포그래피 배치와 여백의 미를 참고할 가치가 있음",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구 — 김준경 등저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/24447352"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1795120117342-PYH3D4SYN1LH0A0PYOF4/upc-hdr_nov26.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, November 2026",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fixed-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "정보의 위계가 명확한 타이포그래피 중심 구도는 실무 가이드북의 신뢰감을 전달하기에 탁월한 레퍼런스임",
-          "gemmaScore": 74,
-          "gemmaTopicFit": 45,
-          "gemmaGenreFit": 60,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활정책' 개편 - 전자신문",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQMVZQZHZnMHRIM2pRLUJQRHFkYlVra0ZacnVVWlFRRFB1cUI1cGhsVkVJS3ZDdWtHWERtVktuS3ZXQ0tlOGUySHFRWnRJZw?oc=5"
         },
         {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/1797620122998-3MJQL4HH0AZND25UCI1B/upc-hdr_dec26.jpg",
-          "sourceUrl": "https://spinemagazine.co/articles/tag/cover+design",
-          "title": "University Press Coverage, December 2026",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "정보의 위계가 명확한 타이포그래피 중심 구도는 실무 가이드북의 신뢰감을 높이는 시각적 원리로 활용 가치가 높음",
-          "gemmaScore": 69,
-          "gemmaTopicFit": 30,
-          "gemmaGenreFit": 45,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "artificial intelligence",
-          "sourceRevision": "zcr-1843fdfa",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
+          "text": "경기도 재개발 재건축 정책수립 방안연구 — 편집부 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/80979280"
+        },
+        {
+          "text": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구 — 편집부",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/4420329"
         }
       ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-1843fdfa",
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 0,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구",
+          "author": "김준경 등저",
+          "publisher": "경기개발연구원",
+          "publicationDate": "20111201",
+          "url": "https://www.yes24.com/product/goods/24447352",
+          "matchedQuery": "경기도 정책",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "경기도 재개발 재건축 정책수립 방안연구",
+          "author": "편집부 저",
+          "publisher": "경기개발연구원",
+          "publicationDate": "20021101",
+          "url": "https://www.yes24.com/product/goods/80979280",
+          "matchedQuery": "경기도 정책",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구",
+          "author": "편집부",
+          "publisher": "경기개발연구원",
+          "publicationDate": "20100601",
+          "url": "https://www.yes24.com/product/goods/4420329",
+          "matchedQuery": "경기도 정책",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
         "status": "ready",
-        "generatedAt": "2026-12-27T07:01:04.067Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-27T23:43:16.545Z",
+        "queries": [
+          "경기도 정책",
+          "생활지원 신청"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 3
     }
-  ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261227-40264c1e",
-    "file": "cardnews/2026-12-27.json",
-    "cardCount": 6
-  }
+  ]
 }
