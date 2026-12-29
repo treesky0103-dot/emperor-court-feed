@@ -3,7 +3,7 @@
   "planDay": "2026-12-29",
   "planSetId": "zps-20261229-df92e33b",
   "generatedAt": "2026-12-28T23:41:31.117Z",
-  "publishedAt": "2026-12-29T00:19:17.622Z",
+  "publishedAt": "2026-12-29T00:20:37.395Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:18:00.001Z",
+        "generatedAt": "2026-12-29T00:20:22.072Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -259,81 +259,78 @@
           ]
         },
         "bookTitle": "AI 학습용 저작물의 출판권과 저작권 구분하기",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "AI 콘텐츠의 출판권·저작권, 이제 혼란 없이 구분한다.",
+            "headline": "데이터가 곧 나의 그림자일 때",
             "body": "",
             "accent": "yellow",
             "sceneId": "007",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "필요한 순간, 정확한 판단 근거와 체크리스트가 절실히 필요하다.",
+            "headline": "편집자는 새벽 화면에 AI가 만든 원고를 펼친다",
             "body": "",
             "accent": "yellow",
             "sceneId": "018",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "저작권을 명확히 구분해 실무에 바로 적용할 수 있게 하는 실전 매뉴얼.",
+            "headline": "그 순간, 저작권의 경계가 흐릿해지는 불안이 스친다",
             "body": "",
             "accent": "yellow",
             "sceneId": "027",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "기업들의 법적 분쟁 사례가 급증하고 있어 즉각적인 해법이 요구된다.",
+            "headline": "하지만 권리는 눈에 보이는 것이 아니라, 계약과 기록에 숨는다",
             "body": "",
             "accent": "yellow",
             "sceneId": "020",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "실제 사례 기반 체크리스트를 제공해 바로 현장에 적용할 수 있다.",
+            "headline": "그 불확실함을 안고 체크리스트를 손에 쥐자",
             "body": "",
             "accent": "yellow",
             "sceneId": "038",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "권리 구분 절차가 불명확하면 독자가 법적 위험에 노출될 위험이 있다.",
+            "headline": "선택은 오늘의 한 줄, 내일의 법이 된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "050",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-6f7159a5"
       },
       "coverRefs": [
@@ -831,7 +828,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:18:00.001Z",
+        "generatedAt": "2026-12-29T00:20:15.846Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -856,81 +853,78 @@
           ]
         },
         "bookTitle": "대기업의 AI 인력 대체 전략",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "강한 선언",
-            "headline": "AI 인력 대체, 전략 없이 시행하면 조직 혼란을 초래한다.",
+            "headline": "AI가 직원을 대체하면, 당신은 위험에 처한다",
             "body": "",
             "accent": "yellow",
             "sceneId": "009",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "warning",
             "beat": "공감",
-            "headline": "할 순간, 구체적인 실행 로드맵과 위험 관리 방안이 절실히 필요하다.",
+            "headline": "AI가 반복 업무를 맡고, 팀원은 점점 배제되고 있다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "030",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "구체적 증상",
-            "headline": "재설계하는 구체적 단계와 실행 체크리스트를 제공하는 실전 전략서.",
+            "headline": "프로젝트 일정이 지연되고, 회의는 무의미해지고, 피드백이 사라진다면",
             "body": "",
             "accent": "yellow",
             "sceneId": "029",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "판단 기준",
-            "headline": "인력 부족과 조직 혼란이 급증하고 있어, 체계적인 전략이 필요하다.",
+            "headline": "이는 AI가 인간 역할을 침범하고 있다는 명백한 신호다.",
             "body": "",
             "accent": "yellow",
             "sceneId": "018",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "해결",
-            "headline": "기준 설계, 교육·전환 로드맵을 모두 포함한 통합 매뉴얼을 제공한다.",
+            "headline": "즉시 AI 적용 범위를 재검토하고, 인간 중심 업무를 재정의하라.",
             "body": "",
             "accent": "yellow",
             "sceneId": "032",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "강한 결론",
-            "headline": "없이 AI 대체를 시도하면 인력 충돌과 생산성 저하 위험이 커진다.",
+            "headline": "인간의 가치는 AI가 대신할 수 없다.",
             "body": "",
             "accent": "yellow",
             "sceneId": "046",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-6f7159a5"
       },
       "coverRefs": [
@@ -1428,7 +1422,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:18:00.001Z",
+        "generatedAt": "2026-12-29T00:18:41.916Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1453,10 +1447,10 @@
           ]
         },
         "bookTitle": "70대 치매 예방을 위한 영양제 찾기",
-        "provider": "deterministic-local",
+        "provider": "rule-fallback",
         "aiCards": 0,
         "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "fallbackReason": "no-ai-copy",
         "cards": [
           {
             "index": 1,
@@ -1525,9 +1519,6 @@
             "source": "rule-fallback"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-6f7159a5"
       },
       "coverRefs": [
