@@ -3,7 +3,7 @@
   "planDay": "2026-12-29",
   "planSetId": "zps-20261229-df92e33b",
   "generatedAt": "2026-12-28T23:41:31.117Z",
-  "publishedAt": "2026-12-29T00:25:38.875Z",
+  "publishedAt": "2026-12-29T00:26:12.102Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -545,7 +545,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-6f7159a5",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:18:54.571Z",
+        "generatedAt": "2026-12-29T00:25:58.649Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -553,100 +553,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 8,
-          "preShortlistCount": 8,
-          "eligibleCount": 8,
-          "scannedCount": 8,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "ABCD Awards 2018",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 315752,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "california imagination",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 168372,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "chicago follow your conscience",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 76354,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "cornell anti tech",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 30,
-              "genre": 45,
-              "design": 85,
-              "score": 69,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 177534,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1141,7 +1048,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-6f7159a5",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:19:04.149Z",
+        "generatedAt": "2026-12-29T00:26:02.067Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1149,100 +1056,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 6,
-          "preShortlistCount": 6,
-          "eligibleCount": 6,
-          "scannedCount": 6,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 4,
-          "assessedCount": 4,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "hopkins of grammatology",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 20,
-              "genre": 30,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 185458,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "leuven a kinshasa star",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": false,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 188188,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "University Press Cover Round-Up",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 20,
-              "genre": 40,
-              "design": 85,
-              "score": 65,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 244716,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "chicago follow your conscience",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 15,
-              "genre": 30,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 76354,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     },
     {
@@ -1426,7 +1240,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:18:41.916Z",
+        "generatedAt": "2026-12-29T00:25:56.021Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1737,7 +1551,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-6f7159a5",
         "status": "ready",
-        "generatedAt": "2026-12-29T00:19:13.615Z",
+        "generatedAt": "2026-12-29T00:26:05.730Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": true,
@@ -1745,84 +1559,7 @@
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 3,
-          "preShortlistCount": 3,
-          "eligibleCount": 3,
-          "scannedCount": 3,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 3,
-          "shortlistCount": 3,
-          "assessedCount": 3,
-          "selectedCount": 3,
-          "metadataHqRecovery": 0,
-          "expandedRecovery": null,
-          "assessmentSummary": [
-            {
-              "title": "leuven a kinshasa star",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 10,
-              "genre": 20,
-              "design": 75,
-              "score": 55,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 188188,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "mcgill queens vox populi",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "topic",
-              "topic": 15,
-              "genre": 30,
-              "design": 75,
-              "score": 57,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 257664,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "minn text and image",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 15,
-              "genre": 20,
-              "design": 85,
-              "score": 64,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 66282,
-              "error": "",
-              "rawPreview": ""
-            }
-          ],
-          "deadlineApprovedFallback": 0,
-          "noExternalCalls": true
-        }
+        "diagnostics": {}
       }
     }
   ],
