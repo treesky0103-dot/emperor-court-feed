@@ -1,43 +1,41 @@
 {
-  "date": "2026-12-28",
-  "planDay": "2026-12-28",
-  "planSetId": "zps-20261228-f136ee1f",
-  "generatedAt": "2026-12-27T23:43:22.184Z",
-  "publishedAt": "2026-12-28T09:01:18.558Z",
+  "date": "2026-12-29",
+  "planDay": "2026-12-29",
+  "planSetId": "zps-20261229-df92e33b",
+  "generatedAt": "2026-12-28T23:41:31.117Z",
+  "publishedAt": "2026-12-29T00:00:05.183Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-28",
-    "planSetId": "zps-20261228-f136ee1f",
+    "day": "2026-12-29",
+    "planSetId": "zps-20261229-df92e33b",
     "titles": [
-      "우울증 55세 이상 뇌노화 관리 실천법",
-      "AI 저작물 학습 공정이용 가이드북",
-      "경기도 2027 생활정책 개편 실전 적용 매뉴얼"
+      "AI 학습용 저작물의 출판권과 저작권 구분하기",
+      "대기업의 AI 인력 대체 전략",
+      "70대 치매 예방을 위한 영양제 찾기"
     ],
     "generationMode": "historical-high-quality-atomic",
     "model": "openai/gpt-oss-120b",
     "hqReady": true,
-    "contentRevision": "zcr-7094a2ed",
-    "hqVerifiedBy": "openai/gpt-oss-120b",
-    "sealedAt": "2026-12-28T00:00:00.049Z",
-    "build": "v2.15.119",
-    "hqVerificationError": "",
-    "hqUpgradedAt": "2026-12-28T05:48:56.849Z"
+    "contentRevision": "zcr-6f7159a5",
+    "hqVerifiedBy": "v2.15.99",
+    "sealedAt": "2026-12-29T00:00:00.082Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 건강 · 법률 · 정책을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 출판 · 인사 · 건강을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
   "model": "openai/gpt-oss-120b",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-27T23:43:21.790Z",
+  "sourceSnapshotAt": "2026-12-28T23:41:30.840Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-27T22:38:55.237Z",
+    "newsUpdatedAt": "2026-12-28T23:38:58.293Z",
     "staleAdvisors": [
       "sima",
       "zhou",
@@ -46,129 +44,129 @@
       "xunyu",
       "xunyou"
     ],
-    "bestsellerUpdatedAt": "2026-12-27T23:25:02.941Z",
-    "bestsellerDataDate": "2026-12-27",
+    "bestsellerUpdatedAt": "2026-12-28T23:25:03.888Z",
+    "bestsellerDataDate": "2026-12-28",
     "stale": true,
-    "checkedAt": "2026-12-27T23:43:22.184Z",
+    "checkedAt": "2026-12-28T23:41:31.117Z",
     "policy": "confirm-and-mark",
     "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "건강",
-      "field": "건강",
-      "title": "우울증 55세 이상 뇌노화 관리 실천법",
-      "concept": "뇌노화 지표를 이해하고 생활 습관·식이 요법을 단계별 적용해 인지 기능 유지 방안을 제시한다",
-      "why": "N11 뉴스가 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도해 중년 여성의 뇌노화 관리 필요성을 강조했기 때문이다",
-      "competition": "기존 건강 서적은 일반적인 노화 관리만 다루어 뇌노화에 대한 구체적 데이터와 맞춤형 실천법이 부족하다",
-      "reader": "55세 이상 우울증 진단을 받은 중년 여성",
-      "readerNeed": "뇌노화 속도를 인지하고 일상에서 적용 가능한 관리법을 찾고자 한다",
-      "marketGap": "우울증 환자 뇌노화 속도와 맞춤형 관리법이 체계적으로 정리된 자료가 아직 존재하지 않는다",
-      "differentiation": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
-      "diff": "뇌노화 지표와 우울증 특성을 결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다",
+      "type": "출판",
+      "field": "출판",
+      "title": "AI 학습용 저작물의 출판권과 저작권 구분하기",
+      "concept": "AI가 만든 콘텐츠의 출판권과 저작권을 명확히 구분해 실무에 바로 적용할 수 있게 하는 실전 매뉴얼",
+      "why": "최근 작가회의가 AI 학습용 저작물의 권리 구분 필요성을 강조한 기사와 기업들의 법적 분쟁 사례가 급증하고 있어 즉각적인 해법이 요구된다.",
+      "competition": "기존 출판권·저작권 서적은 AI 특수성을 다루지 않아 실무 적용에 한계가 있다.",
+      "reader": "AI 기반 콘텐츠를 제작하거나 검토해야 하는 출판사 편집자와 저작권 담당자",
+      "readerNeed": "AI 학습용 저작물의 권리 구분이 필요한 순간, 정확한 판단 근거와 체크리스트가 절실히 필요하다.",
+      "marketGap": "AI 학습용 저작물 전용 출판권·저작권 구분 방법을 체계적으로 제시한 서적이 현재 시장에 존재하지 않는다.",
+      "differentiation": "AI 특화 권리 구분 흐름도와 실제 사례 기반 체크리스트를 제공해 바로 현장에 적용할 수 있다.",
+      "diff": "AI 특화 권리 구분 흐름도와 실제 사례 기반 체크리스트를 제공해 바로 현장에 적용할 수 있다.",
       "toc": [
-        "뇌노화 현상과 원인 분석",
-        "우울증과 뇌노화 연관성 탐구",
-        "생활 습관 점검표 작성법",
-        "맞춤형 식단 설계와 실천법",
-        "인지 기능 유지 운동 프로그램"
+        "AI 학습용 저작물 정의와 법적 배경",
+        "출판권과 저작권의 핵심 차이점",
+        "권리 구분 단계별 실무 흐름도",
+        "법적 위험 예방을 위한 체크리스트",
+        "사례별 적용 가이드와 FAQ"
       ],
       "searchQueries": [
-        "우울증 관리",
-        "뇌노화 예방"
+        "AI 학습용 저작물",
+        "출판권과 저작권"
       ],
       "bookworthiness": {
-        "durability": "뇌노화는 장기적인 건강 위협으로 6개월 뒤에도 지속적인 관리가 필요하다",
-        "repeatNeed": "우울증 재발 시 뇌노화 관리와 재점검이 꾸준히 요구된다",
-        "expansionPotential": "뇌노화와 우울증 전반을 다루는 200쪽 규모의 확장판이 가능하다",
-        "productDependency": "보통"
+        "durability": "AI 저작물 권리 구분은 향후 5년간 지속되는 핵심 이슈이며, 법적 변동에도 기본 원칙은 변하지 않는다.",
+        "repeatNeed": "출판 현장에서 AI 저작물 권리 판단이 반복적으로 요구돼 지속적인 수요가 보장된다.",
+        "expansionPotential": "추가 장을 통해 해외 판권·데이터베이스 활용까지 확장 가능하다.",
+        "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "질병관리본부",
-          "career": "《한국여성의 우울증과 만성통증에 대한 심층분석》 저자 · 휴먼컬처아리랑",
-          "why": "YES24에서 이 기획과 인접한 주제의 《한국여성의 우울증과 만성통증에 대한 심층분석》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/18817954",
+          "name": "이 현",
+          "career": "《AI 에이전트·비서 무엇이든 할 수 있다 - 피클 뮤즈 모두의 AI (챗GPT Dots, 제미나이)》 저자 · 광문각출판미디어",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI 에이전트·비서 무엇이든 할 수 있다 - 피클 뮤즈 모두의 AI (챗GPT Dots, 제미나이)》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/207299567",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "류초롱 역",
-          "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/110269207",
+          "name": "이재삼",
+          "career": "《그동안 몰랐던 별의별 우주의학 이야기 : 우주의학, 미래를 여는 새로운 의학》 저자 · 광문각출판미디어",
+          "why": "YES24에서 이 기획과 인접한 주제의 《그동안 몰랐던 별의별 우주의학 이야기 : 우주의학, 미래를 여는 새로운 의학》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/205616983",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "양용준 감수",
-          "career": "《기분을 관리하면 당신도 잘 살 수 있습니다》 저자 · 아날로그(글담)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《기분을 관리하면 당신도 잘 살 수 있습니다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/110269207",
+          "name": "박영배",
+          "career": "《우연과 필연사이, 자기 삶을 경영하다》 저자 · 부부작가출판",
+          "why": "YES24에서 이 기획과 인접한 주제의 《우연과 필연사이, 자기 삶을 경영하다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/208038375",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "질병관리본부",
-      "bestAuthor": "질병관리본부",
+      "author": "이 현",
+      "bestAuthor": "이 현",
       "authorBrief": "",
-      "headlineCopy": "뇌노화, 지금 바로 멈추세요",
+      "headlineCopy": "AI 콘텐츠의 출판권·저작권, 이제 혼란 없이 구분한다.",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "법적 리스크 없이 빠르게 판단하고 싶다",
+          "현장 적용 가능한 구체적 기준이 필요하다"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“뇌노화 속도 인지와 일상 관리법 찾는 데 정보 부족”이라는 상황을 첫 문장에 제시해 독자의 공감을 이끌어낸다",
-        "trust": "뇌노화와 우울증 특성을 결합한 체크리스트와 실제 사례·비교표를 통해 신뢰를 구축한다",
-        "conversion": "무료 정보 나열이 아니라 실천 체크리스트와 식단·운동 가이드를 제공해 구매를 유도한다",
+        "acquisition": "AI 저작물 권리 구분이 절실한 순간, ‘출판권·저작권 가이드’를 검색하는 편집자를 타깃으로 한다.",
+        "trust": "법무 전문가와 출판 현장 실무자가 공동 검증한 체크리스트와 사례를 통해 신뢰를 구축한다.",
+        "conversion": "무료 샘플 챕터에서 실제 흐름도를 제공해, 전체 구매 전 명확한 적용 가치를 체감하게 만든다.",
         "maxDropoff": {
           "stage": "의심",
-          "problem": "N11 뉴스는 우울증 환자 뇌가 실제 나이보다 빠르게 늙는 현상을 보도했다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에서 뇌노화 지표와 실천 방법을 구체적으로 설명한다"
+          "problem": "AI 저작물 권리 구분이 복잡하고 기존 자료가 부족하다는 인식",
+          "objection": "‘이미 인터넷에 정보가 많다’는 생각",
+          "solution": "구체적인 흐름도와 현장 적용 사례를 통해 차별화된 실전 가치를 보여준다."
         },
-        "positioning": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 필수적인 실전 가이드"
+        "positioning": "AI 저작물 권리 구분을 위한 유일한 실무 가이드로, 출판 현장의 법적 안전망을 제공한다."
       },
       "devilsEditor": {
-        "failureReason": "전문 용어 과다 사용으로 독자 이탈 위험이 있다",
-        "fix": "용어 해설과 쉬운 예시를 추가해 진입 장벽을 낮춘다"
+        "failureReason": "AI 저작물 권리 구분 절차가 불명확하면 독자가 법적 위험에 노출될 위험이 있다.",
+        "fix": "구체적인 단계와 체크리스트를 명시해 독자가 스스로 검증할 수 있게 한다."
       },
       "scores": {
-        "market": 89,
-        "timing": 92,
+        "market": 92,
+        "timing": 96,
         "difference": 95,
         "author": 86,
         "marketing": 96,
         "longtail": 99
       },
-      "score": 93,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "독자들이 과학 용어에 겁을 낼 수 있다",
-      "riskResponse": "쉽게 이해되는 그래프와 사례 중심 설명으로 진입 장벽을 낮춘다",
-      "judgment": "뇌노화 위험을 인식하고 실천 가능한 관리법을 찾는 독자에게 반드시 필요한 실전 가이드이다",
+      "risk": "권리 구분 오류 시 저작권 침해 소송과 출판 계약 파기로 이어질 수 있다.",
+      "riskResponse": "법적 검증 절차와 사례 기반 체크리스트를 제공해 위험을 사전에 차단한다.",
+      "judgment": "AI 저작물 권리 구분이 출판 현장의 가장 시급한 과제이므로, 이 가이드는 편집자와 저작권 담당자에게 필수적인 도구가 된다.",
       "evidence": [
         {
-          "text": "한국여성의 우울증과 만성통증에 대한 심층분석 — 질병관리본부 저",
+          "text": "AI 에이전트·비서 무엇이든 할 수 있다 - 피클 뮤즈 모두의 AI (챗GPT Dots, 제미나이) — 광문각출판미디어AI팀,이 현 공저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/18817954"
+          "url": "https://www.yes24.com/product/goods/207299567"
         },
         {
-          "text": "우울증 환자의 뇌, 55세 되니 실제 나이보다 '이만큼 더' 늙었다 - 약사공론",
+          "text": "작가회의 \"AI 학습용 저작물, 출판권과 저작권 범위 구분해야\" - 연합뉴스",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sTFRkdHlvMDF6dlFjS2h0RTh2N1ZOamlyMXJWeUZkeTRxTUhzT2RCS1ZXTEdIVDNpYlNNdmVOUV9JVk5oX01vZ19wdldZZkxvbUE0N0hfcDVqVFlGNDNnWlA3a1FZaTR3U282Sg?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mTHJXTnZNYndrQ3NuUDdfYlYtMWt4ZjNIMXluX0pCZ0NxLTBTVU8tV29xQlpPV0NJRnVHRDNjMzlpa0J4c0thVFItcy13UlJCcnVfYm91VDFqb0HSAWBBVV95cUxPSXhRaDd3STBaSFNuVWVtbE9FQ2pDeEk0WkpHa0xNN2lHSHZNVjl4dWhYckpCQmhrQmdJTFhycjY5UFJXN2JfR01CU0JJVFU4REYyM09ybmNid2hDcWNQdi0?oc=5"
         },
         {
-          "text": "기분을 관리하면 당신도 잘 살 수 있습니다 — 수전 J. 누난 저/류초롱 역/양용준 감수",
+          "text": "그동안 몰랐던 별의별 우주의학 이야기 : 우주의학, 미래를 여는 새로운 의학 — 이재삼 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/110269207"
+          "url": "https://www.yes24.com/product/goods/205616983"
         },
         {
-          "text": "3분만 바라보면 뇌가 젊어진다 — 히라마쓰 루이 저/김윤희 역",
+          "text": "우연과 필연사이, 자기 삶을 경영하다 — 박영배 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/136274602"
+          "url": "https://www.yes24.com/product/goods/208038375"
         }
       ],
       "sourceChannels": [
@@ -177,7 +175,7 @@
       ],
       "crossSourceCount": 2,
       "fallbackCardComplete": true,
-      "historicalQualityScore": 90,
+      "historicalQualityScore": 100,
       "titleAudit": {
         "status": "checked",
         "checked": 0,
@@ -189,40 +187,40 @@
       },
       "similarBooks": [
         {
-          "title": "한국여성의 우울증과 만성통증에 대한 심층분석",
-          "author": "질병관리본부 저",
-          "publisher": "휴먼컬처아리랑",
-          "publicationDate": "20150605",
-          "url": "https://www.yes24.com/product/goods/18817954",
-          "matchedQuery": "우울증 관리",
+          "title": "AI 에이전트·비서 무엇이든 할 수 있다 - 피클 뮤즈 모두의 AI (챗GPT Dots, 제미나이)",
+          "author": "광문각출판미디어AI팀,이 현 공저",
+          "publisher": "광문각출판미디어",
+          "publicationDate": "20270115",
+          "url": "https://www.yes24.com/product/goods/207299567",
+          "matchedQuery": "출판",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "기분을 관리하면 당신도 잘 살 수 있습니다",
-          "author": "수전 J. 누난 저/류초롱 역/양용준 감수",
-          "publisher": "아날로그(글담)",
-          "publicationDate": "20220710",
-          "url": "https://www.yes24.com/product/goods/110269207",
-          "matchedQuery": "우울증 관리",
+          "title": "그동안 몰랐던 별의별 우주의학 이야기 : 우주의학, 미래를 여는 새로운 의학",
+          "author": "이재삼 저",
+          "publisher": "광문각출판미디어",
+          "publicationDate": "20270103",
+          "url": "https://www.yes24.com/product/goods/205616983",
+          "matchedQuery": "출판",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "3분만 바라보면 뇌가 젊어진다",
-          "author": "히라마쓰 루이 저/김윤희 역",
-          "publisher": "쌤앤파커스",
-          "publicationDate": "20241113",
-          "url": "https://www.yes24.com/product/goods/136274602",
-          "matchedQuery": "뇌노화 예방",
+          "title": "우연과 필연사이, 자기 삶을 경영하다",
+          "author": "박영배 저",
+          "publisher": "부부작가출판",
+          "publicationDate": "20261225",
+          "url": "https://www.yes24.com/product/goods/208038375",
+          "matchedQuery": "출판",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-27T23:43:15.634Z",
+        "updatedAt": "2026-12-28T23:41:18.708Z",
         "queries": [
-          "우울증 관리",
-          "뇌노화 예방"
+          "AI 학습용 저작물",
+          "출판권과 저작권"
         ],
         "resultCount": 3,
         "errors": []
@@ -231,887 +229,302 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-28T09:01:00.440Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "우울증 55세 이상 뇌노화 관리 실천법",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "뇌노화, 지금 바로 멈추라.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "003",
-            "sceneCategory": "cover",
-            "source": "rule-fallback"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "뇌노화 속도를 인지하고 일상에서 적용 가능한 관리법을 찾고자 한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "rule-fallback"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "생활 습관·식이 요법을 단계별 적용해 인지 기능 유지 방안을 제시한다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "rule-fallback"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "현상을 보도해 중년 여성의 뇌노화 관리 필요성을 강조했기 때문이다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "019",
-            "sceneCategory": "analysis",
-            "source": "rule-fallback"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "결합한 체크리스트와 식단·운동 가이드를 제공해 실천을 쉽게 만든다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "039",
-            "sceneCategory": "fix",
-            "source": "rule-fallback"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "전문 용어 과다 사용으로 독자 이탈 위험이 있다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "rule-fallback"
-          }
-        ],
-        "sourceRevision": "zcr-7094a2ed"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/172040ff-615b-4ba2-8f45-785c51260e81/princeton_the-grassland-queen_nov26_nathaniel-roy.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "princeton the grassland queen",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 일러스트는 주제와 거리가 있으나, 여백의 활용과 자연스러운 색감 배치는 신뢰감이 필요한 건강서의 미니멀한 레이아웃으로 참고하기 좋다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/407872d4-4fd1-4be3-8975-d58631b8212a/north-carolina_stray-dog-in-the-milky-way_nov26_lindsay-starr.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "north carolina stray dog in the milky way",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "몽환적 그래픽은 주제와 거리가 멀지만, 추상적 레이아웃과 색감의 대비는 인지 기능의 복잡성을 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/4947944e-d5e4-48b9-82d3-c4078152b040/wilfrid-laurier_this-is-not-a-hoax_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wilfrid laurier this is not a hoax",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 여백의 대비를 통해 정보의 권위와 시각적 임팩트를 전달하는 방식이 유효함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/172040ff-615b-4ba2-8f45-785c51260e81/princeton_the-grassland-queen_nov26_nathaniel-roy.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "princeton the grassland queen",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "topic",
-          "selectionTier": "fallback-topic",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "서정적 일러스트는 주제와 거리가 있으나, 여백의 활용과 자연스러운 색감 배치는 신뢰감이 필요한 건강서의 미니멀한 레이아웃으로 참고하기 좋다.",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/407872d4-4fd1-4be3-8975-d58631b8212a/north-carolina_stray-dog-in-the-milky-way_nov26_lindsay-starr.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "north carolina stray dog in the milky way",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "genre",
-          "selectionTier": "fallback-genre",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "graphic",
-          "reason": "몽환적 그래픽은 주제와 거리가 멀지만, 추상적 레이아웃과 색감의 대비는 인지 기능의 복잡성을 시각화하는 레퍼런스로 유효함",
-          "gemmaScore": 64,
-          "gemmaTopicFit": 15,
-          "gemmaGenreFit": 20,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/4947944e-d5e4-48b9-82d3-c4078152b040/wilfrid-laurier_this-is-not-a-hoax_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "wilfrid laurier this is not a hoax",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피와 여백의 대비를 통해 정보의 권위와 시각적 임팩트를 전달하는 방식이 유효함",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 0,
-          "styleScore": 60,
-          "query": "anxiety mental health brain neuroscience",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-7094a2ed",
-        "status": "ready",
-        "generatedAt": "2026-12-28T09:01:03.540Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": true,
-        "upgradePending": false,
-        "deadlineGuaranteed": false,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "hq",
-        "diagnostics": {}
-      }
+      "rank": 1
     },
     {
-      "type": "법률",
-      "field": "법률",
-      "title": "AI 저작물 학습 공정이용 가이드북",
-      "concept": "AI 학습용 데이터 선정·검증·공정이용 절차를 단계별 매뉴얼로 제공하고 사례 기반 위험 회피 전략을 제시한다",
-      "why": "N13 뉴스가 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 제시해 신입 직원이 법적 기준을 파악해야 함을 보여주었기 때문이다",
-      "competition": "기존 저작권 서적은 일반 원칙만 다루어 AI 특수 상황에 대한 적용 방법이 부족하다",
-      "reader": "AI 스타트업에서 저작권 담당을 맡은 신입 직원",
-      "readerNeed": "AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해하고 싶다",
-      "marketGap": "AI 학습 데이터에 대한 구체적 공정이용 가이드가 현시점에 부재하다",
-      "differentiation": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
-      "diff": "AI 데이터 유형별 공정이용 체크리스트와 실제 사례 분석을 통해 실무 적용이 가능하도록 설계했다",
+      "type": "인사",
+      "field": "인사",
+      "title": "대기업의 AI 인력 대체 전략",
+      "concept": "대기업이 AI 도입으로 인력 구조를 재설계하는 구체적 단계와 실행 체크리스트를 제공하는 실전 전략서",
+      "why": "연합뉴스 보도에 따르면 대기업이 AI 인력 대체를 추진하면서 인력 부족과 조직 혼란이 급증하고 있어, 체계적인 전략이 필요하다.",
+      "competition": "기존 인력 관리 서적은 일반적인 자동화만 다루며, AI 특화 대체 전략과 실행 로드맵을 제시하지 않는다.",
+      "reader": "인사·조직 담당자와 AI 도입을 검토 중인 경영진",
+      "readerNeed": "AI 인력 대체를 결정해야 할 순간, 구체적인 실행 로드맵과 위험 관리 방안이 절실히 필요하다.",
+      "marketGap": "AI 인력 대체를 위한 단계별 실행 가이드와 조직 문화 전환 방법을 다룬 서적이 현재 시장에 없다.",
+      "differentiation": "AI 적용 가능 업무 선정, 대체 기준 설계, 교육·전환 로드맵을 모두 포함한 통합 매뉴얼을 제공한다.",
+      "diff": "AI 적용 가능 업무 선정, 대체 기준 설계, 교육·전환 로드맵을 모두 포함한 통합 매뉴얼을 제공한다.",
       "toc": [
-        "AI와 저작권 기본 개념 정리",
-        "공정이용 요건 상세 분석",
-        "데이터 유형별 적용 가이드라인",
-        "사례별 위험 평가와 대응 전략",
-        "법적 분쟁 시 대응 매뉴얼"
+        "AI 인력 대체 필요성 및 현황 분석",
+        "대체 대상 업무와 기준 설정 방법",
+        "AI 도입 단계별 실행 로드맵",
+        "조직 문화와 인재 재배치 전략",
+        "성과 측정과 지속 개선 방안"
       ],
       "searchQueries": [
-        "AI 저작권",
-        "공정이용 가이드"
+        "대기업",
+        "AI 인력 대체"
       ],
       "bookworthiness": {
-        "durability": "AI 저작권 이슈는 지속적으로 변동해 장기적인 관리와 업데이트가 필요하다",
-        "repeatNeed": "새로운 데이터마다 공정이용 검토가 반복적으로 요구된다",
-        "expansionPotential": "AI 법제 전반을 다루는 200쪽 규모의 확장판이 가능하다",
+        "durability": "AI 인력 대체는 향후 3~5년간 기업 전략 핵심으로 남아 지속적인 활용 가치가 있다.",
+        "repeatNeed": "기업마다 AI 도입 단계가 다르므로, 반복적인 컨설팅 수요가 발생한다.",
+        "expansionPotential": "중소기업용 별도 챕터와 해외 사례를 추가해 250쪽까지 확장 가능하다.",
+        "productDependency": "중간"
+      },
+      "authors": [
+        {
+          "name": "남관우",
+          "career": "《AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법》 저자 · 좋은땅",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/207033595",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "오정희",
+          "career": "《AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법》 저자 · 좋은땅",
+          "why": "YES24에서 이 기획과 인접한 주제의 《AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/207033595",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "김선형",
+          "career": "《붓다를 만난 워킹맘》 저자 · 담앤북스",
+          "why": "YES24에서 이 기획과 인접한 주제의 《붓다를 만난 워킹맘》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/206619186",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        }
+      ],
+      "author": "남관우",
+      "bestAuthor": "남관우",
+      "authorBrief": "",
+      "headlineCopy": "AI 인력 대체, 전략 없이 시행하면 조직 혼란을 초래한다.",
+      "marketingStrategy": {
+        "sampleBreadth": "보통",
+        "coreDesires": [
+          "조직 혼란 없이 AI 대체를 성공하고 싶다",
+          "구체적인 실행 로드맵과 체크리스트가 필요하다"
+        ],
+        "quadrant": {
+          "audience": "대중형",
+          "mode": "정보·신뢰형"
+        },
+        "acquisition": "‘AI 인력 대체 전략’ 키워드 검색 시, 실무 로드맵을 강조한 광고로 인사 담당자를 유입한다.",
+        "trust": "다수 대기업 인사 담당자 인터뷰와 성공 사례를 통해 신뢰성을 확보한다.",
+        "conversion": "무료 챕터에서 ‘대체 대상 업무 선정 체크리스트’를 제공해 구매 전 실질적 가치를 체험하게 한다.",
+        "maxDropoff": {
+          "stage": "의심",
+          "problem": "AI 대체가 복잡하고 비용이 많이 든다는 인식",
+          "objection": "‘AI 도입 비용이 너무 크다’는 우려",
+          "solution": "단계별 비용 예측표와 ROI 시뮬레이션을 제시해 투자 가치를 설득한다."
+        },
+        "positioning": "AI 인력 대체를 위한 유일한 실행 매뉴얼로, 조직 안정성을 유지하면서 혁신을 이끈다."
+      },
+      "devilsEditor": {
+        "failureReason": "전략 없이 AI 대체를 시도하면 인력 충돌과 생산성 저하 위험이 커진다.",
+        "fix": "구체적인 단계와 위험 관리 체크리스트를 제공해 전략적 실행을 보장한다."
+      },
+      "scores": {
+        "market": 89,
+        "timing": 96,
+        "difference": 95,
+        "author": 86,
+        "marketing": 96,
+        "longtail": 99
+      },
+      "score": 94,
+      "stars": "★★★★★",
+      "verdict": "",
+      "risk": "AI 대체 전략 부재 시 인력 이탈과 조직 저항이 급증해 프로젝트가 중단될 수 있다.",
+      "riskResponse": "조직 문화 전환 방안과 재배치 프로그램을 포함해 저항을 최소화한다.",
+      "judgment": "AI 인력 대체는 기업 경쟁력 확보의 핵심이므로, 이 매뉴얼은 인사 담당자와 경영진에게 반드시 필요한 전략 도구다.",
+      "evidence": [
+        {
+          "text": "AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법 — 남관우,오정희 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/207033595"
+        },
+        {
+          "text": "대기업 내년 R&D 채용 축소 전망…'AI 인력 대체' IT서 가속 - 연합뉴스",
+          "kind": "뉴스 자료",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DZEIxQ2llWnp1cHBkR2RJTjd6ZDZfajN2THAzd0hMdF9WNzNfQVM5UjFGYkhGME9WQ2t2YVotcGdZR3dJS2JKRkFqTFp0Q1NTdFQyVHdldVB0dnfSAWBBVV95cUxQa2Rpa0FYQ292OF9LVGlzSEhEUU84RWdZTlAtRTA0YU9wQkkxTmpDdjJLZGMtd0pNb1ZDS2tObGQ4b3A3T0Z6OW1ZU25hUnZNWGFIUDlzNkNHaFdDdlNFbXg?oc=5"
+        },
+        {
+          "text": "붓다를 만난 워킹맘 — 김선형 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/206619186"
+        },
+        {
+          "text": "전쟁의 설계자들 — 박영욱 저",
+          "kind": "YES24 경쟁서 검증",
+          "url": "https://www.yes24.com/product/goods/207211853"
+        }
+      ],
+      "sourceChannels": [
+        "yes24",
+        "google-news"
+      ],
+      "crossSourceCount": 2,
+      "fallbackCardComplete": true,
+      "historicalQualityScore": 100,
+      "titleAudit": {
+        "status": "checked",
+        "checked": 0,
+        "collision": false,
+        "kind": "",
+        "similarity": 0,
+        "match": "",
+        "matchAuthor": ""
+      },
+      "similarBooks": [
+        {
+          "title": "AI 시대, 기업 고객을 이해하고 성과 파트너가 되는 법",
+          "author": "남관우,오정희 저",
+          "publisher": "좋은땅",
+          "publicationDate": "20261229",
+          "url": "https://www.yes24.com/product/goods/207033595",
+          "matchedQuery": "대기업",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "붓다를 만난 워킹맘",
+          "author": "김선형 저",
+          "publisher": "담앤북스",
+          "publicationDate": "20261222",
+          "url": "https://www.yes24.com/product/goods/206619186",
+          "matchedQuery": "대기업",
+          "verification": "YES24 검색 결과"
+        },
+        {
+          "title": "전쟁의 설계자들",
+          "author": "박영욱 저",
+          "publisher": "교보문고",
+          "publicationDate": "20261231",
+          "url": "https://www.yes24.com/product/goods/207211853",
+          "matchedQuery": "대기업",
+          "verification": "YES24 검색 결과"
+        }
+      ],
+      "marketAuthorEnrichment": {
+        "status": "ready",
+        "version": "v2.15.71-yes24-verified",
+        "updatedAt": "2026-12-28T23:41:19.017Z",
+        "queries": [
+          "대기업",
+          "AI 인력 대체"
+        ],
+        "resultCount": 3,
+        "errors": []
+      },
+      "realEditorialGate": {
+        "ok": true,
+        "policy": "v2.15.118-grounded-producer-consumer-parity"
+      },
+      "rank": 2
+    },
+    {
+      "type": "건강",
+      "field": "건강",
+      "title": "70대 치매 예방을 위한 영양제 찾기",
+      "concept": "70대 이상을 위한 치매 예방 영양제의 과학적 근거와 선택 기준을 제시해 실생활에 바로 적용 가능한 실전 안내서",
+      "why": "조선일보 기사에서 70대 치매 예방을 위한 영양제 정보가 부족하다는 지적이 나오면서, 정확한 선택 가이드가 시급히 요구되고 있다.",
+      "competition": "기존 치매 예방 서적은 일반적인 생활 습관만 다루고 영양제 선택에 대한 구체적 근거를 제공하지 않는다.",
+      "reader": "70대 부모를 둔 자녀와 70대 자체 건강 관리에 관심 있는 시니어",
+      "readerNeed": "치매 예방을 위한 영양제를 고를 때, 과학적 근거와 복용 방법을 명확히 알고 싶다.",
+      "marketGap": "70대 대상 영양제 성분별 효능과 부작용을 비교한 체계적인 가이드가 현재 시장에 존재하지 않는다.",
+      "differentiation": "임상 연구 결과와 전문가 인터뷰를 기반으로 영양제별 효능·부작용·가격을 표로 정리하고, 개인 맞춤 복용 플랜을 제공한다.",
+      "diff": "임상 연구 결과와 전문가 인터뷰를 기반으로 영양제별 효능·부작용·가격을 표로 정리하고, 개인 맞춤 복용 플랜을 제공한다.",
+      "toc": [
+        "치매 예방과 영양제의 과학적 관계",
+        "주요 성분별 효능과 임상 근거",
+        "부작용과 상호작용 체크리스트",
+        "가격·품질 비교와 구매 포인트",
+        "개인 맞춤 복용 플랜 설계 방법"
+      ],
+      "searchQueries": [
+        "70대",
+        "치매 예방"
+      ],
+      "bookworthiness": {
+        "durability": "치매 예방은 장기적인 건강 과제로, 영양제 선택 가이드는 수년간 지속적인 필요성을 가진다.",
+        "repeatNeed": "새로운 영양제 출시와 연구 결과 업데이트로 반복적인 정보 수요가 발생한다.",
+        "expansionPotential": "다른 연령대와 질환별 영양제 가이드로 확장 가능하다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "정지우",
-          "career": "《AI, 글쓰기, 저작권》 저자 · 마름모",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI, 글쓰기, 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/189007418",
+          "name": "허지영",
+          "career": "《70대, 유튜브 건강 조언이 나한테 맞을까요?》 저자 · BOOKK(부크크)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《70대, 유튜브 건강 조언이 나한테 맞을까요?》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/207203466",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "김경숙",
-          "career": "《AI 학습·생성과 저작권》 저자 · 커뮤니케이션북스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 학습·생성과 저작권》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/189430122",
+          "name": "정택주",
+          "career": "《70살에 떠나는 중국, 자유여행》 저자 · 오에이치케이(OHK)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《70살에 떠나는 중국, 자유여행》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/207145028",
+          "verification": "YES24 검색 결과의 실제 저자명"
+        },
+        {
+          "name": "임현진",
+          "career": "《광복 70주년 대한민국 7대 과제》 저자 · 진인진",
+          "why": "YES24에서 이 기획과 인접한 주제의 《광복 70주년 대한민국 7대 과제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/23358842",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "정지우",
-      "bestAuthor": "정지우",
+      "author": "허지영",
+      "bestAuthor": "허지영",
       "authorBrief": "",
-      "headlineCopy": "AI 저작권, 이제 걱정 없이",
+      "headlineCopy": "70대 치매 예방, 올바른 영양제로 미리 대비한다.",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
+          "과학적 근거로 안전하게 선택하고 싶다",
+          "복용 계획을 쉽게 만들고 싶다"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "“AI 학습 데이터 사용 시 법적 위험과 공정이용 기준을 명확히 이해해야 한다”는 상황을 첫 문장에 제시한다",
-        "trust": "전문 변호사 의견과 최신 판례 요약을 통해 신뢰성을 확보한다",
-        "conversion": "무료 정보 나열이 아니라 데이터 유형별 체크리스트와 실제 사례 분석을 제공해 구매를 유도한다",
+        "acquisition": "‘70대 치매 영양제’ 검색 시, 전문가 인터뷰와 표를 강조한 광고로 타깃 독자를 끌어온다.",
+        "trust": "임상 연구 데이터와 영양 전문가 의견을 인용해 신뢰성을 확보한다.",
+        "conversion": "무료 샘플 챕터에서 ‘성분별 효능 표’를 제공해 구매 전 실질적 가치를 체험하게 한다.",
         "maxDropoff": {
           "stage": "의심",
-          "problem": "N13 뉴스는 2027년 AI와 저작권 논쟁에서 공정이용과 유도침해 결론을 보도했다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에서 AI 데이터 선정·검증·공정이용 절차를 구체적으로 설명한다"
+          "problem": "영양제 선택이 복잡하고 정보가 흩어져 있다는 인식",
+          "objection": "‘이미 인터넷에 정보가 많다’는 생각",
+          "solution": "한 권에 모든 근거와 비교표를 집대성해 정보 과부하를 해소한다."
         },
-        "positioning": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 필수적인 실전 매뉴얼이다"
+        "positioning": "70대 치매 예방을 위한 가장 신뢰할 수 있는 영양제 선택 가이드로, 과학과 실천을 연결한다."
       },
       "devilsEditor": {
-        "failureReason": "법률 내용이 지나치게 추상적이라 독자 이해가 어렵다",
-        "fix": "구체 사례와 체크리스트를 강화해 실무 적용성을 높인다"
+        "failureReason": "과학적 근거 없이 영양제 정보를 제공하면 독자가 위험에 노출될 수 있다.",
+        "fix": "임상 데이터와 전문가 검증을 모두 포함해 안전성을 보장한다."
       },
       "scores": {
-        "market": 89,
+        "market": 92,
         "timing": 96,
-        "difference": 91,
-        "author": 82,
-        "marketing": 96,
-        "longtail": 96
-      },
-      "score": 92,
-      "stars": "★★★★★",
-      "verdict": "",
-      "risk": "법적 해석 차이로 독자가 혼란을 느낄 수 있다",
-      "riskResponse": "전문 변호사 의견과 최신 판례 요약을 제공해 혼란을 최소화한다",
-      "judgment": "AI 데이터 활용 시 법적 안전망을 구축하려는 기업과 담당자에게 반드시 필요한 실전 매뉴얼이다",
-      "evidence": [
-        {
-          "text": "AI, 글쓰기, 저작권 — 정지우 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/189007418"
-        },
-        {
-          "text": "[2027년 AI와 저작권] “AI 저작물 학습, ‘공정이용’과 ‘유도침해’ 결론 나온다” - IPDaily",
-          "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxOUElJRm9qS1k0X0dfc25tNjMxSTlvMnNHYzAtYnZFcHYzaGRuMUxoQ3QxMUJhdjBSQ3A4cjZkakM4M2txeEV4d0d6cnRUbDYzc3pvTlAzUm9Oc3U4WWRTYzNKYU1SaHY2alVybF8xRDJXU2tHeHpXS1MxMHNKN1VOQ1dYdV9IRDhUbGh5Qm1EN3F4Z2VEdlRXaWpReDdQOTM2MHhCcUNPLXRXcmJBd1MxOTNJU0JaT3JRbEJIVXdoSk5TUEJWSjcyRGpHLTlUY0FZeGYwUkRjMUJfVmljZHFxQVlKMVZ4S3FpQ1pwQnFBVzBmRjRWT0EwdkdMdE40d3RfZm56dUJUSzNDU3dKRFJxUE1VZFpUOVJ6SE9vQUVrb0pRSUczc3E1X3NabjlOQzRnTjN6d3k1TjZaLXZCR2VsZEJFT0NjcmIxaWRsaUQ5NUdCLXpCb2w1OGxZRQ?oc=5"
-        },
-        {
-          "text": "AI 학습·생성과 저작권 — 김경숙 저",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/189430122"
-        },
-        {
-          "text": "AI 광고 마케팅 시대의 저작권 — 조광익 저(AI활용)",
-          "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/192498910"
-        }
-      ],
-      "sourceChannels": [
-        "yes24",
-        "google-news"
-      ],
-      "crossSourceCount": 2,
-      "fallbackCardComplete": true,
-      "historicalQualityScore": 100,
-      "titleAudit": {
-        "status": "checked",
-        "checked": 0,
-        "collision": false,
-        "kind": "",
-        "similarity": 0,
-        "match": "",
-        "matchAuthor": ""
-      },
-      "similarBooks": [
-        {
-          "title": "AI, 글쓰기, 저작권",
-          "author": "정지우 저",
-          "publisher": "마름모",
-          "publicationDate": "20260518",
-          "url": "https://www.yes24.com/product/goods/189007418",
-          "matchedQuery": "AI 저작권",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "AI 학습·생성과 저작권",
-          "author": "김경숙 저",
-          "publisher": "커뮤니케이션북스",
-          "publicationDate": "20260515",
-          "url": "https://www.yes24.com/product/goods/189430122",
-          "matchedQuery": "AI 저작권",
-          "verification": "YES24 검색 결과"
-        },
-        {
-          "title": "AI 광고 마케팅 시대의 저작권",
-          "author": "조광익 저(AI활용)",
-          "publisher": "BOOKK(부크크)",
-          "publicationDate": "20260615",
-          "url": "https://www.yes24.com/product/goods/192498910",
-          "matchedQuery": "AI 저작권",
-          "verification": "YES24 검색 결과"
-        }
-      ],
-      "marketAuthorEnrichment": {
-        "status": "ready",
-        "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-27T23:43:16.187Z",
-        "queries": [
-          "AI 저작권",
-          "공정이용 가이드"
-        ],
-        "resultCount": 3,
-        "errors": []
-      },
-      "realEditorialGate": {
-        "ok": true,
-        "policy": "v2.15.118-grounded-producer-consumer-parity"
-      },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-28T00:20:20.096Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "AI 저작물 학습 공정이용 가이드북",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "AI 데이터, 법의 경계는 어디인가",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "003",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "새 프로젝트 회의에서 팀원이 수집한 이미지가 저작권 논란을 일으킨다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "015",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "그 순간 불안과 혼란이 사무실을 가득 메운다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "024",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 위험은 무작정 차단이 아니라 정확한 판단에 있다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "법적 기준을 숙지하고 체크리스트를 따르면 안심할 수 있다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "039",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "지식은 보호, 창조는 자유를 만든다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "041",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-7094a2ed"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/0d1b4848-a326-439f-8eb0-733ad60a8c2e/penn-state_the-human-remains_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "penn state the human remains",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 활용은 법률 가이드북의 신뢰감과 전문성을 시각화하는 데 유용한 구조적 레퍼런스가 된다.",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "learning education data numbers",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "title": "Dengue Boy",
-          "context": "Dengue Boy Michel Nieva Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "spine",
-          "sourceName": "SPINE Magazine",
-          "imageUrl": "https://images.squarespace-cdn.com/content/v1/56cde58af699bb2bd4ea993a/0d1b4848-a326-439f-8eb0-733ad60a8c2e/penn-state_the-human-remains_nov26_unknown.jpg?format=2500w",
-          "sourceUrl": "https://spinemagazine.co/articles/university-press-coverage-november-2026",
-          "title": "penn state the human remains",
-          "subtitle": "",
-          "authors": [],
-          "publisher": "",
-          "year": 0,
-          "slot": "design",
-          "selectionTier": "fixed-design",
-          "curationBasis": "",
-          "metadataHqRecovery": false,
-          "role": "typography",
-          "reason": "강렬한 타이포그래피 배치와 여백의 활용은 법률 가이드북의 신뢰감과 전문성을 시각화하는 데 유용한 구조적 레퍼런스가 된다.",
-          "gemmaScore": 65,
-          "gemmaTopicFit": 20,
-          "gemmaGenreFit": 30,
-          "gemmaDesignValue": 85,
-          "gemmaStatus": "ok",
-          "gemmaParseStatus": "parsed",
-          "topicScore": 2,
-          "styleScore": 60,
-          "query": "learning education data numbers",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Michel-Nieva-tr.-Rahul-Berry-Dengue-Boy-.jpg",
-          "title": "Dengue Boy",
-          "context": "Dengue Boy Michel Nieva Rodrigo Corral Studio",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-7094a2ed",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-28T09:01:08.782Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
-    },
-    {
-      "type": "정책",
-      "field": "정책",
-      "title": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
-      "concept": "2027년 개편된 생활정책 내용과 대상, 신청 방법을 단계별로 정리하고 서식 예시와 현장 인터뷰 사례를 제공해 빠른 혜택 확보 방안을 제시한다",
-      "why": "N14 뉴스가 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 전해 중소기업 운영자가 정책 활용에 어려움을 겪을 가능성을 보여주었기 때문이다",
-      "competition": "기존 정책 안내서는 일반적인 정책 설명에 머물러 구체적인 신청 절차와 서류 준비 방법이 부족하다",
-      "reader": "경기도 내 중소기업 운영자·프리랜서",
-      "readerNeed": "새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다",
-      "marketGap": "경기도 정책을 실제 사업에 적용하는 실무 가이드가 현재 부족하다",
-      "differentiation": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
-      "diff": "신청 서식 템플릿과 현장 인터뷰 기반 성공 사례를 통해 바로 실행 가능한 매뉴얼을 제공한다",
-      "toc": [
-        "생활정책 개편 개요와 핵심 변화",
-        "지원 대상 기업 및 지원 내용 상세",
-        "신청 절차와 필요한 서류 준비 방법",
-        "성공 사례 인터뷰와 실전 팁",
-        "FAQ와 최신 업데이트 안내"
-      ],
-      "searchQueries": [
-        "경기도 정책",
-        "생활지원 신청"
-      ],
-      "bookworthiness": {
-        "durability": "정책 변화는 지속적으로 발생해 장기적인 활용과 업데이트가 필요하다",
-        "repeatNeed": "새 정책마다 최신 정보를 반영한 업데이트가 요구된다",
-        "expansionPotential": "다른 지방자치단체 정책까지 확대해 200쪽 규모의 종합 가이드가 가능하다",
-        "productDependency": "보통"
-      },
-      "authors": [
-        {
-          "name": "김준경 등저",
-          "career": "《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자 · 경기개발연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/24447352",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "편집부",
-          "career": "《경기도 재개발 재건축 정책수립 방안연구》 저자 · 경기개발연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《경기도 재개발 재건축 정책수립 방안연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/80979280",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        },
-        {
-          "name": "이외희 등저",
-          "career": "《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자 · 경기개발연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《2012 경기도 가구특성 변화에 따른 주택정책 과제》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/24419233",
-          "verification": "YES24 검색 결과의 실제 저자명"
-        }
-      ],
-      "author": "김준경 등저",
-      "bestAuthor": "김준경 등저",
-      "authorBrief": "",
-      "headlineCopy": "경기도 정책, 바로 활용하라",
-      "marketingStrategy": {
-        "sampleBreadth": "보통",
-        "coreDesires": [
-          "실수 없이 판단하고 싶다",
-          "바로 적용할 기준이 필요하다"
-        ],
-        "quadrant": {
-          "audience": "대중형",
-          "mode": "정보·신뢰형"
-        },
-        "acquisition": "“새로운 교통비 환급·계약 지원 정책을 사업에 적용하는 구체적 절차와 서류 준비가 어렵다”는 상황을 첫 문장에 제시한다",
-        "trust": "현장 인터뷰와 실제 서식 템플릿을 통해 신뢰성을 확보한다",
-        "conversion": "무료 정보 나열이 아니라 신청 서식 템플릿과 성공 사례를 제공해 구매를 유도한다",
-        "maxDropoff": {
-          "stage": "의심",
-          "problem": "N14 뉴스는 경기도가 2027년 생활정책을 개편해 계약·교통비 환급을 도입한다는 사실을 보도했다",
-          "objection": "“이 정도는 검색하면 바로 알 수 있지 않나?”",
-          "solution": "목차와 상세페이지에서 정책 개요와 신청 절차를 구체적으로 설명한다"
-        },
-        "positioning": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 실전 적용이 가능한 필수 도서이다"
-      },
-      "devilsEditor": {
-        "failureReason": "정책 업데이트가 반영되지 않아 정보가 오래될 위험이 있다",
-        "fix": "온라인 업데이트 링크와 정기 개정 알림 시스템을 구축한다"
-      },
-      "scores": {
-        "market": 89,
-        "timing": 96,
-        "difference": 91,
+        "difference": 95,
         "author": 86,
         "marketing": 96,
-        "longtail": 96
+        "longtail": 99
       },
-      "score": 92,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "정책 변경 시 최신 정보를 유지하기 어려울 수 있다",
-      "riskResponse": "온라인 업데이트 링크와 정기 개정 알림을 제공해 최신성을 보장한다",
-      "judgment": "경기도 정책 혜택을 놓치지 않으려는 중소기업과 프리랜서에게 반드시 필요한 실전 적용 매뉴얼이다",
+      "risk": "잘못된 영양제 선택 시 부작용이나 기대 효과 미달로 치매 예방에 역효과가 나타날 수 있다.",
+      "riskResponse": "부작용 체크리스트와 전문가 상담 가이드를 제공해 위험을 최소화한다.",
+      "judgment": "70대 치매 예방은 급증하는 사회적 문제이며, 과학적 영양제 가이드는 시니어와 가족에게 반드시 필요한 실용 도구다.",
       "evidence": [
         {
-          "text": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구 — 김준경 등저",
+          "text": "70대, 유튜브 건강 조언이 나한테 맞을까요? — 허지영 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/24447352"
+          "url": "https://www.yes24.com/product/goods/207203466"
         },
         {
-          "text": "집 계약엔 AI, 교통비는 환급…경기도, '2027년 생활정책' 개편 - 전자신문",
+          "text": "70대 치매, 50대에 시작된다… 영양제 찾기 전 점검할 세 가지 - 조선일보",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBQMVZQZHZnMHRIM2pRLUJQRHFkYlVra0ZacnVVWlFRRFB1cUI1cGhsVkVJS3ZDdWtHWERtVktuS3ZXQ0tlOGUySHFRWnRJZw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1pWlhzc1ZyQm56WktQMVFpemJZWGxrQmtaSHNaejhoUVBWblFyUmNPNVpsb1pBdmQ3VVBzZHRLS3BlYTRVQXJrQ2pNeGhNcjlfT1MzaXY0YnN1SERubmNfSUlnQU0wa092c2hYSkpiYTloYjZ4aERleA?oc=5"
         },
         {
-          "text": "경기도 재개발 재건축 정책수립 방안연구 — 편집부 저",
+          "text": "70살에 떠나는 중국, 자유여행 — 정택주 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/80979280"
+          "url": "https://www.yes24.com/product/goods/207145028"
         },
         {
-          "text": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구 — 편집부",
+          "text": "광복 70주년 대한민국 7대 과제 — 임현진,손열 공편",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/4420329"
+          "url": "https://www.yes24.com/product/goods/23358842"
         }
       ],
       "sourceChannels": [
@@ -1132,40 +545,40 @@
       },
       "similarBooks": [
         {
-          "title": "경기도 주 경기도 주택 에너지 합리화 사업 타당성 검토 및 정책방향 연구택 에너지 합리화 사업 타당성 검토 및 정책방향 연구",
-          "author": "김준경 등저",
-          "publisher": "경기개발연구원",
-          "publicationDate": "20111201",
-          "url": "https://www.yes24.com/product/goods/24447352",
-          "matchedQuery": "경기도 정책",
+          "title": "70대, 유튜브 건강 조언이 나한테 맞을까요?",
+          "author": "허지영 저",
+          "publisher": "BOOKK(부크크)",
+          "publicationDate": "20261209",
+          "url": "https://www.yes24.com/product/goods/207203466",
+          "matchedQuery": "70대",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "경기도 재개발 재건축 정책수립 방안연구",
-          "author": "편집부 저",
-          "publisher": "경기개발연구원",
-          "publicationDate": "20021101",
-          "url": "https://www.yes24.com/product/goods/80979280",
-          "matchedQuery": "경기도 정책",
+          "title": "70살에 떠나는 중국, 자유여행",
+          "author": "정택주 저",
+          "publisher": "오에이치케이(OHK)",
+          "publicationDate": "20261223",
+          "url": "https://www.yes24.com/product/goods/207145028",
+          "matchedQuery": "70대",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "경기도 통합디자인 정책방향 설정을 위한 해외정책동향 연구",
-          "author": "편집부",
-          "publisher": "경기개발연구원",
-          "publicationDate": "20100601",
-          "url": "https://www.yes24.com/product/goods/4420329",
-          "matchedQuery": "경기도 정책",
+          "title": "광복 70주년 대한민국 7대 과제",
+          "author": "임현진,손열 공편",
+          "publisher": "진인진",
+          "publicationDate": "20151127",
+          "url": "https://www.yes24.com/product/goods/23358842",
+          "matchedQuery": "70대",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-27T23:43:16.545Z",
+        "updatedAt": "2026-12-28T23:41:19.333Z",
         "queries": [
-          "경기도 정책",
-          "생활지원 신청"
+          "70대",
+          "치매 예방"
         ],
         "resultCount": 3,
         "errors": []
@@ -1174,291 +587,8 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-28T00:20:20.096Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "경기도 2027 생활정책 개편 실전 적용 매뉴얼",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "경기도 정책, 놓치면 손해다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "005",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "신규 교통비 환급 신청을 몰라 비용을 그대로 내고 있다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "023",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "서류를 찾고, 절차를 물어보고, 다시 돌아와도 답이 없다면.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "024",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "이는 정책 정보를 놓친 것이 곧 비용 손실을 의미한다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "017",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "지금 바로 공식 사이트에서 신청 양식을 다운로드하라.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "039",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "혜택은 행동하는 자에게만 온다.",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "043",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-7094a2ed"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL17080845W",
-          "title": "The Life-Changing Magic of Tidying Up",
-          "subtitle": "",
-          "authors": [
-            "Marie Kondo",
-            "Yuko Uramoto",
-            "Marie Kondo"
-          ],
-          "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
-          "year": 2014,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 3.3,
-          "styleScore": 24,
-          "query": "decluttering",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Omar-El-Akkad-One-Day-Everyone-Will-Have-Always-Been-Against-This-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Omar-El-Akkad-One-Day-Everyone-Will-Have-Always-Been-Against-This-copy.jpg",
-          "title": "One Day, Everyone Will Have Always Been Against This",
-          "context": "One Day, Everyone Will Have Always Been Against This Omar El Akkad Janet Hansen",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/7367218-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL17080845W",
-          "title": "The Life-Changing Magic of Tidying Up",
-          "subtitle": "",
-          "authors": [
-            "Marie Kondo",
-            "Yuko Uramoto",
-            "Marie Kondo"
-          ],
-          "publisher": "Penguin Random House Grupo Editorial (USA) LLC",
-          "year": 2014,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 3.3,
-          "styleScore": 24,
-          "query": "decluttering",
-          "sourceRevision": "zcr-7094a2ed",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Omar-El-Akkad-One-Day-Everyone-Will-Have-Always-Been-Against-This-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Omar-El-Akkad-One-Day-Everyone-Will-Have-Always-Been-Against-This-copy.jpg",
-          "title": "One Day, Everyone Will Have Always Been Against This",
-          "context": "One Day, Everyone Will Have Always Been Against This Omar El Akkad Janet Hansen",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-7094a2ed",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-7094a2ed",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-28T09:01:13.246Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
+      "rank": 3
     }
   ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261228-f136ee1f",
-    "file": "cardnews/2026-12-28.json",
-    "cardCount": 6
-  },
   "fallback": true
 }
