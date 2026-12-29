@@ -1,12 +1,26 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 29. 오후 01:20:05",
+  "updatedAt": "2026. 12. 29. 오후 09:52:00",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
     "humanities": {
       "items": [
+        {
+          "id": "https://www.mk.co.kr/news/business/12245099",
+          "title": "미국투자이민 80만 달러 기준 마감 앞둔 국민이주, 2027년 성장 전략 발표",
+          "source": "mk.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T17:00:00Z",
+          "publishedAt": "2026-12-29T17:00:00Z",
+          "summary": "",
+          "url": "https://www.mk.co.kr/news/business/12245099",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
+        },
         {
           "id": "https://www.etnews.com/20261229000081",
           "title": "다인리더스·미디어젠, 대학 AX 시장 공략…음성 AI 기반 지능형 캠퍼스 구축",
@@ -22,18 +36,18 @@
           "signalFieldHint": "technology"
         },
         {
-          "id": "https://www.mk.co.kr/news/economy/12243086",
-          "title": "“한국은 인구감소 걱정할 필요 없다”…닥터둠의 ‘장미빛 전망’",
-          "source": "mk.co.kr",
+          "id": "https://zdnet.co.kr/view/?no=20261229154432",
+          "title": "합격운부터 금전운까지…KT, 청년 소망 담은 달력 공개",
+          "source": "zdnet.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T06:23:47Z",
-          "publishedAt": "2026-12-26T06:23:47Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T07:21:12Z",
+          "publishedAt": "2026-12-29T07:21:12Z",
           "summary": "",
-          "url": "https://www.mk.co.kr/news/economy/12243086",
+          "url": "https://zdnet.co.kr/view/?no=20261229154432",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
+          "signalFieldHint": "technology"
         },
         {
           "id": "https://www.hani.co.kr/arti/opinion/column/1294077.html",
@@ -48,20 +62,6 @@
           "url": "https://www.hani.co.kr/arti/opinion/column/1294077.html"
         },
         {
-          "id": "https://zdnet.co.kr/view/?no=20261228201005",
-          "title": "메타옵틱스, 광학 패키지 일체형용 유리 기반 메타렌즈 고도화를 위해 텍사스대학교 오스틴과 협력",
-          "source": "zdnet.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T11:10:05Z",
-          "publishedAt": "2026-12-28T11:10:05Z",
-          "summary": "",
-          "url": "https://zdnet.co.kr/view/?no=20261228201005",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
-        },
-        {
           "id": "https://biz.chosun.com/topics/topics_social/2026/12/28/HVHOVBSWGBEZZBDPAL225BTWAI/",
           "title": "국가인권교육원, 개원 첫해 1만6400여명 교육…전년 5배 넘어",
           "source": "biz.chosun.com",
@@ -72,6 +72,20 @@
           "publishedAt": "2026-12-28T03:16:00Z",
           "summary": "",
           "url": "https://biz.chosun.com/topics/topics_social/2026/12/28/HVHOVBSWGBEZZBDPAL225BTWAI/"
+        },
+        {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238942",
+          "title": "'대법원장 탄핵 규탄' 결의 대학 49곳…총회 무산도 잇따라",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T09:45:00Z",
+          "publishedAt": "2026-12-29T09:45:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238942",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
         },
         {
           "id": "https://cunews.net/detail.php?number=175016&thread=22r12r03",
@@ -110,20 +124,6 @@
           "url": "https://biz.heraldcorp.com/article/10982265"
         },
         {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238780",
-          "title": "경북대·전북대 등 '탄핵 규탄' 잇따라 가결...정족수 미달 대학도",
-          "source": "mbn.co.kr",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T21:46:00Z",
-          "publishedAt": "2026-12-28T21:46:00Z",
-          "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238780",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "humanities"
-        },
-        {
           "id": "https://www.koreatimes.com/article/11637050",
           "title": "“월세 50달러만 보태주세요”… 소박한 크리스마스 소원들",
           "source": "koreatimes.com",
@@ -139,11 +139,11 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 6
+          "count": 4
         },
         {
           "word": "청년",
-          "count": 2
+          "count": 3
         },
         {
           "word": "돌봄",
@@ -154,7 +154,7 @@
           "count": 1
         },
         {
-          "word": "인구감소",
+          "word": "이민",
           "count": 1
         },
         {
@@ -209,6 +209,18 @@
           "signalFieldHint": "economy"
         },
         {
+          "id": "https://korean.cri.cn/2026/12/29/ARTI1798535609806804",
+          "title": "4대 대출 이자보조 내년 말까지 연장…재정·금융 협력 내수 촉진 정책 지속·최적화",
+          "source": "korean.cri.cn",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://korean.cri.cn/2026/12/29/ARTI1798535609806804"
+        },
+        {
           "id": "https://zdnet.co.kr/view/?no=20261229111359",
           "title": "손경식 경총 회장 \"반도체 호황 안주할 때 아냐…노동시장 규제 풀어야\"",
           "source": "zdnet.co.kr",
@@ -233,18 +245,6 @@
           "publishedAt": "2026-12-28T03:16:00Z",
           "summary": "",
           "url": "https://www.newspim.com/news/view/20261228000461"
-        },
-        {
-          "id": "https://biz.heraldcorp.com/article/10979506",
-          "title": "[단독] 정부, 22일 대미투자금 또 10조 보냈다…15% 관세 사수 최대변수는 쿠팡?",
-          "source": "biz.heraldcorp.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
-          "summary": "",
-          "url": "https://biz.heraldcorp.com/article/10979506"
         },
         {
           "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238793",
@@ -273,6 +273,18 @@
           "url": "https://www.etoday.co.kr/news/view/2665069"
         },
         {
+          "id": "https://biz.heraldcorp.com/article/10982174",
+          "title": "“이정재 투자 후 주가 77% 폭락”…14억 수익 본 이정재, 7억5000만원 배상도 받는다",
+          "source": "biz.heraldcorp.com",
+          "language": "Korean",
+          "sourceCountry": "",
+          "date": "2026-12-28",
+          "dateRaw": "2026-12-28T12:02:00Z",
+          "publishedAt": "2026-12-28T12:02:00Z",
+          "summary": "",
+          "url": "https://biz.heraldcorp.com/article/10982174"
+        },
+        {
           "id": "https://www.donga.com/news/article/all/20261228/135273323/2",
           "title": "“한은 기준금리 0.75%P 올려… 자영업자 年이자 5.8조 증가”",
           "source": "donga.com",
@@ -283,24 +295,12 @@
           "publishedAt": "2026-12-28T03:16:00Z",
           "summary": "",
           "url": "https://www.donga.com/news/article/all/20261228/135273323/2"
-        },
-        {
-          "id": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749591",
-          "title": "대한상의 “새해 AI 투자 수혜 지속…반도체 ‘맑음’, 자동차·기계 ‘먹구름’”",
-          "source": "news.kbs.co.kr",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T03:16:00Z",
-          "publishedAt": "2026-12-28T03:16:00Z",
-          "summary": "",
-          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749591"
         }
       ],
       "keywords": [
         {
           "word": "투자",
-          "count": 5
+          "count": 4
         },
         {
           "word": "고용",
@@ -312,6 +312,10 @@
         },
         {
           "word": "기업",
+          "count": 1
+        },
+        {
+          "word": "내수",
           "count": 1
         },
         {
@@ -430,42 +434,38 @@
           "signalFieldHint": "humanities"
         },
         {
-          "id": "https://womannews.net/detail.php?number=461965&thread=22r04r03%20style=",
-          "title": "인천TP, 제조 자동화 전문기업 디엑스알 5억 원 투자유치 지원",
-          "source": "womannews.net",
+          "id": "https://www.busan.com/view/busan/view.php?code=2026122907191572818",
+          "title": "“수익성 반등에도 기업간 'K자 양극화' 선명…반도체·조선 등 호황업종 더 심해”",
+          "source": "busan.com",
           "language": "Korean",
           "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T04:01:00Z",
+          "publishedAt": "2026-12-29T04:01:00Z",
           "summary": "",
-          "url": "https://womannews.net/detail.php?number=461965&thread=22r04r03%20style="
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122907191572818"
         },
         {
-          "id": "https://www.fnnews.com/news/202612261307451840",
-          "title": "\"돈 아낀 애플이 웃었다\"…AI 투자 속도 조절·주주보상 통했다",
-          "source": "fnnews.com",
+          "id": "https://cunews.net/detail.php?number=175007&thread=22r04r03",
+          "title": "인천TP, 반도체 후공정 기업 27곳 수출 66.4% 증가…매출도 12.4% 성장 : 연합시민의소리",
+          "source": "cunews.net",
           "language": "Korean",
           "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T04:01:00Z",
+          "publishedAt": "2026-12-29T04:01:00Z",
           "summary": "",
-          "url": "https://www.fnnews.com/news/202612261307451840"
+          "url": "https://cunews.net/detail.php?number=175007&thread=22r04r03"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 8
+          "count": 7
         },
         {
           "word": "반도체",
-          "count": 3
-        },
-        {
-          "word": "제조",
-          "count": 2
+          "count": 5
         },
         {
           "word": "데이터센터",
@@ -473,6 +473,10 @@
         },
         {
           "word": "로봇",
+          "count": 1
+        },
+        {
+          "word": "제조",
           "count": 1
         }
       ],
@@ -521,6 +525,18 @@
           "url": "https://www.thehindu.com/news/national/tamil-nadu/kauvery-hospital-and-the-hindu-to-hold-webinar-on-prostate-health-in-ageing-men/article71859471.ece"
         },
         {
+          "id": "https://www.wgbh.org/news/local/2026-12-28/over-100-immigration-stories-in-2026-a-reporter-looks-back-on-a-tumultuous-year",
+          "title": "Over 100 immigration stories in 2026: A reporter looks back on a tumultuous year",
+          "source": "wgbh.org",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://www.wgbh.org/news/local/2026-12-28/over-100-immigration-stories-in-2026-a-reporter-looks-back-on-a-tumultuous-year"
+        },
+        {
           "id": "https://www.tanzanianewsreports.com/sel-and-ecg-training-school-host-international-technical-exchange-seminar-for-engineers/",
           "title": "SEL and ECG Training School Host International Technical Exchange Seminar for Engineers – Tanzania News Reports",
           "source": "tanzanianewsreports.com",
@@ -545,85 +561,65 @@
           "url": "https://jbhe.com/2026/12/texas-southern-university-joins-coalition-to-establish-national-energy-research-laboratory-in-houston/"
         },
         {
-          "id": "https://bendbulletin.com/2026/12/28/oregon-among-states-with-highest-population-declines-this-year/",
-          "title": "Oregon among states with highest population declines this year - The Bulletin",
-          "source": "bendbulletin.com",
+          "id": "https://www.tnp.no/norway/economy/4453-conservative-party-to-stop-abuse-of-welfare-benefits-at-norway-border/",
+          "title": "Conservative Party to Stop Abuse of Welfare Benefits at Norway Border - The Nordic Page",
+          "source": "tnp.no",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://bendbulletin.com/2026/12/28/oregon-among-states-with-highest-population-declines-this-year/"
+          "url": "https://www.tnp.no/norway/economy/4453-conservative-party-to-stop-abuse-of-welfare-benefits-at-norway-border/"
         },
         {
-          "id": "https://wixx.com/2026/12/28/mother-and-infant-found-dead-during-christmas-day-welfare-check-man-in-custody/",
-          "title": "Mother and infant found dead during Christmas Day welfare check, man in custody",
-          "source": "wixx.com",
+          "id": "https://www.wellandtribune.ca/news/canada/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/article_cc2de12f-3335-57c0-9cff-19df1b6e15ee.html",
+          "title": "With immigration surge coming, some permanent resident applicants are still in limbo",
+          "source": "wellandtribune.ca",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T22:16:00Z",
-          "publishedAt": "2026-12-28T22:16:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://wixx.com/2026/12/28/mother-and-infant-found-dead-during-christmas-day-welfare-check-man-in-custody/"
+          "url": "https://www.wellandtribune.ca/news/canada/with-immigration-surge-coming-some-permanent-resident-applicants-are-still-in-limbo/article_cc2de12f-3335-57c0-9cff-19df1b6e15ee.html"
         },
         {
-          "id": "https://www.pilotonline.com/2026/12/28/maryland-leader-animal-welfare/",
-          "title": "Maryland is becoming a national leader in animal welfare, advocates say",
-          "source": "pilotonline.com",
+          "id": "https://bworldonline.com/the-nation/2026/12/29/803820/house-eyes-stricter-checks-on-education-budget-and-reforms/",
+          "title": "House eyes stricter checks on education budget and reforms - BusinessWorld Online",
+          "source": "bworldonline.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T22:16:00Z",
-          "publishedAt": "2026-12-28T22:16:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://www.pilotonline.com/2026/12/28/maryland-leader-animal-welfare/"
+          "url": "https://bworldonline.com/the-nation/2026/12/29/803820/house-eyes-stricter-checks-on-education-budget-and-reforms/"
         },
         {
-          "id": "http://www.greenvillebusinessmag.com/premium/stacker/stories/want-to-be-happier-in-2027-5-new-year039s-resolutions-that-may-help-your-mental-health,68251",
-          "title": "Want to be happier in 2027? 5 New Year's resolutions that may help your mental health - Greenville Business Magazine",
-          "source": "greenvillebusinessmag.com",
+          "id": "https://www.ibtimes.com/iran-fertility-rate-population-aging-crisis-3811339",
+          "title": "Iran's Birth Rate Has Fallen Below Its Worst-Case Forecast. A Senior Official Warns The Country Is 'Completely Unprepared.'",
+          "source": "ibtimes.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T22:16:00Z",
-          "publishedAt": "2026-12-28T22:16:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "http://www.greenvillebusinessmag.com/premium/stacker/stories/want-to-be-happier-in-2027-5-new-year039s-resolutions-that-may-help-your-mental-health,68251"
-        },
-        {
-          "id": "http://www.walkermn.com/around_the_web/health/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the/article_eeb262fe-02bd-5190-abb7-87d2aebf790d.html",
-          "title": "Is it possible to slow or reverse aging? When it comes to your heart, the answer is yes",
-          "source": "walkermn.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T22:16:00Z",
-          "publishedAt": "2026-12-28T22:16:00Z",
-          "summary": "",
-          "url": "http://www.walkermn.com/around_the_web/health/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the/article_eeb262fe-02bd-5190-abb7-87d2aebf790d.html"
+          "url": "https://www.ibtimes.com/iran-fertility-rate-population-aging-crisis-3811339"
         }
       ],
       "keywords": [
         {
           "word": "교육",
+          "count": 4
+        },
+        {
+          "word": "이민",
           "count": 3
         },
         {
           "word": "고령화",
-          "count": 2
-        },
-        {
-          "word": "이민",
-          "count": 1
-        },
-        {
-          "word": "인구",
-          "count": 1
-        },
-        {
-          "word": "정신건강",
           "count": 1
         }
       ],
@@ -634,16 +630,52 @@
     "economy": {
       "items": [
         {
-          "id": "https://www.thehindu.com/news/cities/chennai/woman-arrested-for-cheating-24-investors-of-115-crore-through-investment-scheme/article71799752.ece",
-          "title": "Woman arrested for cheating 24 investors of ₹1.15 crore through investment scheme",
+          "id": "https://www.retaildetail.eu/news/fashion/cool-investments-growth-for-ms-mode-losses-for-america-today/",
+          "title": "Cool Investments: growth for MS Mode, losses for America Today - RetailDetail EU",
+          "source": "retaildetail.eu",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://www.retaildetail.eu/news/fashion/cool-investments-growth-for-ms-mode-losses-for-america-today/"
+        },
+        {
+          "id": "https://pembinavalleyonline.com/articles/altona-looks-back-on-year-of-major-investments-community-projects-and-growth",
+          "title": "Altona looks back on year of major investments, community projects and growth",
+          "source": "pembinavalleyonline.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://pembinavalleyonline.com/articles/altona-looks-back-on-year-of-major-investments-community-projects-and-growth"
+        },
+        {
+          "id": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece",
+          "title": "Tobacco farmers split over role of FDI curbs in price fall in Andhra Pradesh",
           "source": "thehindu.com",
           "language": "English",
           "sourceCountry": "",
-          "date": "2026-12-28",
-          "dateRaw": "2026-12-28T12:02:00Z",
-          "publishedAt": "2026-12-28T12:02:00Z",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://www.thehindu.com/news/cities/chennai/woman-arrested-for-cheating-24-investors-of-115-crore-through-investment-scheme/article71799752.ece"
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/tobacco-farmers-split-over-role-of-fdi-curbs-in-price-fall-in-andhra-pradesh/article71868397.ece"
+        },
+        {
+          "id": "https://www.gdnonline.com:443/Details/1417130",
+          "title": "UAE Business: UAE trade ministry to pilot AI talent and labour market platform with Neol",
+          "source": "gdnonline.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://www.gdnonline.com:443/Details/1417130"
         },
         {
           "id": "https://eturbonews.com/destinations-international-releases-landmark-report-linking-canadas-visitor-economy-to-export-growth/",
@@ -656,18 +688,6 @@
           "publishedAt": "2026-12-27T23:31:00Z",
           "summary": "",
           "url": "https://eturbonews.com/destinations-international-releases-landmark-report-linking-canadas-visitor-economy-to-export-growth/"
-        },
-        {
-          "id": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
-          "title": "India-US trade deal: What India held on to - The Economic Times",
-          "source": "economictimes.indiatimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
-          "summary": "",
-          "url": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms"
         },
         {
           "id": "https://pravdareport.com/news/world/178511-romania-health-insurance-cost-increase/",
@@ -728,48 +748,28 @@
           "publishedAt": "2026-12-27T19:46:00Z",
           "summary": "",
           "url": "http://www.myanmarnews.net/news/279523470/us-markets-rise-on-hopes-of-santa-claus-rally-optimism-over-us-china-trade-truce-extension"
-        },
-        {
-          "id": "https://www.hellenicshippingnews.com/china-slams-us-trade-restrictions-in-wto-report/",
-          "title": "China Slams US Trade Restrictions in WTO Report | Hellenic Shipping News Worldwide",
-          "source": "hellenicshippingnews.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-27",
-          "dateRaw": "2026-12-27T19:46:00Z",
-          "publishedAt": "2026-12-27T19:46:00Z",
-          "summary": "",
-          "url": "https://www.hellenicshippingnews.com/china-slams-us-trade-restrictions-in-wto-report/"
-        },
-        {
-          "id": "http://www.nepalnational.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027",
-          "title": "Update: China to adjust import tariff rates and tariff lines from 2027",
-          "source": "nepalnational.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
-          "summary": "",
-          "url": "http://www.nepalnational.com/news/279530832/update-china-to-adjust-import-tariff-rates-and-tariff-lines-from-2027"
         }
       ],
       "keywords": [
         {
           "word": "무역",
-          "count": 5
-        },
-        {
-          "word": "투자",
-          "count": 3
-        },
-        {
-          "word": "관세",
-          "count": 2
+          "count": 4
         },
         {
           "word": "성장",
+          "count": 4
+        },
+        {
+          "word": "투자",
           "count": 2
+        },
+        {
+          "word": "FDI",
+          "count": 1
+        },
+        {
+          "word": "고용",
+          "count": 1
         },
         {
           "word": "수출",
@@ -805,6 +805,30 @@
           "publishedAt": "2026-12-26T18:46:00Z",
           "summary": "",
           "url": "https://aa.com.tr/en/americas/rising-ai-demand-drives-up-us-data-centers-electricity-water-needs/4171765"
+        },
+        {
+          "id": "https://www.gdnonline.com:443/Details/1417130",
+          "title": "UAE Business: UAE trade ministry to pilot AI talent and labour market platform with Neol",
+          "source": "gdnonline.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://www.gdnonline.com:443/Details/1417130"
+        },
+        {
+          "id": "https://www.thehindubusinessline.com/news/locally-relevant-research-must-to-tackle-ai-sustainability-challenges-iim-a-director/article71868512.ece",
+          "title": "Locally relevant research must to tackle AI, sustainability challenges: IIM-A Director",
+          "source": "thehindubusinessline.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2026-12-29",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
+          "summary": "",
+          "url": "https://www.thehindubusinessline.com/news/locally-relevant-research-must-to-tackle-ai-sustainability-challenges-iim-a-director/article71868512.ece"
         },
         {
           "id": "https://www.agweek.com/crops/other-crops/ndsu-research-is-showing-how-data-center-heat-could-extend-growing-seasons",
@@ -843,85 +867,61 @@
           "url": "https://english.hani.co.kr/arti/english_edition/e_business/1292595.html"
         },
         {
-          "id": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html",
-          "title": "<sub></sub>AI data centers and EU rules drive new breaker investment",
-          "source": "digitimes.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-26",
-          "dateRaw": "2026-12-26T07:16:00Z",
-          "publishedAt": "2026-12-26T07:16:00Z",
-          "summary": "",
-          "url": "https://www.digitimes.com/news/a20261224PD227/data-investment-equipment-abb-plant.html"
-        },
-        {
-          "id": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html",
-          "title": "Partnership aims to accelerate enterprise AI adoption in Oman - Developing Telecoms",
-          "source": "developingtelecoms.com",
+          "id": "https://www.photonicsonline.com/doc/ntu-singapore-scientists-achieve-electrically-programmable-light-conversion-chip-0001",
+          "title": "NTU Singapore Scientists Achieve Electrically Programmable Light Conversion On A Chip",
+          "source": "photonicsonline.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html"
+          "url": "https://www.photonicsonline.com/doc/ntu-singapore-scientists-achieve-electrically-programmable-light-conversion-chip-0001"
         },
         {
-          "id": "https://www.just-auto.com/interview/how-can-ai-speed-up-vehicle-software-testing/",
-          "title": "How can AI speed up vehicle software testing? - Just Auto",
-          "source": "just-auto.com",
+          "id": "https://news.webindia123.com/news/Articles/India/20261229/4538137.html",
+          "title": "India's Bullet Train project records major milestones in 2026, from 379 km of viaduct construction to indigenous train manufacturing",
+          "source": "news.webindia123.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
+          "dateRaw": "2026-12-29T12:47:00Z",
+          "publishedAt": "2026-12-29T12:47:00Z",
           "summary": "",
-          "url": "https://www.just-auto.com/interview/how-can-ai-speed-up-vehicle-software-testing/"
+          "url": "https://news.webindia123.com/news/Articles/India/20261229/4538137.html"
         },
         {
-          "id": "https://eturbonews.com/artificial-intelligence-travel-industry-drv-global-model/",
-          "title": "Artificial Intelligence in the Travel Industry: Can Germany’s DRV Model Shape Global Tourism?",
-          "source": "eturbonews.com",
+          "id": "https://www.hindustantimes.com/trending/us/otterai-ceo-says-ai-assistants-could-soon-listen-to-employees-all-day-and-record-workplace-conversations-101798544706665.html",
+          "title": "Otter.ai CEO says AI assistants could soon listen to employees all day and record workplace conversations",
+          "source": "hindustantimes.com",
           "language": "English",
           "sourceCountry": "",
           "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
+          "dateRaw": "2026-12-29T12:46:00Z",
+          "publishedAt": "2026-12-29T12:46:00Z",
           "summary": "",
-          "url": "https://eturbonews.com/artificial-intelligence-travel-industry-drv-global-model/"
-        },
-        {
-          "id": "https://vietnamnews.vn/economy/1806799/connecting-the-vision-for-ai-and-semiconductors-lessons-from-south-korea.html",
-          "title": "Connecting the vision for AI and semiconductors : Lessons from South Korea",
-          "source": "vietnamnews.vn",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-29",
-          "dateRaw": "2026-12-29T04:01:00Z",
-          "publishedAt": "2026-12-29T04:01:00Z",
-          "summary": "",
-          "url": "https://vietnamnews.vn/economy/1806799/connecting-the-vision-for-ai-and-semiconductors-lessons-from-south-korea.html"
+          "url": "https://www.hindustantimes.com/trending/us/otterai-ceo-says-ai-assistants-could-soon-listen-to-employees-all-day-and-record-workplace-conversations-101798544706665.html"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 6
+          "count": 5
         },
         {
           "word": "데이터센터",
-          "count": 4
+          "count": 3
         },
         {
           "word": "반도체",
-          "count": 1
-        },
-        {
-          "word": "전력",
-          "count": 1
+          "count": 2
         },
         {
           "word": "제조",
+          "count": 2
+        },
+        {
+          "word": "전력",
           "count": 1
         }
       ],
@@ -932,9 +932,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 847,
-    "fetchedItems": 2865,
-    "feedBytes": 761705,
+    "poolSize": 937,
+    "fetchedItems": 5635,
+    "feedBytes": 1605475,
     "rollingWindowHours": 72
   }
 }
