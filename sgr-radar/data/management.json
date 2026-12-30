@@ -2,34 +2,22 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2026. 12. 30. 오전 10:36:59",
+  "updatedAt": "2026. 12. 30. 오후 05:38:10",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 304,
-    "passed": 9,
-    "deduped": 9,
-    "eventDeduped": 9,
-    "displayed": 9,
+    "raw": 326,
+    "passed": 7,
+    "deduped": 7,
+    "eventDeduped": 7,
+    "displayed": 7,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
     {
-      "id": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html",
-      "title": "Partnership aims to accelerate enterprise AI adoption in Oman - Developing Telecoms",
-      "source": "developingtelecoms.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-29",
-      "dateRaw": "2026-12-29T04:01:00Z",
-      "publishedAt": "2026-12-29T04:01:00Z",
-      "summary": "",
-      "url": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html"
-    },
-    {
       "id": "https://biz.heraldcorp.com/article/10983757",
       "title": "청년 일자리 감소 94%가 AI 고노출 업종…김영훈 “누군가 신입 키워줘야”",
       "source": "biz.heraldcorp.com",
@@ -112,34 +100,10 @@
       "publishedAt": "2026-12-30T01:16:00Z",
       "summary": "",
       "url": "https://mashable.com/life/meta-ai-chief-alexandr-wang-humans-stupid-ai-replace-workers"
-    },
-    {
-      "id": "https://vietnamnews.vn/economy/1807442/hose-receives-299-stocks-from-hnx-completing-market-restructuring.html",
-      "title": "HOSE receives 299 stocks from HNX, completing market restructuring",
-      "source": "vietnamnews.vn",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-29",
-      "dateRaw": "2026-12-29T04:01:00Z",
-      "publishedAt": "2026-12-29T04:01:00Z",
-      "summary": "",
-      "url": "https://vietnamnews.vn/economy/1807442/hose-receives-299-stocks-from-hnx-completing-market-restructuring.html"
     }
   ],
   "trendItems": [
     {
-      "id": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html",
-      "title": "Partnership aims to accelerate enterprise AI adoption in Oman - Developing Telecoms",
-      "source": "developingtelecoms.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-29",
-      "dateRaw": "2026-12-29T04:01:00Z",
-      "publishedAt": "2026-12-29T04:01:00Z",
-      "summary": "",
-      "url": "https://developingtelecoms.com/telecom-technology/enterprise-ecosystems/21344-partnership-aims-to-accelerate-enterprise-ai-adoption-in-oman.html"
-    },
-    {
       "id": "https://biz.heraldcorp.com/article/10983757",
       "title": "청년 일자리 감소 94%가 AI 고노출 업종…김영훈 “누군가 신입 키워줘야”",
       "source": "biz.heraldcorp.com",
@@ -222,27 +186,15 @@
       "publishedAt": "2026-12-30T01:16:00Z",
       "summary": "",
       "url": "https://mashable.com/life/meta-ai-chief-alexandr-wang-humans-stupid-ai-replace-workers"
-    },
-    {
-      "id": "https://vietnamnews.vn/economy/1807442/hose-receives-299-stocks-from-hnx-completing-market-restructuring.html",
-      "title": "HOSE receives 299 stocks from HNX, completing market restructuring",
-      "source": "vietnamnews.vn",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2026-12-29",
-      "dateRaw": "2026-12-29T04:01:00Z",
-      "publishedAt": "2026-12-29T04:01:00Z",
-      "summary": "",
-      "url": "https://vietnamnews.vn/economy/1807442/hose-receives-299-stocks-from-hnx-completing-market-restructuring.html"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 304,
-    "fetchedItems": 3328,
-    "relevantItems": 95,
-    "feedBytes": 868180,
+    "poolSize": 326,
+    "fetchedItems": 5098,
+    "relevantItems": 104,
+    "feedBytes": 1406463,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
