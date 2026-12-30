@@ -3,7 +3,7 @@
   "planDay": "2026-12-30",
   "planSetId": "zps-20261230-e75694d5",
   "generatedAt": "2026-12-29T23:45:52.775Z",
-  "publishedAt": "2026-12-30T00:25:05.500Z",
+  "publishedAt": "2026-12-30T01:01:36.642Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -531,8 +531,8 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:19:02.246Z",
-        "model": "deterministic-approved-local",
+        "generatedAt": "2026-12-30T01:01:02.070Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
         "upgradePending": true,
@@ -540,106 +540,12 @@
         "deadlineAtKst": "09:25",
         "qualityTier": "continuity",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 0,
-          "preShortlistCount": 0,
-          "eligibleCount": 0,
-          "scannedCount": 0,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 5,
-          "shortlistCount": 0,
-          "assessedCount": 0,
-          "selectedCount": 2,
-          "metadataHqRecovery": 2,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 5,
-            "selected": 2,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:ski resort economic development / regional economy ski industry / sustainable ski resort business",
-              "googlebooks": [
-                "specific:economics=0(cooldown)",
-                "ai:ski resort economic development=0(cooldown)",
-                "ai:regional economy ski industry=0(cooldown)",
-                "field:economics=0(cooldown)",
-                "field:business economics personal=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:economics=0(PUBLIC_FETCH_TIMEOUT)",
-                "ai:ski resort economic development=3",
-                "ai:regional economy ski industry=5",
-                "field:business economics personal=29"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "offTopic": 305,
-                "low-quality": 7
-              },
-              "rawCounts": {
-                "specific": 0,
-                "nyt": 208,
-                "ai": 8,
-                "design": 94,
-                "field": 29
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 9,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [],
-          "finalSlotRepair105": true,
-          "queries": [
-            "economics",
-            "business economics personal finance investing books",
-            "경제 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books",
-            "business finance nonfiction"
-          ],
-          "google": [
-            "economics:0(cooldown)",
-            "business economics personal finance investing books:0(cooldown)",
-            "경제 nonfiction books:0(cooldown)",
-            "practical nonfiction:0(cooldown)"
-          ],
-          "openlibrary": [
-            "economics:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "business economics personal finance investing books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "경제 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "practical nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "deadlineApprovedFallback": 1,
-          "noExternalCalls": true
+          "candidateBank": true,
+          "reusableCandidates": 5,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     },
@@ -926,6 +832,42 @@
       "coverRefs": [
         {
           "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/6311719-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL16740821W",
+          "title": "City architecture, or, designs for dwelling houses, stores, hotels etc",
+          "subtitle": "",
+          "authors": [
+            "M. Field"
+          ],
+          "publisher": "G.P. Putnam & Company, 10 Park Place",
+          "year": 1853,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 17.3,
+          "styleScore": 40,
+          "query": "cities architecture",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
           "source": "approved60-fallback",
           "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
           "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
@@ -934,26 +876,6 @@
           "styleScore": 100,
           "role": "typography",
           "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -988,6 +910,42 @@
       "coverReferences": [
         {
           "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/6311719-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL16740821W",
+          "title": "City architecture, or, designs for dwelling houses, stores, hotels etc",
+          "subtitle": "",
+          "authors": [
+            "M. Field"
+          ],
+          "publisher": "G.P. Putnam & Company, 10 Park Place",
+          "year": 1853,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 17.3,
+          "styleScore": 40,
+          "query": "cities architecture",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
           "source": "approved60-fallback",
           "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
           "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
@@ -996,26 +954,6 @@
           "styleScore": 100,
           "role": "typography",
           "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374609337.jpg",
-          "title": "Dominion",
-          "context": "Dominion Addie E. Citchens Na Kim",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -1051,8 +989,8 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:25:01.234Z",
-        "model": "deterministic-approved-local",
+        "generatedAt": "2026-12-30T01:01:05.328Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "displayGuaranteed": true,
@@ -1060,8 +998,12 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "deadlineApprovedFallback": 3,
-          "noExternalCalls": true
+          "candidateBank": true,
+          "reusableCandidates": 7,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     },
@@ -1246,7 +1188,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-30T00:18:42.139Z",
+        "generatedAt": "2026-12-30T00:25:56.336Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -1369,13 +1311,13 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "title": "The Silver Book",
+          "context": "The Silver Book Olivia Laing Na Kim",
           "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -1389,13 +1331,13 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
           "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -1431,26 +1373,6 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
           "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
           "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
           "title": "The Silver Book",
@@ -1467,14 +1389,34 @@
           "qualityTier": "continuity",
           "upgradePending": true,
           "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-54418408",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
         }
       ],
       "coverReferenceMeta": {
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:25:01.234Z",
-        "model": "deterministic-approved-local",
+        "generatedAt": "2026-12-30T01:01:20.007Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "displayGuaranteed": true,
@@ -1482,8 +1424,105 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "deadlineApprovedFallback": 3,
-          "noExternalCalls": true
+          "rawFound": 30,
+          "sourceCounts": {
+            "bookcoverarchive": 0,
+            "spine": 30,
+            "googlebooks": 0,
+            "metmuseum": 0
+          },
+          "poolCount": 0,
+          "preShortlistCount": 0,
+          "eligibleCount": 0,
+          "scannedCount": 0,
+          "validationRejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          },
+          "validatedCount": 7,
+          "shortlistCount": 0,
+          "assessedCount": 0,
+          "selectedCount": 0,
+          "metadataHqRecovery": 0,
+          "expandedRecovery": {
+            "used": true,
+            "raw": 24,
+            "checked": 14,
+            "validated": 7,
+            "selected": 0,
+            "diag": {
+              "nyt": "auth-401:208",
+              "ai": "ok:AI Marketing Strategies / Content Marketing with AI / Effective AI Marketing Tactics",
+              "googlebooks": [
+                "specific:artificial intelligence marketing brand=0(cooldown)",
+                "specific:artificial intelligence=0(cooldown)",
+                "ai:AI Marketing Strategies=0(cooldown)",
+                "ai:Content Marketing with AI=0(cooldown)",
+                "specific:marketing brand data numbers=0(cooldown)"
+              ],
+              "openlibrary": [
+                "specific:artificial intelligence marketing brand=9",
+                "specific:artificial intelligence=28",
+                "specific:marketing brand data numbers=8",
+                "ai:AI Marketing Strategies=7",
+                "ai:Content Marketing with AI=8"
+              ],
+              "design": "spine:30 arena:40 reedsy:24",
+              "rejected": {
+                "low-quality": 10,
+                "offTopic": 313,
+                "style-block": 2
+              },
+              "rawCounts": {
+                "specific": 45,
+                "nyt": 208,
+                "ai": 15,
+                "design": 94
+              }
+            },
+            "rejected": {
+              "badTitle": 0,
+              "proxyHost": 0,
+              "http": 0,
+              "fetch": 7,
+              "other": 0
+            }
+          },
+          "assessmentSummary": [],
+          "finalSlotRepair105": true,
+          "queries": [
+            "artificial intelligence marketing brand",
+            "artificial intelligence",
+            "artificial intelligence technology future practical books",
+            "마케팅 nonfiction books",
+            "practical nonfiction",
+            "popular nonfiction books"
+          ],
+          "google": [
+            "artificial intelligence marketing brand:0(cooldown)",
+            "artificial intelligence:0(cooldown)",
+            "artificial intelligence technology future practical books:0(cooldown)",
+            "마케팅 nonfiction books:0(cooldown)"
+          ],
+          "openlibrary": [
+            "artificial intelligence marketing brand:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "artificial intelligence:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "artificial intelligence technology future practical books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "마케팅 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
+          ],
+          "design": "spine:30 arena:0 reedsy:24",
+          "validated": 0,
+          "gemma": 0,
+          "rejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          }
         }
       }
     }
