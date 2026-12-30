@@ -3,7 +3,7 @@
   "planDay": "2026-12-30",
   "planSetId": "zps-20261230-e75694d5",
   "generatedAt": "2026-12-29T23:45:52.775Z",
-  "publishedAt": "2026-12-30T01:01:00.208Z",
+  "publishedAt": "2026-12-30T01:01:34.031Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -531,7 +531,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:25:59.254Z",
+        "generatedAt": "2026-12-30T01:01:02.070Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -989,7 +989,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:26:16.734Z",
+        "generatedAt": "2026-12-30T01:01:05.328Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
@@ -998,100 +998,12 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 0,
-          "preShortlistCount": 0,
-          "eligibleCount": 0,
-          "scannedCount": 0,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 7,
-          "shortlistCount": 0,
-          "assessedCount": 0,
-          "selectedCount": 1,
-          "metadataHqRecovery": 1,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 19,
-            "checked": 14,
-            "validated": 7,
-            "selected": 1,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:year-round revenue space model / all-season business complex space / profitable off-season business model",
-              "googlebooks": [
-                "specific:cities architecture=0(cooldown)",
-                "ai:year-round revenue space model=0(cooldown)",
-                "ai:all-season business complex space=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:cities architecture=19",
-                "ai:all-season business complex space=6",
-                "ai:year-round revenue space model=4"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "low-quality": 5,
-                "offTopic": 307
-              },
-              "rawCounts": {
-                "specific": 19,
-                "nyt": 208,
-                "ai": 10,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 7,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [],
-          "finalSlotRepair105": true,
-          "queries": [
-            "cities architecture",
-            "business economics personal finance investing books",
-            "경영 nonfiction books",
-            "practical nonfiction",
-            "popular nonfiction books",
-            "business finance nonfiction"
-          ],
-          "google": [
-            "cities architecture:0(cooldown)",
-            "business economics personal finance investing books:0(cooldown)",
-            "경영 nonfiction books:0(cooldown)",
-            "practical nonfiction:0(cooldown)"
-          ],
-          "openlibrary": [
-            "cities architecture:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "business economics personal finance investing books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "경영 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
-            "practical nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
-          ],
-          "design": "spine:30 arena:0 reedsy:24",
-          "validated": 0,
-          "gemma": 0,
-          "rejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          }
+          "candidateBank": true,
+          "reusableCandidates": 7,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     },
@@ -1399,13 +1311,13 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
+          "title": "The Silver Book",
+          "context": "The Silver Book Olivia Laing Na Kim",
           "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "role": "experimental",
+          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -1419,13 +1331,13 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
           "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
           "approvedFallback": true,
           "sourceRevision": "zcr-54418408",
           "validated": true,
@@ -1461,26 +1373,6 @@
         {
           "ok": true,
           "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/sea-poison-copy.jpg",
-          "title": "Sea, Poison",
-          "context": "Sea, Poison Caren Beilin Jamie Keenan",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
           "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
           "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
           "title": "The Silver Book",
@@ -1497,14 +1389,34 @@
           "qualityTier": "continuity",
           "upgradePending": true,
           "curated": true
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
+          "title": "Dwelling",
+          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
+          "styleScore": 100,
+          "role": "graphic",
+          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-54418408",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
         }
       ],
       "coverReferenceMeta": {
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-54418408",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T00:25:01.234Z",
-        "model": "deterministic-approved-local",
+        "generatedAt": "2026-12-30T01:01:20.007Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "displayGuaranteed": true,
@@ -1512,8 +1424,105 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "deadlineApprovedFallback": 3,
-          "noExternalCalls": true
+          "rawFound": 30,
+          "sourceCounts": {
+            "bookcoverarchive": 0,
+            "spine": 30,
+            "googlebooks": 0,
+            "metmuseum": 0
+          },
+          "poolCount": 0,
+          "preShortlistCount": 0,
+          "eligibleCount": 0,
+          "scannedCount": 0,
+          "validationRejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          },
+          "validatedCount": 7,
+          "shortlistCount": 0,
+          "assessedCount": 0,
+          "selectedCount": 0,
+          "metadataHqRecovery": 0,
+          "expandedRecovery": {
+            "used": true,
+            "raw": 24,
+            "checked": 14,
+            "validated": 7,
+            "selected": 0,
+            "diag": {
+              "nyt": "auth-401:208",
+              "ai": "ok:AI Marketing Strategies / Content Marketing with AI / Effective AI Marketing Tactics",
+              "googlebooks": [
+                "specific:artificial intelligence marketing brand=0(cooldown)",
+                "specific:artificial intelligence=0(cooldown)",
+                "ai:AI Marketing Strategies=0(cooldown)",
+                "ai:Content Marketing with AI=0(cooldown)",
+                "specific:marketing brand data numbers=0(cooldown)"
+              ],
+              "openlibrary": [
+                "specific:artificial intelligence marketing brand=9",
+                "specific:artificial intelligence=28",
+                "specific:marketing brand data numbers=8",
+                "ai:AI Marketing Strategies=7",
+                "ai:Content Marketing with AI=8"
+              ],
+              "design": "spine:30 arena:40 reedsy:24",
+              "rejected": {
+                "low-quality": 10,
+                "offTopic": 313,
+                "style-block": 2
+              },
+              "rawCounts": {
+                "specific": 45,
+                "nyt": 208,
+                "ai": 15,
+                "design": 94
+              }
+            },
+            "rejected": {
+              "badTitle": 0,
+              "proxyHost": 0,
+              "http": 0,
+              "fetch": 7,
+              "other": 0
+            }
+          },
+          "assessmentSummary": [],
+          "finalSlotRepair105": true,
+          "queries": [
+            "artificial intelligence marketing brand",
+            "artificial intelligence",
+            "artificial intelligence technology future practical books",
+            "마케팅 nonfiction books",
+            "practical nonfiction",
+            "popular nonfiction books"
+          ],
+          "google": [
+            "artificial intelligence marketing brand:0(cooldown)",
+            "artificial intelligence:0(cooldown)",
+            "artificial intelligence technology future practical books:0(cooldown)",
+            "마케팅 nonfiction books:0(cooldown)"
+          ],
+          "openlibrary": [
+            "artificial intelligence marketing brand:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "artificial intelligence:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "artificial intelligence technology future practical books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "마케팅 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
+          ],
+          "design": "spine:30 arena:0 reedsy:24",
+          "validated": 0,
+          "gemma": 0,
+          "rejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          }
         }
       }
     }
