@@ -6,7 +6,7 @@
       "planDay": "2026-12-30",
       "planSetId": "zps-20261230-e75694d5",
       "generatedAt": "2026-12-29T23:45:52.775Z",
-      "publishedAt": "2026-12-30T01:01:36.642Z",
+      "publishedAt": "2026-12-30T01:02:41.607Z",
       "publisher": "emperor-court-worker",
       "publisherVersion": "v2.15.119",
       "morningEdition": {
@@ -1191,7 +1191,7 @@
           "cardnews": {
             "version": "v2.15.24-cardnews-3styles",
             "status": "ready",
-            "generatedAt": "2026-12-30T00:25:56.336Z",
+            "generatedAt": "2026-12-30T01:02:33.584Z",
             "character": "id-master-library",
             "characterAsset": "",
             "palette": [
@@ -1216,76 +1216,76 @@
               ]
             },
             "bookTitle": "AI 콘텐츠를 활용한 마케팅 전략 수립하기",
-            "provider": "rule-fallback",
-            "aiCards": 0,
-            "fallback": true,
-            "fallbackReason": "no-ai-copy",
+            "provider": "groq",
+            "aiCards": 6,
+            "fallback": false,
+            "fallbackReason": "",
             "cards": [
               {
                 "index": 1,
                 "role": "cover",
                 "beat": "강한 선언",
-                "headline": "AI가 만든 콘텐츠로 성과를 극대화한다.",
+                "headline": "비수기, 이대로 가면 망한다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "001",
                 "sceneCategory": "cover",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 2,
                 "role": "warning",
                 "beat": "공감",
-                "headline": "AI 기반 콘텐츠를 실제 에 적용할 구체적 방법이 필요하다.",
-                "body": "",
+                "headline": "스키장 매출이 눈 올 때만 급증하고 겨울엔 침체된다",
+                "body": "계절 편중이 문제",
                 "accent": "yellow",
                 "sceneId": "023",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 3,
                 "role": "warning",
                 "beat": "구체적 증상",
-                "headline": "콘텐츠를 에 적용해 효율과 효과를 동시에 높이는 방법을 제시한다.",
-                "body": "",
+                "headline": "예약이 급감하고, 직원이 줄어들며, 시설 유지비가 남는다",
+                "body": "손실이 누적된다",
                 "accent": "yellow",
                 "sceneId": "024",
                 "sceneCategory": "warning",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 4,
                 "role": "analysis",
                 "beat": "판단 기준",
-                "headline": "강조한 바와 같이 AI 콘텐츠는 성과에 큰 영향을 미치고 있다.",
-                "body": "",
+                "headline": "이는 지속 가능한 비즈니스 모델이 부재함을 의미한다",
+                "body": "전환이 필요하다",
                 "accent": "yellow",
                 "sceneId": "013",
                 "sceneCategory": "analysis",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 5,
                 "role": "fix",
                 "beat": "해결",
-                "headline": "콘텐츠 제작, 실행 체크리스트까지 전 과정을 구체적으로 제시한다.",
-                "body": "",
+                "headline": "다양한 사계절 프로그램을 바로 도입하라",
+                "body": "즉시 실행하자",
                 "accent": "yellow",
                 "sceneId": "037",
                 "sceneCategory": "fix",
-                "source": "rule-fallback"
+                "source": "ai"
               },
               {
                 "index": 6,
                 "role": "final",
                 "beat": "강한 결론",
-                "headline": "AI 활용 방법을 제시하지 않으면 독자는 실천에 옮기지 못한다.",
+                "headline": "스키장은 사계절 중심지여야 한다",
                 "body": "",
                 "accent": "yellow",
                 "sceneId": "045",
                 "sceneCategory": "final",
-                "source": "rule-fallback"
+                "source": "ai"
               }
             ],
             "sourceRevision": "zcr-54418408"
