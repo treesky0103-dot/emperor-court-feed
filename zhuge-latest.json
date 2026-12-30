@@ -3,7 +3,7 @@
   "planDay": "2026-12-30",
   "planSetId": "zps-20261230-e75694d5",
   "generatedAt": "2026-12-29T23:45:52.775Z",
-  "publishedAt": "2026-12-30T00:18:07.828Z",
+  "publishedAt": "2026-12-30T00:19:31.008Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-30T00:18:00.095Z",
+        "generatedAt": "2026-12-30T00:19:13.942Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -259,82 +259,386 @@
           ]
         },
         "bookTitle": "스키장을 지역경제로 연결하는 전략 수립하기",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "궁금증",
-            "headline": "스키장이 지역경제를 살리는 핵심 열쇠가 된다.",
+            "headline": "스키장이 지역 경제를 살리는 진짜 이유",
             "body": "",
             "accent": "yellow",
             "sceneId": "007",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "현상",
-            "headline": "지역경제를 활성화하고 싶지만, 구체적인 연계 방안이 부족한 상황이다.",
+            "headline": "스키 시즌이 지나면 주변 상점 매출이 급락한다",
             "body": "",
             "accent": "yellow",
             "sceneId": "018",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "analysis",
             "beat": "원리",
-            "headline": "연결해 지역 상생 모델을 만들고, 지속 가능한 수익 구조를 설계한다.",
+            "headline": "관광객이 머무는 시간이 짧아 지역 소비가 제한되기 때문이다",
             "body": "",
             "accent": "yellow",
             "sceneId": "011",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "설명",
-            "headline": "지역경제에 큰 파급 효과를 갖고 있어, 이를 활용한 전략이 시급하다.",
+            "headline": "숙박·식당·소규모 상점은 스키장 방문객에 의존해 매출 구조가 편중된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "020",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "통찰",
-            "headline": "설계, 정책 연계 방안까지 포함한 단계별 실행 매뉴얼을 제공한다.",
+            "headline": "스키장은 단순 시설이 아니라 지역 상생의 허브가 될 수 있다",
             "body": "",
             "accent": "yellow",
             "sceneId": "036",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "핵심 메시지",
-            "headline": "전통적인 스키장 운영만 고수하면 지역경제와 연계되지 않는다.",
+            "headline": "스키장을 지역 경제와 연결하면 지속 가능한 성장 모델이 완성된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "046",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-54418408"
+      },
+      "coverRefs": [
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/10646248-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL18245376W",
+          "title": "Business card graphics",
+          "subtitle": "",
+          "authors": [
+            "Pie Bukkusu (Firm)",
+            "Pie Books",
+            "P I E Editorial"
+          ],
+          "publisher": "P.I.E Books",
+          "year": 1990,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 11.3,
+          "styleScore": 58,
+          "query": "business economics personal",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/14856377-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL42823332W",
+          "title": "A TOUR OF THE WORLD",
+          "subtitle": "",
+          "authors": [
+            "Malik Mansab Khan",
+            "Muhammad Rafique Abdul Aziz"
+          ],
+          "publisher": "Self-Published",
+          "year": 2025,
+          "slot": "genre",
+          "selectionTier": "validated-hq-recovery-genre",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 6.3,
+          "styleScore": 24,
+          "query": "ski resort economic development",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
+          "title": "Autocorrect",
+          "context": "Autocorrect Etgar Keret Lauren Peters-Collaer",
+          "styleScore": 100,
+          "role": "typography",
+          "reason": "타이포 참고 · 대형 제목과 여백 활용",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-54418408",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferences": [
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/10646248-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL18245376W",
+          "title": "Business card graphics",
+          "subtitle": "",
+          "authors": [
+            "Pie Bukkusu (Firm)",
+            "Pie Books",
+            "P I E Editorial"
+          ],
+          "publisher": "P.I.E Books",
+          "year": 1990,
+          "slot": "topic",
+          "selectionTier": "validated-hq-recovery-topic",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 11.3,
+          "styleScore": 58,
+          "query": "business economics personal",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "curated": true,
+          "validated": true,
+          "validationStatus": "image-http-ok",
+          "source": "openlibrary",
+          "sourceName": "Open Library",
+          "imageUrl": "https://covers.openlibrary.org/b/id/14856377-L.jpg?default=false",
+          "sourceUrl": "https://openlibrary.org/works/OL42823332W",
+          "title": "A TOUR OF THE WORLD",
+          "subtitle": "",
+          "authors": [
+            "Malik Mansab Khan",
+            "Muhammad Rafique Abdul Aziz"
+          ],
+          "publisher": "Self-Published",
+          "year": 2025,
+          "slot": "genre",
+          "selectionTier": "validated-hq-recovery-genre",
+          "curationBasis": "image-validated+source-topic-design-gate-v215103",
+          "metadataHqRecovery": true,
+          "role": "",
+          "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
+          "gemmaScore": 0,
+          "gemmaTopicFit": 0,
+          "gemmaGenreFit": 0,
+          "gemmaDesignValue": 0,
+          "gemmaStatus": "metadata-validated-hq-recovery",
+          "gemmaParseStatus": "not-required",
+          "topicScore": 6.3,
+          "styleScore": 24,
+          "query": "ski resort economic development",
+          "sourceRevision": "zcr-54418408",
+          "deadlineGuaranteed": false,
+          "qualityTier": "hq",
+          "upgradePending": false
+        },
+        {
+          "ok": true,
+          "source": "approved60-fallback",
+          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
+          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
+          "title": "Autocorrect",
+          "context": "Autocorrect Etgar Keret Lauren Peters-Collaer",
+          "styleScore": 100,
+          "role": "typography",
+          "reason": "타이포 참고 · 대형 제목과 여백 활용",
+          "approvedFallback": true,
+          "sourceRevision": "zcr-54418408",
+          "validated": true,
+          "validation": "approved-static-local",
+          "selectionTier": "deadline-approved-fallback",
+          "deadlineGuaranteed": true,
+          "qualityTier": "continuity",
+          "upgradePending": true,
+          "curated": true
+        }
+      ],
+      "coverReferenceMeta": {
+        "version": "v2.15.58-gemma4-vision-state-safe",
+        "sourceRevision": "zcr-54418408",
+        "status": "continuity-ready-hq-pending",
+        "generatedAt": "2026-12-30T00:19:02.246Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
+        "displayGuaranteed": true,
+        "hqReady": false,
+        "upgradePending": true,
+        "deadlineGuaranteed": true,
+        "deadlineAtKst": "09:25",
+        "qualityTier": "continuity",
+        "diagnostics": {
+          "rawFound": 30,
+          "sourceCounts": {
+            "bookcoverarchive": 0,
+            "spine": 30,
+            "googlebooks": 0,
+            "metmuseum": 0
+          },
+          "poolCount": 0,
+          "preShortlistCount": 0,
+          "eligibleCount": 0,
+          "scannedCount": 0,
+          "validationRejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          },
+          "validatedCount": 5,
+          "shortlistCount": 0,
+          "assessedCount": 0,
+          "selectedCount": 2,
+          "metadataHqRecovery": 2,
+          "expandedRecovery": {
+            "used": true,
+            "raw": 24,
+            "checked": 14,
+            "validated": 5,
+            "selected": 2,
+            "diag": {
+              "nyt": "auth-401:208",
+              "ai": "ok:ski resort economic development / regional economy ski industry / sustainable ski resort business",
+              "googlebooks": [
+                "specific:economics=0(cooldown)",
+                "ai:ski resort economic development=0(cooldown)",
+                "ai:regional economy ski industry=0(cooldown)",
+                "field:economics=0(cooldown)",
+                "field:business economics personal=0(cooldown)"
+              ],
+              "openlibrary": [
+                "specific:economics=0(PUBLIC_FETCH_TIMEOUT)",
+                "ai:ski resort economic development=3",
+                "ai:regional economy ski industry=5",
+                "field:business economics personal=29"
+              ],
+              "design": "spine:30 arena:40 reedsy:24",
+              "rejected": {
+                "offTopic": 305,
+                "low-quality": 7
+              },
+              "rawCounts": {
+                "specific": 0,
+                "nyt": 208,
+                "ai": 8,
+                "design": 94,
+                "field": 29
+              }
+            },
+            "rejected": {
+              "badTitle": 0,
+              "proxyHost": 0,
+              "http": 0,
+              "fetch": 9,
+              "other": 0
+            }
+          },
+          "assessmentSummary": [],
+          "finalSlotRepair105": true,
+          "queries": [
+            "economics",
+            "business economics personal finance investing books",
+            "경제 nonfiction books",
+            "practical nonfiction",
+            "popular nonfiction books",
+            "business finance nonfiction"
+          ],
+          "google": [
+            "economics:0(cooldown)",
+            "business economics personal finance investing books:0(cooldown)",
+            "경제 nonfiction books:0(cooldown)",
+            "practical nonfiction:0(cooldown)"
+          ],
+          "openlibrary": [
+            "economics:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "business economics personal finance investing books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "경제 nonfiction books:0(Too many subrequests by single Worker invocation. To configure this limit, refer)",
+            "practical nonfiction:0(Too many subrequests by single Worker invocation. To configure this limit, refer)"
+          ],
+          "design": "spine:30 arena:0 reedsy:24",
+          "validated": 0,
+          "gemma": 0,
+          "rejected": {
+            "badTitle": 0,
+            "proxyHost": 0,
+            "http": 0,
+            "fetch": 0,
+            "other": 0
+          }
+        }
       }
     },
     {
@@ -518,7 +822,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-30T00:18:00.095Z",
+        "generatedAt": "2026-12-30T00:19:20.401Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -543,81 +847,78 @@
           ]
         },
         "bookTitle": "눈 없는 계절에도 살아남는 공간의 공식",
-        "provider": "deterministic-local",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "provider": "groq",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "감성 문장",
-            "headline": "눈 없는 겨울에도 지역 경제를 살리는 복합 공간이 된다.",
+            "headline": "눈이 보이지 않아도, 공간은 살아 숨쉰다",
             "body": "",
             "accent": "yellow",
             "sceneId": "008",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "장면",
-            "headline": "지속 가능한 수익을 만들 수 있는 저비용 전환 모델이 필요하다.",
+            "headline": "눈이 사라진 겨울, 스키장은 텅 비고 사람들은 길을 찾는다",
             "body": "",
             "accent": "yellow",
             "sceneId": "020",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "warning",
             "beat": "감정",
-            "headline": "비수기에도 수익을 창출할 수 있는 사계절 복합 공간 모델을 제시한다.",
+            "headline": "그 고요함에 가슴이 무겁고, 뭔가 놓친 듯한 허전함이 스친다",
             "body": "",
             "accent": "yellow",
             "sceneId": "021",
             "sceneCategory": "warning",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "관점 전환",
-            "headline": "눈이 부족한 상황이 지속돼 스키장 폐업 위험이 커지고 있다.",
+            "headline": "하지만 텅 빈 공간은 새로운 경험을 담을 수 있는 캔버스가 된다",
             "body": "",
             "accent": "yellow",
             "sceneId": "018",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "수용",
-            "headline": "기존 시설을 활용한 워케이션·축제 프로그램을 단계별로 제시한다.",
+            "headline": "그 캔버스를 받아들여 워케이션·축제로 채우면 계절을 넘어선 수익이 흐른다",
             "body": "",
             "accent": "yellow",
             "sceneId": "036",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "여운",
-            "headline": "고비용 리노베이션에 집중하면 중소 사업자가 실행 불가능해진다.",
+            "headline": "계절이 멈춰도, 공간은 스스로 움직인다",
             "body": "",
             "accent": "yellow",
             "sceneId": "046",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-54418408"
       }
     },
@@ -802,7 +1103,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-30T00:18:00.095Z",
+        "generatedAt": "2026-12-30T00:18:42.139Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -827,10 +1128,10 @@
           ]
         },
         "bookTitle": "AI 콘텐츠를 활용한 마케팅 전략 수립하기",
-        "provider": "deterministic-local",
+        "provider": "rule-fallback",
         "aiCards": 0,
         "fallback": true,
-        "fallbackReason": "deadline-guarantee-no-ai",
+        "fallbackReason": "no-ai-copy",
         "cards": [
           {
             "index": 1,
@@ -899,9 +1200,6 @@
             "source": "rule-fallback"
           }
         ],
-        "deadlineGuaranteed": true,
-        "qualityTier": "continuity",
-        "upgradePending": true,
         "sourceRevision": "zcr-54418408"
       }
     }
