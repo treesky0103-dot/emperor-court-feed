@@ -3,7 +3,7 @@
   "planDay": "2026-12-31",
   "planSetId": "zps-20261231-d2763d8b",
   "generatedAt": "2026-12-30T23:42:49.727Z",
-  "publishedAt": "2026-12-31T00:10:03.629Z",
+  "publishedAt": "2026-12-31T00:18:04.837Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -230,7 +230,112 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1
+      "rank": 1,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-31T00:18:00.004Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "forest",
+          "label": "포레스트형",
+          "tone": "지식·통찰 교양형",
+          "flow": [
+            "궁금증",
+            "현상",
+            "원리",
+            "설명",
+            "통찰",
+            "핵심 메시지"
+          ]
+        },
+        "bookTitle": "화면을 끄기 전에 아이와 마주 앉는 대화법",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "궁금증",
+            "headline": "스마트폰을 뺏지 않고도 닫힌 아이 방 문을 여는 가족 대화 처방",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "008",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "analysis",
+            "beat": "현상",
+            "headline": "두면 온종일 화면만 봐서 부모로서 통제 기준을 세우지 못해 막막할 때.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "016",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "analysis",
+            "beat": "원리",
+            "headline": "설계해 부모와 청소년 자녀가 갈등 없이 합의하는 실전 대화 안내서.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "015",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "설명",
+            "headline": "가정 내에서 실제로 작동하는 합의 기준 마련이 시급하기 때문이다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "014",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "통찰",
+            "headline": "충동을 지연시키는 단계별 보상 일지를 제공해 즉시 실천하게 한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "038",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "핵심 메시지",
+            "headline": "실제 반항기 자녀를 둔 독자가 비현실적으로 느낄 위험이 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "044",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-758ea82e"
+      }
     },
     {
       "type": "글쓰기",
@@ -409,7 +514,112 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2
+      "rank": 2,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-31T00:18:00.004Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "film",
+          "label": "필름형",
+          "tone": "감성 매거진형",
+          "flow": [
+            "감성 문장",
+            "장면",
+            "감정",
+            "관점 전환",
+            "수용",
+            "여운"
+          ]
+        },
+        "bookTitle": "남의 문장을 빌려오기 전에 거치는 검증 기준",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "감성 문장",
+            "headline": "출판사에 투고하기 직전, 내 문장의 고유성을 완벽하게 증명하는 법",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "002",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "analysis",
+            "beat": "장면",
+            "headline": "활용 의혹이나 무의식적 표절 시비를 사전에 완벽히 방어해야 할 때.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "012",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "warning",
+            "beat": "감정",
+            "headline": "과정의 인용 출처와 고유성을 작업 기록으로 입증하는 집필 윤리 매뉴얼.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "025",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "관점 전환",
+            "headline": "글을 쓰는 모든 창작자에게 원본성 입증이 필수가 되었기 때문이다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "014",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "수용",
+            "headline": "증빙할 수 있는 작업 로그 시트와 출처 표기 템플릿을 제공한다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "040",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "여운",
+            "headline": "그쳐 실제 창작자들이 현장 유용성을 느끼지 못하고 이탈할 수 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "050",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-758ea82e"
+      }
     },
     {
       "type": "경영실무",
@@ -588,8 +798,120 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3
+      "rank": 3,
+      "cardnews": {
+        "version": "v2.15.24-cardnews-3styles",
+        "status": "ready",
+        "generatedAt": "2026-12-31T00:18:00.004Z",
+        "character": "id-master-library",
+        "characterAsset": "",
+        "palette": [
+          "black",
+          "ivory",
+          "vermilion-red",
+          "mustard-yellow",
+          "white"
+        ],
+        "cardCount": 6,
+        "style": {
+          "key": "heist",
+          "label": "하이스트형",
+          "tone": "직설·후킹형",
+          "flow": [
+            "강한 선언",
+            "공감",
+            "구체적 증상",
+            "판단 기준",
+            "해결",
+            "강한 결론"
+          ]
+        },
+        "bookTitle": "일터를 바꾸기 전에 계산하는 탄소 감축 기준",
+        "provider": "deterministic-local",
+        "aiCards": 0,
+        "fallback": true,
+        "fallbackReason": "deadline-guarantee-no-ai",
+        "cards": [
+          {
+            "index": 1,
+            "role": "cover",
+            "beat": "강한 선언",
+            "headline": "설비 교체비 수억 원 없이도 공장 전기세와 탄소세를 동시에 줄인다",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "001",
+            "sceneCategory": "cover",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 2,
+            "role": "warning",
+            "beat": "공감",
+            "headline": "하지만, 빠듯한 예산과 생산 라인 멈춤 없이 전력비를 절감해야 할 때.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "023",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 3,
+            "role": "warning",
+            "beat": "구체적 증상",
+            "headline": "제조업 생산 현장의 전력 낭비를 잡고 설비를 저탄소화하는 실천 안내서.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "024",
+            "sceneCategory": "warning",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 4,
+            "role": "analysis",
+            "beat": "판단 기준",
+            "headline": "기준을 맞추기 위한 현장 관리자의 설비 재편이 불가피하기 때문이다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "017",
+            "sceneCategory": "analysis",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 5,
+            "role": "fix",
+            "beat": "해결",
+            "headline": "모터·배선 누수 전력 진단 체크리스트를 결합해 빠른 회수를 돕습니다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "037",
+            "sceneCategory": "fix",
+            "source": "rule-fallback"
+          },
+          {
+            "index": 6,
+            "role": "final",
+            "beat": "강한 결론",
+            "headline": "환경 담론에 치우쳐 공장 실무자가 현장 적용을 포기할 위험이 있다.",
+            "body": "",
+            "accent": "yellow",
+            "sceneId": "041",
+            "sceneCategory": "final",
+            "source": "rule-fallback"
+          }
+        ],
+        "deadlineGuaranteed": true,
+        "qualityTier": "continuity",
+        "upgradePending": true,
+        "sourceRevision": "zcr-758ea82e"
+      }
     }
   ],
+  "cardnewsAutomation": {
+    "status": "ok",
+    "version": "v2.15.24-cardnews-3styles",
+    "planSetId": "zps-20261231-d2763d8b",
+    "file": "cardnews/2026-12-31.json",
+    "cardCount": 6
+  },
   "fallback": true
 }
