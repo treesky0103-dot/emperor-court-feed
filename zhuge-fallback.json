@@ -3,7 +3,7 @@
   "planDay": "2026-12-31",
   "planSetId": "zps-20261231-d2763d8b",
   "generatedAt": "2026-12-30T23:42:49.727Z",
-  "publishedAt": "2026-12-31T07:01:01.929Z",
+  "publishedAt": "2026-12-31T07:01:08.782Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -235,7 +235,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-31T06:00:58.928Z",
+        "generatedAt": "2026-12-31T07:01:08.490Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -260,76 +260,76 @@
           ]
         },
         "bookTitle": "화면을 끄기 전에 아이와 마주 앉는 대화법",
-        "provider": "rule-fallback",
-        "aiCards": 0,
-        "fallback": true,
-        "fallbackReason": "no-ai-copy",
+        "provider": "cloudflare",
+        "aiCards": 6,
+        "fallback": false,
+        "fallbackReason": "",
         "cards": [
           {
             "index": 1,
             "role": "cover",
             "beat": "궁금증",
-            "headline": "스마트폰을 뺏지 않고도 닫힌 아이 방 문을 여는 가족 대화 처방",
+            "headline": "화면을 끄기 전에\n아이와 마주 앉는\n대화법",
             "body": "",
             "accent": "yellow",
             "sceneId": "008",
             "sceneCategory": "cover",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 2,
             "role": "analysis",
             "beat": "현상",
-            "headline": "두면 온종일 화면만 봐서 부모로서 통제 기준을 세우지 못해 막막할 때.",
-            "body": "",
+            "headline": "아이의 스마트폰\n사용 시간이\n길어지는 이유",
+            "body": "아이의 스마트폰 사용 시간이 길어지는 이유는 무엇일까?",
             "accent": "yellow",
             "sceneId": "016",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 3,
             "role": "analysis",
             "beat": "원리",
-            "headline": "설계해 부모와 청소년 자녀가 갈등 없이 합의하는 실전 대화 안내서.",
-            "body": "",
+            "headline": "아이의 스마트폰\n사용을 제한하는\n원리",
+            "body": "아이의 스마트폰 사용을 제한하는 것은 아이의 발달을 돕는 것이다.",
             "accent": "yellow",
             "sceneId": "015",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 4,
             "role": "analysis",
             "beat": "설명",
-            "headline": "가정 내에서 실제로 작동하는 합의 기준 마련이 시급하기 때문이다.",
-            "body": "",
+            "headline": "아이의 스마트폰\n사용 시간을\n조절하는 방법",
+            "body": "아이의 스마트폰 사용 시간을 조절하는 방법은 무엇일까?",
             "accent": "yellow",
             "sceneId": "014",
             "sceneCategory": "analysis",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 5,
             "role": "fix",
             "beat": "통찰",
-            "headline": "충동을 지연시키는 단계별 보상 일지를 제공해 즉시 실천하게 한다.",
-            "body": "",
+            "headline": "아이와 합의하는\n대화법",
+            "body": "아이와 합의하는 대화법은 아이의 스마트폰 사용 시간을 조절하는 데 도움이 된다.",
             "accent": "yellow",
             "sceneId": "038",
             "sceneCategory": "fix",
-            "source": "rule-fallback"
+            "source": "ai"
           },
           {
             "index": 6,
             "role": "final",
             "beat": "핵심 메시지",
-            "headline": "실제 반항기 자녀를 둔 독자가 비현실적으로 느낄 위험이 있다.",
+            "headline": "아이의 스마트폰\n사용 시간을\n조절하는 것이\n중요하다",
             "body": "",
             "accent": "yellow",
             "sceneId": "044",
             "sceneCategory": "final",
-            "source": "rule-fallback"
+            "source": "ai"
           }
         ],
         "sourceRevision": "zcr-758ea82e"
@@ -969,7 +969,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-758ea82e",
         "status": "ready",
-        "generatedAt": "2026-12-31T06:01:02.916Z",
+        "generatedAt": "2026-12-31T07:01:03.832Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
@@ -1388,7 +1388,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-758ea82e",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-31T06:01:04.897Z",
+        "generatedAt": "2026-12-31T07:01:06.417Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
