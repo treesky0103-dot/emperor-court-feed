@@ -9,13 +9,13 @@
     "남의 문장을 빌려오기 전에 거치는 검증 기준",
     "일터를 바꾸기 전에 계산하는 탄소 감축 기준"
   ],
-  "provider": "deterministic-local",
-  "generatedAt": "2026-12-31T00:18:00.004Z",
+  "provider": "partial-mixed",
+  "generatedAt": "2026-12-31T00:20:37.670Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-31T00:18:00.004Z",
+      "generatedAt": "2026-12-31T00:18:42.150Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -40,10 +40,10 @@
         ]
       },
       "bookTitle": "화면을 끄기 전에 아이와 마주 앉는 대화법",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -112,15 +112,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-758ea82e"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-31T00:18:00.004Z",
+      "generatedAt": "2026-12-31T00:18:42.150Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -145,10 +142,10 @@
         ]
       },
       "bookTitle": "남의 문장을 빌려오기 전에 거치는 검증 기준",
-      "provider": "deterministic-local",
+      "provider": "rule-fallback",
       "aiCards": 0,
       "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "fallbackReason": "no-ai-copy",
       "cards": [
         {
           "index": 1,
@@ -217,15 +214,12 @@
           "source": "rule-fallback"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-758ea82e"
     },
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-31T00:18:00.004Z",
+      "generatedAt": "2026-12-31T00:20:21.994Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -250,81 +244,78 @@
         ]
       },
       "bookTitle": "일터를 바꾸기 전에 계산하는 탄소 감축 기준",
-      "provider": "deterministic-local",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "deadline-guarantee-no-ai",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "강한 선언",
-          "headline": "설비 교체비 수억 원 없이도 공장 전기세와 탄소세를 동시에 줄인다",
+          "headline": "탄소 절감, 설비를 바꾸지 않으면 손해다",
           "body": "",
           "accent": "yellow",
           "sceneId": "001",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "warning",
           "beat": "공감",
-          "headline": "하지만, 빠듯한 예산과 생산 라인 멈춤 없이 전력비를 절감해야 할 때.",
+          "headline": "전력비가 올라가고, 정부 벌금이 눈앞에 있다",
           "body": "",
           "accent": "yellow",
           "sceneId": "023",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "구체적 증상",
-          "headline": "제조업 생산 현장의 전력 낭비를 잡고 설비를 저탄소화하는 실천 안내서.",
+          "headline": "설비가 오래돼 효율이 떨어지고, 생산 라인이 멈춘다",
           "body": "",
           "accent": "yellow",
           "sceneId": "024",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "판단 기준",
-          "headline": "기준을 맞추기 위한 현장 관리자의 설비 재편이 불가피하기 때문이다.",
+          "headline": "이것은 지속 가능성을 위협하는 경고 신호다",
           "body": "",
           "accent": "yellow",
           "sceneId": "017",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "해결",
-          "headline": "모터·배선 누수 전력 진단 체크리스트를 결합해 빠른 회수를 돕습니다.",
+          "headline": "즉시 에너지 진단을 시행하고 저탄소 설비로 교체하라",
           "body": "",
           "accent": "yellow",
           "sceneId": "037",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "강한 결론",
-          "headline": "환경 담론에 치우쳐 공장 실무자가 현장 적용을 포기할 위험이 있다.",
+          "headline": "탄소를 줄이는 기업이 살아남는다",
           "body": "",
           "accent": "yellow",
           "sceneId": "041",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
-      "deadlineGuaranteed": true,
-      "qualityTier": "continuity",
-      "upgradePending": true,
       "sourceRevision": "zcr-758ea82e"
     }
   ]
