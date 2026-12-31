@@ -10,12 +10,12 @@
     "일터를 바꾸기 전에 계산하는 탄소 감축 기준"
   ],
   "provider": "partial-mixed",
-  "generatedAt": "2026-12-31T00:20:37.670Z",
+  "generatedAt": "2026-12-31T02:00:59.985Z",
   "sets": [
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-31T00:18:42.150Z",
+      "generatedAt": "2026-12-31T02:00:59.304Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -117,7 +117,7 @@
     {
       "version": "v2.15.24-cardnews-3styles",
       "status": "ready",
-      "generatedAt": "2026-12-31T00:18:42.150Z",
+      "generatedAt": "2026-12-31T00:27:35.182Z",
       "character": "id-master-library",
       "characterAsset": "",
       "palette": [
@@ -142,76 +142,76 @@
         ]
       },
       "bookTitle": "남의 문장을 빌려오기 전에 거치는 검증 기준",
-      "provider": "rule-fallback",
-      "aiCards": 0,
-      "fallback": true,
-      "fallbackReason": "no-ai-copy",
+      "provider": "groq",
+      "aiCards": 6,
+      "fallback": false,
+      "fallbackReason": "",
       "cards": [
         {
           "index": 1,
           "role": "cover",
           "beat": "감성 문장",
-          "headline": "출판사에 투고하기 직전, 내 문장의 고유성을 완벽하게 증명하는 법",
+          "headline": "남의 문장을 빌리는 순간, 내 목소리가 사라진다",
           "body": "",
           "accent": "yellow",
           "sceneId": "002",
           "sceneCategory": "cover",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 2,
           "role": "analysis",
           "beat": "장면",
-          "headline": "활용 의혹이나 무의식적 표절 시비를 사전에 완벽히 방어해야 할 때.",
-          "body": "",
+          "headline": "책상 위에 초고와 수많은 각주가 흩어져 있다",
+          "body": "그때마다 불안이 밀려온다",
           "accent": "yellow",
           "sceneId": "012",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 3,
           "role": "warning",
           "beat": "감정",
-          "headline": "과정의 인용 출처와 고유성을 작업 기록으로 입증하는 집필 윤리 매뉴얼.",
-          "body": "",
+          "headline": "불안이 차오르고 창작 자신감이 흔들린다",
+          "body": "마음이 무거워진다",
           "accent": "yellow",
           "sceneId": "025",
           "sceneCategory": "warning",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 4,
           "role": "analysis",
           "beat": "관점 전환",
-          "headline": "글을 쓰는 모든 창작자에게 원본성 입증이 필수가 되었기 때문이다.",
-          "body": "",
+          "headline": "하지만 출처를 기록하면 내 이야기가 살아난다",
+          "body": "증거가 힘이 된다",
           "accent": "yellow",
           "sceneId": "014",
           "sceneCategory": "analysis",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 5,
           "role": "fix",
           "beat": "수용",
-          "headline": "증빙할 수 있는 작업 로그 시트와 출처 표기 템플릿을 제공한다.",
-          "body": "",
+          "headline": "그 기록을 습관으로 삼으면 걱정은 사라진다",
+          "body": "안심하고 글을 쓸 수 있다",
           "accent": "yellow",
           "sceneId": "040",
           "sceneCategory": "fix",
-          "source": "rule-fallback"
+          "source": "ai"
         },
         {
           "index": 6,
           "role": "final",
           "beat": "여운",
-          "headline": "그쳐 실제 창작자들이 현장 유용성을 느끼지 못하고 이탈할 수 있다.",
+          "headline": "진짜 글은 증거와 함께 빛난다",
           "body": "",
           "accent": "yellow",
           "sceneId": "050",
           "sceneCategory": "final",
-          "source": "rule-fallback"
+          "source": "ai"
         }
       ],
       "sourceRevision": "zcr-758ea82e"
