@@ -3,7 +3,7 @@
   "planDay": "2026-12-31",
   "planSetId": "zps-20261231-d2763d8b",
   "generatedAt": "2026-12-30T23:42:49.727Z",
-  "publishedAt": "2026-12-31T01:01:00.251Z",
+  "publishedAt": "2026-12-31T02:01:00.994Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -234,7 +234,7 @@
       "cardnews": {
         "version": "v2.15.24-cardnews-3styles",
         "status": "ready",
-        "generatedAt": "2026-12-31T00:25:55.618Z",
+        "generatedAt": "2026-12-31T02:00:59.304Z",
         "character": "id-master-library",
         "characterAsset": "",
         "palette": [
@@ -461,7 +461,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-758ea82e",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-31T00:25:59.040Z",
+        "generatedAt": "2026-12-31T01:01:01.538Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "displayGuaranteed": true,
         "hqReady": false,
@@ -975,7 +975,7 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-758ea82e",
         "status": "ready",
-        "generatedAt": "2026-12-31T00:26:25.191Z",
+        "generatedAt": "2026-12-31T01:01:03.463Z",
         "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": false,
         "deadlineAtKst": "09:25",
@@ -983,109 +983,7 @@
         "hqReady": true,
         "upgradePending": false,
         "qualityTier": "hq",
-        "diagnostics": {
-          "rawFound": 30,
-          "sourceCounts": {
-            "bookcoverarchive": 0,
-            "spine": 30,
-            "googlebooks": 0,
-            "metmuseum": 0
-          },
-          "poolCount": 2,
-          "preShortlistCount": 2,
-          "eligibleCount": 2,
-          "scannedCount": 2,
-          "validationRejected": {
-            "badTitle": 0,
-            "proxyHost": 0,
-            "http": 0,
-            "fetch": 0,
-            "other": 0
-          },
-          "validatedCount": 6,
-          "shortlistCount": 2,
-          "assessedCount": 2,
-          "selectedCount": 3,
-          "metadataHqRecovery": 1,
-          "expandedRecovery": {
-            "used": true,
-            "raw": 24,
-            "checked": 14,
-            "validated": 4,
-            "selected": 3,
-            "diag": {
-              "nyt": "auth-401:208",
-              "ai": "ok:writing ethics manual / source verification for writers / authorship and citation guide",
-              "googlebooks": [
-                "specific:writing philosophy=0(cooldown)",
-                "specific:writing=0(cooldown)",
-                "ai:writing ethics manual=0(cooldown)",
-                "ai:source verification for writers=0(cooldown)",
-                "specific:philosophy reading=0(cooldown)"
-              ],
-              "openlibrary": [
-                "specific:writing philosophy=23",
-                "specific:writing=30",
-                "ai:source verification for writers=5",
-                "ai:writing ethics manual=25",
-                "specific:philosophy reading=30"
-              ],
-              "design": "spine:30 arena:40 reedsy:24",
-              "rejected": {
-                "style-block": 20,
-                "offTopic": 334,
-                "low-quality": 24
-              },
-              "rawCounts": {
-                "specific": 83,
-                "nyt": 208,
-                "ai": 30,
-                "design": 94
-              }
-            },
-            "rejected": {
-              "badTitle": 0,
-              "proxyHost": 0,
-              "http": 0,
-              "fetch": 10,
-              "other": 0
-            }
-          },
-          "assessmentSummary": [
-            {
-              "title": "University Press Coverage, June 2025",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "genre",
-              "topic": 45,
-              "genre": 60,
-              "design": 85,
-              "score": 74,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 199328,
-              "error": "",
-              "rawPreview": ""
-            },
-            {
-              "title": "The Avian Hourglass - An Interview with Author Lindsey Drager and Designer Steven Seighman",
-              "source": "spine",
-              "status": "ok",
-              "parseStatus": "parsed",
-              "slot": "design",
-              "topic": 35,
-              "genre": 40,
-              "design": 85,
-              "score": 71,
-              "selected": true,
-              "inputMode": "base64-image+messages",
-              "imageBytes": 357770,
-              "error": "",
-              "rawPreview": ""
-            }
-          ]
-        }
+        "diagnostics": {}
       }
     },
     {
