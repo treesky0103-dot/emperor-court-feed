@@ -3,7 +3,7 @@
   "planDay": "2026-12-31",
   "planSetId": "zps-20261231-d2763d8b",
   "generatedAt": "2026-12-30T23:42:49.727Z",
-  "publishedAt": "2026-12-31T02:01:06.540Z",
+  "publishedAt": "2026-12-31T02:01:11.951Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
@@ -1394,8 +1394,8 @@
         "version": "v2.15.58-gemma4-vision-state-safe",
         "sourceRevision": "zcr-758ea82e",
         "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-31T00:25:01.440Z",
-        "model": "deterministic-approved-local",
+        "generatedAt": "2026-12-31T02:01:08.489Z",
+        "model": "@cf/google/gemma-4-26b-a4b-it",
         "deadlineGuaranteed": true,
         "deadlineAtKst": "09:25",
         "displayGuaranteed": true,
@@ -1403,8 +1403,12 @@
         "upgradePending": true,
         "qualityTier": "continuity",
         "diagnostics": {
-          "deadlineApprovedFallback": 3,
-          "noExternalCalls": true
+          "candidateBank": true,
+          "reusableCandidates": 7,
+          "metadataHqRecovery": 0,
+          "backfilled": 3,
+          "crossPlanReused": 0,
+          "noGemma": true
         }
       }
     }
