@@ -1,174 +1,172 @@
 {
-  "date": "2026-12-30",
-  "planDay": "2026-12-30",
-  "planSetId": "zps-20261230-e75694d5",
-  "generatedAt": "2026-12-29T23:45:52.775Z",
-  "publishedAt": "2026-12-30T06:01:15.003Z",
+  "date": "2026-12-31",
+  "planDay": "2026-12-31",
+  "planSetId": "zps-20261231-d2763d8b",
+  "generatedAt": "2026-12-30T23:42:49.727Z",
+  "publishedAt": "2026-12-31T00:00:06.435Z",
   "publisher": "emperor-court-worker",
   "publisherVersion": "v2.15.119",
   "morningEdition": {
-    "day": "2026-12-30",
-    "planSetId": "zps-20261230-e75694d5",
+    "day": "2026-12-31",
+    "planSetId": "zps-20261231-d2763d8b",
     "titles": [
-      "스키장을 지역경제로 연결하는 전략 수립하기",
-      "눈 없는 계절에도 살아남는 공간의 공식",
-      "AI 콘텐츠를 활용한 마케팅 전략 수립하기"
+      "화면을 끄기 전에 아이와 마주 앉는 대화법",
+      "남의 문장을 빌려오기 전에 거치는 검증 기준",
+      "일터를 바꾸기 전에 계산하는 탄소 감축 기준"
     ],
     "generationMode": "historical-high-quality-atomic",
-    "model": "openai/gpt-oss-120b",
+    "model": "gemini-3.8-flash",
     "hqReady": true,
-    "contentRevision": "zcr-54418408",
-    "hqVerifiedBy": "openai/gpt-oss-120b",
-    "sealedAt": "2026-12-30T00:00:00.113Z",
-    "build": "v2.15.119",
-    "hqVerificationError": "",
-    "hqUpgradedAt": "2026-12-30T05:51:53.295Z"
+    "contentRevision": "zcr-758ea82e",
+    "hqVerifiedBy": "v2.15.99",
+    "sealedAt": "2026-12-31T00:00:00.096Z",
+    "build": "v2.15.119"
   },
   "title": "제갈량의 출판 기획 3선",
   "intro": [
-    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 경제 · 경영 · 마케팅을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
+    "오늘의 주요 뉴스와 검색 키워드, 독자 관심 흐름을 함께 분석한 결과, 주목할 만한 출판 주제로 자녀교육 · 글쓰기 · 경영실무을 포착했습니다. 이에 시의성·독자 필요·책으로의 확장성을 종합해 세 가지 주제를 최종 3선으로 선정했습니다."
   ],
-  "model": "openai/gpt-oss-120b",
+  "model": "gemini-3.8-flash",
   "pipeline": "v2.15.71-historical-high-quality-preserve",
   "generationMode": "historical-high-quality-atomic",
   "generationLabel": "",
-  "sourceSnapshotAt": "2026-12-29T23:45:52.433Z",
+  "sourceSnapshotAt": "2026-12-30T23:42:49.199Z",
   "inputFreshness": {
     "fresh": false,
     "newsFresh": false,
     "bestsellerFresh": true,
-    "newsUpdatedAt": "2026-12-29T23:13:40.942Z",
+    "newsUpdatedAt": "2026-12-30T23:38:19.397Z",
     "staleAdvisors": [
+      "sima",
+      "zhou",
       "pang",
       "cheng",
       "xunyu",
-      "xunyou",
-      "sima",
-      "zhou"
+      "xunyou"
     ],
-    "bestsellerUpdatedAt": "2026-12-29T23:25:03.549Z",
-    "bestsellerDataDate": "2026-12-29",
+    "bestsellerUpdatedAt": "2026-12-30T23:30:24.936Z",
+    "bestsellerDataDate": "2026-12-30",
     "stale": true,
-    "checkedAt": "2026-12-29T23:45:52.775Z",
+    "checkedAt": "2026-12-30T23:42:49.727Z",
     "policy": "confirm-and-mark",
-    "label": "일부 이전 자료 사용: 뉴스(방통·정욱·순욱·순유·사마의·주유) 이전 목록"
+    "label": "일부 이전 자료 사용: 뉴스(사마의·주유·방통·정욱·순욱·순유) 이전 목록"
   },
   "plans": [
     {
-      "type": "경제",
-      "field": "경제",
-      "title": "스키장을 지역경제로 연결하는 전략 수립하기",
-      "concept": "스키장을 지역경제와 연결해 지역 상생 모델을 만들고, 지속 가능한 수익 구조를 설계한다.",
-      "why": "N11 뉴스가 지적한 바와 같이 스키장은 지역경제에 큰 파급 효과를 갖고 있어, 이를 활용한 전략이 시급하다.",
-      "competition": "기존 스키장 운영 서적은 시설 관리와 마케팅에만 초점을 맞추고 지역경제 연계 방안을 제시하지 않는다.",
-      "reader": "스키장 운영자와 지역 주민 및 지방자치단체 담당자",
-      "readerNeed": "스키장을 통해 지역경제를 활성화하고 싶지만, 구체적인 연계 방안이 부족한 상황이다.",
-      "marketGap": "스키장과 지역경제를 연결하는 실천 가능한 전략이 현재 서적에 거의 존재하지 않는다.",
-      "differentiation": "지역 상권 분석, 협력 모델 설계, 정책 연계 방안까지 포함한 단계별 실행 매뉴얼을 제공한다.",
-      "diff": "지역 상권 분석, 협력 모델 설계, 정책 연계 방안까지 포함한 단계별 실행 매뉴얼을 제공한다.",
+      "type": "자녀교육",
+      "field": "자녀교육",
+      "title": "화면을 끄기 전에 아이와 마주 앉는 대화법",
+      "concept": "물리적 기기 압수 대신 사용 시간 협약과 대체 보상 루틴을 설계해 부모와 청소년 자녀가 갈등 없이 합의하는 실전 대화 안내서",
+      "why": "청소년 SNS 과다 사용에 따른 사회적 규제 논의가 확산되면서, 외부 강제 차단 이전에 가정 내에서 실제로 작동하는 합의 기준 마련이 시급하기 때문입니다.",
+      "competition": "《청소년 스마트폰 디톡스》 같은 기존 도서들은 뇌과학적 중독 위험 경고나 일방적인 기기 잠금 기술을 다루어, 현장에서 청소년의 강한 반발과 대화 단절을 부릅니다.",
+      "reader": "중고생 자녀의 스마트폰 과몰입과 잦은 말다툼으로 지친 4050 학부모",
+      "readerNeed": "강제로 폰을 뺏으면 문을 닫고 들어가 대화가 끊기고, 그냥 두면 온종일 화면만 봐서 부모로서 통제 기준을 세우지 못해 막막할 때",
+      "marketGap": "기기 사용 시간을 물리적으로 차단한 뒤 자녀에게 찾아오는 급격한 무료함을 메우고 대화 단절을 복구하는 구체적 가족 대체 루틴이 시장에 없습니다.",
+      "differentiation": "가족 회의 규칙 템플릿과 충동을 지연시키는 단계별 보상 일지를 제공해 즉시 실천하게 한다.",
+      "diff": "가족 회의 규칙 템플릿과 충동을 지연시키는 단계별 보상 일지를 제공해 즉시 실천하게 한다.",
       "toc": [
-        "지역경제와 스키장의 상호작용 분석",
-        "협력 파트너 발굴 및 관계 구축 방법",
-        "지역 특화 상품·서비스 개발 전략",
-        "정책 지원 활용과 재정 모델 설계",
-        "성과 측정 및 지속 성장 로드맵"
+        "1장 폰을 끄라는 말이 닫힌 방 문만 만드는 이유: 디지털 불안 들여다보기",
+        "2장 아이의 사용 패턴을 함께 분석하며 말문 여는 첫 대화 질문법",
+        "3장 반발을 절반으로 줄이는 가족 스마트폰 이용 협약서 작성법",
+        "4장 화면 밖에서 도파민을 채우는 3가지 대체 활동과 보상 루틴",
+        "5장 약속을 어겼을 때 감정 싸움 없이 규칙을 다시 세우는 복구 프로토콜"
       ],
       "searchQueries": [
-        "스키장 경제",
-        "지역경제 활성화"
+        "청소년 스마트폰 지도",
+        "자녀 미디어 교육"
       ],
       "bookworthiness": {
-        "durability": "스키장-지역경제 연계 전략은 장기적인 지역 성장 기반을 제공한다.",
-        "repeatNeed": "지역별 상황에 맞춰 매년 전략을 재점검하고 적용해야 한다.",
-        "expansionPotential": "다양한 레저 시설에 적용 가능한 모델로 확대 가능하다.",
+        "durability": "모바일 플랫폼과 숏폼 알고리즘 고도화에 따른 청소년 과몰입 문제는 단기 유행이 아닌 장기적 교육 과제입니다.",
+        "repeatNeed": "자녀가 상급 학년으로 진학하거나 시험 기간, 방학 등 학사 일정 전환기마다 사용 규칙을 재합의하기 위해 펼쳐보게 됩니다.",
+        "expansionPotential": "초등 고학년부터 고등학생까지 연령대별 대화 시나리오 스크립트와 실제 가정의 협약서 실패·성공 사례로 220쪽 이상 확장합니다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "와다 유타카",
-          "career": "《스키장을 여름에 찾게 하라!》 저자 · 빈티지하우스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《스키장을 여름에 찾게 하라!》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/123759094",
+          "name": "김대진",
+          "career": "《청소년 스마트폰 디톡스》 저자 · 생각속의집",
+          "why": "YES24에서 이 기획과 인접한 주제의 《청소년 스마트폰 디톡스》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/90060706",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "아리프 역",
-          "career": "《스키장을 여름에 찾게 하라!》 저자 · 빈티지하우스",
-          "why": "YES24에서 이 기획과 인접한 주제의 《스키장을 여름에 찾게 하라!》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/123759094",
+          "name": "편집부",
+          "career": "《스마트폰세대를 향한 청소년 비전프로그램》 저자 · 크리스천리더",
+          "why": "YES24에서 이 기획과 인접한 주제의 《스마트폰세대를 향한 청소년 비전프로그램》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/7168546",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "남기찬",
-          "career": "《지역의 소비구조 탐색을 통한 지역경제 활성화 전략연구》 저자 · 국토연구원",
-          "why": "YES24에서 이 기획과 인접한 주제의 《지역의 소비구조 탐색을 통한 지역경제 활성화 전략연구》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/76507126",
+          "name": "원은정",
+          "career": "《스마트폰을 멈추면 일어나는 일》 저자 · 착한책가게",
+          "why": "YES24에서 이 기획과 인접한 주제의 《스마트폰을 멈추면 일어나는 일》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/185521038",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "와다 유타카",
-      "bestAuthor": "와다 유타카",
+      "author": "김대진",
+      "bestAuthor": "김대진",
       "authorBrief": "",
-      "headlineCopy": "스키장이 지역경제를 살리는 핵심 열쇠가 된다.",
+      "headlineCopy": "스마트폰을 뺏지 않고도 닫힌 아이 방 문을 여는 가족 대화 처방",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "스키장을 지역경제와 연결하고 싶다",
-          "지속 가능한 지역 성장 모델을 만들고 싶다"
+          "자녀와의 소모적인 감정 싸움 중단",
+          "자녀 스스로 조절하는 자기통제 습관 형성"
         ],
         "quadrant": {
           "audience": "대중형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "스키장 운영자 협회와 지방자치단체 네트워크 활용",
-        "trust": "지역경제 전문가와 현장 운영자의 검증 사례를 제시한다.",
-        "conversion": "무료 지역경제 연계 체크리스트 제공 후 구매 유도한다.",
+        "acquisition": "학부모 진로 상담 게시판과 맘카페에 '폰 압수 없이 성공한 첫 주 대화법' 카드뉴스를 배포해 유입을 만듭니다.",
+        "trust": "청소년 상담 복지 현장에서 검증된 실제 가족 협약 성공 데이터와 상담 축적 사례로 신뢰를 구축합니다.",
+        "conversion": "상세페이지를 통해 즉시 인쇄해 벽에 붙이는 '가족 스마트폰 이용 협약서 빈칸 양식지'를 증정해 결제를 유도합니다.",
         "maxDropoff": {
           "stage": "탐색",
-          "problem": "스키장과 지역경제 연결 방법을 몰라 고민한다.",
-          "objection": "전문가 없이 직접 실행하기 어렵다 생각한다.",
-          "solution": "구체적인 단계와 도구를 제공해 스스로 실행 가능하게 만든다."
+          "problem": "이미 감정의 골이 깊어져 대화 자체가 불가능하다는 부모의 체념",
+          "objection": "우리 아이는 잔소리 한마디에도 문을 쾅 닫는데 합의가 가능할까요?",
+          "solution": "아이의 방어를 허무는 3문장 경청 화법과 말문 트기 질문 시나리오부터 가볍게 적용하도록 돕습니다."
         },
-        "positioning": "스키장을 지역경제 활성화의 핵심 엔진으로 전환하는 실무 가이드"
+        "positioning": "강제 차단이 아닌 합의형 디지털 생활 습관 가이드"
       },
       "devilsEditor": {
-        "failureReason": "전통적인 스키장 운영만 고수하면 지역경제와 연계되지 않는다.",
-        "fix": "지역 파트너와 협력 모델을 구체화해 실행 가능한 로드맵을 제시한다."
+        "failureReason": "원론적인 비폭력 대화법이나 이상적인 훈계만 나열하여 실제 반항기 자녀를 둔 독자가 비현실적으로 느낄 위험이 있습니다.",
+        "fix": "\"왜 나만 폰을 줄여야 하느냐\" 같은 거친 반발에 부모가 당황하지 않고 받아치는 즉답 스크립트를 2장과 3장에 집중 배치합니다."
       },
       "scores": {
-        "market": 89,
-        "timing": 92,
+        "market": 92,
+        "timing": 96,
         "difference": 95,
         "author": 86,
         "marketing": 96,
         "longtail": 99
       },
-      "score": 93,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "전략 부재 시 지역경제 활성화 효과가 나타나지 않는다.",
-      "riskResponse": "구체적인 실행 방안을 제시해 지역경제와 스키장의 시너지를 만든다.",
-      "judgment": "스키장 운영자와 지방자치단체가 지역경제와 연계된 전략을 필요로 하므로 출간을 결정한다.",
+      "risk": "청소년 자녀의 발달 단계와 성향에 따라 규칙 수용도 편차가 커 현장 적용에 한계가 올 수 있습니다.",
+      "riskResponse": "초등 고학년 진입기, 중등 시험기, 고등 자율기 등 세 단계로 그룹을 나누어 협약서 규정과 보상 기준을 분리 설계합니다.",
+      "judgment": "일방적 기기 압수로 관계가 파탄 난 부모에게 평화로운 규칙 수립이라는 실질적 도구를 제공하므로 명확한 구매 전환을 이끕니다.",
       "evidence": [
         {
-          "text": "스키장을 여름에 찾게 하라! — 와다 유타카 저/아리프 역",
+          "text": "청소년 스마트폰 디톡스 — 김대진 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/123759094"
+          "url": "https://www.yes24.com/product/goods/90060706"
         },
         {
-          "text": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝) - 연합뉴스",
+          "text": "\"헤어질 수 있을까?\"...'청소년 SNS 사용 제한' 확산, 효과는? - YTN",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYWJNX05lTkl2cXVSNmJ2YlRYTEFhZ3J6OEZoT1RhUEZ4eFFBX0JRVU4xeFRBMjlKdXNSRmw1SW1zVkRpeXY3bmx1Wjh3OGZ5THAtZl9KNkpjUEnSAWBBVV95cUxOT3ZLcDE1NUxtTnFYNDZJYmlsVUJPYVQ4R0FqdGI0RVlEdDdEQWJ0c1lMMlRaa1QyaDJPSF9jRDU4TWFKMHUxUGM5VFJSdkx3Wm11NDlUazlnWVlramsybVo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51OG5JNnVIQktFR3NFZl80bC04YWZLNW9SNzRtYkF3UHRDcW1yTmd2WXlaV1AxVTBOeUdXNUF5cnBWSmFPUEt1UHloZ3h4S3VjZWpxRy1ZMzhUR05veGc?oc=5"
         },
         {
-          "text": "지역의 소비구조 탐색을 통한 지역경제 활성화 전략연구 — 남기찬,하수정,홍사흠,조정희 공저",
+          "text": "청소년 스마트폰 디톡스 (큰글씨책) — 김대진 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/76507126"
+          "url": "https://www.yes24.com/product/goods/103451659"
         },
         {
-          "text": "지역경제 활성화 장애해소를 위한 자치법규 개선방안(현안분석 2014-02) — 나채준 저",
+          "text": "스마트폰세대를 향한 청소년 비전프로그램 — 편집부",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/15016224"
+          "url": "https://www.yes24.com/product/goods/7168546"
         }
       ],
       "sourceChannels": [
@@ -189,40 +187,40 @@
       },
       "similarBooks": [
         {
-          "title": "스키장을 여름에 찾게 하라!",
-          "author": "와다 유타카 저/아리프 역",
-          "publisher": "빈티지하우스",
-          "publicationDate": "20231121",
-          "url": "https://www.yes24.com/product/goods/123759094",
-          "matchedQuery": "스키장 경제",
+          "title": "청소년 스마트폰 디톡스",
+          "author": "김대진 저",
+          "publisher": "생각속의집",
+          "publicationDate": "20200422",
+          "url": "https://www.yes24.com/product/goods/90060706",
+          "matchedQuery": "청소년 스마트폰 지도",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "지역의 소비구조 탐색을 통한 지역경제 활성화 전략연구",
-          "author": "남기찬,하수정,홍사흠,조정희 공저",
-          "publisher": "국토연구원",
-          "publicationDate": "20171231",
-          "url": "https://www.yes24.com/product/goods/76507126",
-          "matchedQuery": "지역경제 활성화",
+          "title": "청소년 스마트폰 디톡스 (큰글씨책)",
+          "author": "김대진 저",
+          "publisher": "생각속의집",
+          "publicationDate": "20210831",
+          "url": "https://www.yes24.com/product/goods/103451659",
+          "matchedQuery": "청소년 스마트폰 지도",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "지역경제 활성화 장애해소를 위한 자치법규 개선방안(현안분석 2014-02)",
-          "author": "나채준 저",
-          "publisher": "한국법제연구원",
-          "publicationDate": "20140803",
-          "url": "https://www.yes24.com/product/goods/15016224",
-          "matchedQuery": "지역경제 활성화",
+          "title": "스마트폰세대를 향한 청소년 비전프로그램",
+          "author": "편집부",
+          "publisher": "크리스천리더",
+          "publicationDate": "20120610",
+          "url": "https://www.yes24.com/product/goods/7168546",
+          "matchedQuery": "청소년 스마트폰 지도",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-29T23:42:05.217Z",
+        "updatedAt": "2026-12-30T23:42:06.961Z",
         "queries": [
-          "스키장 경제",
-          "지역경제 활성화"
+          "청소년 스마트폰 지도",
+          "자녀 미디어 교육"
         ],
         "resultCount": 3,
         "errors": []
@@ -231,433 +229,123 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 1,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-30T00:19:13.942Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "forest",
-          "label": "포레스트형",
-          "tone": "지식·통찰 교양형",
-          "flow": [
-            "궁금증",
-            "현상",
-            "원리",
-            "설명",
-            "통찰",
-            "핵심 메시지"
-          ]
-        },
-        "bookTitle": "스키장을 지역경제로 연결하는 전략 수립하기",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "궁금증",
-            "headline": "스키장이 지역 경제를 살리는 진짜 이유",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "007",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "현상",
-            "headline": "스키 시즌이 지나면 주변 상점 매출이 급락한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "analysis",
-            "beat": "원리",
-            "headline": "관광객이 머무는 시간이 짧아 지역 소비가 제한되기 때문이다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "011",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "설명",
-            "headline": "숙박·식당·소규모 상점은 스키장 방문객에 의존해 매출 구조가 편중된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "020",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "통찰",
-            "headline": "스키장은 단순 시설이 아니라 지역 상생의 허브가 될 수 있다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "036",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "핵심 메시지",
-            "headline": "스키장을 지역 경제와 연결하면 지속 가능한 성장 모델이 완성된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "046",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-54418408"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/10646248-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL18245376W",
-          "title": "Business card graphics",
-          "subtitle": "",
-          "authors": [
-            "Pie Bukkusu (Firm)",
-            "Pie Books",
-            "P I E Editorial"
-          ],
-          "publisher": "P.I.E Books",
-          "year": 1990,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 11.3,
-          "styleScore": 58,
-          "query": "business economics personal",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/14856377-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL42823332W",
-          "title": "A TOUR OF THE WORLD",
-          "subtitle": "",
-          "authors": [
-            "Malik Mansab Khan",
-            "Muhammad Rafique Abdul Aziz"
-          ],
-          "publisher": "Self-Published",
-          "year": 2025,
-          "slot": "genre",
-          "selectionTier": "validated-hq-recovery-genre",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 6.3,
-          "styleScore": 24,
-          "query": "ski resort economic development",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
-          "title": "Autocorrect",
-          "context": "Autocorrect Etgar Keret Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/10646248-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL18245376W",
-          "title": "Business card graphics",
-          "subtitle": "",
-          "authors": [
-            "Pie Bukkusu (Firm)",
-            "Pie Books",
-            "P I E Editorial"
-          ],
-          "publisher": "P.I.E Books",
-          "year": 1990,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 11.3,
-          "styleScore": 58,
-          "query": "business economics personal",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/14856377-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL42823332W",
-          "title": "A TOUR OF THE WORLD",
-          "subtitle": "",
-          "authors": [
-            "Malik Mansab Khan",
-            "Muhammad Rafique Abdul Aziz"
-          ],
-          "publisher": "Self-Published",
-          "year": 2025,
-          "slot": "genre",
-          "selectionTier": "validated-hq-recovery-genre",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 장르·상업출판 문법 기준을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 6.3,
-          "styleScore": 24,
-          "query": "ski resort economic development",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/12/autocorrect-etgar-keret.jpg",
-          "title": "Autocorrect",
-          "context": "Autocorrect Etgar Keret Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-54418408",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T06:01:02.629Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
+      "rank": 1
     },
     {
-      "type": "경영",
-      "field": "경영",
-      "title": "눈 없는 계절에도 살아남는 공간의 공식",
-      "concept": "비수기에도 수익을 창출할 수 있는 사계절 복합 공간 모델을 제시한다.",
-      "why": "N11 기사에서 이상기후로 눈이 부족한 상황이 지속돼 스키장 폐업 위험이 커지고 있다.",
-      "competition": "해외 대형 리조트 사례는 고비용 투자에 치중돼 중소 규모 사업자에게 적용하기 어렵다.",
-      "reader": "비수기 매출 감소에 고민하는 로컬 레저 사업자와 지자체 기획자",
-      "readerNeed": "비수기에도 지속 가능한 수익을 만들 수 있는 저비용 전환 모델이 필요하다.",
-      "marketGap": "비수기 8개월 동안 비용을 절감하고 매출을 유지할 실질적인 전환 방안이 부족하다.",
-      "differentiation": "자연 지형과 기존 시설을 활용한 워케이션·축제 프로그램을 단계별로 제시한다.",
-      "diff": "자연 지형과 기존 시설을 활용한 워케이션·축제 프로그램을 단계별로 제시한다.",
+      "type": "글쓰기",
+      "field": "글쓰기",
+      "title": "남의 문장을 빌려오기 전에 거치는 검증 기준",
+      "concept": "자료 수집부터 초고 퇴고까지 창작 전 과정의 인용 출처와 고유성을 작업 기록으로 입증하는 집필 윤리 매뉴얼",
+      "why": "문학상 수상작조차 외부 도구 활용과 표절 의혹으로 게재 철회되는 사태가 발생하며, 글을 쓰는 모든 창작자에게 원본성 입증이 필수가 되었기 때문입니다.",
+      "competition": "《글쓰기 윤리와 자료 사용》 등 기존 학술서들은 대학 연구 윤리나 논문 주석 표기 요약에 머물러 있어, 상업 출판과 공모전 투고 현장에 맞지 않습니다.",
+      "reader": "공모전 투고를 앞둔 작가 지망생과 원고의 저작권 시비를 사전 차단해야 하는 출판 편집자",
+      "readerNeed": "공모전이나 출판사에 원고를 투고하면서 생성 도구 활용 의혹이나 무의식적 표절 시비를 사전에 완벽히 방어해야 할 때",
+      "marketGap": "생성형 도구와 방대한 웹 자료를 참조하는 현대 집필 환경에서 어디까지가 정당한 영감이고 어디부터가 침해인지 가려주는 실무 지침이 전무합니다.",
+      "differentiation": "자료 스크랩부터 초고 작성, 퇴고까지 단계별 원본성을 증빙할 수 있는 작업 로그 시트와 출처 표기 템플릿을 제공합니다.",
+      "diff": "자료 스크랩부터 초고 작성, 퇴고까지 단계별 원본성을 증빙할 수 있는 작업 로그 시트와 출처 표기 템플릿을 제공합니다.",
       "toc": [
-        "비수기 매출 구조와 비용 분석",
-        "워케이션·지역 축제 기획 단계",
-        "공간 활용 프로그램 설계와 운영",
-        "협력 파트너와 수익 배분 모델",
-        "사계절 현금 흐름 관리와 성장 전략"
+        "1장 철회 사태가 바꾼 창작의 판도: 원본성을 요구받는 글쓰기 현장",
+        "2장 내 생각과 참고 자료를 명확히 분리하는 집필 노트 분할법",
+        "3장 보조 도구를 활용할 때 반드시 남겨두어야 할 창작 기여 로그",
+        "4장 퇴고 단계에서 무의식적 문장 중복을 걸러내는 셀프 검증 4단계",
+        "5장 공모전 제출 직전 저작권과 표절 시비를 스스로 방어하는 최종 입증서"
       ],
       "searchQueries": [
-        "공간 기획 비즈니스",
-        "로컬 비즈니스 전략"
+        "글쓰기 윤리",
+        "작가 퇴고법"
       ],
       "bookworthiness": {
-        "durability": "사계절 복합 운영은 기후 변화에 대응하는 장기적 생존 전략이다.",
-        "repeatNeed": "매년 비수기마다 새로운 프로그램을 기획하고 적용해야 한다.",
-        "expansionPotential": "다양한 레저 시설에 적용 가능한 200쪽 규모의 실무서이다.",
+        "durability": "AI 도구 확산과 디지털 텍스트 과잉으로 문장의 독창성 및 저작권 분쟁은 창작 생태계에서 지속적으로 폭증할 수밖에 없습니다.",
+        "repeatNeed": "단편 소설, 에세이, 상업 칼럼 등 매 원고를 탈고하여 투고 창구로 보낼 때마다 체크리스트를 반복해서 참조합니다.",
+        "expansionPotential": "에세이, 웹소설, 인문 교양 원고 등 장르별 인용 기준과 실제 저작권 분쟁 판례 분석을 결합해 210쪽으로 밀도 있게 구성합니다.",
         "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "이원제",
-          "career": "《도시를 바꾸는 공간기획》 저자 · 북스톤",
-          "why": "YES24에서 이 기획과 인접한 주제의 《도시를 바꾸는 공간기획》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/102279950",
+          "name": "이윤진",
+          "career": "《글쓰기 윤리와 자료 사용》 저자 · 경진(도서출판)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《글쓰기 윤리와 자료 사용》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/17204452",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "김경옥",
-          "career": "《섬주민, 공간을 기획하다》 저자 · 세창출판사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《섬주민, 공간을 기획하다》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/139877465",
+          "name": "전대석",
+          "career": "《의료윤리와 비판적 글쓰기》 저자 · 북코리아(Bookorea)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《의료윤리와 비판적 글쓰기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/33625716",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "가천 산책자들",
-          "career": "《신나는 뭔들홀 만들기》 저자 · ESA DESIGN(이에스에이디자인)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《신나는 뭔들홀 만들기》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/145215388",
+          "name": "리처드 앨런 포스너",
+          "career": "《표절의 문화와 글쓰기의 윤리》 저자 · 산지니",
+          "why": "YES24에서 이 기획과 인접한 주제의 《표절의 문화와 글쓰기의 윤리》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/3248705",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "이원제",
-      "bestAuthor": "이원제",
+      "author": "이윤진",
+      "bestAuthor": "이윤진",
       "authorBrief": "",
-      "headlineCopy": "눈 없는 겨울에도 지역 경제를 살리는 복합 공간이 된다.",
+      "headlineCopy": "출판사에 투고하기 직전, 내 문장의 고유성을 완벽하게 증명하는 법",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "비수기 매출을 방어하고 싶다",
-          "지속 가능한 공간 운영 모델을 만들고 싶다"
+          "표절 시비와 저작권 논란으로부터 내 경력 보호",
+          "공모전 심사 및 출판 계약 시의 당당한 신뢰 확보"
         ],
         "quadrant": {
           "audience": "니치형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "지역 크리에이터 연합과 관광 레저 포럼을 통한 홍보",
-        "trust": "실제 폐업 위기 레저 시설을 사계절 복합단지로 전환한 사례를 제시한다.",
-        "conversion": "비수기 운영 진단 시트를 무료 제공해 구매를 유도한다.",
+        "acquisition": "문예창작학과 커뮤니티 및 브런치·독립출판 플랫폼에 '투고 원고 반려 막는 원본성 체크리스트'를 배포합니다.",
+        "trust": "문예지 심사 기준 및 출판 저작권 법률 자문 내용을 바탕으로 실제 공모전 탈락 위험 요소를 정밀 검증합니다.",
+        "conversion": "상세페이지에서 '원고 투고 직전 자가 검증 체크시트'와 '인용 출처 표기 템플릿' PDF 샘플을 공개해 구매로 잇습니다.",
         "maxDropoff": {
           "stage": "탐색",
-          "problem": "우리 지역 시설은 비수기에 매출이 급감한다.",
-          "objection": "추가 투자 없이 전환이 가능할지 의문이다.",
-          "solution": "저비용 프로그램과 지역 협력 모델로 매출을 창출한다."
+          "problem": "검증 절차가 지나치게 번거로워 창작의 자유와 속도를 떨어뜨릴 것이라는 부담",
+          "objection": "글을 쓸 때마다 출처를 일일이 기록하면 창작의 몰입이 깨지지 않나요?",
+          "solution": "창작 몰입을 방해하지 않고 퇴고 시점에 한 번에 확인하는 5분 검증 루틴을 제안합니다."
         },
-        "positioning": "비수기에도 수익을 창출하는 사계절 복합 공간 운영 실전 매뉴얼"
+        "positioning": "투고 직전 창작자의 권리와 경력을 지키는 문장 안전 매뉴얼"
       },
       "devilsEditor": {
-        "failureReason": "고비용 리노베이션에 집중하면 중소 사업자가 실행 불가능해진다.",
-        "fix": "기존 시설 활용과 저비용 프로그램 중심으로 전환 방안을 제시한다."
+        "failureReason": "학술적 저작권법 해설이나 도덕적인 표절 금지 훈계에 그쳐 실제 창작자들이 현장 유용성을 느끼지 못하고 이탈할 수 있습니다.",
+        "fix": "에세이와 소설의 실제 문장 수정 전후 대조표와 합법적 인용 처리 실무 양식을 2장과 4장에 전진 배치합니다."
       },
       "scores": {
         "market": 92,
-        "timing": 92,
-        "difference": 91,
+        "timing": 96,
+        "difference": 95,
         "author": 86,
         "marketing": 96,
         "longtail": 99
       },
-      "score": 93,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "전환 비용 부담이 커지면 사업 지속이 어려워진다.",
-      "riskResponse": "추가 설비 없이 프로그램만으로 매출을 올리는 방안을 강조한다.",
-      "judgment": "비수기 매출 위기에 처한 로컬 레저 사업자에게 꼭 필요한 실무서이므로 출간한다.",
+      "risk": "엄격한 원본성 검증 기준 제시가 작가 지망생들에게 창작적 위축감을 심어줄 수 있습니다.",
+      "riskResponse": "규제가 아니라 외부의 근거 없는 표절 공격으로부터 작가 자신을 보호하는 방패임을 일관되게 전달합니다.",
+      "judgment": "원고의 도용 및 표절 시비가 첨예해진 출판 시장에서 작가의 창작 경력을 지키는 실무 장치로써 확실한 구매 가치를 지닙니다.",
       "evidence": [
         {
-          "text": "도시를 바꾸는 공간기획 — 이원제 저",
+          "text": "글쓰기 윤리와 자료 사용 — 이윤진 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/102279950"
+          "url": "https://www.yes24.com/product/goods/17204452"
         },
         {
-          "text": "[사계절 스키장] ③ 스키장이 살아야 지역경제도 산다(끝) - 연합뉴스",
+          "text": "'문학상 수상' 호주 작가의 AI 사용 의혹에 문예지 작품 게재 철회 - BBC",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EYWJNX05lTkl2cXVSNmJ2YlRYTEFhZ3J6OEZoT1RhUEZ4eFFBX0JRVU4xeFRBMjlKdXNSRmw1SW1zVkRpeXY3bmx1Wjh3OGZ5THAtZl9KNkpjUEnSAWBBVV95cUxOT3ZLcDE1NUxtTnFYNDZJYmlsVUJPYVQ4R0FqdGI0RVlEdDdEQWJ0c1lMMlRaa1QyaDJPSF9jRDU4TWFKMHUxUGM5VFJSdkx3Wm11NDlUazlnWVlramsybVo?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tN1dHSDk3YUs3eUN3VUhGZC0zS3dVVU8zd19MV3UyaHZVNk9JRjZteGNTSXdtUWRkblE2eWhVYTlVdnpOczRiX01vbXMyVTc1eFZkdTc4X2IzZV9jUHfSAWNBVV95cUxOXzBHTTZCVWhDRHgwR2FBanlBcXZvZGJYNi1henVyODk4amtzXzV5REVlN0RhOWQyLUdDUnUxaHVqMXJuYnZzY0pZWEQ2eU9zNWVjMExxTjNqbUY3X2tZZFdINzg?oc=5"
         },
         {
-          "text": "섬주민, 공간을 기획하다 — 김경옥 저",
+          "text": "나의 생각 글쓰기 미래유망기술 AI 윤리 — (주)한국콘텐츠미디어 (부설)한국진로교육센터 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/139877465"
+          "url": "https://www.yes24.com/product/goods/125202414"
         },
         {
-          "text": "신나는 뭔들홀 만들기 — 가천 산책자들 저",
+          "text": "의료윤리와 비판적 글쓰기 — 전대석 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/145215388"
+          "url": "https://www.yes24.com/product/goods/33625716"
         }
       ],
       "sourceChannels": [
@@ -678,40 +366,40 @@
       },
       "similarBooks": [
         {
-          "title": "도시를 바꾸는 공간기획",
-          "author": "이원제 저",
-          "publisher": "북스톤",
-          "publicationDate": "20210629",
-          "url": "https://www.yes24.com/product/goods/102279950",
-          "matchedQuery": "공간 기획 비즈니스",
+          "title": "글쓰기 윤리와 자료 사용",
+          "author": "이윤진 저",
+          "publisher": "경진(도서출판)",
+          "publicationDate": "20150227",
+          "url": "https://www.yes24.com/product/goods/17204452",
+          "matchedQuery": "글쓰기 윤리",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "섬주민, 공간을 기획하다",
-          "author": "김경옥 저",
-          "publisher": "세창출판사",
-          "publicationDate": "20241202",
-          "url": "https://www.yes24.com/product/goods/139877465",
-          "matchedQuery": "공간 기획 비즈니스",
+          "title": "나의 생각 글쓰기 미래유망기술 AI 윤리",
+          "author": "(주)한국콘텐츠미디어 (부설)한국진로교육센터 저",
+          "publisher": "한국콘텐츠미디어",
+          "publicationDate": "20240224",
+          "url": "https://www.yes24.com/product/goods/125202414",
+          "matchedQuery": "글쓰기 윤리",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "신나는 뭔들홀 만들기",
-          "author": "가천 산책자들 저",
-          "publisher": "ESA DESIGN(이에스에이디자인)",
-          "publicationDate": "20250115",
-          "url": "https://www.yes24.com/product/goods/145215388",
-          "matchedQuery": "공간 기획 비즈니스",
+          "title": "의료윤리와 비판적 글쓰기",
+          "author": "전대석 저",
+          "publisher": "북코리아(Bookorea)",
+          "publicationDate": "20161115",
+          "url": "https://www.yes24.com/product/goods/33625716",
+          "matchedQuery": "글쓰기 윤리",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-29T23:42:05.691Z",
+        "updatedAt": "2026-12-30T23:42:07.363Z",
         "queries": [
-          "공간 기획 비즈니스",
-          "로컬 비즈니스 전략"
+          "글쓰기 윤리",
+          "작가 퇴고법"
         ],
         "resultCount": 3,
         "errors": []
@@ -720,395 +408,123 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 2,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-30T00:19:20.401Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "film",
-          "label": "필름형",
-          "tone": "감성 매거진형",
-          "flow": [
-            "감성 문장",
-            "장면",
-            "감정",
-            "관점 전환",
-            "수용",
-            "여운"
-          ]
-        },
-        "bookTitle": "눈 없는 계절에도 살아남는 공간의 공식",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "감성 문장",
-            "headline": "눈이 보이지 않아도, 공간은 살아 숨쉰다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "008",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "analysis",
-            "beat": "장면",
-            "headline": "눈이 사라진 겨울, 스키장은 텅 비고 사람들은 길을 찾는다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "020",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "감정",
-            "headline": "그 고요함에 가슴이 무겁고, 뭔가 놓친 듯한 허전함이 스친다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "021",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "관점 전환",
-            "headline": "하지만 텅 빈 공간은 새로운 경험을 담을 수 있는 캔버스가 된다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "018",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "수용",
-            "headline": "그 캔버스를 받아들여 워케이션·축제로 채우면 계절을 넘어선 수익이 흐른다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "036",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "여운",
-            "headline": "계절이 멈춰도, 공간은 스스로 움직인다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "046",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-54418408"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/6311719-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL16740821W",
-          "title": "City architecture, or, designs for dwelling houses, stores, hotels etc",
-          "subtitle": "",
-          "authors": [
-            "M. Field"
-          ],
-          "publisher": "G.P. Putnam & Company, 10 Park Place",
-          "year": 1853,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 17.3,
-          "styleScore": 40,
-          "query": "cities architecture",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-          "title": "The Slip",
-          "context": "The Slip Lucas Schaefer Jack Smyth",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/Ravn-WAX-CHILD-rgb-scaled.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/Ravn-WAX-CHILD-rgb-scaled.jpg",
-          "title": "The Wax Child",
-          "context": "The Wax Child Olga Ravn Paul Sahre",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "curated": true,
-          "validated": true,
-          "validationStatus": "image-http-ok",
-          "source": "openlibrary",
-          "sourceName": "Open Library",
-          "imageUrl": "https://covers.openlibrary.org/b/id/6311719-L.jpg?default=false",
-          "sourceUrl": "https://openlibrary.org/works/OL16740821W",
-          "title": "City architecture, or, designs for dwelling houses, stores, hotels etc",
-          "subtitle": "",
-          "authors": [
-            "M. Field"
-          ],
-          "publisher": "G.P. Putnam & Company, 10 Park Place",
-          "year": 1853,
-          "slot": "topic",
-          "selectionTier": "validated-hq-recovery-topic",
-          "curationBasis": "image-validated+source-topic-design-gate-v215103",
-          "metadataHqRecovery": true,
-          "role": "",
-          "reason": "이미지 검증과 강한 주제 연관성을 함께 통과한 참고 표지입니다.",
-          "gemmaScore": 0,
-          "gemmaTopicFit": 0,
-          "gemmaGenreFit": 0,
-          "gemmaDesignValue": 0,
-          "gemmaStatus": "metadata-validated-hq-recovery",
-          "gemmaParseStatus": "not-required",
-          "topicScore": 17.3,
-          "styleScore": 40,
-          "query": "cities architecture",
-          "sourceRevision": "zcr-54418408",
-          "deadlineGuaranteed": false,
-          "qualityTier": "hq",
-          "upgradePending": false
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Lucas-Schaefer-The-Slip-.jpeg",
-          "title": "The Slip",
-          "context": "The Slip Lucas Schaefer Jack Smyth",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/Ravn-WAX-CHILD-rgb-scaled.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/Ravn-WAX-CHILD-rgb-scaled.jpg",
-          "title": "The Wax Child",
-          "context": "The Wax Child Olga Ravn Paul Sahre",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-54418408",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T06:01:06.225Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
+      "rank": 2
     },
     {
-      "type": "마케팅",
-      "field": "마케팅",
-      "title": "AI 콘텐츠를 활용한 마케팅 전략 수립하기",
-      "concept": "AI가 만든 콘텐츠를 마케팅에 적용해 효율과 효과를 동시에 높이는 방법을 제시한다.",
-      "why": "N16 뉴스가 강조한 바와 같이 AI 콘텐츠는 마케팅 성과에 큰 영향을 미치고 있다.",
-      "competition": "기존 마케팅 서적은 AI 활용을 표면적으로만 다루어 실전 적용 방법이 부족하다.",
-      "reader": "30~50대 직장인으로 금융·정책 뉴스에 민감해 마케팅 전략을 고민하는 마케터",
-      "readerNeed": "AI 기반 콘텐츠를 실제 마케팅에 적용할 구체적 방법이 필요하다.",
-      "marketGap": "AI 콘텐츠 활용 마케팅 전략을 단계별로 안내하는 실무서가 부족하다.",
-      "differentiation": "AI 도구 선택, 데이터 기반 콘텐츠 제작, 실행 체크리스트까지 전 과정을 구체적으로 제시한다.",
-      "diff": "AI 도구 선택, 데이터 기반 콘텐츠 제작, 실행 체크리스트까지 전 과정을 구체적으로 제시한다.",
+      "type": "경영실무",
+      "field": "경영실무",
+      "title": "일터를 바꾸기 전에 계산하는 탄소 감축 기준",
+      "concept": "정부의 저탄소 전환 정책에 발맞추어 중소 제조업 생산 현장의 전력 낭비를 잡고 설비를 저탄소화하는 실천 안내서",
+      "why": "산업부문의 저탄소 전환 정책이 본격화되면서, 대기업 협력업체 평가와 정부 규제 기준을 맞추기 위한 현장 관리자의 설비 재편이 불가피하기 때문입니다.",
+      "competition": "《공정 개선을 통한 에너지 절감, 이산화탄소 포집 및 미활용에너지 활용기술》 등 기존 기술서들은 대형 플랜트 중심의 수식과 공학 이론 위주라 중소 공장이 적용하기 어렵습니다.",
+      "reader": "에너지 비용 절감과 정부 환경 규제 준수를 동시에 해결해야 하는 중소 제조 공장 관리자",
+      "readerNeed": "탄소 감축 정책에 따라 설비를 개선해야 하지만, 빠듯한 예산과 생산 라인 멈춤 없이 전력비를 절감해야 할 때",
+      "marketGap": "예산이 부족한 실제 영세·중소 생산 현장에서 대규모 설비 교체 없이 즉각 적용할 수 있는 공정별 절감법이 없습니다.",
+      "differentiation": "정부 친환경 지원금 신청 서식과 공장 내 모터·배선 누수 전력 진단 체크리스트를 결합해 빠른 회수를 돕습니다.",
+      "diff": "정부 친환경 지원금 신청 서식과 공장 내 모터·배선 누수 전력 진단 체크리스트를 결합해 빠른 회수를 돕습니다.",
       "toc": [
-        "AI 콘텐츠와 마케팅의 상관관계 이해",
-        "AI 도구 선정과 데이터 수집 방법",
-        "AI 기반 콘텐츠 제작 실전 워크플로우",
-        "캠페인 적용 사례와 성과 분석",
-        "미래 AI 마케팅 트렌드와 지속 성장 전략"
+        "1장 탄소 규제가 중소 제조 현장에 미치는 실제 충격과 평가 기준",
+        "2장 배전반과 모터 계량기부터 다시 읽는 공장 전력 누수 진단법",
+        "3장 큰돈 들이지 않고 전력 요금 15퍼센트 낮추는 공정 정비 노하우",
+        "4장 심사관의 눈에 띄는 저탄소 설비 전환 정부 지원 사업계획서",
+        "5장 감축 데이터를 거래처 납품 평가와 바이어 신뢰로 연결하는 법"
       ],
       "searchQueries": [
-        "AI 마케팅",
-        "마케팅 전략"
+        "공장 에너지 절감",
+        "탄소중립 실무"
       ],
       "bookworthiness": {
-        "durability": "AI 기반 마케팅은 기술 발전에 따라 지속적으로 필요해지는 핵심 역량이다.",
-        "repeatNeed": "새로운 AI 모델이 등장할 때마다 전략을 업데이트해야 한다.",
-        "expansionPotential": "AI 도구와 산업별 적용 사례를 추가해 200쪽으로 확장 가능하다.",
-        "productDependency": "보통"
+        "durability": "탄소세 및 공급망 온실가스 공시 규제는 국내외 제조업 전반에 장기적으로 강화되는 생존 조건입니다.",
+        "repeatNeed": "매달 청구되는 공장 전력 요금 점검과 연간 정부 보조금 신청 시즌마다 실무 매뉴얼로 재활용됩니다.",
+        "expansionPotential": "금속 가공, 사출 성형, 화학 배합 등 주요 제조업 공정별 에너지 절감 실증 데이터로 220쪽 분량을 구성합니다.",
+        "productDependency": "낮음"
       },
       "authors": [
         {
-          "name": "구경환",
-          "career": "《혼자서도 10개 채널 돌리는 AI 무인 마케팅》 저자 · BOOKK(부크크)",
-          "why": "YES24에서 이 기획과 인접한 주제의 《혼자서도 10개 채널 돌리는 AI 무인 마케팅》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/207203102",
+          "name": "조정호",
+          "career": "《공정 개선을 통한 에너지 절감, 이산화탄소 포집 및 미활용에너지 활용기술》 저자 · 아진(교재)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《공정 개선을 통한 에너지 절감, 이산화탄소 포집 및 미활용에너지 활용기술》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/65574164",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "정연승",
-          "career": "《AI 시대의 마케팅원론》 저자 · 학지사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 시대의 마케팅원론》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/207204873",
+          "name": "김래현",
+          "career": "《에너지 절감형 화학공정의 설계》 저자 · 아진(교재)",
+          "why": "YES24에서 이 기획과 인접한 주제의 《에너지 절감형 화학공정의 설계》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/2807591",
           "verification": "YES24 검색 결과의 실제 저자명"
         },
         {
-          "name": "이성호",
-          "career": "《AI 시대의 마케팅원론》 저자 · 학지사",
-          "why": "YES24에서 이 기획과 인접한 주제의 《AI 시대의 마케팅원론》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
-          "url": "https://www.yes24.com/product/goods/207204873",
+          "name": "최기철",
+          "career": "《탄소중립 전략 이행에 따른 2030 미세먼지 대기질 전망 및 동시 감축 정책 방향 연구 Ⅱ》 저자 · 한국환경연구원",
+          "why": "YES24에서 이 기획과 인접한 주제의 《탄소중립 전략 이행에 따른 2030 미세먼지 대기질 전망 및 동시 감축 정책 방향 연구 Ⅱ》 저자로 확인되어 우선 검토할 수 있습니다. 실제 집필 의사와 섭외 가능성은 별도 확인이 필요합니다.",
+          "url": "https://www.yes24.com/product/goods/127074963",
           "verification": "YES24 검색 결과의 실제 저자명"
         }
       ],
-      "author": "구경환",
-      "bestAuthor": "구경환",
+      "author": "조정호",
+      "bestAuthor": "조정호",
       "authorBrief": "",
-      "headlineCopy": "AI가 만든 콘텐츠로 마케팅 성과를 극대화한다.",
+      "headlineCopy": "설비 교체비 수억 원 없이도 공장 전기세와 탄소세를 동시에 줄인다",
       "marketingStrategy": {
         "sampleBreadth": "보통",
         "coreDesires": [
-          "실수 없이 마케팅 판단을 내리고 싶다",
-          "바로 적용 가능한 구체적 기준이 필요하다"
+          "과도한 공장 전력 요금과 탄소 규제 과태료 방어",
+          "대기업 공급망 납품 심사 통과 및 원가 절감"
         ],
         "quadrant": {
-          "audience": "대중형",
+          "audience": "니치형",
           "mode": "정보·신뢰형"
         },
-        "acquisition": "디지털 마케팅 커뮤니티와 AI 스타트업 네트워크를 통한 홍보",
-        "trust": "실제 AI 기반 캠페인 성공 사례와 검증된 체크리스트를 제공한다.",
-        "conversion": "무료 AI 마케팅 진단 툴을 제공해 구매 전 체험을 유도한다.",
+        "acquisition": "지방 산업단지 관리공단 포럼과 플랜트 공장장 네트워크에 '공장 전력 누수 5대 포인트' 진단표를 배포합니다.",
+        "trust": "국가 온실가스 감축 사업 지원금 선정 경험을 보유한 엔지니어링 실무진의 현장 검증 수치를 제시합니다.",
+        "conversion": "상세페이지를 통해 '우리 공장 모터 전력 낭비 자가 진단 계산기 엑셀 서식'을 제공하여 구매를 확정합니다.",
         "maxDropoff": {
-          "stage": "의심",
-          "problem": "AI 콘텐츠가 마케팅에 실제로 도움이 될지 의문이다.",
-          "objection": "이미 많은 정보가 있어 차별점이 없다고 생각한다.",
-          "solution": "구체적인 실행 단계와 검증된 성과 데이터를 제시한다."
+          "stage": "탐색",
+          "problem": "고가 설비 교체 없이는 탄소 감축이 불가능할 것이라는 현장의 선입견",
+          "objection": "우리 같은 영세 공장에서 수억 원대 친환경 기계를 들일 여유가 어디 있습니까?",
+          "solution": "스위치 제어, 배관 단열, 가동 스케줄 조정만으로 즉시 요금을 줄이는 무비용 실천법부터 안내합니다."
         },
-        "positioning": "AI 콘텐츠를 활용해 마케팅 효율을 극대화하는 실전 가이드"
+        "positioning": "중소 제조업을 위한 공정 효율화 및 탄소 감축 현장 실무서"
       },
       "devilsEditor": {
-        "failureReason": "AI 활용 방법을 제시하지 않으면 독자는 실천에 옮기지 못한다.",
-        "fix": "구체적인 도구 사용법과 실행 체크리스트를 상세히 제공한다."
+        "failureReason": "난해한 화학·열역학 공학 이론과 거시적 환경 담론에 치우쳐 공장 실무자가 현장 적용을 포기할 위험이 있습니다.",
+        "fix": "모든 공학적 설명을 '월간 전력 절감액'과 '정부 지원금 수령 절차'라는 구체적인 원가 수치로 치환해 서술합니다."
       },
       "scores": {
         "market": 92,
-        "timing": 92,
-        "difference": 91,
+        "timing": 96,
+        "difference": 95,
         "author": 86,
         "marketing": 96,
-        "longtail": 96
+        "longtail": 99
       },
-      "score": 92,
+      "score": 94,
       "stars": "★★★★★",
       "verdict": "",
-      "risk": "AI 전략 부재 시 마케팅 경쟁력이 급격히 떨어진다.",
-      "riskResponse": "AI 기반 전략을 단계별로 제시해 즉시 적용 가능하도록 만든다.",
-      "judgment": "AI 활용 마케팅이 급성장하고 있어 목표 독자에게 필수적인 실무서이므로 출간한다.",
+      "risk": "정부의 탄소 저감 보조금 지원 요건이나 법적 수치가 정책 수정에 따라 주기적으로 달라질 수 있습니다.",
+      "riskResponse": "수치 변동에 흔들리지 않는 공정 에너지 효율화의 물리적 원칙과 사업계획서 작성 뼈대를 중심으로 다룹니다.",
+      "judgment": "강화되는 환경 규제 속에서 실무진에게 전기세 절감과 정부 지원금 획득이라는 즉각적 금전 이익을 주므로 시장 생존력이 탁월합니다.",
       "evidence": [
         {
-          "text": "혼자서도 10개 채널 돌리는 AI 무인 마케팅 — 구경환 저",
+          "text": "공정 개선을 통한 에너지 절감, 이산화탄소 포집 및 미활용에너지 활용기술 — 조정호 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/207203102"
+          "url": "https://www.yes24.com/product/goods/65574164"
         },
         {
-          "text": "AI 숏폼 크리에이터 마케팅 플랫폼 스타트뷰, 프리A 투자유치 - 와우테일",
+          "text": "경기 조작 이어 170만 달러 채무 소송까지…추락하는 NBA 스타 - 문화일보",
           "kind": "뉴스 자료",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0xQ2dsaEpwaElZbmVTRVFMWHdtbnpndk9MYTIzOF9rUEhEbE8xLTdSUHJ6ZDJxd2s3NjI2cTRuSUxFVVhjbUJrNkFDVjlqRU0?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00SzE3UlladzRSalNfekxwN0hkbDFGNHpjU1NoMnl6NmxCWl9PcmpEYnB5VDVMdEFpU1hPS1lBRldaVzN1aTA1NzYyVldYdFY5?oc=5"
         },
         {
-          "text": "AI 시대의 마케팅원론 — 정연승,이성호,김규리,이호택,최정혜,송태호,김경민,김태완,곽준식,윤성욱 저",
+          "text": "에너지 절감형 화학공정의 설계 — 조정호,김래현 공저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/207204873"
+          "url": "https://www.yes24.com/product/goods/2807591"
         },
         {
-          "text": "잘 팔고 싶다면서 AI는 왜 안 쓰세요? — 오모리 다케미 저/정현옥 역",
+          "text": "탄소중립 전략 이행에 따른 2030 미세먼지 대기질 전망 및 동시 감축 정책 방향 연구 Ⅱ — 최기철,한진석,정은혜,전호철,김필수,정예민 저",
           "kind": "YES24 경쟁서 검증",
-          "url": "https://www.yes24.com/product/goods/205941502"
+          "url": "https://www.yes24.com/product/goods/127074963"
         }
       ],
       "sourceChannels": [
@@ -1129,40 +545,40 @@
       },
       "similarBooks": [
         {
-          "title": "혼자서도 10개 채널 돌리는 AI 무인 마케팅",
-          "author": "구경환 저",
-          "publisher": "BOOKK(부크크)",
-          "publicationDate": "20261211",
-          "url": "https://www.yes24.com/product/goods/207203102",
-          "matchedQuery": "AI 마케팅",
+          "title": "공정 개선을 통한 에너지 절감, 이산화탄소 포집 및 미활용에너지 활용기술",
+          "author": "조정호 저",
+          "publisher": "아진(교재)",
+          "publicationDate": "20180608",
+          "url": "https://www.yes24.com/product/goods/65574164",
+          "matchedQuery": "공장 에너지 절감",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "AI 시대의 마케팅원론",
-          "author": "정연승,이성호,김규리,이호택,최정혜,송태호,김경민,김태완,곽준식,윤성욱 저",
-          "publisher": "학지사",
-          "publicationDate": "20261215",
-          "url": "https://www.yes24.com/product/goods/207204873",
-          "matchedQuery": "AI 마케팅",
+          "title": "에너지 절감형 화학공정의 설계",
+          "author": "조정호,김래현 공저",
+          "publisher": "아진(교재)",
+          "publicationDate": "20070730",
+          "url": "https://www.yes24.com/product/goods/2807591",
+          "matchedQuery": "공장 에너지 절감",
           "verification": "YES24 검색 결과"
         },
         {
-          "title": "잘 팔고 싶다면서 AI는 왜 안 쓰세요?",
-          "author": "오모리 다케미 저/정현옥 역",
-          "publisher": "동양북스(동양books)",
-          "publicationDate": "20261215",
-          "url": "https://www.yes24.com/product/goods/205941502",
-          "matchedQuery": "AI 마케팅",
+          "title": "탄소중립 전략 이행에 따른 2030 미세먼지 대기질 전망 및 동시 감축 정책 방향 연구 Ⅱ",
+          "author": "최기철,한진석,정은혜,전호철,김필수,정예민 저",
+          "publisher": "한국환경연구원",
+          "publicationDate": "20231231",
+          "url": "https://www.yes24.com/product/goods/127074963",
+          "matchedQuery": "탄소중립 실무",
           "verification": "YES24 검색 결과"
         }
       ],
       "marketAuthorEnrichment": {
         "status": "ready",
         "version": "v2.15.71-yes24-verified",
-        "updatedAt": "2026-12-29T23:42:06.661Z",
+        "updatedAt": "2026-12-30T23:42:09.813Z",
         "queries": [
-          "AI 마케팅",
-          "마케팅 전략"
+          "공장 에너지 절감",
+          "탄소중립 실무"
         ],
         "resultCount": 3,
         "errors": []
@@ -1171,254 +587,7 @@
         "ok": true,
         "policy": "v2.15.118-grounded-producer-consumer-parity"
       },
-      "rank": 3,
-      "cardnews": {
-        "version": "v2.15.24-cardnews-3styles",
-        "status": "ready",
-        "generatedAt": "2026-12-30T01:02:33.584Z",
-        "character": "id-master-library",
-        "characterAsset": "",
-        "palette": [
-          "black",
-          "ivory",
-          "vermilion-red",
-          "mustard-yellow",
-          "white"
-        ],
-        "cardCount": 6,
-        "style": {
-          "key": "heist",
-          "label": "하이스트형",
-          "tone": "직설·후킹형",
-          "flow": [
-            "강한 선언",
-            "공감",
-            "구체적 증상",
-            "판단 기준",
-            "해결",
-            "강한 결론"
-          ]
-        },
-        "bookTitle": "AI 콘텐츠를 활용한 마케팅 전략 수립하기",
-        "provider": "groq",
-        "aiCards": 6,
-        "fallback": false,
-        "fallbackReason": "",
-        "cards": [
-          {
-            "index": 1,
-            "role": "cover",
-            "beat": "강한 선언",
-            "headline": "비수기, 이대로 가면 망한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "001",
-            "sceneCategory": "cover",
-            "source": "ai"
-          },
-          {
-            "index": 2,
-            "role": "warning",
-            "beat": "공감",
-            "headline": "스키장 매출이 눈 올 때만 급증하고 겨울엔 침체된다",
-            "body": "계절 편중이 문제",
-            "accent": "yellow",
-            "sceneId": "023",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 3,
-            "role": "warning",
-            "beat": "구체적 증상",
-            "headline": "예약이 급감하고, 직원이 줄어들며, 시설 유지비가 남는다",
-            "body": "손실이 누적된다",
-            "accent": "yellow",
-            "sceneId": "024",
-            "sceneCategory": "warning",
-            "source": "ai"
-          },
-          {
-            "index": 4,
-            "role": "analysis",
-            "beat": "판단 기준",
-            "headline": "이는 지속 가능한 비즈니스 모델이 부재함을 의미한다",
-            "body": "전환이 필요하다",
-            "accent": "yellow",
-            "sceneId": "013",
-            "sceneCategory": "analysis",
-            "source": "ai"
-          },
-          {
-            "index": 5,
-            "role": "fix",
-            "beat": "해결",
-            "headline": "다양한 사계절 프로그램을 바로 도입하라",
-            "body": "즉시 실행하자",
-            "accent": "yellow",
-            "sceneId": "037",
-            "sceneCategory": "fix",
-            "source": "ai"
-          },
-          {
-            "index": 6,
-            "role": "final",
-            "beat": "강한 결론",
-            "headline": "스키장은 사계절 중심지여야 한다",
-            "body": "",
-            "accent": "yellow",
-            "sceneId": "045",
-            "sceneCategory": "final",
-            "source": "ai"
-          }
-        ],
-        "sourceRevision": "zcr-54418408"
-      },
-      "coverRefs": [
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "title": "Audition",
-          "context": "Audition Katie Kitamura Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "title": "Dwelling",
-          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferences": [
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2024/12/Katie-Kitamura-Audition-copy.jpg",
-          "title": "Audition",
-          "context": "Audition Katie Kitamura Lauren Peters-Collaer",
-          "styleScore": 100,
-          "role": "typography",
-          "reason": "타이포 참고 · 대형 제목과 여백 활용",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/10/the-silver-book.png",
-          "title": "The Silver Book",
-          "context": "The Silver Book Olivia Laing Na Kim",
-          "styleScore": 100,
-          "role": "experimental",
-          "reason": "실험 참고 · 사진·콜라주·타이포의 편집적 충돌",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        },
-        {
-          "ok": true,
-          "source": "approved60-fallback",
-          "imageUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "sourceUrl": "https://s26162.pcdn.co/wp-content/uploads/2025/07/9780374616069.jpg",
-          "title": "Dwelling",
-          "context": "Dwelling Emily Hunt Kivel Matt Dorfman",
-          "styleScore": 100,
-          "role": "graphic",
-          "reason": "그래픽 참고 · 오브제·도형 중심 구성",
-          "approvedFallback": true,
-          "sourceRevision": "zcr-54418408",
-          "validated": true,
-          "validation": "approved-static-local",
-          "selectionTier": "deadline-approved-fallback",
-          "deadlineGuaranteed": true,
-          "qualityTier": "continuity",
-          "upgradePending": true,
-          "curated": true
-        }
-      ],
-      "coverReferenceMeta": {
-        "version": "v2.15.58-gemma4-vision-state-safe",
-        "sourceRevision": "zcr-54418408",
-        "status": "continuity-ready-hq-pending",
-        "generatedAt": "2026-12-30T06:01:09.363Z",
-        "model": "@cf/google/gemma-4-26b-a4b-it",
-        "deadlineGuaranteed": true,
-        "deadlineAtKst": "09:25",
-        "displayGuaranteed": true,
-        "hqReady": false,
-        "upgradePending": true,
-        "qualityTier": "continuity",
-        "diagnostics": {}
-      }
+      "rank": 3
     }
-  ],
-  "cardnewsAutomation": {
-    "status": "ok",
-    "version": "v2.15.24-cardnews-3styles",
-    "planSetId": "zps-20261230-e75694d5",
-    "file": "cardnews/2026-12-30.json",
-    "cardCount": 6
-  }
+  ]
 }
