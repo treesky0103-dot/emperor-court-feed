@@ -2,35 +2,33 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2027. 01. 01. 오전 08:28:37",
+  "updatedAt": "2027. 01. 01. 오후 12:57:40",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 244,
-    "passed": 1,
-    "deduped": 1,
-    "eventDeduped": 1,
-    "displayed": 1,
+    "raw": 219,
+    "passed": 3,
+    "deduped": 3,
+    "eventDeduped": 3,
+    "displayed": 3,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
     {
-      "id": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/",
-      "title": "Why Enterprise AI Agents Need Runtime Security Beyond Traditional IAM",
-      "source": "esecurityplanet.com",
+      "id": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html",
+      "title": "Vietnam’s banks embrace AI workforce as regulators warn of rising risks",
+      "source": "vietnamnet.vn",
       "language": "English",
       "sourceCountry": "",
-      "date": "2026-12-31",
-      "dateRaw": "2026-12-31T23:17:00Z",
-      "publishedAt": "2026-12-31T23:17:00Z",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T03:46:00Z",
+      "publishedAt": "2027-01-01T03:46:00Z",
       "summary": "",
-      "url": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/"
-    }
-  ],
-  "trendItems": [
+      "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
+    },
     {
       "id": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/",
       "title": "Why Enterprise AI Agents Need Runtime Security Beyond Traditional IAM",
@@ -42,15 +40,65 @@
       "publishedAt": "2026-12-31T23:17:00Z",
       "summary": "",
       "url": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/"
+    },
+    {
+      "id": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/",
+      "title": "After tough holiday season, Eagle County Salvation Army chapter looks to restructure its services in 2027",
+      "source": "vaildaily.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T03:46:00Z",
+      "publishedAt": "2027-01-01T03:46:00Z",
+      "summary": "",
+      "url": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/"
+    }
+  ],
+  "trendItems": [
+    {
+      "id": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html",
+      "title": "Vietnam’s banks embrace AI workforce as regulators warn of rising risks",
+      "source": "vietnamnet.vn",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T03:46:00Z",
+      "publishedAt": "2027-01-01T03:46:00Z",
+      "summary": "",
+      "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
+    },
+    {
+      "id": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/",
+      "title": "Why Enterprise AI Agents Need Runtime Security Beyond Traditional IAM",
+      "source": "esecurityplanet.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2026-12-31",
+      "dateRaw": "2026-12-31T23:17:00Z",
+      "publishedAt": "2026-12-31T23:17:00Z",
+      "summary": "",
+      "url": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/"
+    },
+    {
+      "id": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/",
+      "title": "After tough holiday season, Eagle County Salvation Army chapter looks to restructure its services in 2027",
+      "source": "vaildaily.com",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T03:46:00Z",
+      "publishedAt": "2027-01-01T03:46:00Z",
+      "summary": "",
+      "url": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 244,
-    "fetchedItems": 3275,
-    "relevantItems": 89,
-    "feedBytes": 867878,
+    "poolSize": 219,
+    "fetchedItems": 2412,
+    "relevantItems": 77,
+    "feedBytes": 635282,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
