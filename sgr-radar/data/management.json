@@ -2,16 +2,16 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2027. 01. 01. 오후 12:57:40",
+  "updatedAt": "2027. 01. 01. 오후 09:25:43",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
     "raw": 219,
-    "passed": 3,
-    "deduped": 3,
-    "eventDeduped": 3,
-    "displayed": 3,
+    "passed": 4,
+    "deduped": 4,
+    "eventDeduped": 4,
+    "displayed": 4,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
@@ -28,6 +28,18 @@
       "publishedAt": "2027-01-01T03:46:00Z",
       "summary": "",
       "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
+    },
+    {
+      "id": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs",
+      "title": "How is AI adoption impacting jobs?",
+      "source": "ksmu.org",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T12:17:00Z",
+      "publishedAt": "2027-01-01T12:17:00Z",
+      "summary": "",
+      "url": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs"
     },
     {
       "id": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/",
@@ -68,6 +80,18 @@
       "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
     },
     {
+      "id": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs",
+      "title": "How is AI adoption impacting jobs?",
+      "source": "ksmu.org",
+      "language": "English",
+      "sourceCountry": "",
+      "date": "2027-01-01",
+      "dateRaw": "2027-01-01T12:17:00Z",
+      "publishedAt": "2027-01-01T12:17:00Z",
+      "summary": "",
+      "url": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs"
+    },
+    {
       "id": "https://www.esecurityplanet.com/threats/why-enterprise-ai-agents-need-runtime-security-beyond-traditional-iam/",
       "title": "Why Enterprise AI Agents Need Runtime Security Beyond Traditional IAM",
       "source": "esecurityplanet.com",
@@ -96,9 +120,9 @@
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
     "poolSize": 219,
-    "fetchedItems": 2412,
-    "relevantItems": 77,
-    "feedBytes": 635282,
+    "fetchedItems": 3689,
+    "relevantItems": 55,
+    "feedBytes": 1044797,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }
