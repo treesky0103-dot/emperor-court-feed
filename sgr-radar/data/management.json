@@ -2,34 +2,22 @@
   "ok": true,
   "category": "management",
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2027. 01. 02. 오전 10:17:49",
+  "updatedAt": "2027. 01. 02. 오후 04:52:43",
   "stale": false,
   "cache": "GITHUB-ACTIONS",
   "quality": {
     "policy": "STRICT KO-EN + RSS NOISE GATE + STRATEGIC GATE + SOURCE QUALITY + DEDUPE + DISPLAY DIVERSITY",
-    "raw": 197,
-    "passed": 4,
-    "deduped": 4,
-    "eventDeduped": 4,
-    "displayed": 4,
+    "raw": 174,
+    "passed": 2,
+    "deduped": 2,
+    "eventDeduped": 2,
+    "displayed": 2,
     "displayTarget": 10,
     "floorAdded": 0,
     "targetMet": false
   },
   "items": [
     {
-      "id": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html",
-      "title": "Vietnam’s banks embrace AI workforce as regulators warn of rising risks",
-      "source": "vietnamnet.vn",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2027-01-01",
-      "dateRaw": "2027-01-01T03:46:00Z",
-      "publishedAt": "2027-01-01T03:46:00Z",
-      "summary": "",
-      "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
-    },
-    {
       "id": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs",
       "title": "How is AI adoption impacting jobs?",
       "source": "ksmu.org",
@@ -52,34 +40,10 @@
       "publishedAt": "2027-01-02T01:01:00Z",
       "summary": "",
       "url": "https://biz.chosun.com/industry/car/2027/01/02/SFSJNHSNTNC4HC5G6FFMVXJYFY/"
-    },
-    {
-      "id": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/",
-      "title": "After tough holiday season, Eagle County Salvation Army chapter looks to restructure its services in 2027",
-      "source": "vaildaily.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2027-01-01",
-      "dateRaw": "2027-01-01T03:46:00Z",
-      "publishedAt": "2027-01-01T03:46:00Z",
-      "summary": "",
-      "url": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/"
     }
   ],
   "trendItems": [
     {
-      "id": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html",
-      "title": "Vietnam’s banks embrace AI workforce as regulators warn of rising risks",
-      "source": "vietnamnet.vn",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2027-01-01",
-      "dateRaw": "2027-01-01T03:46:00Z",
-      "publishedAt": "2027-01-01T03:46:00Z",
-      "summary": "",
-      "url": "https://vietnamnet.vn/en/vietnam-s-banks-embrace-ai-workforce-as-regulators-warn-of-rising-risks-2590364.html"
-    },
-    {
       "id": "https://www.ksmu.org/2027-01-01/how-is-ai-adoption-impacting-jobs",
       "title": "How is AI adoption impacting jobs?",
       "source": "ksmu.org",
@@ -102,27 +66,15 @@
       "publishedAt": "2027-01-02T01:01:00Z",
       "summary": "",
       "url": "https://biz.chosun.com/industry/car/2027/01/02/SFSJNHSNTNC4HC5G6FFMVXJYFY/"
-    },
-    {
-      "id": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/",
-      "title": "After tough holiday season, Eagle County Salvation Army chapter looks to restructure its services in 2027",
-      "source": "vaildaily.com",
-      "language": "English",
-      "sourceCountry": "",
-      "date": "2027-01-01",
-      "dateRaw": "2027-01-01T03:46:00Z",
-      "publishedAt": "2027-01-01T03:46:00Z",
-      "summary": "",
-      "url": "https://www.vaildaily.com/news/after-tough-holiday-season-eagle-county-salvation-army-chapter-looks-to-restructure-its-services-in-2027/"
     }
   ],
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
     "mode": "RSS-FETCHED-GITHUB-ACTIONS",
-    "poolSize": 197,
-    "fetchedItems": 2110,
-    "relevantItems": 57,
-    "feedBytes": 558630,
+    "poolSize": 174,
+    "fetchedItems": 3681,
+    "relevantItems": 29,
+    "feedBytes": 1014190,
     "rollingWindowHours": 24,
     "displayTarget": 10
   }

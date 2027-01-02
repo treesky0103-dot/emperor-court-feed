@@ -1,7 +1,7 @@
 {
   "ok": true,
   "provider": "GDELT-RSS-GITHUB-ACTIONS",
-  "updatedAt": "2027. 01. 02. 오전 10:17:50",
+  "updatedAt": "2027. 01. 02. 오후 04:52:44",
   "stale": false,
   "scopePolicy": "KOREAN DOMESTIC HEURISTIC + GLOBAL ENGLISH/FOREIGN-SCOPE + FIELD QUALITY + DEDUPE + DOMAIN DIVERSITY",
   "domestic": {
@@ -74,18 +74,18 @@
           "url": "https://www.newspim.com/news/view/20261230000759"
         },
         {
-          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239405",
-          "title": "수출 1.2조 달러 '세계 4위'라지만…체감 못하는 자영업자·청년들",
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239464",
+          "title": "\"5만 원 주면 올킬\" 매크로 이용 대학 수강 신청 대행 30대 '무죄'",
           "source": "mbn.co.kr",
           "language": "Korean",
           "sourceCountry": "KR",
-          "date": "2027-01-01",
-          "dateRaw": "2027-01-01T08:46:00Z",
-          "publishedAt": "2027-01-01T08:46:00Z",
+          "date": "2027-01-02",
+          "dateRaw": "2027-01-02T04:50:00Z",
+          "publishedAt": "2027-01-02T04:50:00Z",
           "summary": "",
-          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239405",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239464",
           "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
+          "signalFieldHint": "humanities"
         },
         {
           "id": "https://www.seoul.co.kr/news/society/2027/01/01/20270101500077",
@@ -139,18 +139,18 @@
       "keywords": [
         {
           "word": "교육",
-          "count": 4
+          "count": 5
         },
         {
           "word": "이민",
           "count": 2
         },
         {
-          "word": "청년",
-          "count": 2
+          "word": "주거",
+          "count": 1
         },
         {
-          "word": "주거",
+          "word": "청년",
           "count": 1
         }
       ],
@@ -160,20 +160,6 @@
     },
     "economy": {
       "items": [
-        {
-          "id": "https://www.etnews.com/20261230000266",
-          "title": "한국투자지도사협회, 김진영 2대 회장 취임…2027년 AX·고경력 인력 활용 사업 본격화",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-30",
-          "dateRaw": "2026-12-30T04:45:07Z",
-          "publishedAt": "2026-12-30T04:45:07Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261230000266",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "economy"
-        },
         {
           "id": "https://www.mk.co.kr/news/economy/12245994",
           "title": "수출 1조달러 ‘훈풍’에도 중견기업 체감경기 ‘싸늘’",
@@ -199,6 +185,20 @@
           "publishedAt": "2027-01-02T01:01:00Z",
           "summary": "",
           "url": "https://biz.chosun.com/policy/policy_sub/2027/01/02/KN344WSXJJEZRGS6F4G7VIBBCA/"
+        },
+        {
+          "id": "https://www.etnews.com/20270101000112",
+          "title": "[신년사]최현덕 남양주시장, 'AI 경제 대전환'…100만 자족도시 도약",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2027-01-01",
+          "dateRaw": "2027-01-01T13:39:24Z",
+          "publishedAt": "2027-01-01T13:39:24Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20270101000112",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "economy"
         },
         {
           "id": "https://zdnet.co.kr/view/?no=20270101124127",
@@ -292,7 +292,7 @@
       "keywords": [
         {
           "word": "투자",
-          "count": 6
+          "count": 5
         },
         {
           "word": "수출",
@@ -301,10 +301,6 @@
         {
           "word": "기업",
           "count": 2
-        },
-        {
-          "word": "인력",
-          "count": 1
         }
       ],
       "displayed": 10,
@@ -313,20 +309,6 @@
     },
     "technology": {
       "items": [
-        {
-          "id": "https://www.etnews.com/20261230000420",
-          "title": "아이에이클라우드, GPU·NPU 통합 운영 실증…AI 추론 성능·전력효율 개선",
-          "source": "etnews.com",
-          "language": "Korean",
-          "sourceCountry": "KR",
-          "date": "2026-12-30",
-          "dateRaw": "2026-12-30T07:50:00Z",
-          "publishedAt": "2026-12-30T07:50:00Z",
-          "summary": "",
-          "url": "https://www.etnews.com/20261230000420",
-          "signalScopeHint": "domestic",
-          "signalFieldHint": "technology"
-        },
         {
           "id": "https://zdnet.co.kr/view/?no=20270101124127",
           "title": "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
@@ -338,6 +320,20 @@
           "publishedAt": "2027-01-01T03:41:27Z",
           "summary": "",
           "url": "https://zdnet.co.kr/view/?no=20270101124127",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "technology"
+        },
+        {
+          "id": "https://www.etnews.com/20270101000045",
+          "title": "[AI 선정 2027 핫이슈] 'AI 반도체 2차 패권전쟁'·'피지컬 AI 현장 진입' 등",
+          "source": "etnews.com",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2027-01-01",
+          "dateRaw": "2027-01-01T00:54:18Z",
+          "publishedAt": "2027-01-01T00:54:18Z",
+          "summary": "",
+          "url": "https://www.etnews.com/20270101000045",
           "signalScopeHint": "domestic",
           "signalFieldHint": "technology"
         },
@@ -416,6 +412,20 @@
           "url": "https://www.donga.com/news/Economy/article/all/20270101/135301345/1"
         },
         {
+          "id": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239457",
+          "title": "미국 내 중국차 판매 금지·칩 통제…미중 관계 '삐그덕'",
+          "source": "mbn.co.kr",
+          "language": "Korean",
+          "sourceCountry": "KR",
+          "date": "2027-01-02",
+          "dateRaw": "2027-01-02T02:45:00Z",
+          "publishedAt": "2027-01-02T02:45:00Z",
+          "summary": "",
+          "url": "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239457",
+          "signalScopeHint": "domestic",
+          "signalFieldHint": "humanities"
+        },
+        {
           "id": "https://www.ddaily.co.kr:443/page/view/2026123113565030169",
           "title": "[IT백과] 간판은 빅테크인데 건물주는 따로?…데이터센터 짓는 3가지 방법",
           "source": "ddaily.co.kr",
@@ -426,32 +436,16 @@
           "publishedAt": "2027-01-02T01:01:00Z",
           "summary": "",
           "url": "https://www.ddaily.co.kr:443/page/view/2026123113565030169"
-        },
-        {
-          "id": "https://www.fnnews.com/news/202701010908465827",
-          "title": "반도체 수출 3배로…지난해 수출 1조1931억달러 '신기록'",
-          "source": "fnnews.com",
-          "language": "Korean",
-          "sourceCountry": "",
-          "date": "2027-01-01",
-          "dateRaw": "2027-01-01T03:47:00Z",
-          "publishedAt": "2027-01-01T03:47:00Z",
-          "summary": "",
-          "url": "https://www.fnnews.com/news/202701010908465827"
         }
       ],
       "keywords": [
         {
           "word": "AI",
-          "count": 6
+          "count": 8
         },
         {
           "word": "반도체",
           "count": 3
-        },
-        {
-          "word": "GPU",
-          "count": 2
         },
         {
           "word": "데이터센터",
@@ -462,19 +456,15 @@
           "count": 2
         },
         {
-          "word": "전력",
-          "count": 2
-        },
-        {
           "word": "바이오",
           "count": 1
         },
         {
-          "word": "조선",
+          "word": "전력",
           "count": 1
         },
         {
-          "word": "클라우드",
+          "word": "조선",
           "count": 1
         }
       ],
@@ -547,6 +537,30 @@
           "url": "https://blueprint.ng/tinubu-gives-alarammas-voice-in-almajiri-education-policy-seeks-support-for-2027-elections/"
         },
         {
+          "id": "https://www.citizen.co.za/motoring/mercedes-benz-gle-coupe-road-test/",
+          "title": "Aging Mercedes-Benz GLE Coupe just cuts in an ever advancing world | The Citizen",
+          "source": "citizen.co.za",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2027-01-02",
+          "dateRaw": "2027-01-02T07:47:00Z",
+          "publishedAt": "2027-01-02T07:47:00Z",
+          "summary": "",
+          "url": "https://www.citizen.co.za/motoring/mercedes-benz-gle-coupe-road-test/"
+        },
+        {
+          "id": "https://www.hindustantimes.com/lifestyle/health/rising-emotional-exhaustion-and-social-isolation-psychiatrist-explains-why-mental-healthcare-needs-more-attention-101798873051784.html",
+          "title": "Rising emotional exhaustion and social isolation: Psychiatrist explains why mental healthcare needs more attention",
+          "source": "hindustantimes.com",
+          "language": "English",
+          "sourceCountry": "",
+          "date": "2027-01-02",
+          "dateRaw": "2027-01-02T07:46:00Z",
+          "publishedAt": "2027-01-02T07:46:00Z",
+          "summary": "",
+          "url": "https://www.hindustantimes.com/lifestyle/health/rising-emotional-exhaustion-and-social-isolation-psychiatrist-explains-why-mental-healthcare-needs-more-attention-101798873051784.html"
+        },
+        {
           "id": "https://www.digbycourier.ca/chinas-withholding-of-youth-unemployment-data-draws-public-fury/",
           "title": "China's Withholding of Youth Unemployment Data Draws Public Fury",
           "source": "digbycourier.ca",
@@ -581,30 +595,6 @@
           "publishedAt": "2027-01-01T12:17:00Z",
           "summary": "",
           "url": "https://news.tuoitre.vn/immigration-at-ho-chi-minh-city-airport-takes-just-20-seconds-with-new-autogates-103270101173121882.htm"
-        },
-        {
-          "id": "https://www.thelocal.it/20261211/the-planned-changes-to-immigration-and-citizenship-in-italy-in-2027",
-          "title": "The planned changes to immigration and citizenship in Italy in 2027",
-          "source": "thelocal.it",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2027-01-01",
-          "dateRaw": "2027-01-01T12:16:00Z",
-          "publishedAt": "2027-01-01T12:16:00Z",
-          "summary": "",
-          "url": "https://www.thelocal.it/20261211/the-planned-changes-to-immigration-and-citizenship-in-italy-in-2027"
-        },
-        {
-          "id": "https://allafrica.com/stories/202612310251.html",
-          "title": "Tanzania: Zanzibar Sees Reforms in Its Healthcare Services By Bringing Health Facilities Closer to Communities",
-          "source": "allafrica.com",
-          "language": "English",
-          "sourceCountry": "",
-          "date": "2026-12-31",
-          "dateRaw": "2026-12-31T10:17:00Z",
-          "publishedAt": "2026-12-31T10:17:00Z",
-          "summary": "",
-          "url": "https://allafrica.com/stories/202612310251.html"
         }
       ],
       "keywords": [
@@ -613,7 +603,7 @@
           "count": 3
         },
         {
-          "word": "이민",
+          "word": "고령화",
           "count": 2
         },
         {
@@ -621,7 +611,11 @@
           "count": 2
         },
         {
-          "word": "고령화",
+          "word": "이민",
+          "count": 1
+        },
+        {
+          "word": "정신건강",
           "count": 1
         }
       ],
@@ -930,9 +924,9 @@
   },
   "rss": {
     "endpoint": "https://data.gdeltproject.org/gdeltv3/gal/feed.rss",
-    "poolSize": 932,
-    "fetchedItems": 2110,
-    "feedBytes": 558630,
+    "poolSize": 899,
+    "fetchedItems": 3681,
+    "feedBytes": 1014190,
     "rollingWindowHours": 72
   }
 }
